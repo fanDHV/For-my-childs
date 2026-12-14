@@ -1,0 +1,90 @@
+{
+  "subject": "Tiếng Anh 7",
+  "semester": "Học kì I",
+  "source_file": "TA7.pdf",
+  "source_type": "scanned_pdf",
+  "status": "draft_requires_teacher_review",
+  "grading_policy": {
+    "instant_feedback": true,
+    "one_question_at_a_time": true,
+    "unverified_items_auto_grade": false,
+    "listening_without_audio_auto_grade": false,
+    "preserve_original_question_and_options": true
+  },
+  "limitations": [
+    "PDF gồm 11 trang scan ảnh, không có lớp văn bản có thể trích xuất đáng tin cậy.",
+    "Phần gạch chân trong bài phát âm có thể không được giữ nguyên khi OCR.",
+    "Các câu Listening cần audio gốc; không được tự tạo đáp án chỉ từ câu hỏi.",
+    "Một số câu trong hai đề mẫu có hình ảnh, notice hoặc chữ nhỏ; phải đối chiếu trực tiếp PDF trước khi nhập ngân hàng câu hỏi."
+  ],
+  "answer_key": {
+    "practice_section": {
+      "pronunciation_exercise_1": {
+        "status": "needs_visual_verification",
+        "answers": [null, null, null, null, null, null, null, null, null, null],
+        "reason": "Cần xác định chính xác phần gạch chân ở từng từ trong bản scan; OCR không bảo toàn định dạng gạch chân."
+      },
+      "pronunciation_exercise_2": {
+        "status": "provisional",
+        "answers": ["C", "D", "B", "C", "D", "D", "C", "C", "C", "D"],
+        "explanations": [
+          "collect có trọng âm khác nhóm từ còn lại.",
+          "happen có trọng âm đầu; các từ còn lại có trọng âm khác.",
+          "guitar có trọng âm hai; music, artist, painting có trọng âm đầu.",
+          "concert có trọng âm đầu; các từ còn lại có trọng âm khác.",
+          "dessert có trọng âm khác sugar, butter, pancake.",
+          "become có trọng âm khác lesson, student, subject.",
+          "repeat có trọng âm khác visit, listen, enter.",
+          "support có trọng âm khác homeless, village, garbage.",
+          "avoid có trọng âm khác sunburn, acne, healthy.",
+          "canteen có trọng âm hai; teaspoon, noodles, pancake có trọng âm đầu."
+        ],
+        "review_note": "Đáp án dự kiến dựa trên cách phát âm/trọng âm chuẩn; giáo viên cần rà soát lại với bản in và quy ước phát âm đang dạy."
+      },
+      "vocabulary_grammar_exercise_1_visible_items": {
+        "status": "provisional",
+        "answers": ["B", "A", "A", "B", "B"],
+        "explanations": [
+          "enjoy + V-ing; collecting dolls.",
+          "My brother là chủ ngữ số ít; loves + V-ing.",
+          "avoid sunburn: đội mũ để tránh cháy nắng.",
+          "put on weight: tăng cân.",
+          "Last summer diễn tả quá khứ; dùng donated."
+        ],
+        "source_location": "PDF page 2 (printed page 3), items 1–5"
+      }
+    },
+    "mock_test_1": {
+      "status": "not_keyed",
+      "answers": [],
+      "reason": "Cần đọc và đối chiếu từng lựa chọn trong bản scan; phần Listening cần audio. Không tự suy đoán đáp án."
+    },
+    "mock_test_2": {
+      "status": "not_keyed",
+      "answers": [],
+      "reason": "Cần đọc và đối chiếu từng lựa chọn trong bản scan; phần Listening cần audio. Không tự suy đoán đáp án."
+    }
+  },
+  "teacher_review_queue": [
+    {
+      "section": "Pronunciation Exercise 1",
+      "issue": "Không xác định chắc chắn phần gạch chân qua OCR.",
+      "action": "Mở ảnh PDF gốc, kiểm tra phần gạch chân của từng lựa chọn rồi mới nhập đáp án."
+    },
+    {
+      "section": "Listening in Mock Test 1 and Mock Test 2",
+      "issue": "Không thấy tệp âm thanh trong tài liệu tải lên.",
+      "action": "Yêu cầu giáo viên cung cấp audio và transcript nếu có."
+    },
+    {
+      "section": "Reading and picture/notice-based questions",
+      "issue": "Một số chi tiết nằm trong hình minh họa, biển thông báo hoặc chữ nhỏ.",
+      "action": "Đối chiếu ảnh trang PDF trước khi xác nhận đáp án."
+    },
+    {
+      "section": "Remaining practice exercises and mock tests",
+      "issue": "Chưa đủ căn cứ để cung cấp đáp án đáng tin cậy cho toàn bộ câu hỏi.",
+      "action": "Không tự động chấm cho đến khi giáo viên rà soát và bổ sung answer key."
+    }
+  ]
+}

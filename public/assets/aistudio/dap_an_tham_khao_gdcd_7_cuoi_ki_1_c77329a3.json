@@ -1,0 +1,347 @@
+{
+  "subject": "GDCD 7",
+  "semester": "Cuối học kì I, năm học 2026–2027",
+  "source_file": "GDCD 7.pdf (bản scan 6 trang)",
+  "provisional": true,
+  "structure": {
+    "multiple_choice": 30,
+    "true_false_questions": 4,
+    "true_false_statements": 16,
+    "essay_questions": 4
+  },
+  "multiple_choice": [
+    {
+      "question": 1,
+      "answer": "A",
+      "explanation": "Tự hào về văn hóa quê hương là biểu hiện trân trọng và phát huy truyền thống quê hương.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 2,
+      "answer": "C",
+      "explanation": "Tuyên truyền mê tín dị đoan không góp phần gìn giữ, phát huy truyền thống tốt đẹp.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 3,
+      "answer": "C",
+      "explanation": "Câu ca dao nhắc đến nét thanh lịch, văn hóa của người Tràng An.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 4,
+      "answer": "C",
+      "explanation": "Thách cưới quá lớn gây tốn kém, không còn phù hợp với nếp sống văn minh.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 5,
+      "answer": "A",
+      "explanation": "Học nghề truyền thống góp phần kế thừa và duy trì nghề của quê hương.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 6,
+      "answer": "A",
+      "explanation": "Du lịch văn hóa cộng đồng giúp giới thiệu và quảng bá giá trị truyền thống.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 7,
+      "answer": null,
+      "explanation": "Cả A, B và C đều là biểu hiện không tự giác; D là biểu hiện tích cực. Câu hỏi dùng dạng một lựa chọn nhưng có nhiều phương án đúng, cần giáo viên chỉnh.",
+      "grading_status": "needs_teacher_review"
+    },
+    {
+      "question": 8,
+      "answer": "A",
+      "explanation": "Chỉ học môn mình yêu thích không thể hiện thái độ học tập tự giác, tích cực toàn diện.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 9,
+      "answer": "D",
+      "explanation": "Bỏ qua nhiệm vụ khó là biểu hiện thiếu kiên trì và thiếu tự giác.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 10,
+      "answer": "B",
+      "explanation": "Ỷ lại, dựa dẫm là thái độ đối lập với tự giác, tích cực.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 11,
+      "answer": "A",
+      "explanation": "Hoàn thành đầy đủ nhiệm vụ được giao thể hiện trách nhiệm và tự giác.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 12,
+      "answer": "A",
+      "explanation": "Tự làm bài, không chép bài của bạn là biểu hiện học tập trung thực, tự giác.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 13,
+      "answer": "B",
+      "explanation": "Di sản văn hóa gồm sản phẩm tinh thần và vật chất có giá trị lịch sử, văn hóa, khoa học được lưu truyền qua các thế hệ.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 14,
+      "answer": "B",
+      "explanation": "Di sản văn hóa gồm di sản văn hóa vật thể và di sản văn hóa phi vật thể.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 15,
+      "answer": "D",
+      "explanation": "Di sản văn hóa vật thể là sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 16,
+      "answer": "C",
+      "explanation": "Các loại hình tiêu biểu gồm di tích lịch sử-văn hóa, danh lam thắng cảnh, di vật, cổ vật, bảo vật quốc gia.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 17,
+      "answer": "A",
+      "explanation": "Di sản phi vật thể là sản phẩm tinh thần có giá trị, thể hiện bản sắc cộng đồng.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 18,
+      "answer": "D",
+      "explanation": "Bao che lỗi sai không phải quan tâm, cảm thông; cần góp ý chân thành và giúp bạn sửa lỗi.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 19,
+      "answer": "D",
+      "explanation": "“Yêu nhau lắm, cắn nhau đau” không thể hiện sự quan tâm, cảm thông và chia sẻ.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 20,
+      "answer": "B",
+      "explanation": "Động viên bạn khi khó khăn là hành động quan tâm và hỗ trợ.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 21,
+      "answer": "C",
+      "explanation": "Đồng cảm, san sẻ khi người khác gặp khó khăn là biểu hiện của sự chia sẻ.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 22,
+      "answer": "A",
+      "explanation": "Quan tâm, cảm thông và chia sẻ giúp mọi người hỗ trợ nhau.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 23,
+      "answer": "A",
+      "explanation": "Sự quan tâm và chia sẻ giúp con người giúp đỡ nhau.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 24,
+      "answer": "A",
+      "explanation": "Giúp bố mẹ làm việc nhà là hành động quan tâm, chia sẻ trong gia đình.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 25,
+      "answer": "C",
+      "explanation": "Giữ chữ tín là trách nhiệm của mọi người, không chỉ người lớn.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 26,
+      "answer": "D",
+      "explanation": "Chữ tín là sự tin tưởng giữa người với người.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 27,
+      "answer": "A",
+      "explanation": "Giữ đúng lời hứa với người khác là biểu hiện trực tiếp của giữ chữ tín.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 28,
+      "answer": "D",
+      "explanation": "Người không giữ chữ tín sẽ mất lòng tin của người khác.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 29,
+      "answer": "D",
+      "explanation": "Nói đi đôi với làm là biểu hiện quan trọng của giữ chữ tín.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 30,
+      "answer": "A",
+      "explanation": "Di sản văn hóa góp phần phát huy truyền thống tốt đẹp của dân tộc.",
+      "grading_status": "provisional"
+    }
+  ],
+  "true_false": [
+    {
+      "question": 31,
+      "scenario": "Bạn T yêu thích đờn ca tài tử Nam Bộ, hoàn thành bài tập, giúp bố mẹ, tham gia biểu diễn và giới thiệu văn hóa quê hương.",
+      "items": [
+        {
+          "item": "a",
+          "answer": "Đúng",
+          "explanation": "Đờn ca tài tử Nam Bộ là loại hình di sản văn hóa phi vật thể."
+        },
+        {
+          "item": "b",
+          "answer": "Sai",
+          "explanation": "Tham gia biểu diễn câu lạc bộ thể hiện yêu thích, phát huy văn hóa; không phải căn cứ trực tiếp để kết luận về tính tự giác trong học tập."
+        },
+        {
+          "item": "c",
+          "answer": "Sai",
+          "explanation": "Tham gia biểu diễn thường xuyên góp phần gìn giữ và phát huy truyền thống quê hương."
+        },
+        {
+          "item": "d",
+          "answer": "Sai",
+          "explanation": "Giới thiệu đờn ca tài tử cho du khách góp phần quảng bá bản sắc văn hóa."
+        }
+      ]
+    },
+    {
+      "question": 32,
+      "scenario": "H bị ốm; D hứa mang vở nhưng mải xem phim và đi đá bóng; M mang sách cho H mượn và cùng ôn bài.",
+      "items": [
+        {
+          "item": "a",
+          "answer": "Đúng",
+          "explanation": "M giúp H có tài liệu và ôn lại kiến thức, thể hiện cảm thông, chia sẻ."
+        },
+        {
+          "item": "b",
+          "answer": "Đúng",
+          "explanation": "D không thực hiện việc đã hứa và không kịp thời giúp bạn H."
+        },
+        {
+          "item": "c",
+          "answer": "Sai",
+          "explanation": "D không thực hiện lời hứa nên chưa giữ chữ tín."
+        },
+        {
+          "item": "d",
+          "answer": "Đúng",
+          "explanation": "H chủ động tìm cách mượn vở và bổ sung kiến thức đã bỏ lỡ."
+        }
+      ]
+    },
+    {
+      "question": 33,
+      "scenario": "Lan giới thiệu với bạn bè cửa hàng đồ lưu niệm do nghệ nhân và người dân địa phương chế tác, gắn với câu chuyện và giá trị văn hóa.",
+      "items": [
+        {
+          "item": "a",
+          "answer": "Sai",
+          "explanation": "Việc bán đồ lưu niệm tự nó không được xác định là một truyền thống tốt đẹp; các sản phẩm và nghề thủ công có thể phản ánh giá trị văn hóa địa phương."
+        },
+        {
+          "item": "b",
+          "answer": "Đúng",
+          "explanation": "Đồ lưu niệm hữu hình, có hình thái vật chất; nếu có giá trị lịch sử, văn hóa thì có thể là sản phẩm văn hóa vật thể."
+        },
+        {
+          "item": "c",
+          "answer": "Sai",
+          "explanation": "Sản xuất và giới thiệu sản phẩm thủ công truyền thống có thể góp phần bảo tồn, quảng bá văn hóa quê hương."
+        },
+        {
+          "item": "d",
+          "answer": "Đúng",
+          "explanation": "Lan tự hào, giới thiệu sản phẩm và câu chuyện văn hóa địa phương, góp phần quảng bá di sản."
+        }
+      ]
+    },
+    {
+      "question": 34,
+      "scenario": "Lớp tham gia cuộc thi nấu ăn món truyền thống; M không chuẩn bị phần được phân công vì bận ôn thi; lớp đạt giải nhất.",
+      "items": [
+        {
+          "item": "a",
+          "answer": "Sai",
+          "explanation": "Các món ăn truyền thống và tri thức, kỹ năng chế biến thường được xem là giá trị văn hóa phi vật thể, không phải vật thể."
+        },
+        {
+          "item": "b",
+          "answer": "Sai",
+          "explanation": "Không hoàn thành nhiệm vụ đã nhận không thể hiện giữ chữ tín."
+        },
+        {
+          "item": "c",
+          "answer": "Đúng",
+          "explanation": "Tham gia giới thiệu và thực hành các món ăn truyền thống góp phần gìn giữ, phát huy di sản văn hóa."
+        },
+        {
+          "item": "d",
+          "answer": "Đúng",
+          "explanation": "Tình huống cho biết lớp đạt giải nhất nhờ sự chuẩn bị công phu, tích cực của các thành viên."
+        }
+      ]
+    }
+  ],
+  "essay_reference_answers": [
+    {
+      "question": 1,
+      "topic": "Tình huống tham quan khu di tích lịch sử",
+      "answer_points": [
+        "Một số bạn không tập trung nghe hướng dẫn, tự ý chạm vào hiện vật và viết/vẽ tên lên di tích là hành vi thiếu ý thức, thiếu tôn trọng di sản, có thể làm hư hại hiện vật và cảnh quan.",
+        "Nếu là học sinh lớp 7A: dừng ngay hành vi; nhắc bạn không chạm, khắc/vẽ lên hiện vật; báo giáo viên hoặc người quản lí di tích nếu đã gây hư hại; tập trung nghe hướng dẫn, tuân thủ nội quy và tuyên truyền bạn bè cùng bảo vệ di tích."
+      ],
+      "note": "Phần câu hỏi tiếp theo trong scan chuyển sang nội dung giữ chữ tín; cần xem nguyên bản của giáo viên nếu muốn phân tách số câu chính xác."
+    },
+    {
+      "question": 2,
+      "topic": "Nhận xét tình huống về giữ chữ tín: bố mẹ hứa mua đàn cho M; người mua rau nhờ G/Y nhặt rau nhưng không quay lại",
+      "answer_points": [
+        "Bố mẹ đã ghi nhận nỗ lực của M; hoàn cảnh dịch bệnh, công việc khó khăn và thu nhập giảm khiến chưa thể thực hiện ngay lời hứa. Nên giải thích chân thành, xin lỗi và thống nhất thời điểm/giải pháp phù hợp; không nên xem đây là cố ý thất tín nếu có lý do khách quan và thiện chí thực hiện.",
+        "Người khách nhờ nhặt rau rồi không quay lại, không thực hiện điều đã nói/không giữ thỏa thuận, làm người bán mất thời gian và niềm tin. Cần có trách nhiệm với lời nói và giao dịch."
+      ],
+      "note": "Trong bản scan, tên người trong tình huống thứ hai hơi khó đọc; cần giáo viên xác nhận tên."
+    },
+    {
+      "question": 3,
+      "topic": "Kể việc làm thể hiện quan tâm, cảm thông và chia sẻ",
+      "answer_points": [
+        "Với thầy cô: lễ phép, lắng nghe, hỏi thăm khi thầy cô ốm, hỗ trợ công việc phù hợp.",
+        "Với bạn bè: lắng nghe, động viên khi bạn buồn/khó khăn, giúp bạn học tập, không chế giễu hoặc bỏ mặc bạn.",
+        "Với gia đình: phụ giúp việc nhà, hỏi thăm ông bà cha mẹ, chăm sóc người thân khi ốm, chia sẻ công việc và cảm xúc.",
+        "Với người xung quanh: giúp người gặp khó khăn, nhường chỗ, quyên góp phù hợp, cư xử tôn trọng và tử tế."
+      ]
+    },
+    {
+      "question": 4,
+      "topic": "Học tập tự giác, tích cực là gì? Nêu biểu hiện tích cực và thiếu tự giác",
+      "answer_points": [
+        "Học tập tự giác, tích cực là chủ động thực hiện nhiệm vụ học tập, có mục tiêu và kế hoạch, cố gắng vượt khó để đạt kết quả tốt mà không cần người khác thường xuyên nhắc nhở.",
+        "Biểu hiện tích cực: đi học đúng giờ; chú ý nghe giảng; chuẩn bị bài; làm bài đầy đủ; chủ động hỏi khi chưa hiểu; tự tìm tài liệu phù hợp; kiên trì và vận dụng kiến thức.",
+        "Biểu hiện thiếu tự giác: nói chuyện riêng, ngủ trong giờ; không làm bài; chép bài; chỉ học môn yêu thích; bỏ qua nhiệm vụ khó; học đối phó và chờ người khác nhắc nhở."
+      ]
+    }
+  ],
+  "teacher_review_flags": [
+    "Trắc nghiệm Câu 7: A, B, C đều là biểu hiện không tự giác; đề có vẻ không phù hợp dạng một đáp án duy nhất. Không tự động chấm.",
+    "Đúng–sai Câu 31: câu b diễn đạt việc tham gia biểu diễn câu lạc bộ nhưng gán với tính tự giác học tập; cần xác nhận cách hiểu của giáo viên.",
+    "Đúng–sai Câu 33b: đồ lưu niệm hữu hình có thể là sản phẩm vật thể, nhưng điều kiện 'có giá trị văn hóa' cần căn cứ nội dung bài học và sản phẩm cụ thể.",
+    "Câu tự luận đầu tiên có vẻ gồm tình huống bảo vệ di tích và phần hỏi về giữ chữ tín; số thứ tự/cách phân tách trên bản scan không hoàn toàn rõ.",
+    "Câu tự luận thứ hai: tên nhân vật trong tình huống bán rau hơi khó đọc; nội dung đáp án chỉ dựa vào hành vi được mô tả.",
+    "Đáp án khoanh tay trên scan được dùng để tham khảo chứ không xem là đáp án chính thức nếu mâu thuẫn với nội dung câu hỏi."
+  ]
+}

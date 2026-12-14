@@ -1,0 +1,846 @@
+{
+  "gradeId": "lop-7",
+  "subjectId": "cong-nghe",
+  "subjectName": "Công nghệ",
+  "shortDescription": "Thiết kế kỹ thuật, mạch điện, cơ khí và ứng dụng đời sống.",
+  "accentColor": "amber",
+  "imageUrl": "/src/assets/images/subject_technology_1796829845038.jpg",
+  "imageAlt": "Minh họa môn Công nghệ với bánh răng, mạch điện và pin mặt trời",
+  "subjectOrder": 2,
+  "units": [
+    {
+      "id": "lop-7-cong-nghe-giua-hk1",
+      "gradeId": "lop-7",
+      "subjectId": "cong-nghe",
+      "termId": "giua-hk1",
+      "title": "Đề mẫu thử nghiệm — Công nghệ 7 (Giữa học kỳ I)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử các dạng bài môn Công nghệ Lớp 7 — Giữa học kỳ I.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-cn-ghk1-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm 1] Chọn phương án B để kiểm tra câu hỏi trắc nghiệm mẫu môn Công nghệ 7 (Giữa HK I).",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A (phương án gây nhiễu)." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B (đáp án đúng mẫu)." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C (phương án gây nhiễu)." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D (phương án gây nhiễu)." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Giải thích mẫu: Đáp án mẫu đúng là B. Khi nhập tài liệu ôn tập thật, phần giải thích sẽ trình bày lý do kỹ thuật cụ thể."
+        },
+        {
+          "id": "l7-cn-ghk1-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Học sinh đánh dấu Đúng hoặc Sai cho mỗi phát biểu kiểm thử dưới đây:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng dùng để kiểm thử môn Công nghệ 7.",
+              "isTrue": true,
+              "explanation": "Đúng. Phát biểu mẫu a được cấu hình là Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai dùng để kiểm thử phần giải thích khi chọn nhầm.",
+              "isTrue": false,
+              "explanation": "Sai. Phát biểu mẫu b được cấu hình là Sai."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Phát biểu mẫu c: Hệ thống chấm từng ý độc lập và cộng điểm theo số ý trả lời đúng.",
+              "isTrue": true,
+              "explanation": "Đúng. Mỗi ý đúng trong câu hỏi Đúng/Sai được tính vào tổng số ý khách quan."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Phát biểu mẫu d: Học sinh không thể chuyển sang câu tiếp theo nếu chưa làm câu tự luận.",
+              "isTrue": false,
+              "explanation": "Sai. Học sinh có thể di chuyển tự do giữa các câu trong bài."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Câu hỏi kiểm thử Đúng/Sai môn Công nghệ 7."
+        },
+        {
+          "id": "l7-cn-ghk1-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Trình bày ngắn gọn câu trả lời thử nghiệm cho môn Công nghệ 7 (Giữa học kỳ I).",
+          "sampleAnswer": "Đây là đáp án gợi ý mẫu cho câu hỏi tự luận môn Công nghệ 7 (Giữa học kỳ I).",
+          "keyPoints": [
+            "Ý chính mẫu 1: Xác định đúng quy trình hoặc khái niệm trọng tâm.",
+            "Ý chính mẫu 2: Liên hệ thực tế đơn giản, rõ ràng."
+          ],
+          "explanation": "Giải thích mẫu: Tính năng tự luận giúp học sinh tự rà soát ý chính sau khi hoàn thành câu trả lời."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-cong-nghe-cuoi-hk1",
+      "gradeId": "lop-7",
+      "subjectId": "cong-nghe",
+      "termId": "cuoi-hk1",
+      "termName": "Ôn tập cuối học kỳ I (2026–2027)",
+      "order": 2,
+      "title": "Ôn tập cuối học kỳ I (2026–2027) — Công nghệ 7",
+      "description": "Đề cương ôn tập cuối học kì I môn Công nghệ 7 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 30 câu trắc nghiệm, 16 nhận định đúng/sai và 4 câu tự luận. Đáp án tham khảo (câu 17 chờ giáo viên xác nhận).",
+      "isSamplePack": false,
+      "questions": [
+        {
+          "id": "l7-cn-chk1-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 1. Một số việc không nên làm để bảo vệ rừng là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tích cực tuyên truyền, nâng cao nhận thức cho nhân dân về bảo vệ và phát triển rừng." },
+            { "id": "b", "label": "B", "text": "Các địa phương, đơn vị, chủ rừng tuần tra, canh gác, phòng cháy rừng." },
+            { "id": "c", "label": "C", "text": "Đốt rừng làm nương rẫy." },
+            { "id": "d", "label": "D", "text": "Nghiêm cấm mọi hành động phá hại rừng, gây cháy rừng." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đốt rừng làm nương rẫy là hành vi hủy hoại tài nguyên rừng, gây nguy cơ cháy rừng và xói mòn đất, nên đây là việc không nên làm. Các phương án A, B, D đều là những biện pháp tích cực để bảo vệ rừng."
+        },
+        {
+          "id": "l7-cn-chk1-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 2. Trong rừng, thành phần nào là thành phần chính của rừng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Hệ động vật rừng." },
+            { "id": "b", "label": "B", "text": "Hệ vi sinh vật rừng." },
+            { "id": "c", "label": "C", "text": "Hệ thực vật." },
+            { "id": "d", "label": "D", "text": "Các yếu tố môi trường." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Rừng là một hệ sinh thái bao gồm hệ thực vật, hệ động vật, vi sinh vật và môi trường tự nhiên, trong đó hệ thực vật (chủ yếu là các loài cây thân gỗ lâu năm) giữ vai trò thành phần chính tạo nên cấu trúc và môi trường sống của rừng."
+        },
+        {
+          "id": "l7-cn-chk1-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 3. Phân loại rừng theo mục đích sử dụng gồm:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Rừng sản xuất, rừng đặc dụng, rừng thông." },
+            { "id": "b", "label": "B", "text": "Rừng sản xuất, rừng đặc dụng, rừng phòng hộ." },
+            { "id": "c", "label": "C", "text": "Rừng phòng hộ, rừng núi đất, rừng ngập nước." },
+            { "id": "d", "label": "D", "text": "Rừng đặc dụng, rừng sản xuất, rừng thông." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Theo mục đích sử dụng chủ yếu, rừng ở Việt Nam được chia thành 3 loại chính: rừng phòng hộ, rừng đặc dụng và rừng sản xuất."
+        },
+        {
+          "id": "l7-cn-chk1-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 4. Rừng sản xuất có vai trò là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Để khai thác gỗ và các lâm sản ngoài gỗ." },
+            { "id": "b", "label": "B", "text": "Bảo tồn, nghiên cứu khoa học, bảo vệ di tích lịch sử, văn hóa,  phục vụ du lịch." },
+            { "id": "c", "label": "C", "text": "Bảo vệ nước, đất, chống xói mòn, sa mạc hóa." },
+            { "id": "d", "label": "D", "text": "Hạn chế lũ lụt." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Rừng sản xuất được xây dựng và quản lý chủ yếu để sản xuất, kinh doanh gỗ và các lâm sản ngoài gỗ (tre, nứa, dược liệu...), đồng thời kết hợp bảo vệ môi trường. Phương án B là vai trò của rừng đặc dụng; C và D là vai trò của rừng phòng hộ."
+        },
+        {
+          "id": "l7-cn-chk1-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 5. Việc sử dụng thùng xốp đã qua sử dụng để trồng rau an toàn có ý nghĩa nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Giúp cây nhanh lớn." },
+            { "id": "b", "label": "B", "text": "Bảo vệ môi trường." },
+            { "id": "c", "label": "C", "text": "Hạn chế nguồn sâu bệnh." },
+            { "id": "d", "label": "D", "text": "Thuận lợi cho việc chăm sóc." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Tái sử dụng thùng xốp cũ giúp giảm lượng rác thải nhựa, xốp khó phân hủy thải ra ngoài, qua đó góp phần thiết thực bảo vệ môi trường."
+        },
+        {
+          "id": "l7-cn-chk1-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 6. Để lập kế hoạch trồng một loại rau trong khay hoặc thùng xốp cần thực hiện các bước nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thu thập thông tin; lựa chọn đối tượng." },
+            { "id": "b", "label": "B", "text": "Thu thập thông tin; lựa chọn dụng cụ." },
+            { "id": "c", "label": "C", "text": "Thu thập thông tin; lựa chọn thiết bị." },
+            { "id": "d", "label": "D", "text": "Thu thập thông tin; lựa chọn đối tượng, dụng cụ và thiết bị." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Khi lập kế hoạch trồng rau an toàn trong khay/thùng xốp, cần đầy đủ các bước: thu thập thông tin về điều kiện trồng, lựa chọn loại rau phù hợp (đối tượng) và chuẩn bị dụng cụ, thiết bị, vật tư cần thiết."
+        },
+        {
+          "id": "l7-cn-chk1-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 7. Thời vụ trồng rừng ở Miền Bắc vào khoảng thời gian nào ?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Mùa xuân và mùa thu." },
+            { "id": "b", "label": "B", "text": "C. B. Mùa xuân." },
+            { "id": "c", "label": "C", "text": "Mùa mưa." },
+            { "id": "d", "label": "D", "text": "Mùa đông." }
+          ],
+          "correctOptionId": "a",
+          "reviewNote": "Nhãn phương án B trong file gốc bị lỗi định dạng (\"C. B. Mùa xuân.\"); thứ tự A–D xác định đáp án tham khảo là A.",
+          "explanation": "Ở miền Bắc nước ta, thời vụ trồng rừng chính thường diễn ra vào mùa xuân (khí hậu ấm, có mưa phùn ẩm) và mùa thu (thời tiết mát mẻ, độ ẩm đất thuận lợi cho cây con bén rễ)."
+        },
+        {
+          "id": "l7-cn-chk1-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 8. Chăm sóc rừng sau khi trồng nhằm mục đích gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Cây con có tỉ lệ sống cao." },
+            { "id": "b", "label": "B", "text": "Cây sinh trưởng và phát triển mạnh." },
+            { "id": "c", "label": "C", "text": "Cây con có tỉ lệ sống thấp." },
+            { "id": "d", "label": "D", "text": "Cây con có tỉ lệ sống cao, sinh trưởng và phát triển mạnh." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Chăm sóc rừng sau khi trồng (làm cỏ, vun xới, bón phân, tỉa dặm, bảo vệ...) nhằm giúp cây con đạt tỉ lệ sống cao, đồng thời sinh trưởng và phát triển khỏe mạnh."
+        },
+        {
+          "id": "l7-cn-chk1-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 9. Rừng ngập mặn thuộc kiểu rừng nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Rừng sản xuất." },
+            { "id": "b", "label": "B", "text": "Rừng đặc dụng." },
+            { "id": "c", "label": "C", "text": "Rừng phòng hộ." },
+            { "id": "d", "label": "D", "text": "Rừng bảo tồn thiên nhiên." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Rừng ngập mặn ven biển có vai trò chắn sóng, chắn gió, chống xói lở bờ biển và bảo vệ môi trường sinh thái ven biển nên được xếp vào nhóm rừng phòng hộ (rừng phòng hộ chắn sóng, lấn biển)."
+        },
+        {
+          "id": "l7-cn-chk1-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 10. Phải bảo vệ rừng vì",
+          "options": [
+            { "id": "a", "label": "A", "text": "Giữ gìn tài nguyên thực vật, động vật, đất rừng hiện có." },
+            { "id": "b", "label": "B", "text": "Tạo điều kiện thuận lợi để rừng phát triển." },
+            { "id": "c", "label": "C", "text": "Tạo ra sản phẩm có chất lượng cao giúp ích cho đời sống và sản xuất của xã hội." },
+            { "id": "d", "label": "D", "text": "Giữ gìn tài nguyên thực vật, động vật, đất rừng hiện có; tạo điều kiện thuận lợi để rừng phát triển, bảo vệ môi trường sinh thái và tạo ra sản phẩm có chất lượng cao giúp ích cho đời sống và sản xuất của xã hội." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Phương án D tổng hợp đầy đủ cả 3 mục đích cốt lõi của việc bảo vệ rừng: bảo toàn tài nguyên rừng hiện có, tạo điều kiện cho rừng phát triển bền vững, bảo vệ môi trường sinh thái và mang lại lâm sản giá trị cao."
+        },
+        {
+          "id": "l7-cn-chk1-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 11. Nội dung nào sau đây không phải là một trong những vai trò của rừng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Điều hòa không khí." },
+            { "id": "b", "label": "B", "text": "Cung cấp lương thực cho xuất khẩu." },
+            { "id": "c", "label": "C", "text": "Là nơi sinh sống của các loài động vật, thực vật rừng." },
+            { "id": "d", "label": "D", "text": "Cung cấp gỗ cho con người." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Rừng có vai trò điều hòa không khí, là môi trường sống cho sinh vật rừng và cung cấp gỗ, lâm sản. Việc cung cấp lương thực xuất khẩu (như lúa gạo) là vai trò của trồng trọt nông nghiệp chứ không phải vai trò chính của rừng."
+        },
+        {
+          "id": "l7-cn-chk1-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 12. Để bảo vệ rừng chúng ta không nên làm việc nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bảo vệ rừng đầu nguồn." },
+            { "id": "b", "label": "B", "text": "Khai thác gỗ ở rừng phòng hộ." },
+            { "id": "c", "label": "C", "text": "Tích cực trồng rừng." },
+            { "id": "d", "label": "D", "text": "Chăm sóc rừng thường xuyên." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Rừng phòng hộ dùng để bảo vệ nguồn nước, đất và chắn thiên tai nên không được khai thác gỗ bừa bãi. Các hành động ở A, C, D đều đúng đắn để bảo vệ rừng."
+        },
+        {
+          "id": "l7-cn-chk1-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 13. Rừng ở khu di tích lịch sử Đền Hùng thuộc dạng rừng nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Khu bảo tồn thiên nhiên." },
+            { "id": "b", "label": "B", "text": "Vườn quốc gia." },
+            { "id": "c", "label": "C", "text": "Khu bảo tồn sinh vật." },
+            { "id": "d", "label": "D", "text": "Rừng văn hóa - lịch sử." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Khu di tích lịch sử Đền Hùng gắn liền với giá trị di tích lịch sử, văn hóa của dân tộc nên rừng tại đây được xếp vào dạng rừng văn hóa - lịch sử (thuộc nhóm rừng đặc dụng)."
+        },
+        {
+          "id": "l7-cn-chk1-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 14. Loại rừng nào có vai trò cung cấp gỗ cho con người?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Rừng ngập mặn." },
+            { "id": "b", "label": "B", "text": "Rừng Bạch đàn." },
+            { "id": "c", "label": "C", "text": "Vườn quốc gia U Minh Thượng." },
+            { "id": "d", "label": "D", "text": "Rừng chắn cát ven biển." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Rừng bạch đàn thường được trồng làm rừng sản xuất nhằm cung cấp gỗ nguyên liệu giấy, đồ mộc và vật liệu xây dựng. Rừng ngập mặn và rừng chắn cát là rừng phòng hộ; Vườn quốc gia U Minh Thượng là rừng đặc dụng."
+        },
+        {
+          "id": "l7-cn-chk1-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 15. Một trong những công việc chăm sóc cây trồng là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Gieo hạt, trồng cây con." },
+            { "id": "b", "label": "B", "text": "Bừa đất, san phẳng mặt ruộng." },
+            { "id": "c", "label": "C", "text": "Vun xới, làm cỏ dại." },
+            { "id": "d", "label": "D", "text": "Lên luống." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Vun xới và làm cỏ dại giúp đất tơi xốp, giữ ẩm và loại bỏ cỏ cạnh tranh dinh dưỡng, là công việc chăm sóc cây trồng sau khi gieo trồng. Các phương án B, D thuộc khâu làm đất; A thuộc khâu gieo trồng."
+        },
+        {
+          "id": "l7-cn-chk1-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 16. Bảo vệ di tích lich sử, danh làm thắng cảnh là vai trò của loại rừng nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Rừng phòng hộ." },
+            { "id": "b", "label": "B", "text": "Rừng sản xuất." },
+            { "id": "c", "label": "C", "text": "Rừng đặc dụng." },
+            { "id": "d", "label": "D", "text": "Rừng đầu nguồn." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Rừng đặc dụng được sử dụng chủ yếu để bảo tồn thiên nhiên, mẫu chuẩn hệ sinh thái, nguồn gen sinh vật rừng, nghiên cứu khoa học và bảo vệ di tích lịch sử, văn hóa, danh lam thắng cảnh."
+        },
+        {
+          "id": "l7-cn-chk1-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 17. Một trong các công việc chăm sóc rừng là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Làm hàng rào bảo vệ." },
+            { "id": "b", "label": "B", "text": "Đốt nương làm rẫy." },
+            { "id": "c", "label": "C", "text": "Chăn thả gia súc." },
+            { "id": "d", "label": "D", "text": "Phòng chống cháy rừng." }
+          ],
+          "correctOptionId": null,
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "A (Làm hàng rào bảo vệ) và D (Phòng chống cháy rừng) đều có thể được xem là công việc bảo vệ rừng. Cần giáo viên xác nhận đáp án dự kiến; không chấm tự động câu này cho đến khi xác nhận.",
+          "explanation": "Trong sách giáo khoa Công nghệ 7, các công việc chăm sóc rừng sau khi trồng gồm: làm hàng rào bảo vệ, phát quang, làm cỏ, xới đất, vun gốc, bón phân, tỉa và dặm cây. Tuy nhiên, cả A và D đều mang ý nghĩa bảo vệ rừng nên câu hỏi này cần giáo viên xác nhận đáp án chính thức."
+        },
+        {
+          "id": "l7-cn-chk1-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 18. Việc bón phân định kì trong quá trình chăm sóc rừng có tác dụng nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Kích thích sự phát triển của cỏ dại." },
+            { "id": "b", "label": "B", "text": "Hạn chế sự phát triển của sâu, bệnh hại." },
+            { "id": "c", "label": "C", "text": "Cung cấp chất dinh dưỡng cho cây rừng." },
+            { "id": "d", "label": "D", "text": "Làm cho đất tơi xốp, tạo điều kiện cho rễ cây phát triển." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Bón phân định kì giúp bổ sung kịp thời các chất dinh dưỡng thiết yếu để cây rừng non sinh trưởng nhanh và phát triển cân đối. (Làm đất tơi xốp là tác dụng của xới đất, vun gốc)."
+        },
+        {
+          "id": "l7-cn-chk1-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 19. Để cây rừng sinh trưởng tốt, người trồng rừng cần phải làm những công việc gì sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Không cần làm gì, hạn chế vào rừng." },
+            { "id": "b", "label": "B", "text": "Bón phân cho cây rừng đúng định kỳ, đúng kỹ thuật." },
+            { "id": "c", "label": "C", "text": "Chăn thả gia súc bừa bãi." },
+            { "id": "d", "label": "D", "text": "Chặt phá cây thường xuyên." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Bón phân đúng định kỳ, đúng kỹ thuật giúp cây rừng có đủ dưỡng chất để phát triển khỏe mạnh. Các hành động ở A, C, D đều bất lợi hoặc gây hại cho rừng."
+        },
+        {
+          "id": "l7-cn-chk1-mc20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 20. Để bảo vệ rừng, chúng ta không nên làm việc nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bảo vệ rừng đầu nguồn." },
+            { "id": "b", "label": "B", "text": "Khai thác gỗ càng nhiều càng tốt." },
+            { "id": "c", "label": "C", "text": "Tích cực trồng rừng." },
+            { "id": "d", "label": "D", "text": "Chăm sóc rừng thường xuyên." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Khai thác gỗ quá mức sẽ làm suy kiệt tài nguyên rừng, gây lũ lụt và mất cân bằng sinh thái. Việc khai thác phải tuân theo quy hoạch và pháp luật."
+        },
+        {
+          "id": "l7-cn-chk1-mc21",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 21. Quy trình trồng rừng bằng cây con có bầu gồm mấy bước?",
+          "options": [
+            { "id": "a", "label": "A", "text": "7." },
+            { "id": "b", "label": "B", "text": "6." },
+            { "id": "c", "label": "C", "text": "5." },
+            { "id": "d", "label": "D", "text": "4." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Quy trình trồng rừng bằng cây con có bầu gồm 7 bước: (1) Đào hố, (2) Tạo lỗ trong hố đất, (3) Rạch bỏ vỏ bầu, (4) Đặt bầu vào lỗ trong hố, (5) Lấp đất lần 1, (6) Lấp đất lần 2, (7) Vun gốc."
+        },
+        {
+          "id": "l7-cn-chk1-mc22",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 22. Ý nghĩa của việc bảo vệ rừng là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bảo vệ rừng là bảo vệ tài nguyên đa dạng sinh học." },
+            { "id": "b", "label": "B", "text": "Cung cấp thực phẩm cho con người và động vật." },
+            { "id": "c", "label": "C", "text": "Điều tiết nước, nuôi dưỡng đất." },
+            { "id": "d", "label": "D", "text": "Tất cả các phương án trên." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Bảo vệ rừng mang lại tất cả các ý nghĩa trên: giữ gìn đa dạng sinh học, cung cấp nguồn thực phẩm và lâm sản, đồng thời điều tiết nước và bảo vệ, nuôi dưỡng đất."
+        },
+        {
+          "id": "l7-cn-chk1-mc23",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 23. Trong quy trình trồng rừng bằng cây con rễ trần không có bước nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Rạch bỏ vỏ bầu." },
+            { "id": "b", "label": "B", "text": "Đặt cây vào hố." },
+            { "id": "c", "label": "C", "text": "Đào hố trồng cây." },
+            { "id": "d", "label": "D", "text": "Lấp đất kín gốc cây." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Cây con rễ trần không có bầu đất bọc ngoài rễ nên quy trình trồng không có bước rạch bỏ vỏ bầu (bước này chỉ có ở trồng rừng bằng cây con có bầu)."
+        },
+        {
+          "id": "l7-cn-chk1-mc24",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 24. Tác dụng của rừng ven biển?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chắn cát." },
+            { "id": "b", "label": "B", "text": "Chắn gió." },
+            { "id": "c", "label": "C", "text": "Bảo vệ vùng đất bên trong." },
+            { "id": "d", "label": "D", "text": "Cả 3 đáp án trên." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Rừng phòng hộ ven biển có tác dụng chắn gió, chắn cát bay, chắn sóng và bảo vệ đất đai, khu dân cư cũng như vùng sản xuất nông nghiệp phía trong đất liền."
+        },
+        {
+          "id": "l7-cn-chk1-mc25",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 25. Khi tiến hành giâm cành, nên chọn loại cành nào để tỉ lệ sống và ra rễ đạt kết quả cao nhất?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Cành non mới nhú ở ngọn cây, còn mềm yếu." },
+            { "id": "b", "label": "B", "text": "Cành bánh tẻ khỏe mạnh, không bị sâu bệnh, có đủ mắt (chồi)." },
+            { "id": "c", "label": "C", "text": "Cành đã quá già, vỏ sần sùi và bắt đầu khô héo." },
+            { "id": "d", "label": "D", "text": "Cành vượt mọc thẳng đứng từ gốc cây mẹ." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Cành bánh tẻ (không quá non, không quá già), khỏe mạnh, không sâu bệnh và có đủ mắt (chồi) tích lũy nhiều chất dinh dưỡng và có khả năng ra rễ, nảy chồi cao nhất."
+        },
+        {
+          "id": "l7-cn-chk1-mc26",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 26. Điểm khác biệt cơ bản nhất giữa phương pháp chiết cành và giâm cành là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chiết cành thực hiện trên cây con, còn giâm cành thực hiện trên cây trưởng thành." },
+            { "id": "b", "label": "B", "text": "Chiết cành giúp cây con ra rễ ngay trên cây mẹ trước khi cắt đem đi trồng." },
+            { "id": "c", "label": "C", "text": "Giâm cành chỉ áp dụng được cho cây ăn quả, còn chiết cành chỉ dùng cho cây hoa." },
+            { "id": "d", "label": "D", "text": "Chiết cành không cần dùng đến chất kích thích ra rễ như giâm cành." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Khi chiết cành, cành được bó bầu để kích thích ra rễ ngay trên cây mẹ trước khi cắt rời đem trồng; còn giâm cành là cắt đoạn cành rời khỏi cây mẹ rồi mới cắm xuống giá thể để ra rễ."
+        },
+        {
+          "id": "l7-cn-chk1-mc27",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 27. Trong quá trình chăm sóc rau an toàn, cần ngừng bón phân hóa học và phun thuốc bảo vệ thực vật (nếu có) trước khi thu hoạch tối thiểu bao lâu?",
+          "options": [
+            { "id": "a", "label": "A", "text": "1 – 2 ngày." },
+            { "id": "b", "label": "B", "text": "3 – 4 ngày." },
+            { "id": "c", "label": "C", "text": "Đúng thời gian cách li theo quy định (thường từ 7 – 15 ngày)." },
+            { "id": "d", "label": "D", "text": "Không cần ngừng, có thể thu hoạch ngay sau khi bón." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Để đảm bảo rau không còn tồn dư hóa chất vượt mức cho phép, cần tuân thủ nghiêm ngặt thời gian cách li theo quy định (thường 7–15 ngày tùy loại phân bón và thuốc) trước khi thu hoạch."
+        },
+        {
+          "id": "l7-cn-chk1-mc28",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 28. Biện pháp nào sau đây được ưu tiên sử dụng để phòng trừ sâu bệnh cho vườn rau an toàn tại gia đình?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phun thuốc trừ sâu hóa học định kì hằng tuần." },
+            { "id": "b", "label": "B", "text": "Bắt sâu thủ công, ngắt bỏ lá sâu bệnh và dùng chế phẩm sinh học, thảo mộc." },
+            { "id": "c", "label": "C", "text": "Tăng cường bón thật nhiều phân đạm để cây vượt qua sâu bệnh." },
+            { "id": "d", "label": "D", "text": "Nhổ bỏ toàn bộ vườn rau ngay khi thấy xuất hiện một vài con sâu." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Trồng rau an toàn ưu tiên các biện pháp thủ công (bắt sâu, tỉa lá bệnh) và sinh học, thảo mộc (tỏi, ớt, gừng...) để bảo vệ sức khỏe người tiêu dùng và môi trường."
+        },
+        {
+          "id": "l7-cn-chk1-mc29",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 29. Rừng tràm Trà Sư (An Giang) và Vườn quốc gia Cát Tiên (Đồng Nai) được xếp vào nhóm rừng nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Rừng sản xuất." },
+            { "id": "b", "label": "B", "text": "Rừng phòng hộ đầu nguồn." },
+            { "id": "c", "label": "C", "text": "Rừng đặc dụng." },
+            { "id": "d", "label": "D", "text": "Rừng phòng hộ chắn gió, chắn cát." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Vườn quốc gia và khu bảo tồn thiên nhiên (như VQG Cát Tiên, Khu bảo vệ cảnh quan rừng tràm Trà Sư) có chức năng bảo tồn hệ sinh thái, nguồn gen quý hiếm và nghiên cứu khoa học nên thuộc nhóm rừng đặc dụng."
+        },
+        {
+          "id": "l7-cn-chk1-mc30",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 30. Ở miền Trung nước ta, thời vụ trồng rừng chính thường diễn ra vào khoảng thời gian nào trong năm?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Mùa xuân (tháng 2 – tháng 4)." },
+            { "id": "b", "label": "B", "text": "Mùa hè (tháng 5 – tháng 7)." },
+            { "id": "c", "label": "C", "text": "Mùa mưa (tháng 9 – tháng 12)." },
+            { "id": "d", "label": "D", "text": "Mùa khô (tháng 1 – tháng 3)." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Miền Trung có mùa mưa tập trung vào cuối năm (từ khoảng tháng 9 đến tháng 12), cung cấp đủ độ ẩm để cây rừng con mới trồng nhanh bén rễ và giảm khô hạn."
+        },
+        {
+          "id": "l7-cn-chk1-tf1",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 1. Khái niệm và đặc điểm nhân giống vô tính.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "1",
+              "text": "1. Cây con được tạo ra trực tiếp từ các bộ phận sinh dưỡng của cây mẹ như rễ, thân, lá.",
+              "isTrue": true,
+              "explanation": "Đúng. Nhân giống vô tính tạo cây con từ cơ quan sinh dưỡng (rễ, thân, lá, chồi) của cây mẹ mà không qua thụ tinh tạo hạt."
+            },
+            {
+              "id": "s2",
+              "label": "2",
+              "text": "2. Cây con được nhân giống vô tính mang đặc điểm di truyền khác hoàn toàn so với cây mẹ",
+              "isTrue": false,
+              "explanation": "Sai. Cây con tạo ra bằng nhân giống vô tính giữ nguyên và đồng nhất các đặc tính di truyền tốt của cây mẹ."
+            },
+            {
+              "id": "s3",
+              "label": "3",
+              "text": "3. Nhân giống vô tính thường áp dụng cho các loại cây lấy hạt như lúa, ngô, đậu phộng.",
+              "isTrue": false,
+              "explanation": "Sai. Các loại cây lấy hạt như lúa, ngô, đậu phộng thường được nhân giống hữu tính (bằng hạt); nhân giống vô tính thường dùng cho cây ăn quả, cây hoa, cây cảnh hoặc cây lấy củ/thân."
+            },
+            {
+              "id": "s4",
+              "label": "4",
+              "text": "4. Phương pháp này giúp rút ngắn thời gian sinh trưởng, giúp cây ăn quả lâu năm (như xoài, nhãn, vải) nhanh cho thu hoạch.",
+              "isTrue": true,
+              "explanation": "Đúng. Vì cây con đã mang tính chất sinh trưởng của cành/mắt cây trưởng thành nên sớm ra hoa, kết quả hơn so với trồng từ hạt."
+            }
+          ],
+          "explanation": "Nhân giống vô tính tạo cây mới từ cơ quan sinh dưỡng của cây mẹ, giúp giữ nguyên đặc tính quý và rút ngắn thời gian cho thu hoạch."
+        },
+        {
+          "id": "l7-cn-chk1-tf2",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 2. Phân biệt chiết cành và ghép cây.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "1",
+              "text": "1. Chiết cành là kĩ thuật dùng một bộ phận sinh dưỡng (mắt, chồi, cành) của cây này gắn vào một cây khác (gốc ghép) rồi bó chặt lại.",
+              "isTrue": false,
+              "explanation": "Sai. Mô tả trên là kĩ thuật ghép cây (dùng mắt, chồi, cành ghép gắn vào gốc ghép), không phải chiết cành."
+            },
+            {
+              "id": "s2",
+              "label": "2",
+              "text": "2. Khi chiết cành, cần khoanh và tách bỏ một đoạn vỏ trên cành, bôi thuốc kích thích ra rễ, bó bầu đất và bọc nylon kín.",
+              "isTrue": true,
+              "explanation": "Đúng. Đây là các thao tác cốt lõi của quy trình chiết cành để kích thích rễ mọc tại vị trí khoanh vỏ."
+            },
+            {
+              "id": "s3",
+              "label": "3",
+              "text": "3. Ghép cây giúp kết hợp được đặc tính tốt của gốc ghép và cành/mắt ghép.",
+              "isTrue": true,
+              "explanation": "Đúng. Gốc ghép thường khỏe, chống chịu tốt, còn cành/mắt ghép cho hoa quả chất lượng cao."
+            },
+            {
+              "id": "s4",
+              "label": "4",
+              "text": "4. Phương pháp chiết cành thường áp dụng cho các cây ăn quả như cam, chanh, bưởi, vải, nhãn.",
+              "isTrue": true,
+              "explanation": "Đúng. Chiết cành phổ biến cho nhiều loại cây ăn quả thân gỗ như cam, chanh, bưởi, vải, nhãn để giữ giống tốt và sớm có quả."
+            }
+          ],
+          "explanation": "Cần phân biệt rõ: chiết cành cho cành ra rễ ngay trên cây mẹ nhờ bó bầu, còn ghép cây là gắn bộ phận sinh dưỡng sang gốc ghép khác."
+        },
+        {
+          "id": "l7-cn-chk1-tf3",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 3. Kĩ thuật giâm cành.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "1",
+              "text": "1. Cành giâm được chọn tốt nhất là cành non mới nhú hoặc cành đã quá già, hóa gỗ hoàn toàn.",
+              "isTrue": false,
+              "explanation": "Sai. Cành giâm tốt nhất phải là cành bánh tẻ khỏe mạnh, không sâu bệnh và có đủ mắt (chồi)."
+            },
+            {
+              "id": "s2",
+              "label": "2",
+              "text": "2. Quy trình giâm cành gồm 5 bước theo thứ tự: Chọn cành giâm, cắt cành giâm, xử lí cành giâm, cắm cành giâm, chăm sóc cành giâm.",
+              "isTrue": true,
+              "explanation": "Đúng. Đây là trình tự 5 bước chuẩn của kĩ thuật giâm cành."
+            },
+            {
+              "id": "s3",
+              "label": "3",
+              "text": "3. Ở bước xử lí cành giâm, người ta thường nhúng phần gốc cành giâm vào dung dịch kích thích ra rễ.",
+              "isTrue": true,
+              "explanation": "Đúng. Nhúng gốc cành vào dung dịch kích thích ra rễ (và cắt vát gốc, tỉa bớt lá) giúp cành nhanh ra rễ và hạn chế mất nước."
+            },
+            {
+              "id": "s4",
+              "label": "4",
+              "text": "4. Giâm cành là phương pháp dễ áp dụng, thường dùng cho cây hoa hồng, rau muống, sắn, mía.",
+              "isTrue": true,
+              "explanation": "Đúng. Đây đều là những loài cây dễ ra rễ bất định từ cành/hom thân nên rất phù hợp để giâm cành."
+            }
+          ],
+          "explanation": "Giâm cành gồm 5 bước chuẩn và đạt hiệu quả cao khi chọn cành bánh tẻ khỏe mạnh và xử lí ra rễ đúng cách."
+        },
+        {
+          "id": "l7-cn-chk1-tf4",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 4.  Vận dụng phân biệt các loại rừng trong thực tiễn.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "1",
+              "text": "1. Rừng phòng hộ đầu nguồn có nhiệm vụ điều tiết nguồn nước cho các dòng sông, hồ chứa và hạn chế lũ lụt ở vùng hạ lưu.",
+              "isTrue": true,
+              "explanation": "Đúng. Tán rừng và thảm mục giữ nước mưa, giảm dòng chảy mặt, hạn chế lũ quét và xói mòn đất ở đầu nguồn."
+            },
+            {
+              "id": "s2",
+              "label": "2",
+              "text": "2. Rừng trồng cây keo, bạch đàn của các hộ gia đình và lâm trường để bán gỗ nguyên liệu giấy thuộc loại rừng sản xuất.",
+              "isTrue": true,
+              "explanation": "Đúng. Mục đích chính là kinh doanh, cung cấp gỗ và nguyên liệu nên thuộc nhóm rừng sản xuất."
+            },
+            {
+              "id": "s3",
+              "label": "3",
+              "text": "3. Rừng tràm Trà Sư (An Giang) và Vườn quốc gia Xuân Thủy (Nam Định) đều là rừng đặc dụng.",
+              "isTrue": true,
+              "explanation": "Đúng. Cả hai đều có chức năng bảo tồn thiên nhiên, đa dạng sinh học, nghiên cứu khoa học và du lịch sinh thái nên thuộc nhóm rừng đặc dụng."
+            },
+            {
+              "id": "s4",
+              "label": "4",
+              "text": "4. Mọi loại rừng đều được phép khai thác gỗ tự do để phát triển kinh tế địa phương.",
+              "isTrue": false,
+              "explanation": "Sai. Rừng đặc dụng và rừng phòng hộ được bảo vệ nghiêm ngặt, không được khai thác gỗ tự do; ngay cả rừng sản xuất cũng phải khai thác theo quy định và kế hoạch bền vững."
+            }
+          ],
+          "explanation": "Trong thực tiễn, việc phân loại rừng giúp quản lý và khai thác đúng mục đích theo quy định bảo vệ rừng."
+        },
+        {
+          "id": "l7-cn-chk1-es1",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 1. Rừng và vai trò của rừng? Kể tên các loại rừng phổ biến ở Việt Nam, nêu tác dụng của từng loại rừng đó?",
+          "sampleAnswer": "1. Khái niệm rừng: Rừng là một hệ sinh thái bao gồm quần thể thực vật rừng (cây thân gỗ là chủ yếu), động vật rừng, vi sinh vật rừng và các yếu tố môi trường tự nhiên.\n2. Vai trò của rừng:\n- Bảo vệ môi trường sinh thái: điều hòa không khí (hấp thụ CO2, tạo O2), giữ nước, chống xói mòn, hạn chế lũ lụt, hạn hán.\n- Là nơi cư trú, bảo tồn nguồn gen của nhiều loài động, thực vật quý hiếm.\n- Cung cấp gỗ, lâm sản ngoài gỗ phục vụ đời sống, sản xuất và phát triển kinh tế.\n3. Các loại rừng phổ biến ở Việt Nam và tác dụng:\n- Rừng phòng hộ: Dùng để bảo vệ nguồn nước, bảo vệ đất, chống xói mòn, chống sa mạc hóa, hạn chế thiên tai (lũ lụt, gió bão, cát bay), điều hòa khí hậu.\n- Rừng đặc dụng: Dùng để bảo tồn thiên nhiên, mẫu chuẩn hệ sinh thái rừng, nguồn gen sinh vật rừng, phục vụ nghiên cứu khoa học, bảo vệ di tích lịch sử, văn hóa, danh lam thắng cảnh và du lịch sinh thái.\n- Rừng sản xuất: Dùng để sản xuất, kinh doanh gỗ, lâm sản ngoài gỗ và kết hợp phòng hộ, góp phần bảo vệ môi trường.",
+          "keyPoints": [
+            "Nêu đúng khái niệm rừng (hệ sinh thái gồm thực vật, động vật, vi sinh vật và môi trường).",
+            "Trình bày đủ các vai trò của rừng (môi trường, sinh thái, bảo tồn đa dạng sinh học, kinh tế/lâm sản).",
+            "Kể đủ 3 loại rừng phổ biến ở Việt Nam theo mục đích sử dụng: rừng phòng hộ, rừng đặc dụng, rừng sản xuất.",
+            "Nêu chính xác tác dụng đặc trưng của từng loại rừng."
+          ],
+          "explanation": "Hướng dẫn giải: Chia bài viết thành 3 ý lớn rõ ràng theo từng vế câu hỏi: (1) Khái niệm rừng, (2) Vai trò của rừng, (3) Tên và tác dụng của 3 loại rừng phổ biến ở Việt Nam (phòng hộ, đặc dụng, sản xuất)."
+        },
+        {
+          "id": "l7-cn-chk1-es2",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 2. Quy trình trồng rừng bằng cây con có bầu và cây con rễ trần? Ưu và nhược điểm của trồng rừng bằng cây con có bầu và cây con rễ trần?",
+          "sampleAnswer": "1. Quy trình trồng rừng bằng cây con có bầu (7 bước):\n- Bước 1: Đào hố đất trồng cây.\n- Bước 2: Tạo lỗ trong hố đất.\n- Bước 3: Rạch bỏ vỏ bầu.\n- Bước 4: Đặt bầu vào lỗ trong hố.\n- Bước 5: Lấp đất lần 1.\n- Bước 6: Lấp đất lần 2.\n- Bước 7: Vun gốc.\n2. Quy trình trồng rừng bằng cây con rễ trần (5 bước):\n- Bước 1: Đào hố trồng cây.\n- Bước 2: Tạo lỗ trong hố.\n- Bước 3: Đặt cây vào lỗ (sao cho rễ không bị cong, gập).\n- Bước 4: Lấp đất kín gốc cây.\n- Bước 5: Nén đất và vun gốc.\n3. Ưu, nhược điểm của trồng rừng bằng cây con có bầu:\n- Ưu điểm: Bộ rễ không bị tổn thương khi vận chuyển và trồng, cây con tỉ lệ sống cao, nhanh bén rễ, phục hồi tốt.\n- Nhược điểm: Chi phí sản xuất và vận chuyển cao hơn do bầu đất nặng, tốn công làm bầu và rạch vỏ bầu.\n4. Ưu, nhược điểm của trồng rừng bằng cây con rễ trần:\n- Ưu điểm: Cây nhẹ, dễ vận chuyển xa với số lượng lớn, tiết kiệm chi phí ươm bầu và công trồng.\n- Nhược điểm: Rễ dễ bị khô héo hoặc tổn thương khi nhổ và vận chuyển, tỉ lệ sống thấp hơn nếu thời tiết bất lợi.",
+          "keyPoints": [
+            "Liệt kê đúng thứ tự 7 bước trồng cây con có bầu (có bước rạch bỏ vỏ bầu).",
+            "Liệt kê đúng thứ tự các bước trồng cây con rễ trần (không có bước rạch vỏ bầu).",
+            "So sánh rõ ưu/nhược điểm của cây con có bầu (tỉ lệ sống cao nhưng nặng, chi phí cao).",
+            "So sánh rõ ưu/nhược điểm của cây con rễ trần (nhẹ, tiết kiệm chi phí nhưng tỉ lệ sống phụ thuộc thời tiết, dễ tổn thương rễ)."
+          ],
+          "explanation": "Hướng dẫn giải: Nên trình bày song song hoặc tách từng mục rõ ràng giữa 'Cây con có bầu' và 'Cây con rễ trần'. Lưu ý điểm khác biệt lớn nhất là cây có bầu cần bước rạch bỏ vỏ bầu và đạt tỉ lệ sống cao hơn, còn cây rễ trần nhẹ, dễ vận chuyển nhưng dễ bị héo rễ."
+        },
+        {
+          "id": "l7-cn-chk1-es3",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 3. Rau an toàn là gì? Ý nghĩa của việc trồng rau an toàn?",
+          "sampleAnswer": "1. Khái niệm rau an toàn: Rau an toàn là rau được trồng, chăm sóc, thu hoạch và sơ chế theo đúng quy trình kĩ thuật nhằm hạn chế tối đa việc sử dụng phân bón hóa học, thuốc bảo vệ thực vật, đảm bảo dư lượng hóa chất độc hại, kim loại nặng và vi sinh vật gây hại không vượt quá mức cho phép theo tiêu chuẩn an toàn thực phẩm.\n2. Ý nghĩa của việc trồng rau an toàn:\n- Bảo vệ sức khỏe con người: cung cấp nguồn rau sạch, giàu dinh dưỡng, phòng tránh ngộ độc thực phẩm và các bệnh mạn tính.\n- Bảo vệ môi trường: hạn chế ô nhiễm đất, nước và không khí do lạm dụng phân bón, thuốc trừ sâu hóa học; bảo vệ các sinh vật có ích.\n- Nâng cao giá trị kinh tế: tạo sản phẩm uy tín, chất lượng cao, đáp ứng nhu cầu thị trường và tăng thu nhập cho người trồng.",
+          "keyPoints": [
+            "Nêu đúng định nghĩa rau an toàn (đảm bảo quy trình kĩ thuật, dư lượng hóa chất và vi sinh vật dưới mức cho phép).",
+            "Ý nghĩa đối với sức khỏe người tiêu dùng.",
+            "Ý nghĩa đối với bảo vệ môi trường (đất, nước, hệ sinh thái).",
+            "Ý nghĩa kinh tế (nâng cao chất lượng và giá trị sản phẩm)."
+          ],
+          "explanation": "Hướng dẫn giải: Định nghĩa cần nhấn mạnh yếu tố 'tuân thủ quy trình kĩ thuật' và 'không vượt ngưỡng độc hại/vi sinh vật cho phép'. Phần ý nghĩa nên phân tích đủ 3 khía cạnh: sức khỏe, môi trường và kinh tế."
+        },
+        {
+          "id": "l7-cn-chk1-es4",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 4. Là một học sinh, em có thể làm những việc thiết thực nào để góp phần bảo vệ rừng và cây xanh xung quanh nơi mình sinh sống?",
+          "sampleAnswer": "Là một học sinh, em có thể thực hiện nhiều việc làm thiết thực để bảo vệ rừng và cây xanh xung quanh:\n- Tích cực tham gia trồng cây xanh ở sân trường, gia đình và hưởng ứng các phong trào trồng cây tại địa phương.\n- Chăm sóc cây xanh hằng ngày: tưới nước, nhổ cỏ, bón phân hợp lý, không bẻ cành, hái lá hay khắc tên lên thân cây.\n- Giữ gìn vệ sinh môi trường, không vứt rác bừa bãi và không đốt lửa gần khu vực nhiều cây khô, rừng cây để phòng chống cháy rừng.\n- Tiết kiệm giấy viết, sách vở, tái sử dụng giấy và các sản phẩm từ gỗ để giảm áp lực khai thác gỗ rừng.\n- Tuyên truyền, nhắc nhở bạn bè và người thân cùng nâng cao ý thức bảo vệ rừng, không sử dụng hay tiếp tay cho các hành vi phá hoại cây xanh, săn bắt động vật rừng trái phép.",
+          "keyPoints": [
+            "Tham gia trồng và chăm sóc cây xanh ở trường học, gia đình, địa phương.",
+            "Không bẻ cành, phá hoại cây, có ý thức phòng chống cháy rừng và giữ vệ sinh.",
+            "Thực hành tiết kiệm giấy, sản phẩm từ gỗ.",
+            "Tuyên truyền, vận động mọi người xung quanh cùng bảo vệ rừng và cây xanh."
+          ],
+          "explanation": "Hướng dẫn giải: Đây là câu hỏi liên hệ thực tiễn bản thân, em cần nêu ít nhất 4–5 hành động cụ thể, gần gũi với lứa tuổi học sinh (trồng cây, chăm sóc cây, tiết kiệm giấy, phòng cháy rừng, tuyên truyền)."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-cong-nghe-giua-hk2",
+      "gradeId": "lop-7",
+      "subjectId": "cong-nghe",
+      "termId": "giua-hk2",
+      "title": "Đề mẫu thử nghiệm — Công nghệ 7 (Giữa học kỳ II)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử học phần Giữa học kỳ II môn Công nghệ Lớp 7.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-cn-ghk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án C cho câu hỏi trắc nghiệm mẫu Giữa HK II môn Công nghệ 7.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C (đáp án đúng mẫu)." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Giải thích mẫu: Phương án C là đáp án mẫu đúng."
+        },
+        {
+          "id": "l7-cn-ghk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Đánh giá từng ý kiểm thử dưới đây:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử phần Giữa HK II."
+        },
+        {
+          "id": "l7-cn-ghk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập thử câu trả lời tự luận cho Giữa HK II môn Công nghệ 7.",
+          "sampleAnswer": "Đáp án tham khảo mẫu cho Công nghệ 7 — Giữa học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Đáp ứng đúng câu hỏi đặt ra.",
+            "Ý chính mẫu 2: Ngắn gọn, dễ hiểu."
+          ],
+          "explanation": "Giải thích mẫu: Sẵn sàng thay thế bằng nội dung từ file Word/PDF."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-cong-nghe-cuoi-hk2",
+      "gradeId": "lop-7",
+      "subjectId": "cong-nghe",
+      "termId": "cuoi-hk2",
+      "title": "Đề mẫu thử nghiệm — Công nghệ 7 (Cuối học kỳ II)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử học phần Cuối học kỳ II môn Công nghệ Lớp 7.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-cn-chk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án D cho câu hỏi trắc nghiệm mẫu Cuối HK II môn Công nghệ 7.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D (đáp án đúng mẫu)." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Giải thích mẫu: Đáp án mẫu đúng là D."
+        },
+        {
+          "id": "l7-cn-chk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Kiểm tra hai phát biểu mẫu sau:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Phát biểu đúng mẫu cho học phần Cuối HK II.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Phát biểu sai mẫu cho học phần Cuối HK II.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử bộ câu hỏi Đúng/Sai."
+        },
+        {
+          "id": "l7-cn-chk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Cuối HK II môn Công nghệ 7.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Công nghệ 7 — Cuối học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Trọng tâm kiến thức cần nhớ.",
+            "Ý chính mẫu 2: Tự đánh giá sau khi xem đáp án."
+          ],
+          "explanation": "Giải thích mẫu: Hỗ trợ học sinh tự kiểm tra phần tự luận."
+        }
+      ]
+    }
+  ]
+}

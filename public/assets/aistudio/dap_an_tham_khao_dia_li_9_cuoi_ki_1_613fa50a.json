@@ -1,0 +1,193 @@
+{
+  "subject": "Địa lí 9",
+  "semester": "Học kì I, năm học 2026–2027",
+  "source_file": "ĐỀ CƯƠNG ĐỊA 9 ÔN TẬP CUỐI HỌC KÌ I NĂM HỌC 2026.docx",
+  "provisional": true,
+  "structure": {
+    "multiple_choice_count": 20,
+    "true_false_questions": 2,
+    "true_false_statements": 8,
+    "essay_questions": 3
+  },
+  "multiple_choice": [
+    {
+      "question": 1,
+      "answer": "A",
+      "explanation": "Kinh tế phát triển làm mở rộng thị trường, tăng nhu cầu tiêu dùng và khả năng đầu tư cho dịch vụ."
+    },
+    {
+      "question": 2,
+      "answer": "D",
+      "explanation": "Nguồn lao động có chất lượng giúp nâng cao chất lượng phục vụ và đáp ứng yêu cầu đa dạng của dịch vụ."
+    },
+    {
+      "question": 3,
+      "answer": "A",
+      "explanation": "Bưu chính thực hiện vận chuyển, tiếp nhận và phát thư, gói, kiện hàng hóa."
+    },
+    {
+      "question": 4,
+      "answer": "B",
+      "explanation": "5G, IoT, Big Data và AI là các công nghệ nền tảng hỗ trợ chuyển đổi số viễn thông."
+    },
+    {
+      "question": 5,
+      "answer": "C",
+      "explanation": "Hợp tác với tài chính, ngân hàng, logistics và vận tải làm tăng hiệu quả và tiện ích của chuỗi dịch vụ."
+    },
+    {
+      "question": 6,
+      "answer": "A",
+      "explanation": "Bưu chính chuyển từ dịch vụ truyền thống sang dịch vụ số; viễn thông phát triển công nghệ số và kết nối."
+    },
+    {
+      "question": 7,
+      "answer": "C",
+      "explanation": "Nền tảng số, IoT và mạng lưới chuyển phát–logistics hỗ trợ quảng bá, truy xuất nguồn gốc và giao hàng."
+    },
+    {
+      "question": 8,
+      "answer": "A",
+      "explanation": "Thái Nguyên, Phú Thọ và Tuyên Quang là các địa bàn sản xuất chè tập trung được nêu trong lựa chọn."
+    },
+    {
+      "question": 9,
+      "answer": "D",
+      "explanation": "Hòa Bình, Lai Châu, Sơn La và Tuyên Quang là các nhà máy thủy điện lớn thuộc vùng."
+    },
+    {
+      "question": 10,
+      "answer": "B",
+      "explanation": "Nuôi cá nước lạnh tận dụng điều kiện nguồn nước miền núi, hồ thủy điện và ứng dụng công nghệ."
+    },
+    {
+      "question": 11,
+      "answer": "A",
+      "explanation": "Hòa Bình, Sơn La và Lai Châu nằm trên hệ thống sông Đà."
+    },
+    {
+      "question": 12,
+      "answer": "B",
+      "explanation": "An Khánh ở Thái Nguyên và Na Dương ở Lạng Sơn là hai nhà máy nhiệt điện được nêu."
+    },
+    {
+      "question": 13,
+      "answer": "A",
+      "explanation": "Địa hình, khí hậu và sinh vật phân hóa đa dạng tạo điều kiện kết hợp nông–lâm nghiệp, chăn nuôi và cây trồng đặc sản."
+    },
+    {
+      "question": 14,
+      "answer": "D",
+      "explanation": "Tỉ trọng nông, lâm, thủy sản giảm; công nghiệp và xây dựng tăng."
+    },
+    {
+      "question": 15,
+      "answer": "B",
+      "explanation": "Khu vực trung du có điều kiện địa hình, giao thông và tập trung dân cư thuận lợi hơn nhiều khu vực miền núi."
+    },
+    {
+      "question": 16,
+      "answer": "A",
+      "explanation": "Cao nguyên, đồng cỏ, khí hậu mát và thị trường tiêu thụ tạo thuận lợi cho chăn nuôi bò sữa."
+    },
+    {
+      "question": 17,
+      "answer": "C",
+      "explanation": "Nông–lâm kết hợp, giống mới, tưới tiết kiệm và bảo vệ đất phù hợp phát triển bền vững trên địa hình dốc."
+    },
+    {
+      "question": 18,
+      "answer": "D",
+      "explanation": "Rừng đầu nguồn điều tiết dòng chảy, giữ nước và hạn chế lũ cho các lưu vực sông chảy về Đồng bằng sông Hồng."
+    },
+    {
+      "question": 19,
+      "answer": "B",
+      "explanation": "Thủy điện cung cấp điện năng lớn; hồ chứa còn góp phần điều tiết dòng chảy và giảm lũ."
+    },
+    {
+      "question": 20,
+      "answer": "D",
+      "explanation": "Các loại hình vận tải được liệt kê gồm đường bộ, sắt, biển, thủy nội địa và hàng không."
+    }
+  ],
+  "true_false": [
+    {
+      "question": 1,
+      "items": [
+        {
+          "item": "a",
+          "answer": "Đúng",
+          "explanation": "Tỉ trọng nông, lâm, thủy sản giảm từ 22,0% xuống 15,6%; công nghiệp và xây dựng tăng từ 27,8% lên 40,0%; dịch vụ tăng nhẹ từ 37,3% lên 36,3% so với đầu kỳ (có biến động trong giai đoạn)."
+        },
+        {
+          "item": "b",
+          "answer": "Đúng",
+          "explanation": "Dịch vụ giảm từ 37,3% (2010) xuống 35,1% (2020), sau đó tăng lên 36,3% (2024), tức có biến động."
+        },
+        {
+          "item": "c",
+          "answer": "Sai",
+          "explanation": "Tỉ trọng công nghiệp và xây dựng tăng 40,0 − 27,8 = 12,2 điểm phần trăm, không phải 15%. Nếu tính mức tăng tương đối thì khoảng 43,9%."
+        },
+        {
+          "item": "d",
+          "answer": "Đúng",
+          "explanation": "Biểu đồ miền phù hợp để thể hiện sự chuyển dịch cơ cấu (tỉ trọng các thành phần) qua nhiều năm."
+        }
+      ]
+    },
+    {
+      "question": 2,
+      "items": [
+        {
+          "item": "a",
+          "answer": "Sai",
+          "explanation": "Bảng cho số liệu năm 2024 là 8,72%, không phải năm 2021. Mức giảm từ 29,4% xuống 8,72% là 20,68 điểm phần trăm, không phải 21,7%."
+        },
+        {
+          "item": "b",
+          "answer": "Đúng",
+          "explanation": "Thu nhập bình quân tăng từ 0,9 triệu đồng/người/tháng năm 2010 lên 3,7 triệu đồng năm 2024."
+        },
+        {
+          "item": "c",
+          "answer": "Sai",
+          "explanation": "Bảng ghi tuổi thọ 72,0 năm vào năm 2024, không phải năm 2021."
+        },
+        {
+          "item": "d",
+          "answer": "Đúng",
+          "explanation": "Nhận định phù hợp với xu hướng cải thiện các chỉ tiêu: giảm nghèo, tăng thu nhập, tuổi thọ và tỉ lệ biết chữ."
+        }
+      ]
+    }
+  ],
+  "essay_reference_answers": [
+    {
+      "question": 1,
+      "topic": "Trình bày thế mạnh phát triển kinh tế của Vùng trung du và miền núi phía Bắc",
+      "reference_answer": "Có thể trình bày theo các nhóm thế mạnh: (1) Khoáng sản phong phú, tạo cơ sở phát triển khai khoáng và công nghiệp chế biến; (2) Tiềm năng thủy điện lớn nhờ địa hình cao, dốc và mạng lưới sông ngòi, đặc biệt hệ thống sông Đà; (3) Đất đai, khí hậu phân hóa theo độ cao, thuận lợi trồng chè, cây công nghiệp, cây ăn quả, rau và cây dược liệu ôn đới; (4) Đồng cỏ và cao nguyên thuận lợi chăn nuôi gia súc lớn, bò sữa; nguồn nước lạnh và hồ thủy điện hỗ trợ nuôi thủy sản; (5) Diện tích rừng lớn, có thế mạnh lâm nghiệp và kinh tế dưới tán rừng; (6) Cảnh quan thiên nhiên, bản sắc văn hóa và di tích lịch sử tạo tiềm năng du lịch; (7) Vị trí tiếp giáp Trung Quốc, Lào và gần Đồng bằng sông Hồng tạo điều kiện giao thương, liên kết vùng và phát triển cửa khẩu, hành lang kinh tế.",
+      "grading_note": "Đáp án định hướng; giáo viên có thể điều chỉnh theo nội dung bài học và yêu cầu số ý."
+    },
+    {
+      "question": 2,
+      "topic": "Nêu tình hình phát triển và phân bố của ngành viễn thông",
+      "reference_answer": "Viễn thông phát triển nhanh, hiện đại hóa hạ tầng và chuyển đổi số; mở rộng mạng điện thoại di động, internet băng rộng, cáp quang và các dịch vụ số; tăng cường ứng dụng công nghệ mới như 4G/5G, IoT, dữ liệu lớn và trí tuệ nhân tạo. Mạng lưới viễn thông được mở rộng trên phạm vi cả nước, phủ tới hầu hết khu dân cư; dịch vụ và hạ tầng thường tập trung dày hơn ở các đô thị, trung tâm kinh tế, khu công nghiệp và nơi có nhu cầu lớn, đồng thời tiếp tục mở rộng tới vùng sâu, vùng xa, biên giới và hải đảo. Các ý cụ thể về số liệu, doanh nghiệp và địa bàn cần bám theo bài học/SGK mà lớp sử dụng.",
+      "grading_note": "Tài liệu đề cương không cung cấp số liệu hoặc danh sách địa bàn cụ thể cho câu này; không tự động chấm theo một đáp án duy nhất."
+    },
+    {
+      "question": 3,
+      "topic": "Kể tên các tỉnh của Trung du miền núi phía Bắc tính đến năm 2026. Nêu ý nghĩa của vị trí địa lí tới sự phát triển kinh tế của vùng",
+      "reference_answer": "Theo phân vùng kinh tế - xã hội hiện hành được cập nhật sau sắp xếp đơn vị hành chính, vùng gồm 9 tỉnh: Lạng Sơn, Cao Bằng, Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Sơn La, Lai Châu và Điện Biên. Ý nghĩa vị trí địa lí: vùng nằm ở phía bắc và tây bắc nước ta, giáp Trung Quốc và Lào, tiếp giáp Đồng bằng sông Hồng và Bắc Trung Bộ; tạo điều kiện giao lưu kinh tế trong nước và quốc tế, phát triển kinh tế cửa khẩu và các hành lang giao thông; là cầu nối giữa miền núi phía Bắc với các trung tâm kinh tế lớn, đồng thời có ý nghĩa chiến lược về quốc phòng, an ninh và bảo vệ biên giới.",
+      "grading_note": "Danh sách 9 tỉnh được cập nhật theo phân vùng năm 2025–2026; cần giáo viên xác nhận cách dùng trong đề cương/SGK của trường vì tài liệu không nêu danh sách tỉnh. Nguồn đối chiếu: Nghị quyết 252/2025/QH15."
+    }
+  ],
+  "teacher_review_flags": [
+    "Đúng–sai Câu 1c: phân biệt tăng 12,2 điểm phần trăm với tăng 15%; đáp án Sai.",
+    "Đúng–sai Câu 2a: câu dẫn ghi 2021 nhưng bảng ghi 2024; số giảm là 20,68 điểm phần trăm, không phải 21,7%.",
+    "Đúng–sai Câu 2c: câu dẫn ghi 2021 nhưng bảng ghi 2024.",
+    "Tự luận Câu 2: tài liệu không đưa số liệu/địa bàn cụ thể; câu trả lời tham khảo ở mức khái quát.",
+    "Tự luận Câu 3: danh sách tỉnh cập nhật theo phân vùng sau sắp xếp năm 2025–2026; cần xác nhận cách dạy của trường."
+  ]
+}

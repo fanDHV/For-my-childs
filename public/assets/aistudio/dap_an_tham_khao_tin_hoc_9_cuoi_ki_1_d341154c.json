@@ -1,0 +1,229 @@
+{
+  "title": "Đề cương ôn tập học kì I - Tin học 9",
+  "school_year": "2026-2027",
+  "source_file": "TIN 9 - ĐC CK1.docx",
+  "scope": [
+    "Bài 4. Một số vấn đề pháp lí về sử dụng dịch vụ Internet",
+    "Bài 5. Tìm hiểu phần mềm mô phỏng",
+    "Bài 6. Thực hành: Khai thác phần mềm mô phỏng",
+    "Bài 7. Trình bày thông tin trong trao đổi và hợp tác",
+    "Bài 8. Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác"
+  ],
+  "counts": {
+    "multiple_choice": 41,
+    "true_false_questions": 8,
+    "true_false_statements": 31,
+    "essay": 0
+  },
+  "answer_key": {
+    "multiple_choice": {
+      "1": "C",
+      "2": "A",
+      "3": "B",
+      "4": "D",
+      "5": "A",
+      "6": "B",
+      "7": "C",
+      "8": "C",
+      "9": "D",
+      "10": "B",
+      "11": "B",
+      "12": "B",
+      "13": "C",
+      "14": "B",
+      "15": "A",
+      "16": "B",
+      "17": "C",
+      "18": "A",
+      "19": "C",
+      "20": "D",
+      "21": "C",
+      "22": "B",
+      "23": "D",
+      "24": "C",
+      "25": "A",
+      "26": "A",
+      "27": "B",
+      "28": "D",
+      "29": "C",
+      "30": "A",
+      "31": "B",
+      "32": "D",
+      "33": "B",
+      "34": "A",
+      "35": "B",
+      "36": "C",
+      "37": "A",
+      "38": "B",
+      "39": "C",
+      "40": "A",
+      "41": "B"
+    },
+    "true_false": {
+      "1": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "2": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "3": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "4": [
+        true,
+        false,
+        true
+      ],
+      "5": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "6": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "7": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "8": [
+        true,
+        false,
+        false,
+        true
+      ]
+    }
+  },
+  "explanations": {
+    "multiple_choice": {
+      "1": "Phát tán phần mềm độc hại và virus là hành vi bị nghiêm cấm.",
+      "2": "Lệ thuộc AI làm giảm cơ hội tự tư duy, tự học và tự giải quyết vấn đề.",
+      "3": "Trycolors cho phép thay đổi tỉ lệ màu và xem trước màu kết quả.",
+      "4": "Tệp MindMaple Lite mặc định có phần mở rộng .emm.",
+      "5": "Pin mặt trời và máy phát điện chuyển đổi dạng năng lượng khác thành điện năng.",
+      "6": "Flowgorithm hỗ trợ biểu diễn và chạy thử thuật toán bằng sơ đồ khối.",
+      "7": "Đề chọn Nghị định 147/2024/NĐ-CP.",
+      "8": "Phím tắt được đề hướng tới là Alt + =.",
+      "9": "Chia sẻ cộng tác theo thời gian thực cho phép nhiều thành viên cùng chỉnh sửa.",
+      "10": "Ba thành phần màu cơ bản của hệ CMYK là Cyan, Magenta và Yellow.",
+      "11": "Người đạp xe tạo cơ năng, máy phát điện chuyển thành điện năng, bếp điện chuyển thành nhiệt năng.",
+      "12": "Tự ý dùng hình ảnh/giọng nói để giả mạo có thể xâm phạm quyền nhân thân và an toàn thông tin.",
+      "13": "Hình ảnh cần rõ nét và nội dung cần đọc được từ xa.",
+      "14": "Dòng thời gian phù hợp để thể hiện các mốc theo trình tự lịch sử.",
+      "15": "Đính kèm tài liệu, hình ảnh, video hoặc bảng tính giúp bổ sung chi tiết cho nhánh.",
+      "16": "Tải và sử dụng phần mềm không có bản quyền vi phạm quyền sở hữu trí tuệ.",
+      "17": "Lệnh Insert/Attachment dùng để đính kèm tệp.",
+      "18": "Rác thải thiết bị công nghệ lỗi thời có thể gây ô nhiễm môi trường.",
+      "19": "Ampe kế được mắc nối tiếp với đoạn mạch cần đo.",
+      "20": "Measure/Length dùng để đo độ dài đoạn thẳng đã chọn.",
+      "21": "Tự ý công khai địa chỉ và biển số xe là xâm phạm thông tin cá nhân/an toàn thông tin mạng; cần đối chiếu cách phân loại trong bài học.",
+      "22": "Insert/Hyperlink dùng để chèn liên kết đến video trên Internet.",
+      "23": "Chèn video từ thiết bị thực hiện qua thẻ Insert.",
+      "24": "Lưu tệp sơ đồ và các tệp đính kèm chung một thư mục giúp hạn chế gãy liên kết.",
+      "25": "Tệp từ máy tính dùng Attachment; địa chỉ trang web dùng Hyperlink.",
+      "26": "Ảnh chân dung là dữ liệu cá nhân; tự ý dùng để tạo sản phẩm giả mạo xâm phạm quyền bảo vệ dữ liệu cá nhân.",
+      "27": "Đăng video chế giễu, kích động xúc phạm là bắt nạt và xâm phạm danh dự.",
+      "28": "Báo giáo viên và không phát tán lại video là cách hỗ trợ an toàn.",
+      "29": "Cần xin phép chủ thể trước khi sử dụng hình ảnh của họ.",
+      "30": "Mô phỏng có thể lược bỏ một số yếu tố thực tế, ở đây là sự tỏa nhiệt.",
+      "31": "Nhiệt độ có thể ảnh hưởng đến số đo của máy đo pH.",
+      "32": "Thí nghiệm với axit có rủi ro nên không tự ý thực hiện khi thiếu hướng dẫn.",
+      "33": "Thí nghiệm thật cần được thực hiện dưới sự giám sát của giáo viên.",
+      "34": "Sao chép nguyên văn mà không ghi nguồn vi phạm quyền tác giả.",
+      "35": "Phần mềm bẻ khóa từ nguồn không tin cậy có thể chứa mã độc.",
+      "36": "Ngắt kết nối mạng, quét mã độc và đổi mật khẩu từ thiết bị an toàn là các bước xử lí ban đầu.",
+      "37": "Dùng phần mềm hợp pháp, đáng tin cậy và trích dẫn nguồn là lựa chọn an toàn.",
+      "38": "Gửi qua lại nhiều bản dễ gây xung đột phiên bản và thất lạc dữ liệu.",
+      "39": "Cộng tác thời gian thực trên nền tảng đám mây giúp cùng chỉnh sửa và đồng bộ.",
+      "40": "Chữ nhỏ và màu chữ gần màu nền làm giảm độ tương phản, khó đọc.",
+      "41": "Cắt đoạn video cốt lõi và nhúng sẵn phù hợp giới hạn thời gian báo cáo."
+    },
+    "true_false": {
+      "1": [
+        "Đúng: dùng phần mềm không bản quyền xâm phạm quyền sở hữu trí tuệ.",
+        "Đúng: tự ý công khai địa chỉ nhà xâm phạm quyền riêng tư/quyền nhân thân.",
+        "Sai: cần kiểm chứng độ tin cậy trước khi chia sẻ.",
+        "Sai: bình luận đả kích không phải ứng xử có văn hóa."
+      ],
+      "2": [
+        "Đúng: Trycolors cho xem trước màu trên màn hình.",
+        "Sai: Cyan + Magenta tạo màu xanh lam/tím xanh, không phải màu lục.",
+        "Đúng: có thể thay đổi tỉ lệ các màu thành phần.",
+        "Sai: pha thử trên mô phỏng giúp tránh lãng phí màu thật."
+      ],
+      "3": [
+        "Đúng (tham khảo): mô phỏng mạch điện có thể minh họa chuyển động/chiều dòng điện tích theo thiết lập mô phỏng; cần đối chiếu đúng phiên bản PhET sử dụng.",
+        "Sai: tăng hiệu điện thế thường làm đèn sáng hơn nếu các điều kiện khác không đổi.",
+        "Đúng: có thể thay đổi điện trở để khảo sát mạch.",
+        "Sai: thao tác mô phỏng không làm cháy nổ linh kiện thật."
+      ],
+      "4": [
+        "Đúng: ánh sáng mặt trời cung cấp quang năng.",
+        "Sai: pin mặt trời chuyển quang năng thành điện năng, không phải cơ năng.",
+        "Đúng: quạt điện chuyển điện năng thành cơ năng và một phần nhiệt năng."
+      ],
+      "5": [
+        "Sai: chia sẻ cập nhật độc lập không đồng nghĩa cùng chỉnh sửa đồng thời.",
+        "Sai: dung lượng lớn không bảo đảm hình ảnh dễ nhìn từ xa.",
+        "Sai: quá nhiều màu tương phản mạnh có thể gây rối mắt.",
+        "Đúng: cộng tác thời gian thực tự động đồng bộ thay đổi."
+      ],
+      "6": [
+        "Đúng: Measure/Length đo độ dài đoạn thẳng.",
+        "Sai: Ctrl+C là lệnh sao chép, không phải mở công cụ tính toán.",
+        "Đúng (nếu tệp được dựng theo tỉ lệ vàng): kéo đỉnh vẫn giữ quan hệ hình học tương ứng; nên kiểm tra tệp TyLeVang.gsp thực tế.",
+        "Sai: Geometer’s Sketchpad hỗ trợ dựng hình động và kéo thả tương tác."
+      ],
+      "7": [
+        "Đúng: liên kết lạ có thể dẫn đến trang giả mạo/chiếm đoạt tài khoản.",
+        "Sai: không nên phát tán liên kết chưa xác minh.",
+        "Đúng: hứa thưởng bất thường là dấu hiệu cảnh báo lừa đảo.",
+        "Sai: thông tin trên mạng xã hội không mặc nhiên chính xác."
+      ],
+      "8": [
+        "Đúng: đổi tên tệp mà không cập nhật đường dẫn có thể làm hỏng liên kết.",
+        "Sai: xuất ảnh chỉ tạo ảnh tĩnh, không chỉnh sửa được các nhánh như sơ đồ gốc.",
+        "Sai: liên kết video trực tuyến thường cần Internet để phát.",
+        "Đúng: sao chép cả thư mục và giữ cấu trúc giúp đường dẫn tương đối tiếp tục hoạt động."
+      ]
+    }
+  },
+  "review_required": [
+    {
+      "question": "Trắc nghiệm câu 7",
+      "issue": "Đáp án theo đề là C (Nghị định 147/2024/NĐ-CP). Đây là câu hỏi về văn bản pháp luật hiện hành; nhà trường nên rà soát lại thời điểm sử dụng đề nếu văn bản có sửa đổi/thay thế."
+    },
+    {
+      "question": "Trắc nghiệm câu 8",
+      "issue": "Đáp án phím tắt Alt + = cần xác nhận với phiên bản Geometer’s Sketchpad đang dùng tại trường."
+    },
+    {
+      "question": "Trắc nghiệm câu 21",
+      "issue": "Có thể phân loại theo quyền riêng tư/quyền nhân thân hoặc an toàn thông tin mạng tùy cách diễn đạt trong SGK; đáp án tham khảo đang chọn C."
+    },
+    {
+      "question": "Đúng/sai câu 3a",
+      "issue": "Mệnh đề về quan sát chiều chuyển động của hạt điện tích phụ thuộc mô phỏng PhET cụ thể và tùy chọn hiển thị; cần giáo viên xác nhận."
+    },
+    {
+      "question": "Đúng/sai câu 6c",
+      "issue": "Tỉ số có luôn xấp xỉ 1,618 hay không phụ thuộc cấu trúc tệp TyLeVang.gsp và các đối tượng được kéo; cần kiểm tra trực tiếp tệp thực hành."
+    }
+  ],
+  "important_instruction": "Đáp án và giải thích là tài liệu tham khảo do AI xây dựng từ đề cương, không phải đáp án chính thức của nhà trường. Giữ nguyên câu hỏi, phương án, tình huống và thứ tự. Không tự ý thêm/bỏ/sửa nội dung. Các câu được đánh dấu cần xác nhận không được chấm tự động."
+}

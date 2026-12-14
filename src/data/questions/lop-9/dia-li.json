@@ -1,0 +1,455 @@
+{
+  "gradeId": "lop-9",
+  "subjectId": "dia-li",
+  "subjectName": "Địa lí",
+  "shortDescription": "Ôn tập địa lí kinh tế – xã hội Việt Nam và vùng Trung du và miền núi phía Bắc Lớp 9.",
+  "accentColor": "terracotta",
+  "imageUrl": "/src/assets/images/subject_history_geo_1796829847201.jpg",
+  "imageAlt": "Minh họa môn Địa lí với địa bàn, bản đồ địa hình và quả địa cầu",
+  "subjectOrder": 6,
+  "units": [
+    {
+      "id": "lop-9-dia-li-cuoi-hk1",
+      "gradeId": "lop-9",
+      "subjectId": "dia-li",
+      "termId": "cuoi-hk1",
+      "termName": "Ôn tập cuối học kỳ I (2026–2027)",
+      "order": 1,
+      "title": "Ôn tập cuối học kỳ I (2026–2027) — Địa lí 9",
+      "description": "Đề cương ôn tập cuối học kì I năm học 2026 – 2027 môn Lịch sử & Địa lí 9 (Phân môn Địa lí) gồm 20 câu trắc nghiệm nhiều lựa chọn, 2 câu trắc nghiệm đúng – sai (8 ý) và 3 câu tự luận. Sử dụng đáp án tham khảo; các câu đúng – sai và tự luận 2, 3 có lưu ý giáo viên kiểm tra, xác nhận.",
+      "isSamplePack": false,
+      "questions": [
+        {
+          "id": "l9-dl-chk1-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 1. Vì sao sự phát triển kinh tế có thể thúc đẩy ngành dịch vụ phát triển?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Kinh tế phát triển làm tăng quy mô thị trường, nhu cầu tiêu dùng và khả năng đầu tư cho dịch vụ." },
+            { "id": "b", "label": "B", "text": "Kinh tế phát triển làm dân cư không còn nhu cầu sử dụng dịch vụ." },
+            { "id": "c", "label": "C", "text": "Kinh tế phát triển khiến hoạt động trao đổi hàng hoá chấm dứt." },
+            { "id": "d", "label": "D", "text": "Kinh tế phát triển làm giảm hoàn toàn nhu cầu vận tải." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Kinh tế phát triển làm mở rộng quy mô thị trường, nâng cao thu nhập và nhu cầu tiêu dùng của dân cư, đồng thời tạo nguồn vốn đầu tư phát triển hạ tầng và các loại hình dịch vụ."
+        },
+        {
+          "id": "l9-dl-chk1-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 2. Chất lượng nguồn lao động được cải thiện có ý nghĩa như thế nào đối với ngành dịch vụ?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Làm giảm khả năng ứng dụng khoa học – công nghệ." },
+            { "id": "b", "label": "B", "text": "Khiến dịch vụ không cần cơ sở hạ tầng." },
+            { "id": "c", "label": "C", "text": "Làm cho các loại hình dịch vụ trở nên đơn điệu." },
+            { "id": "d", "label": "D", "text": "Góp phần nâng cao chất lượng phục vụ và khả năng đáp ứng yêu cầu của các hoạt động dịch vụ." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Nguồn lao động có trình độ, chuyên môn và kỹ năng tốt giúp nâng cao chất lượng phục vụ, ứng dụng công nghệ mới và đáp ứng yêu cầu ngày càng đa dạng của các hoạt động dịch vụ."
+        },
+        {
+          "id": "l9-dl-chk1-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 3. Theo nội dung bài học, hoạt động nào sau đây thuộc lĩnh vực bưu chính?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Vận chuyển và phát thư, gói, kiện hàng hoá qua mạng bưu chính." },
+            { "id": "b", "label": "B", "text": "Truyền dẫn dữ liệu số và tín hiệu hình ảnh qua cáp quang." },
+            { "id": "c", "label": "C", "text": "Cung cấp dịch vụ phòng ảo phục vụ dạy học trực tuyến." },
+            { "id": "d", "label": "D", "text": "Vận hành các trạm thông tin vệ tinh và sóng vô tuyến điện." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Bưu chính thực hiện việc tiếp nhận, vận chuyển và phát thư, gói, kiện hàng hóa qua mạng bưu chính; các phương án B, C, D thuộc lĩnh vực viễn thông và dịch vụ số."
+        },
+        {
+          "id": "l9-dl-chk1-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 4. Viễn thông nước ta hiện nay tập trung chuyển đổi số và phát triển dịch vụ dựa trên các công nghệ nền tảng nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Mạng điện tín hữu tuyến, thư tín truyền thống và đài phát thanh sóng ngắn." },
+            { "id": "b", "label": "B", "text": "Công nghệ 5G, IoT, dữ liệu lớn (Big Data) và trí tuệ nhân tạo (AI)." },
+            { "id": "c", "label": "C", "text": "Công nghệ 3G, hệ thống tổng đài cơ học và bưu điện văn hoá xã." },
+            { "id": "d", "label": "D", "text": "Dịch vụ điện hoa, phát hành báo chí giấy và chuyển tiền qua bưu cục." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Công nghệ 5G, Internet vạn vật (IoT), dữ liệu lớn (Big Data) và trí tuệ nhân tạo (AI) là các công nghệ nền tảng hiện đại hỗ trợ chuyển đổi số ngành viễn thông."
+        },
+        {
+          "id": "l9-dl-chk1-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 5. Việc bưu chính đẩy mạnh hợp tác với các ngành tài chính ngân hàng, logistics và vận tải mang lại ý nghĩa chủ yếu nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thu hẹp phạm vi hoạt động của các bưu điện văn hoá xã." },
+            { "id": "b", "label": "B", "text": "Xoá bỏ hoàn toàn các loại hình vận chuyển hàng hoá truyền thống." },
+            { "id": "c", "label": "C", "text": "Nâng cao hiệu quả kinh tế và gia tăng tính tiện ích của chuỗi dịch vụ." },
+            { "id": "d", "label": "D", "text": "Tập trung toàn bộ hoạt động bưu chính vào ba thành phố trực thuộc Trung ương." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Sự liên kết hợp tác với tài chính – ngân hàng, logistics và vận tải giúp tối ưu quy trình, nâng cao hiệu quả kinh tế và gia tăng tiện ích trong chuỗi dịch vụ bưu chính."
+        },
+        {
+          "id": "l9-dl-chk1-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 6. Điểm khác biệt cơ bản trong xu hướng phát triển giữa bưu chính và viễn thông nước ta hiện nay là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bưu chính chuyển dịch vụ truyền thống sang dịch vụ số; viễn thông đẩy mạnh công nghệ số hiện đại và kết nối quốc tế." },
+            { "id": "b", "label": "B", "text": "Bưu chính chỉ phục vụ trong nước; viễn thông chỉ phục vụ kết nối với nước ngoài." },
+            { "id": "c", "label": "C", "text": "Bưu chính có doanh thu giảm liên tục; viễn thông có doanh thu tăng trưởng ổn định." },
+            { "id": "d", "label": "D", "text": "Bưu chính tập trung ở các đô thị lớn; viễn thông chỉ phát triển ở vùng nông thôn." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Bưu chính đang chuyển mạnh từ dịch vụ truyền thống sang dịch vụ số và thương mại điện tử – logistics; trong khi viễn thông tập trung đẩy mạnh công nghệ số hiện đại (5G, cáp quang, vệ tinh) và kết nối quốc tế."
+        },
+        {
+          "id": "l9-dl-chk1-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 7. Một hợp tác xã nông sản ở đồng bằng sông Cửu Long muốn quảng bá sản phẩm qua sàn giao dịch trực tuyến, truy xuất nguồn gốc bằng mã QR và giao hàng nhanh toàn quốc. Giải pháp nào sau đây thể hiện sự tận dụng hiệu quả thành tựu bưu chính viễn thông hiện nay?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chỉ gửi thư tay giới thiệu sản phẩm qua bưu điện tới các hộ dân trong cùng xã." },
+            { "id": "b", "label": "B", "text": "Tự tổ chức đội xe chở từng đơn hàng lẻ từ đồng bằng sông Cửu Long ra Hà Nội." },
+            { "id": "c", "label": "C", "text": "Sử dụng nền tảng số, IoT để quản lí thông tin sản phẩm và liên kết dịch vụ chuyển phát bưu chính – logistics." },
+            { "id": "d", "label": "D", "text": "Ngừng sử dụng internet để tiết kiệm chi phí, chỉ bán hàng trực tiếp tại chợ địa phương." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Việc kết hợp nền tảng số, IoT để quản lí, truy xuất nguồn gốc bằng mã QR và liên kết với mạng lưới chuyển phát bưu chính – logistics giúp tiêu thụ nông sản nhanh và hiệu quả trên phạm vi toàn quốc."
+        },
+        {
+          "id": "l9-dl-chk1-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 8. Chè của vùng Trung du và miền núi phía Bắc được phát triển thành các khu vực sản xuất tập trung chủ yếu ở",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thái Nguyên, Phú Thọ, Tuyên Quang." },
+            { "id": "b", "label": "B", "text": "Sơn La, Điện Biên, Lai Châu." },
+            { "id": "c", "label": "C", "text": "Cao Bằng, Lạng Sơn, Lào Cai." },
+            { "id": "d", "label": "D", "text": "Lai Châu, Sơn La, Cao Bằng." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Thái Nguyên, Phú Thọ và Tuyên Quang là những địa bàn trọng điểm sản xuất chè tập trung nổi tiếng của vùng Trung du và miền núi phía Bắc."
+        },
+        {
+          "id": "l9-dl-chk1-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 9. Các nhà máy thuỷ điện có công suất lớn đang hoạt động ở Trung du và miền núi phía Bắc là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Hoà Bình, Trị An, Sơn La, Yaly." },
+            { "id": "b", "label": "B", "text": "Hoà Bình, Thác Bà, Trị An, Sơn La." },
+            { "id": "c", "label": "C", "text": "Đa Nhim, Thác Bà, Sơn La, Tuyên Quang." },
+            { "id": "d", "label": "D", "text": "Hoà Bình, Lai Châu, Sơn La, Tuyên Quang." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Hòa Bình, Lai Châu, Sơn La và Tuyên Quang đều là các nhà máy thủy điện lớn thuộc vùng Trung du và miền núi phía Bắc (Trị An ở Đông Nam Bộ, Yaly ở Tây Nguyên, Đa Nhim ở Duyên hải Nam Trung Bộ/Tây Nguyên)."
+        },
+        {
+          "id": "l9-dl-chk1-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 10. Việc phát triển các trang trại nuôi thuỷ sản công nghệ cao (cá hồi, cá tầm, cá lăng) ở Lào Cai, Phú Thọ, Cao Bằng thể hiện rõ nhất điều gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Sự mở rộng nhanh chóng của hoạt động đánh bắt thuỷ sản xa bờ trên biển." },
+            { "id": "b", "label": "B", "text": "Khai thác hiệu quả nguồn nước lạnh miền núi, hồ thuỷ điện và ứng dụng khoa học công nghệ." },
+            { "id": "c", "label": "C", "text": "Sự thay thế hoàn toàn ngành chăn nuôi gia súc bằng nuôi trồng thuỷ sản nước ngọt." },
+            { "id": "d", "label": "D", "text": "Điều kiện khí hậu nắng nóng quanh năm thuận lợi cho các loài cá xứ lạnh sinh trưởng." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Nuôi cá hồi, cá tầm, cá lăng ở các tỉnh miền núi phía Bắc tận dụng hiệu quả nguồn nước lạnh vùng núi cao, diện tích mặt nước hồ thủy điện kết hợp ứng dụng khoa học – công nghệ."
+        },
+        {
+          "id": "l9-dl-chk1-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 11. Các nhà máy thuỷ điện lớn nào sau đây nằm trên hệ thống sông Đà thuộc vùng Trung du và miền núi phía Bắc?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Hoà Bình, Sơn La, Lai Châu." },
+            { "id": "b", "label": "B", "text": "Tuyên Quang, Thác Bà, Nậm Chiến." },
+            { "id": "c", "label": "C", "text": "An Khánh, Na Dương, Cẩm Phả." },
+            { "id": "d", "label": "D", "text": "Tuyên Quang, Hoà Bình, Thác Bà." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Các nhà máy thủy điện lớn Hòa Bình, Sơn La và Lai Châu đều được xây dựng trên hệ thống sông Đà (Tuyên Quang trên sông Gâm, Thác Bà trên sông Chảy; An Khánh và Na Dương là nhiệt điện)."
+        },
+        {
+          "id": "l9-dl-chk1-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 12. Hai nhà máy nhiệt điện tiêu biểu của vùng Trung du và miền núi phía Bắc được nêu trong bài là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phả Lại (Hải Dương) và Uông Bí (Quảng Ninh)." },
+            { "id": "b", "label": "B", "text": "An Khánh (Thái Nguyên) và Na Dương (Lạng Sơn)." },
+            { "id": "c", "label": "C", "text": "Mông Dương (Quảng Ninh) và Sơn Động (Bắc Giang)." },
+            { "id": "d", "label": "D", "text": "Ninh Bình (Ninh Bình) và Thái Bình (Thái Bình)." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "An Khánh (Thái Nguyên) và Na Dương (Lạng Sơn) là hai nhà máy nhiệt điện tiêu biểu của vùng Trung du và miền núi phía Bắc được nêu trong bài học."
+        },
+        {
+          "id": "l9-dl-chk1-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 13. Việc người dân vùng Trung du và miền núi phía Bắc kết hợp sản xuất nông nghiệp với lâm nghiệp, chăn nuôi gia súc lớn và trồng cây dược liệu, rau quả ôn đới chủ yếu dựa trên cơ sở nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Kinh nghiệm canh tác trên đất dốc và sự phân hoá tự nhiên đa dạng." },
+            { "id": "b", "label": "B", "text": "Diện tích đồng bằng châu thổ rộng lớn và đất phù sa màu mỡ." },
+            { "id": "c", "label": "C", "text": "Mạng lưới đô thị dày đặc và nguồn lao động kĩ thuật cao dồi dào." },
+            { "id": "d", "label": "D", "text": "Khí hậu cận xích đạo nóng ẩm quanh năm và không có mùa đông." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Địa hình đồi núi cao, khí hậu phân hóa theo độ cao (có mùa đông lạnh) cùng kinh nghiệm canh tác trên đất dốc tạo điều kiện kết hợp nông – lâm nghiệp, chăn nuôi gia súc lớn và trồng cây đặc sản, dược liệu, rau quả ôn đới."
+        },
+        {
+          "id": "l9-dl-chk1-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 14. Sự chuyển dịch cơ cấu GRDP của vùng Trung du và miền núi phía Bắc giai đoạn 2010 – 2024 diễn ra theo xu hướng nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tăng nhanh tỉ trọng nông, lâm, thuỷ sản; giảm tỉ trọng công nghiệp." },
+            { "id": "b", "label": "B", "text": "Giảm mạnh tỉ trọng công nghiệp và xây dựng; tăng tỉ trọng thuế sản phẩm." },
+            { "id": "c", "label": "C", "text": "Giữ nguyên tỉ trọng giữa tất cả các khu vực kinh tế qua các năm." },
+            { "id": "d", "label": "D", "text": "Giảm tỉ trọng nông, lâm, thuỷ sản; tăng tỉ trọng công nghiệp và xây dựng." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Theo xu hướng công nghiệp hóa và số liệu cơ cấu GRDP của vùng giai đoạn 2010 – 2024, tỉ trọng ngành nông, lâm, thủy sản giảm và tỉ trọng ngành công nghiệp, xây dựng tăng lên."
+        },
+        {
+          "id": "l9-dl-chk1-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 15. Nhận xét nào sau đây đúng về sự phân bố dân cư giữa khu vực trung du và khu vực miền núi của vùng Trung du và miền núi phía Bắc?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Các tỉnh khu vực miền núi có mật độ dân số cao gấp nhiều lần khu vực trung du." },
+            { "id": "b", "label": "B", "text": "Các tỉnh khu vực trung du có mật độ dân số cao hơn các tỉnh khu vực miền núi." },
+            { "id": "c", "label": "C", "text": "Mật độ dân số phân bố đồng đều giữa tất cả các tỉnh trong toàn vùng." },
+            { "id": "d", "label": "D", "text": "Khu vực miền núi có tỉ lệ dân thành thị cao hơn hẳn khu vực trung du." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Khu vực trung du có địa hình thấp thoải hơn, giao thông và điều kiện sinh hoạt, sản xuất thuận lợi hơn nên mật độ dân số cao hơn các tỉnh khu vực miền núi cao."
+        },
+        {
+          "id": "l9-dl-chk1-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 16. Vì sao chăn nuôi bò sữa được chú trọng phát triển ở Sơn La, Phú Thọ,... và ngày càng phát triển theo hình thức trang trại ứng dụng công nghệ cao?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Có các cao nguyên, đồng cỏ thuận lợi, khí hậu mát mẻ và nhu cầu thị trường sữa tăng cao." },
+            { "id": "b", "label": "B", "text": "Có diện tích mặt nước nuôi trồng thuỷ sản lớn nhất khu vực phía Bắc." },
+            { "id": "c", "label": "C", "text": "Có nguồn khoáng sản a-pa-tít và quặng sắt dồi dào phục vụ chế biến thức ăn." },
+            { "id": "d", "label": "D", "text": "Có mật độ dân số thấp nhất cả nước nên quỹ đất trống không có rừng rất lớn." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Các cao nguyên (như Mộc Châu – Sơn La) và vùng đồi có đồng cỏ thuận lợi, khí hậu mát mẻ cùng nhu cầu thị trường sữa tăng cao thúc đẩy phát triển chăn nuôi bò sữa công nghệ cao."
+        },
+        {
+          "id": "l9-dl-chk1-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 17. Để phát triển nông nghiệp xanh, nông nghiệp công nghệ cao và nông nghiệp hữu cơ bền vững trên địa hình đồi núi dốc, vùng Trung du và miền núi phía Bắc cần ưu tiên giải pháp nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phá bỏ rừng phòng hộ đầu nguồn để mở rộng tối đa diện tích trồng cây lương thực." },
+            { "id": "b", "label": "B", "text": "Đẩy mạnh chăn thả gia súc tự do trên các sườn núi dốc để giảm chi phí chuồng trại." },
+            { "id": "c", "label": "C", "text": "Phát triển nông – lâm kết hợp, áp dụng giống mới, tưới tiết kiệm và canh tác bảo vệ đất." },
+            { "id": "d", "label": "D", "text": "Tập trung sử dụng phân bón hoá học liều lượng cao nhằm tăng nhanh năng suất ngắn hạn." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Mô hình nông – lâm kết hợp, sử dụng giống mới, tưới tiết kiệm và các biện pháp canh tác bảo vệ đất giúp chống xói mòn trên đất dốc và phát triển nông nghiệp xanh, bền vững."
+        },
+        {
+          "id": "l9-dl-chk1-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 18. Vì sao việc bảo vệ và phát triển rừng ở vùng Trung du và miền núi phía Bắc không chỉ có ý nghĩa với riêng vùng mà còn có vai trò sống còn đối với Đồng bằng sông Hồng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Vùng cung cấp toàn bộ lương thực và thực phẩm hằng ngày cho dân cư Đồng bằng sông Hồng." },
+            { "id": "b", "label": "B", "text": "Rừng ở vùng giúp ngăn chặn trực tiếp bão biển và sóng thần đổ bộ vào Đồng bằng sông Hồng." },
+            { "id": "c", "label": "C", "text": "Toàn bộ các nhà máy chế biến gỗ của Đồng bằng sông Hồng đều đặt tại khu vực biên giới." },
+            { "id": "d", "label": "D", "text": "Vùng là khu vực đầu nguồn các sông lớn chảy về Đồng bằng sông Hồng, giúp điều tiết nước và hạn chế lũ lụt." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Trung du và miền núi phía Bắc là thượng nguồn hệ thống sông Hồng – sông Thái Bình; rừng đầu nguồn giúp giữ nước, điều tiết dòng chảy, hạn chế lũ lụt vào mùa mưa và thiếu nước vào mùa khô cho Đồng bằng sông Hồng."
+        },
+        {
+          "id": "l9-dl-chk1-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 19. Ngành công nghiệp sản xuất điện của vùng Trung du và miền núi phía Bắc có vai trò quan trọng đối với Đồng bằng sông Hồng chủ yếu ở khía cạnh nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Cung cấp toàn bộ nguyên liệu than đá cho các nhà máy nhiệt điện ven biển." },
+            { "id": "b", "label": "B", "text": "Cung cấp nguồn điện năng lớn và góp phần kiểm soát lũ cho Đồng bằng sông Hồng." },
+            { "id": "c", "label": "C", "text": "Trực tiếp điều tiết thuỷ triều và ngăn chặn xâm nhập mặn ở vùng cửa sông." },
+            { "id": "d", "label": "D", "text": "Cung cấp nguồn lao động phổ thông dồi dào cho các khu công nghiệp đô thị." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Các nhà máy thủy điện lớn trong vùng cung cấp nguồn điện năng chủ lực cho Đồng bằng sông Hồng, đồng thời các hồ chứa thủy điện còn tham gia điều tiết dòng chảy và kiểm soát lũ vùng hạ du."
+        },
+        {
+          "id": "l9-dl-chk1-mc20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm nhiều lựa chọn",
+          "prompt": "Câu 20. Nước ta có các loại hình giao thông vận tải nào được nêu trong bài?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đường ống, cáp treo và đường hầm là chủ yếu." },
+            { "id": "b", "label": "B", "text": "Chỉ có đường bộ và đường biển." },
+            { "id": "c", "label": "C", "text": "Đường sắt, đường hàng không và đường ống." },
+            { "id": "d", "label": "D", "text": "Đường bộ, đường sắt, đường biển, đường thuỷ nội địa và đường hàng không." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Mạng lưới giao thông vận tải nước ta được nêu trong bài học gồm đầy đủ các loại hình: đường bộ, đường sắt, đường biển, đường thủy nội địa và đường hàng không."
+        },
+        {
+          "id": "l9-dl-chk1-tf1",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm đúng – sai",
+          "prompt": "Câu 1. Cho bảng số liệu: CƠ CẤU GRDP (GIÁ HIỆN HÀNH) CỦA VÙNG TRUNG DU VÀ MIỀN NÚI PHÍA BẮC GIAI ĐOẠN 2010 – 2024 (%) (Nguồn: Niên giám Thống kê các tỉnh năm 2011, 2016, 2024; Cục Thống kê năm 2025). • Năm: 2010 | 2015 | 2020 | 2024 • Nông nghiệp, lâm nghiệp và thủy sản: 22,0 | 19,3 | 18,1 | 15,6 • Công nghiệp và xây dựng: 27,8 | 34,4 | 37,6 | 40,0 • Dịch vụ: 37,3 | 35,9 | 35,1 | 36,3 • Thuế sản phẩm trừ trợ cấp sản phẩm: 12,9 | 10,4 | 9,2 | 8,1",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Lưu ý kiểm tra từ tệp JSON: (1) Ý 1c phân biệt mức tăng tuyệt đối 12,2 điểm phần trăm với mức tăng 15% (đáp án JSON: Sai). (2) Ở ý 1a, JSON ghi đáp án tham khảo 'Đúng' kèm giải thích về sự thay đổi tỉ trọng, nhưng theo bảng số liệu thì ngành Dịch vụ giảm nhẹ từ 37,3% (2010) xuống 36,3% (2024). Cần giáo viên xác nhận trước khi chấm tự động.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Sự chuyển dịch cơ cấu GRDP của vùng diễn ra theo hướng giảm tỉ trọng nông, lâm, thuỷ sản; tăng tỉ trọng công nghiệp và xây dựng, dịch vụ.",
+              "isTrue": true,
+              "explanation": "Theo JSON tham khảo: Đúng — Tỉ trọng nông, lâm, thủy sản giảm từ 22,0% xuống 15,6%; công nghiệp và xây dựng tăng từ 27,8% lên 40,0%. Lưu ý số liệu Dịch vụ là 37,3% (2010) và 36,3% (2024), giảm 1,0 điểm phần trăm so với đầu kỳ dù tăng trở lại so với năm 2020."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Tỉ trọng ngành dịch vụ của vùng có xu hướng biến động trong giai đoạn 2010 – 2024.",
+              "isTrue": true,
+              "explanation": "Đúng. Tỉ trọng ngành dịch vụ giảm từ 37,3% (2010) xuống 35,9% (2015) và 35,1% (2020), sau đó tăng trở lại lên 36,3% (2024), thể hiện xu hướng biến động."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Tỉ trọng ngành công nghiệp xây dựng năm 2024 so với năm 2010 tăng 15%.",
+              "isTrue": false,
+              "explanation": "Sai. Tỉ trọng công nghiệp và xây dựng tăng 40,0 − 27,8 = 12,2 điểm phần trăm, không phải 15% (nếu tính tốc độ tăng tương đối thì khoảng 43,9%)."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Biểu đồ thích hợp nhất thể hiện sự chuyển dịch cơ cấu GRDP của vùng trong giai đoạn 2010 – 2024 là biểu đồ miền.",
+              "isTrue": true,
+              "explanation": "Đúng. Khi đề bài yêu cầu thể hiện sự chuyển dịch cơ cấu (%) của một tổng thể (100%) qua chuỗi thời gian nhiều năm (2010, 2015, 2020, 2024), biểu đồ miền là thích hợp nhất."
+            }
+          ],
+          "explanation": "Học sinh cần đối chiếu từng số liệu theo các mốc năm 2010, 2015, 2020, 2024 và phân biệt giữa điểm phần trăm với phần trăm tăng trưởng; lưu ý phần giải thích của ý 1a và 1c cần giáo viên đối chiếu thêm."
+        },
+        {
+          "id": "l9-dl-chk1-tf2",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm đúng – sai",
+          "prompt": "Câu 2. Cho bảng số liệu: MỘT SỐ CHỈ TIÊU VỀ CHẤT LƯỢNG CUỘC SỐNG Ở TRUNG DU MIỀN NÚI VÀ MIỀN NÚI BẮC BỘ NĂM 2010 VÀ NĂM 2024. • Năm: 2010 | 2021 | 2024 • Tỉ lệ hộ nghèo (%): 29,4 | 13,4 | 8,72 • Thu nhập bình quân đầu người/tháng theo giá hiện hành (triệu đồng): 0,9 | 2,8 | 3,7 • Tuổi thọ trung bình (năm): 70,0 | 71,2 | 72,0 • Tỉ lệ người lớn biết chữ (%): 88,3 | 90,6 | 90,8",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Lưu ý kiểm tra từ tệp JSON: Trong đề gốc, ý 2a và ý 2c ghi mốc năm là 2021 trong khi các giá trị 8,72% và 72,0 năm thuộc cột năm 2024 trong bảng; đồng thời mức giảm hộ nghèo từ 29,4% xuống 8,72% là 20,68 điểm phần trăm (không phải 21,7%). Cần giáo viên kiểm tra lại bản đề cương gốc trước khi chấm tự động.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Tỉ lệ hộ nghèo giảm nhanh từ 29,4%/2010 giảm còn 8,72%/2021 giảm 21,7%",
+              "isTrue": false,
+              "explanation": "Sai. Trong bảng số liệu, giá trị 8,72% là của năm 2024 (năm 2021 là 13,4%), và mức giảm từ 29,4% xuống 8,72% là 20,68 điểm phần trăm, không phải 21,7%."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Thu nhập bình quân đầu người tăng lên, từ 0,9 triệu đồng (2010) tăng lên 3,7 triệu đồng (2024).",
+              "isTrue": true,
+              "explanation": "Đúng. Bảng số liệu ghi rõ thu nhập bình quân đầu người/tháng tăng từ 0,9 triệu đồng năm 2010 lên 3,7 triệu đồng năm 2024."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Tuổi thọ trung bình tăng lên, từ 70,0 năm (2010) tăng lên 72,0 năm (2021).",
+              "isTrue": false,
+              "explanation": "Sai. Theo bảng số liệu, tuổi thọ trung bình đạt 72,0 năm là vào năm 2024 (còn năm 2021 là 71,2 năm)."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Nhờ thành tựu của công cuộc Đổi mới và chương trình phát triển kinh tế - xã hội, đời sống người dân được cải thiện, trình độ dân trí ngày càng nâng cao.",
+              "isTrue": true,
+              "explanation": "Đúng. Cả bốn chỉ tiêu trong bảng đều chuyển biến tích cực: hộ nghèo giảm mạnh, thu nhập, tuổi thọ trung bình và tỉ lệ người lớn biết chữ đều tăng."
+            }
+          ],
+          "explanation": "Khi đọc bảng số liệu, cần kiểm tra đúng cột năm tương ứng (2010, 2021, 2024) và phép trừ chính xác. Ý 2a và 2c được đánh dấu trong JSON để giáo viên kiểm tra đối chiếu lỗi ghi năm trong đề gốc."
+        },
+        {
+          "id": "l9-dl-chk1-es1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 1. Trình bày thế mạnh phát triển kinh tế của Vùng trung du và miền núi phía Bắc",
+          "sampleAnswer": "Vùng Trung du và miền núi phía Bắc có các thế mạnh nổi bật để phát triển kinh tế gồm:\n1. Khoáng sản phong phú, đa dạng bậc nhất cả nước, tạo cơ sở phát triển công nghiệp khai khoáng và công nghiệp chế biến.\n2. Tiềm năng thủy điện rất lớn nhờ địa hình cao, dốc và mạng lưới sông ngòi dày đặc, đặc biệt là hệ thống sông Đà.\n3. Đất đai và khí hậu phân hóa theo độ cao (có mùa đông lạnh), thuận lợi trồng chè, cây công nghiệp, cây ăn quả, rau và cây dược liệu ôn đới.\n4. Đồng cỏ trên các cao nguyên thuận lợi phát triển chăn nuôi gia súc lớn, bò sữa; nguồn nước lạnh miền núi và mặt nước hồ thủy điện hỗ trợ nuôi trồng thủy sản công nghệ cao.\n5. Diện tích rừng lớn, có thế mạnh phát triển lâm nghiệp và kinh tế dưới tán rừng.\n6. Cảnh quan thiên nhiên hùng vĩ, bản sắc văn hóa dân tộc đa dạng và nhiều di tích lịch sử tạo tiềm năng phát triển du lịch.\n7. Vị trí tiếp giáp Trung Quốc, Lào và liền kề Đồng bằng sông Hồng thuận lợi mở rộng giao thương, kinh tế cửa khẩu và liên kết vùng.",
+          "keyPoints": [
+            "Thế mạnh về tài nguyên khoáng sản (khai khoáng, chế biến) và nguồn thủy năng lớn (nhất là hệ thống sông Đà).",
+            "Thế mạnh về đất feralit, khí hậu nhiệt đới ẩm gió mùa có mùa đông lạnh và phân hóa theo độ cao: phát triển cây công nghiệp (chè), cây ăn quả, rau và dược liệu ôn đới.",
+            "Thế mạnh về đồng cỏ, cao nguyên để chăn nuôi gia súc lớn, bò sữa; nguồn nước lạnh và hồ thủy điện để nuôi thủy sản.",
+            "Thế mạnh về diện tích rừng lớn (lâm nghiệp, kinh tế dưới tán rừng) và tài nguyên du lịch tự nhiên – văn hóa.",
+            "Lợi thế vị trí địa lí giáp Trung Quốc, Lào và gần Đồng bằng sông Hồng cho giao thương, kinh tế cửa khẩu và liên kết vùng."
+          ],
+          "explanation": "Đáp án định hướng theo các nhóm điều kiện tự nhiên, tài nguyên thiên nhiên và vị trí địa lí; giáo viên có thể điều chỉnh số ý và thang điểm theo bài học trên lớp (không tự động chấm cứng)."
+        },
+        {
+          "id": "l9-dl-chk1-es2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 2. Nêu tình hình phát triển và phân bố của ngành viễn thông.",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Tài liệu đề cương không cung cấp số liệu hoặc danh sách địa bàn cụ thể cho câu này; câu trả lời tham khảo ở mức khái quát. Cần giáo viên đối chiếu số liệu, doanh nghiệp và địa bàn theo SGK/bài giảng sử dụng trên lớp; hệ thống không chấm tự động.",
+          "sampleAnswer": "- Tình hình phát triển: Ngành viễn thông nước ta phát triển nhanh, đẩy mạnh hiện đại hóa hạ tầng và chuyển đổi số; mở rộng mạng thông tin di động, internet băng rộng, cáp quang và các dịch vụ số; tăng cường ứng dụng công nghệ mới như 4G/5G, Internet vạn vật (IoT), dữ liệu lớn (Big Data) và trí tuệ nhân tạo (AI).\n- Tình hình phân bố: Mạng lưới viễn thông được mở rộng trên phạm vi cả nước, phủ sóng tới hầu hết khu dân cư; các dịch vụ và hạ tầng hiện đại tập trung mật độ cao tại các đô thị lớn, trung tâm kinh tế và khu công nghiệp có nhu cầu lớn, đồng thời tiếp tục mở rộng đến vùng sâu, vùng xa, biên giới và hải đảo.",
+          "keyPoints": [
+            "Tốc độ phát triển nhanh, chú trọng hiện đại hóa hạ tầng (cáp quang, băng rộng, di động) và chuyển đổi số.",
+            "Ứng dụng công nghệ mới: 4G/5G, IoT, Big Data, trí tuệ nhân tạo (AI).",
+            "Phân bố rộng khắp toàn quốc, tập trung mật độ cao ở đô thị, trung tâm kinh tế, khu công nghiệp và mở rộng ra vùng sâu, vùng xa, biên giới, hải đảo.",
+            "Bổ sung số liệu/ví dụ doanh nghiệp hoặc địa bàn cụ thể theo SGK đang học trên lớp."
+          ],
+          "explanation": "Trình bày rõ hai vế: (1) tình hình phát triển (hạ tầng, công nghệ số) và (2) tình hình phân bố (rộng khắp cả nước, tập trung ở đô thị/trung tâm kinh tế và mở rộng ra vùng khó khăn). Không tự động chấm cứng do chưa có thang điểm và số liệu cụ thể trong đề cương."
+        },
+        {
+          "id": "l9-dl-chk1-es3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 3. Kể tên các tỉnh của Trung du miền núi phía Bắc tính đến năm 2026. Nêu ý nghĩa của vị trí địa lí tới sự phát triển kinh tế của vùng.",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Danh sách 9 tỉnh (Lạng Sơn, Cao Bằng, Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Sơn La, Lai Châu, Điện Biên) được cập nhật theo phân vùng sau sắp xếp đơn vị hành chính năm 2025–2026 (Nghị quyết 252/2025/QH15). Cần giáo viên xác nhận cách dùng trong đề cương/SGK của trường vì tài liệu gốc không nêu danh sách tỉnh; hệ thống không chấm tự động.",
+          "sampleAnswer": "1. Các tỉnh của vùng Trung du và miền núi phía Bắc (cập nhật theo phân vùng sau sắp xếp đơn vị hành chính năm 2025–2026, Nghị quyết 252/2025/QH15) gồm 9 tỉnh: Lạng Sơn, Cao Bằng, Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Sơn La, Lai Châu và Điện Biên.\n2. Ý nghĩa của vị trí địa lí đối với sự phát triển kinh tế của vùng:\n- Vùng nằm ở phía bắc và tây bắc nước ta, tiếp giáp với Trung Quốc và Lào, đồng thời giáp Đồng bằng sông Hồng và Bắc Trung Bộ.\n- Tạo điều kiện thuận lợi cho giao lưu kinh tế trong nước và quốc tế, phát triển kinh tế cửa khẩu và các hành lang giao thông.\n- Đóng vai trò cầu nối giữa khu vực miền núi phía Bắc với các trung tâm kinh tế lớn (đặc biệt là Đồng bằng sông Hồng và vùng Thủ đô), đồng thời có ý nghĩa chiến lược quan trọng về quốc phòng, an ninh và bảo vệ biên giới.",
+          "keyPoints": [
+            "Kể tên các tỉnh thuộc vùng Trung du và miền núi phía Bắc (9 tỉnh cập nhật đến năm 2026: Lạng Sơn, Cao Bằng, Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Sơn La, Lai Châu, Điện Biên — xác nhận theo quy ước SGK/trường).",
+            "Nêu đúng vị trí tiếp giáp: giáp Trung Quốc, Lào, Đồng bằng sông Hồng và Bắc Trung Bộ.",
+            "Phân tích ý nghĩa kinh tế: giao lưu kinh tế trong và ngoài nước, phát triển kinh tế cửa khẩu, hành lang kinh tế.",
+            "Vai trò cầu nối liên kết vùng và ý nghĩa chiến lược về quốc phòng, an ninh biên giới."
+          ],
+          "explanation": "Câu hỏi gồm 2 yêu cầu rõ ràng: liệt kê các tỉnh trong vùng (cần đối chiếu xác nhận với danh sách tỉnh đang giảng dạy tại trường) và phân tích ý nghĩa vị trí địa lí đối với phát triển kinh tế – giao lưu vùng và quốc phòng an ninh."
+        }
+      ]
+    }
+  ]
+}

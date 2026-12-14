@@ -1,0 +1,251 @@
+PHẦN I: TRẮC NGHIỆM.
+A. LỰA CHỌN PHƯƠNG ÁN TRẢ LỜI ĐÚNG NHẤT TRONG CÁC CÂU SAU:
+Câu 1: Thiết bị đóng cắt điện gồm:
+A. Phích cắm điện, cầu dao. 		B. Ổ cắm điện, Aptomat.
+C. Cầu dao, ổ cắm điện.			D. Công tắc điện, cầu dao, Aptomat.
+Câu 2: Aptomat có cấu tạo gồm những bộ phận nào?
+A. Nút bật tắt, vỏ, các cực nối điện. 			B. Các cực tiếp điện, vỏ.
+C. Cần đóng cắt, vỏ, các cực nối điện. 		D. Chấu tiếp điện, vỏ.
+Câu 3: Hình ảnh dưới đây nói về thiết bị nào?
+A. Cầu dao.					B. Aptomat.
+C. Công tắc điện.				D. Ổ cắm điện.
+Câu 4: Cầu dao được dùng để:
+A. Đóng cắt điện khi cần kiểm tra, lắp đặt, sửa chữa mạng điện.
+B. Đóng cắt điện cho các đồ dùng, thiết bị điện trong gia đình.
+C. Cắt mạch điện khi gặp sự cố ngắn mạch hoặc quá tải.
+D. Đóng cắt điện cho toàn bộ hoặc một phần mạng điện trong nhà.
+Câu 5: Aptomat có chức năng gì?
+A. Đóng, cắt điện cho toàn bộ hoặc một phần mạng điện trong nhà.
+B. Lấy điện dùng để cắm vào ổ cắm điện, lấy điện cung cấp cho các đồ dùng điện.
+C. Đóng cắt điện cho các đồ dùng, thiết bị điện trong gia đình.
+D. Đóng cắt điện khi cần kiểm tra, lắp đặt, sửa chữa mạng điện.
+Câu 6: Dụng cụ đo điện ở Hình 3 là gì?
+A. Đồng hồ vạn năng.				B. Cầu dao 1 pha.
+C. Ampe kìm.					D. Công tơ điện 1 pha.
+Câu 7: Bước đầu tiên khi tiến hành sử dụng các dụng cụ đo điện như đồng hồ vạn năng hoặc ampe kìm là gì?
+A. Chọn đại lượng đo và thang đo.		B. Đọc kết quả.
+C. Tiến hành đo.					D. Ngắt điện trong mạch khi đo.
+Câu 8: Cho một số lưu khi sử dụng đồng hồ vạn năng:
+(1) Khi chuyển đổi thang đo phải ngắt đầu đo ra khỏi điểm đang đo.
+(2) Khi không sử dụng đồng hồ phải tắt nguồn.
+(3) Chọn chức năng và thang đo phù hợp với đại lượng đo. Khi chưa biết giá trị của đại lượng cần đo phải chọn thang đo thấp nhất.
+(4) Nối que đo đúng với vị trí cổng giắc cắm: que đo màu đỏ luôn nối với cổng COM, que đo màu đen nối với cổng khác tùy thuộc vào thông số đo.
+Hỏi có bao nhiêu lưu ý đúng?
+A. 1.			B. 2.			C. 3.			D. 4.
+Câu 9: Dụng cụ đo điện ở Hình 1 là gì?
+A. Cầu dao 1 pha.					B. Công tơ điện 1 pha.
+C. Đồng hồ vạn năng.				D. Ampe kìm.
+Câu 10: Khi sử dụng đồng hồ vạn năng để đo điện trở, tại sao không chạm tay vào đầu đo hoặc các phần tử đo?
+A. Để có kết quả đo chính xác.
+B. Để tiết kiệm thời gian.
+C. Để đảm bảo an toàn cho người sử dụng.
+D. Để đồng hồ vạn năng hoạt động đúng cách.
+Câu 11: Thiết bị nào có kí hiệu như hình bên?
+A. Ổ lấy điện.					B. Bóng đèn.
+C. Công tắc hai cực.				D. Công tắc ba cực.
+Câu 12: Khi tiến hành đo đồng hồ vạn năng, 2 đầu đo được đặt ở đâu?
+A. Điểm không cần đo.				B. 2 điểm cần đo phù hợp.
+C. Bất kỳ điểm nào.				D. Chỉ cần đặt một đầu đo.
+Câu 13: Ampe kìm có mấy bộ phận cơ bản?
+A. 8. 			B. 3. 			C. 7.			D. 5.
+Câu 14: Dụng cụ đo điện ở Hình 2 là gì?
+A. Công tơ điện 1 pha.				B. Ampe kìm.
+C. Đồng hồ vạn năng.				D. Cầu dao 1 pha.
+Câu 15: Khi sử dụng đồng hồ vạn năng để đo điện áp xoay chiều, cần phải để đồng hồ ở thang đo   và cần chú ý điều gì khi chọn mức thang đo?
+A. Chọn thang đo ở mức thấp nhất để tiết kiệm thời gian.
+B. Chọn mức thang đo cao nhất để đảm bảo an toàn cho người sử dụng.
+C. Chọn mức thang đo lớn hơn nhưng gần giá trị cần đo nhất.
+D. Chọn mức thang đo tùy thuộc vào người đo.
+Câu 16: Cho sơ đồ nguyên lí mạng điện công tắc điều khiển bóng đèn và kết quả các bước thiết kế dưới đây:
+(1) Mô tả mạng điện: nguồn điện, cầu chì, công tắc, bóng đèn.
+(2) Mô tả mạng điện: nguồn điện, aptomat, công tắc, bóng đèn.
+(3) Số lượng thiết bị và đồ dùng điện: 1 công tắc, 1 bóng đèn, trong đó công tắc nối gián tiếp với bóng đèn.
+(4) Số lượng thiết bị và đồ dùng điện: 1 công tắc, 1 bóng đèn, trong đó công tắc nối trực tiếp với bóng đèn.
+Kết quả các bước thiết kế đúng là
+A. (1) và (4).				B. (1) và (3).
+C. (2) và (3).				D. (2) và (4).
+Câu 17: Thiết bị nào có kí hiệu như hình bên?
+A. Ổ lấy điện.				B. Hai dây dẫn chéo nhau.
+C. Hai dây dẫn nối nhau.			D. Quạt trần.
+Câu 18: Tiêu chí nào dưới đây không phải là tiêu chí khi lựa chọn vật liệu cách điện?
+A. Điện áp cách điện.				B. Chống ẩm tốt.
+C. Độ bền cơ học cao.				D. Môi trường chịu nhiệt kém.
+Câu 19: Với mạng điện trong nhà cấp điện cho các phụ tải không quá lớn, có thể sử dụng ổ cắm điện và phích cắm điện với dòng điện định mức bao nhiêu?
+A. 5 A hoặc 10 A.					B. 5,5 A hoặc 6 A.
+C. 6 A hoặc 9,3 A.					D. 6,3 A hoặc 10 A.
+Câu 20: Dụng cụ trong hình bên là gì?
+A. Kìm tuốt dây điện. 				B. Tua vít.
+C. Bút thử điện.					D. Kìm cách điện.
+Câu 21: Mục đích của việc thiết kế sơ đồ nguyên lí mạng điện là gì?
+A. Đảm bảo tiện lợi và thẩm mĩ trong lắp đặt.
+B. Xác định số lượng và loại ổ cắm cần thiết.
+C. Xác định vị trí lắp đặt của bảng điện chính.
+D. Mô tả về cách thức kết nối các thiết bị và đồ dùng điện với nguồn cấp điện.
+Câu 22: Cho một số lưu ý khi sử dụng ampe kìm:
+(1) Khi bấm lẫy mở hàm kẹp của ampe kìm, cần đảm bảo đoạn dây dẫn cần đo phải thẳng và được đưa hẳn vào bên trong của hàm kẹp.
+(2) Kẹp cùng một lúc hai đường dây khi thực hiện đo.
+(3) Cách sử dụng ampe kìm để đo điện áp, điện trở như đồng hồ vạn năng.
+(4) Trang bị đầy đủ đồ bảo hộ khi làm việc.
+Trong các lưu ý trên, có bao nhiêu lưu ý không đúng?
+A. 4.			B. 3.			C. 2.			D. 1.
+Câu 23: Tại sao phải lựa chọn dây dẫn điện phù hợp với công suất mạng điện trong nhà?
+A. Để đảm bảo an toàn điện và truyền tải tốt nhất điện năng, tiết kiệm chi phí đầu tư cho công trình.
+B. Để đảm bảo an toàn điện và truyền tải ít điện năng, tốn nhiều chi phí đầu tư cho công trình.
+C. Để đảm bảo an toàn điện và truyền tải tốt nhất điện năng, tốn nhiều chi phí đầu tư cho công trình.
+D. Để đảm bảo an toàn điện và để dòng điện được ổn định, tiết kiệm chi phí đầu tư cho công trình.
+Câu 24: Chọn đáp án đúng nhất.
+Aptomat có thông số bao nhiêu thì phù hợp với nồi cơm điện (thông số 220V – 800W)?
+A. 1A.		B. 2 A.		C. 5 A.		D. 10 A.
+Câu 25: Bước đầu tiên cần thực hiện khi tính toán chi phí lắp đặt mạng điện trong nhà là gì?
+A. Lập bảng thống kê số lượng thiết bị.
+B. Lập bảng thống kê số lượng vật liệu.
+C. Nghiên cứu sơ đồ lắp đặt mạng điện.
+D. Lập bảng tính toán chi phí.
+Câu 26: “Xác định dây dẫn, thiết bị và dụng cụ điện” được thực hiện ở bước nào dưới đây?
+A. Nghiên cứu sơ đồ lắp đặt mạng điện.
+B. Lập bảng kê số lượng thiết bị.
+C. Lập bảng kê số lượng vật liệu.
+D. Lập bảng tính toán chi phí.
+Câu 27: Bước cuối cùng cần thực hiện khi tính toán chi phí mạng điện trong nhà là gì?
+A. Lập bảng kê số lượng thiết bị.
+B. Nghiên cứu sơ đồ lắp đặt mạng điện.
+C. Lập bảng tính toán chi phí.
+D. Lập bảng kê số lượng vật liệu.
+Câu 28: Có mấy bước để tính toán chi phí lắp đặt mạng điện trong nhà?
+A. 1.			B. 2.			C. 3.			D. 4.
+Câu 29: Vật liệu nào dưới đây là vật liệu cách điện?
+A. Ống nhựa PVC 16 mm.			B. Dây dẫn điện 2 x 2,5 mm2
+C. Công tắc 5 A.					D. Ổ cắm điện 20 A.
+Câu 30: Kết quả cần đạt được ở bước thứ hai khi thiết kế sơ đồ lắp đặt là gì?
+A. Bản mô tả chung về mạng điện cần thiết kế.
+B. Bản vẽ sơ đồ lắp đặt mạng điện.
+C. Bản danh sách thiết bị và đồ dùng điện cần lắp đặt.
+D. Bản vẽ có vị trí của các thiết bị và đồ dùng điện theo thực tế.
+Câu 31: Thiết bị nào có kí hiệu như hình bên?
+A. Công tắc một cực.				B. Công tắc ba cực.
+C. Công tắc hai cực.				D. Ổ lấy điện.
+Câu 32: Kết quả cần đạt được ở bước đầu tiên khi thiết kế sơ đồ lắp đặt là gì?
+A. Mô tả về số lượng và cách kết nối các thiết bị và đồ dùng điện.
+B. Bản danh sách thiết bị và đồ dùng điện cần lắp đặt.
+C. Mối liên hệ giữa các thiết bị và đồ dùng điện.
+D. Bản vẽ có vị trí của các thiết bị và đồ dùng điện thực tế.
+Câu 33: Để thiết kế sơ đồ nguyên lí mạng điện, đầu tiên cần phải thực hiện bước nào?
+A. Xác định thiết bị, đồ dùng điện và mối liên hệ giữa chúng.
+B. Xác định nhiệm vụ thiết kế.
+C. Xác định vị trí lắp đặt thiết bị và đồ dùng điện.
+D. Vẽ sơ đồ nguyên lí mạch điện.
+Câu 34: Thiết bị nào có kí hiệu như hình bên?
+A. Hai dây dẫn chéo nhau. 			B. Hai dây dẫn nối nhau.
+C. Bóng đèn.					D. Ổ lấy điện.
+Câu 35: Kết quả cần đạt được ở bước đầu tiên khi thiết kế sơ đồ nguyên lí là gì?
+A. Bản vẽ sơ đồ nguyên lí mạng điện.
+B. Bản danh sách thiết bị và đồ dùng điện cần lắp đặt.
+C. Bản mô tả chung về mạng điện cần thiết kế.
+D. Mối liên hệ giữa các thiết bị và đồ dùng điện.
+Câu 36: Tiêu chí nào sau đây để lựa chọn dây dẫn trong mạch điện?
+A. Mức điện áp.						B. Loại điện áp.
+C. Cường độ dòng điện tiêu thụ.			D. Loại vật liệu cách điện.
+Câu 37: Tại sao dòng điện định mức của thiết bị đóng cắt thường được tính bằng 130% dòng điện tính toán?
+A. Để bù trường hợp thiết bị điện tắt nguồn.
+B. Để bù trường hợp thiết bị điện khởi động.
+C. Để tiết kiệm năng lượng điện.
+D. Để dòng điện chạy ổn định.
+Câu 38: Dụng cụ trong hình dưới đây là gì?
+A. Kìm tuốt dây điện. 					B. Tua vít.
+C. Bút thử điện.						D. Kìm cách điện.
+Câu 39: Thông số kĩ thuật nào đúng với công tắc điện?
+A. 5 A – 250 V.				B. 16 A – 600 V.
+C. 30 A – 240 V.				D. 10 A – 220 V.
+Câu 40: Hình ảnh dưới đây nói về thiết bị nào?
+A. Ổ cắm điện. 					B. Aptomat.
+C. Phích cắm điện.					D. Ổ cắm điện.
+Câu 41: Vật liệu cách điện trong hình dưới đây là
+A. Băng dính cách điện.					B. Ống luồn dây điện.
+C. Ống kim loại cách điện.				D. Ống đồng cách điện.
+Câu 42: Chọn đáp án đúng nhất.
+Aptomat có thông số bao nhiêu thì phù hợp với đèn chiếu sáng (thông số 220V – 200W)?
+A. 2 A.		B. 15 A. 		C. 12 A.		D. 10 A.
+Câu 43: Bước đầu tiên cần thực hiện khi tính toán chi phí lắp đặt mạng điện trong nhà là gì?
+A. Lập bảng thống kê số lượng thiết bị.
+B. Lập bảng thống kê số lượng vật liệu.
+C. Nghiên cứu sơ đồ lắp đặt mạng điện.
+D. Lập bảng tính toán chi phí.
+Câu 44: Sơ đồ ở hình bên không chứa thiết bị nào dưới đây?
+A. Bóng đèn.	B. Aptomat.		C. Ổ cắm.		D. Quạt trần.
+Câu 45: “Xác định dây dẫn, thiết bị và dụng cụ điện” được thực hiện ở bước nào dưới đây?
+A. Nghiên cứu sơ đồ lắp đặt mạng điện.
+B. Lập bảng kê số lượng thiết bị.
+C. Lập bảng kê số lượng vật liệu.
+D. Lập bảng tính toán chi phí.
+Câu 46: Công tắc điện là:
+A. Thiết bị dùng để đóng cắt điện cho các đồ dùng, thiết bị điện trong gia đình.
+B. Thiết bị đóng cắt điện cho toàn bộ hoặc một phần mạng điện trong nhà.
+C. Thiết bị dùng để đóng cắt điện cho toàn bộ hoặc một phần mạng điện trong nhà.
+D. Thiết bị lấy điện cho các đồ dùng điện: quạt điện, nồi cơm điện, bàn là điện,…
+Câu 47: Hình ảnh dưới đây nói về thiết bị nào?
+A. Cầu dao.					B. Aptomat.
+C. Công tắc điện.				D. Ổ cắm điện.
+Câu 48: Bước cuối cùng cần thực hiện khi tính toán chi phí mạng điện trong nhà là gì?
+A. Lập bảng kê số lượng thiết bị.
+B. Nghiên cứu sơ đồ lắp đặt mạng điện.
+C. Lập bảng tính toán chi phí.
+D. Lập bảng kê số lượng vật liệu.
+Câu 49: Có mấy bước để tính toán chi phí lắp đặt mạng điện trong nhà?
+A. 1.			B. 2.			C. 3.			D. 4.
+Câu 50: Vật liệu nào dưới đây là vật liệu cách điện?
+A. Ống nhựa PVC 16 mm.			B. Dây dẫn điện 2 x 2,5 mm2
+C. Công tắc 5 A.					D. Ổ cắm điện 20 A.
+Câu 51: Các bộ phận của công tắc điện gồm:
+A. Cần đóng cắt, vỏ, các cực nối điện.
+B. Nút bật tắt, vỏ, các cực nối điện.
+C. Các cực tiếp điện, vỏ.
+D. Các chốt (chấu) tiếp điện, vỏ.
+B. TRẮC NGHIỆM ĐÚNG/ SAI: Ghi (Đ) vào ý trả lời đúng và (S) vào ý trả lời sai trong các câu sau đây:
+Câu 52: Đây là các tiêu chí được dùng để đánh giá kết quả thực hành tính toán chi phí lắp đặt mạng điện :
+☐ (1) Kết quả tính chính xác chi phí lắp đặt mạng điện.
+☐  (2) Đảm bảo an toàn điện.
+☐  (3) Đúng chức năng.
+☐  (4) Xác định đúng thông số, số lượng vật tư và thiết bị điện.
+☐  (5) Thực hiện đủ và đúng trình tự các bước tính toán chi phí lắp đặt mạng điện.
+Câu 53: Quan sát sơ đồ lắp đặt dưới đây và chọn phát biểu đúng, sai điền vào ô trống đứng
+☐ A. Đồ dùng điện bao gồm: 2 đèn sợi đốt, 2 quạt trần.
+☐ B. Đồ dùng điện bao gồm: 2 đèn led, 2 bóng đèn.
+☐ C. Bảng điện gồm công tắc chung cho các đèn, các quạt.
+☐ D. Bảng điện gồm công tắc riêng cho các đèn, các quạt.
+Câu 54: Các thiết bị có trong sơ đồ hình bên.
+☐ A. Nguồn điện xoay chiều một pha.
+☐ B. Công tắc ba cực.
+☐ C. Bóng đền huỳnh quang.
+☐ D. Bóng đèn sợi đốt.
+PHẦN II. TỰ LUẬN:
+Câu 1.  Hãy vẽ sơ đồ nguyên lí và sơ đồ lắp đặt mạch đèn cầu thang.
+Câu 2. Cho sơ đồ nguyên lí mạch điện bảng điện. Hãy vẽ sơ đồ lắp đặt mạch điện này
+Câu 3. Mạng điện trong nhà dùng bật tắt bóng đèn chiếu sáng và ổ cắm lấy điện có sơ đồ lắp đặt như trong hình bên.
+Biết:
+- Dây dẫn điện được chọn: đoạn từ nguồn đến bảng điện khoảng cách 8 m, loại 2 x 2,5 mm2, đoạn từ bảng điện đến bóng đèn khoảng cách 15 m, loại 2 x 1,5 mm2.
+- Thiết bị được chọn:
++ 1 aptomat loại hai pha 20A,
++ 1 ổ cắm điện loại đơn 20A,
++ 1 công tắc loại 5A.
+- Ống luồn dây nhựa PVC được chọn: đoạn từ nguồn đến bảng điện loại 20 mm, đoạn từ bảng điện đến bóng đèn loại 16 mm.
+Cho bảng giá tham khảo dưới đây:
+Yêu cầu lập bảng tính toán chi phí lắp đặt mạng điện trên.
+Câu 4. Mạng điện trong bếp dùng bật tắt bóng đèn chiếu sáng và ổ cắm lấy điện có sơ đồ lắp đặt như trong hình bên.
+Biết:
+- Dây dẫn điện được chọn: đoạn từ nguồn đến bảng điện khoảng cách 10 m loại 2 x 4,0 mm2, đoạn từ bảng điện đến bóng đèn khoảng cách 12 m loại 2 x 1,5 mm2.
+- Thiết bị được chọn:
++ 1 aptomat loại một pha 25A,
++ 1 aptomat loại một pha 10A
++ 1 ổ cắm điện loại đơn 20A,
++ 2 công tắc loại 6A.
+- Ống luồn dây nhựa PVC được chọn: đoạn từ nguồn đến bảng điện loại 20 mm, đoạn từ bảng điện đến bóng đèn loại 16 mm.
+Cho bảng giá tham khảo dưới đây:
+Yêu cầu lập bảng tính toán chi phí lắp đặt mạng điện trên
+[BẢNG 1]
+UBND PHƯỜNG DƯƠNG NỘI / TRƯỜNG THCS LÊ QUÝ ĐÔN | ĐỀ CƯƠNG ÔN TẬP CUỐI HỌC KÌ I  /  MÔN CÔNG NGHỆ 9 / Năm học: 2026-2027
+[BẢNG 2]
+Vật liệu, thiết bị | Dây dẫn điện loại 2x 2,5 mm2 | Dây dẫn điện / loại 2x 1,5 mm2 | Ống nhựa / PVC loại / 20 mm | Ống nhựa PVC loại / 16 mm | Aptomat / 20 A | Ổ cắm / điện / 20 A | Công tắc loại 5A
+Đơn giá | 20 000/m | 10 000/m | 20 000/m | 15 000/m | 200 000 | 60 000 | 25.000
+[BẢNG 3]
+Vật liệu, thiết bị | Dây dẫn điện loại 2x 4,0 mm2 | Dây dẫn điện loại 2x 1,5 mm2 | Ống nhựa PVC loại  / 20 mm | Ống nhựa PVC loại  / 16 mm | Aptomat  / 25 A | Aptomat 10 A | Ổ  / cắm  / điện  / 20 A | Công tắc  / 6A
+Đơn giá | 24 500 | 9 800 | 20 000 | 15 000 | 67 000 | 60 000 | 50 000 | 27 000

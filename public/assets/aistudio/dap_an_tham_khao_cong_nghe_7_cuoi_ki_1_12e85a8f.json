@@ -1,0 +1,88 @@
+{
+  "grade": 7,
+  "subject": "Công nghệ",
+  "period": "Cuối học kỳ I",
+  "school_year": "2026-2027",
+  "practice_mode": "immediate_feedback",
+  "multiple_choice_answer_key": {
+    "1": "C",
+    "2": "C",
+    "3": "B",
+    "4": "A",
+    "5": "B",
+    "6": "D",
+    "7": "A",
+    "8": "D",
+    "9": "C",
+    "10": "D",
+    "11": "B",
+    "12": "B",
+    "13": "D",
+    "14": "B",
+    "15": "C",
+    "16": "C",
+    "17": null,
+    "18": "C",
+    "19": "B",
+    "20": "B",
+    "21": "A",
+    "22": "D",
+    "23": "A",
+    "24": "D",
+    "25": "B",
+    "26": "B",
+    "27": "C",
+    "28": "B",
+    "29": "C",
+    "30": "C"
+  },
+  "true_false_answer_key": {
+    "1": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "2": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "3": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "4": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "review_required": [
+    {
+      "question": "Trắc nghiệm câu 7",
+      "issue": "Nhãn phương án trong file gốc bị lỗi định dạng; nội dung phương án A-D theo thứ tự hiển thị vẫn xác định được đáp án dự kiến A."
+    },
+    {
+      "question": "Trắc nghiệm câu 17",
+      "issue": "A (Làm hàng rào bảo vệ) và D (Phòng chống cháy rừng) đều có thể được xem là công việc bảo vệ rừng. Cần giáo viên xác nhận đáp án dự kiến; không chấm tự động câu này cho đến khi xác nhận."
+    }
+  ],
+  "essay_questions": [
+    "Rừng và vai trò của rừng? Kể tên các loại rừng phổ biến ở Việt Nam, nêu tác dụng của từng loại rừng đó?",
+    "Quy trình trồng rừng bằng cây con có bầu và cây con rễ trần? Ưu và nhược điểm của trồng rừng bằng cây con có bầu và cây con rễ trần?",
+    "Rau an toàn là gì? Ý nghĩa của việc trồng rau an toàn?",
+    "Là một học sinh, em có thể làm những việc thiết thực nào để góp phần bảo vệ rừng và cây xanh xung quanh nơi mình sinh sống?"
+  ],
+  "counts": {
+    "multiple_choice": 30,
+    "true_false_groups": 4,
+    "true_false_statements": 16,
+    "essay": 4
+  },
+  "important_instruction": "Đáp án là bản tham khảo cần giáo viên duyệt. Giữ nguyên văn câu hỏi từ file văn bản kèm theo. Không chấm tự động câu trắc nghiệm 17 cho đến khi giáo viên xác nhận."
+}

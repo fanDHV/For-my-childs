@@ -1,0 +1,266 @@
+{
+  "gradeId": "lop-9",
+  "subjectId": "lich-su-dia-li",
+  "subjectName": "Lịch sử và Địa lí",
+  "shortDescription": "Dòng chảy lịch sử dân tộc, thế giới và không gian địa lí tự nhiên.",
+  "accentColor": "terracotta",
+  "imageUrl": "/src/assets/images/subject_history_geo_1796829847201.jpg",
+  "imageAlt": "Minh họa môn Lịch sử và Địa lí với địa bàn, bản đồ địa hình và quả địa cầu",
+  "subjectOrder": 4,
+  "units": [
+    {
+      "id": "lop-9-lsdl-giua-hk1",
+      "gradeId": "lop-9",
+      "subjectId": "lich-su-dia-li",
+      "termId": "giua-hk1",
+      "title": "Đề mẫu thử nghiệm — Lịch sử và Địa lí 9 (Giữa học kỳ I)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử các dạng bài môn Lịch sử và Địa lí Lớp 9 — Giữa học kỳ I.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-lsdl-ghk1-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm 1] Chọn phương án B để kiểm thử câu hỏi trắc nghiệm môn Lịch sử và Địa lí 9 (Giữa HK I).",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B (đáp án đúng mẫu)." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là B."
+        },
+        {
+          "id": "l9-lsdl-ghk1-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Chọn Đúng hoặc Sai cho từng phát biểu kiểm thử môn Lịch sử và Địa lí 9:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Phát biểu mẫu c: Phần tự luận cho phép học sinh đối chiếu với các ý chính trong đáp án gợi ý.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Phát biểu mẫu d: Các câu hỏi mẫu không hiển thị giải thích khi làm bài.",
+              "isTrue": false,
+              "explanation": "Sai. Mỗi câu hỏi đều hỗ trợ giải thích chi tiết."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử bộ câu hỏi Đúng/Sai."
+        },
+        {
+          "id": "l9-lsdl-ghk1-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời thử nghiệm cho môn Lịch sử và Địa lí 9 (Giữa học kỳ I).",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Lịch sử và Địa lí 9 — Giữa học kỳ I.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Đúng bối cảnh lịch sử hoặc vùng địa lí.",
+            "Ý chính mẫu 2: Phân tích nguyên nhân và ý nghĩa."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-lsdl-cuoi-hk1",
+      "gradeId": "lop-9",
+      "subjectId": "lich-su-dia-li",
+      "termId": "cuoi-hk1",
+      "title": "Đề mẫu thử nghiệm — Lịch sử và Địa lí 9 (Cuối học kỳ I)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Cuối học kỳ I môn Lịch sử và Địa lí Lớp 9.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-lsdl-chk1-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án C cho câu hỏi Cuối học kỳ I môn Lịch sử và Địa lí 9.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C (đáp án đúng mẫu)." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là C."
+        },
+        {
+          "id": "l9-lsdl-chk1-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Kiểm tra hai phát biểu mẫu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử Cuối HK I."
+        },
+        {
+          "id": "l9-lsdl-chk1-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Cuối HK I môn Lịch sử và Địa lí 9.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Lịch sử và Địa lí 9 — Cuối học kỳ I.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Đúng mốc thời gian.",
+            "Ý chính mẫu 2: Liên hệ thực tế."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-lsdl-giua-hk2",
+      "gradeId": "lop-9",
+      "subjectId": "lich-su-dia-li",
+      "termId": "giua-hk2",
+      "title": "Đề mẫu thử nghiệm — Lịch sử và Địa lí 9 (Giữa học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Giữa học kỳ II môn Lịch sử và Địa lí Lớp 9.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-lsdl-ghk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án A cho câu hỏi Giữa học kỳ II môn Lịch sử và Địa lí 9.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A (đáp án đúng mẫu)." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là A."
+        },
+        {
+          "id": "l9-lsdl-ghk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Kiểm tra các phát biểu mẫu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử Giữa HK II."
+        },
+        {
+          "id": "l9-lsdl-ghk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Giữa HK II môn Lịch sử và Địa lí 9.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Lịch sử và Địa lí 9 — Giữa học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Rõ ràng, đủ ý.",
+            "Ý chính mẫu 2: Tự đánh giá."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-lsdl-cuoi-hk2",
+      "gradeId": "lop-9",
+      "subjectId": "lich-su-dia-li",
+      "termId": "cuoi-hk2",
+      "title": "Đề mẫu thử nghiệm — Lịch sử và Địa lí 9 (Cuối học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Cuối học kỳ II môn Lịch sử và Địa lí Lớp 9.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-lsdl-chk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án D cho câu hỏi Cuối học kỳ II môn Lịch sử và Địa lí 9.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D (đáp án đúng mẫu)." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là D."
+        },
+        {
+          "id": "l9-lsdl-chk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Đánh giá hai phát biểu mẫu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử Cuối HK II."
+        },
+        {
+          "id": "l9-lsdl-chk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Cuối HK II môn Lịch sử và Địa lí 9.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Lịch sử và Địa lí 9 — Cuối học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Tổng hợp kiến thức.",
+            "Ý chính mẫu 2: Tự đánh giá."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    }
+  ]
+}

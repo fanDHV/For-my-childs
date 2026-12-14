@@ -1,0 +1,136 @@
+{
+  "title": "Đề cương ôn tập cuối học kì I - Lịch sử và Địa lí 7",
+  "school_year": "2026-2027",
+  "source_file": "ĐỀ CƯƠNG CKI. LS-DL7. 26-27.gửi nhà trường(1).docx",
+  "counts": {
+    "history_multiple_choice": 35,
+    "geography_multiple_choice": 15,
+    "essay": 5,
+    "total_multiple_choice": 50
+  },
+  "answer_key": {
+    "history_multiple_choice": {
+      "1": "B",
+      "2": "C",
+      "3": "D",
+      "4": "C",
+      "5": "C",
+      "6": "B",
+      "7": "A",
+      "8": "C",
+      "9": "B",
+      "10": "C",
+      "11": "B",
+      "12": "C",
+      "13": "B",
+      "14": "C",
+      "15": "C",
+      "16": "B",
+      "17": "B",
+      "18": "A",
+      "19": "B",
+      "20": "C",
+      "21": "B",
+      "22": "B",
+      "23": "C",
+      "24": "C",
+      "25": "D",
+      "26": "D",
+      "27": "B",
+      "28": "C",
+      "29": null,
+      "30": "A",
+      "31": "B",
+      "32": "B",
+      "33": "A",
+      "34": "B",
+      "35": "B"
+    },
+    "geography_multiple_choice": {
+      "36": "A",
+      "37": "C",
+      "38": "A",
+      "39": "D",
+      "40": "B",
+      "41": "C",
+      "42": "B",
+      "43": "D",
+      "44": "A",
+      "45": "B",
+      "46": "B",
+      "47": "C",
+      "48": "C",
+      "49": "D",
+      "50": "B"
+    }
+  },
+  "essay_reference_answers": [
+    {
+      "id": 1,
+      "subject": "Lịch sử",
+      "question": "Ấn Độ thời phong kiến trải qua các vương triều tiêu biểu nào? Theo em, vương triều nào phát triển thịnh đạt nhất? Trình bày những biểu hiện của sự phát triển của vương triều đó.",
+      "answer_outline": [
+        "Các vương triều tiêu biểu được học: Gúp-ta, Hồi giáo Đê-li và Mô-gôn.",
+        "Có thể chọn vương triều Gúp-ta là thời kì phát triển hoàng kim; nêu các biểu hiện về chính trị ổn định, kinh tế phát triển và thành tựu văn hóa rực rỡ. Cần bám sát nội dung SGK/giáo viên đã dạy."
+      ]
+    },
+    {
+      "id": 2,
+      "subject": "Lịch sử",
+      "question": "Kinh tế Trung Quốc thời Minh - Thanh có điểm gì mới so với thời Đường?",
+      "answer_outline": [
+        "Thủ công nghiệp xuất hiện các xưởng sản xuất lớn, chuyên môn hóa và thuê nhiều nhân công.",
+        "Thương nghiệp phát triển; các thương cảng như Quảng Châu, Phúc Kiến trở thành trung tâm buôn bán, giao thương quốc tế."
+      ]
+    },
+    {
+      "id": 3,
+      "subject": "Lịch sử",
+      "question": "Nhiều quốc gia Đông Nam Á sáng tạo ra chữ viết riêng có ý nghĩa như thế nào?",
+      "answer_outline": [
+        "Góp phần bảo tồn và phát triển ngôn ngữ, bản sắc văn hóa dân tộc.",
+        "Tạo điều kiện ghi chép lịch sử, sáng tác văn học, truyền bá tri thức và quản lí xã hội."
+      ]
+    },
+    {
+      "id": 4,
+      "subject": "Địa lí",
+      "question": "Trình bày đặc điểm vị trí địa lí, hình dạng và kích thước châu Phi. Vì sao Việt Nam có cùng vĩ độ với hoang mạc Xa-ha-ra (Bắc Phi) nhưng khí hậu lại không bị khô hạn như Bắc Phi?",
+      "answer_outline": [
+        "Châu Phi kéo dài khoảng từ 37°B đến 35°N; tiếp giáp Địa Trung Hải, biển Đỏ, Đại Tây Dương, Ấn Độ Dương và gần châu Á, châu Âu.",
+        "Châu Phi có dạng khối rõ rệt, bờ biển ít bị chia cắt; diện tích khoảng 30,3 triệu km².",
+        "Không thể chỉ căn cứ vào vĩ độ để kết luận khí hậu giống nhau. Việt Nam chịu ảnh hưởng mạnh của gió mùa, biển và nguồn ẩm; Bắc Phi chịu tác động của áp cao cận chí tuyến, tín phong khô và dòng biển lạnh ở phía tây."
+      ]
+    },
+    {
+      "id": 5,
+      "subject": "Địa lí",
+      "question": "Trình bày khái quát đặc điểm khí hậu châu Phi. Giải thích tại sao châu Phi có khí hậu khô nóng bậc nhất thế giới?",
+      "answer_outline": [
+        "Châu Phi có khí hậu nóng; các đới khí hậu phân bố tương đối đối xứng qua Xích đạo: xích đạo ẩm, nhiệt đới, hoang mạc và cận nhiệt.",
+        "Phần lớn lãnh thổ nằm giữa hai chí tuyến; diện tích hoang mạc rộng; nhiều khu vực chịu ảnh hưởng áp cao cận chí tuyến và dòng biển lạnh; hình dạng khối, bờ biển ít bị chia cắt làm ảnh hưởng của biển khó vào sâu nội địa."
+      ]
+    }
+  ],
+  "review_required": [
+    {
+      "question": "Lịch sử - Câu 22",
+      "issue": "Đề nêu Thạt Luổng được công nhận là Di sản văn hóa thế giới năm 1992. Thông tin này có dấu hiệu không chính xác; Thạt Luổng là biểu tượng kiến trúc Phật giáo của Lào nhưng không nên giữ mệnh đề UNESCO 1992 nếu chưa được nhà trường xác minh.",
+      "provisional_answer": "B",
+      "grading": "Không dùng mệnh đề năm 1992 làm căn cứ chấm cho đến khi giáo viên xác nhận."
+    },
+    {
+      "question": "Lịch sử - Câu 29",
+      "issue": "Câu hỏi hỏi hai quốc gia hình thành do người Thái di cư xuống phía nam. Theo nội dung kiến thức, cặp thường được nêu là Su-khô-thay và A-út-thay-a, nhưng không có phương án này. Phương án B lại ghép Su-khô-thay với Lan Xang.",
+      "provisional_answer": null,
+      "grading": "Không chấm tự động; cần giáo viên sửa câu hỏi hoặc phương án."
+    },
+    {
+      "question": "Địa lí - Câu 36",
+      "issue": "Có thể có nhiều nguyên nhân làm suy giảm diện tích rừng (khai thác nhanh và cháy rừng); phương án A có vẻ là đáp án dự kiến nhưng nên đối chiếu nội dung bài học.",
+      "provisional_answer": "A",
+      "grading": "Giáo viên xác nhận trước khi chấm tự động."
+    }
+  ],
+  "important_instruction": "Đây là đáp án tham khảo do AI đề xuất từ đề cương, không phải đáp án chính thức của nhà trường. Cần giáo viên duyệt, đặc biệt các câu được gắn cờ. Giữ nguyên toàn bộ câu hỏi gốc; không tự ý lược bỏ hoặc sửa nội dung."
+}

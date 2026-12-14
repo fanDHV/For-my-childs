@@ -1,0 +1,1128 @@
+{
+  "gradeId": "lop-7",
+  "subjectId": "tin-hoc",
+  "subjectName": "Tin học",
+  "shortDescription": "Tư duy máy tính, xử lý thông tin, bảng tính và an toàn số.",
+  "accentColor": "cobalt",
+  "imageUrl": "/src/assets/images/subject_informatics_1796829846257.jpg",
+  "imageAlt": "Minh họa môn Tin học với máy tính xách tay, vi mạch và mạng kết nối",
+  "subjectOrder": 1,
+  "units": [
+    {
+      "id": "lop-7-tin-hoc-giua-hk1",
+      "gradeId": "lop-7",
+      "subjectId": "tin-hoc",
+      "termId": "giua-hk1",
+      "title": "Đề mẫu thử nghiệm — Tin học 7 (Giữa học kỳ I)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử các dạng bài Trắc nghiệm, Đúng/Sai và Tự luận cho học phần Giữa học kỳ I.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-th-ghk1-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm 1] Khi kiểm thử câu hỏi trắc nghiệm nhiều lựa chọn, phương án nào được đánh dấu là đáp án mẫu đúng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A (không phải đáp án đúng)." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B (đáp án đúng để kiểm thử chấm điểm)." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C (phương án gây nhiễu)." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D (phương án gây nhiễu)." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Giải thích mẫu: Hệ thống đối chiếu lựa chọn của học sinh với mã đáp án đúng được khai báo trong tệp JSON và hiển thị phần giải thích chi tiết ngay lập tức."
+        },
+        {
+          "id": "l7-th-ghk1-mc2",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm 2] Để thay thế bộ câu hỏi mẫu bằng đề ôn tập từ file Word hoặc PDF, dữ liệu được lưu ở đâu?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Lưu tách biệt trong các tệp JSON theo khối lớp và môn học." },
+            { "id": "b", "label": "B", "text": "Viết cứng trực tiếp vào mã HTML tĩnh." },
+            { "id": "c", "label": "C", "text": "Chỉ nhập thủ công sau mỗi lần tải lại trang." },
+            { "id": "d", "label": "D", "text": "Bắt buộc phải gọi API trí tuệ nhân tạo bên ngoài." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Giải thích mẫu: Toàn bộ ngân hàng câu hỏi của Vườn Tri Thức được tách riêng thành các tệp JSON chuẩn hóa để dễ bảo trì và cập nhật."
+        },
+        {
+          "id": "l7-th-ghk1-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Học sinh đọc kỹ từng phát biểu kiểm thử dưới đây và chọn Đúng hoặc Sai cho mỗi ý:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Dạng câu hỏi Đúng/Sai cho phép chấm điểm độc lập từng ý nhỏ.",
+              "isTrue": true,
+              "explanation": "Đúng. Mỗi ý nhỏ (a, b, c, d) được chấm và hiển thị giải thích riêng biệt."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Chọn Sai cho một phát biểu đúng vẫn được tính là trả lời chính xác.",
+              "isTrue": false,
+              "explanation": "Sai. Đáp án của học sinh phải trùng khớp với giá trị Đúng hoặc Sai trong dữ liệu JSON."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Phát biểu mẫu c: Chế độ Luyện tập cho phép xem giải thích ngay sau khi kiểm tra câu hỏi.",
+              "isTrue": true,
+              "explanation": "Đúng. Chế độ Luyện tập hỗ trợ phản hồi tức thì từng câu, còn chế độ Kiểm tra chấm điểm sau khi nộp bài."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Phát biểu mẫu d: Website yêu cầu bắt buộc kết nối AI bên ngoài mới chấm được trắc nghiệm.",
+              "isTrue": false,
+              "explanation": "Sai. Toàn bộ quá trình chấm điểm trắc nghiệm và Đúng/Sai chạy trực tiếp trên trình duyệt."
+            }
+          ],
+          "explanation": "Tổng kết mẫu: Dạng Đúng/Sai giúp kiểm tra mức độ hiểu sâu từng nhận định riêng lẻ."
+        },
+        {
+          "id": "l7-th-ghk1-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Em hãy nhập thử một đoạn trả lời ngắn và nhấn xem đáp án gợi ý để kiểm tra tính năng tự luận.",
+          "sampleAnswer": "Đây là câu trả lời tham khảo mẫu cho phần Tự luận môn Tin học 7 (Giữa học kỳ I). Khi cập nhật nội dung từ tài liệu Word hoặc PDF, phần này sẽ chứa bài giải chuẩn để học sinh đối chiếu.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Trình bày đúng trọng tâm câu hỏi tự luận.",
+            "Ý chính mẫu 2: Có ví dụ minh họa hoặc lập luận rõ ràng.",
+            "Ý chính mẫu 3: Đối chiếu với đáp án tham khảo và tự đánh giá mức độ hiểu bài."
+          ],
+          "explanation": "Giải thích mẫu: Câu hỏi tự luận giúp học sinh rèn khả năng diễn đạt bằng lời văn của mình trước khi so sánh với đáp án gợi ý."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-tin-hoc-cuoi-hk1",
+      "gradeId": "lop-7",
+      "subjectId": "tin-hoc",
+      "termId": "cuoi-hk1",
+      "termName": "Ôn tập cuối học kỳ I (2026–2027)",
+      "order": 2,
+      "title": "Ôn tập cuối học kỳ I (2026–2027) — Tin học 7",
+      "description": "Đề cương ôn tập cuối học kì I môn Tin học 7 (Trường THCS Lê Quý Đôn – UBND phường Dương Nội, năm học 2026–2027) gồm 50 câu trắc nghiệm và 8 câu tự luận. Đáp án tham khảo (các câu cần giáo viên xác nhận không chấm tự động).",
+      "isSamplePack": false,
+      "questions": [
+        {
+          "id": "l7-th-chk1-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 1. Thiết bị nào là thiết bị ra?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Máy chiếu." },
+            { "id": "b", "label": "B", "text": "Máy quét." },
+            { "id": "c", "label": "C", "text": "Bàn phím." },
+            { "id": "d", "label": "D", "text": "Chuột." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Máy chiếu đưa thông tin từ máy tính ra ngoài nên là thiết bị ra; máy quét, bàn phím và chuột là thiết bị vào."
+        },
+        {
+          "id": "l7-th-chk1-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 2. Thiết bị phổ biến nhất được dùng để nhập dữ liệu số và văn bản vào máy tính là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Máy vẽ đồ thị." },
+            { "id": "b", "label": "B", "text": "Bàn phím." },
+            { "id": "c", "label": "C", "text": "Máy in." },
+            { "id": "d", "label": "D", "text": "Máy quét." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Bàn phím là thiết bị nhập phổ biến để đưa chữ và số vào máy tính."
+        },
+        {
+          "id": "l7-th-chk1-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 3. Phương án nào sau đây chỉ gồm thiết bị vào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Micro, máy in." },
+            { "id": "b", "label": "B", "text": "Máy quét, màn hình." },
+            { "id": "c", "label": "C", "text": "Máy ảnh kĩ thuật số, loa." },
+            { "id": "d", "label": "D", "text": "Bàn phím, chuột." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Bàn phím và chuột đều là thiết bị nhập (máy in, màn hình, loa là thiết bị ra)."
+        },
+        {
+          "id": "l7-th-chk1-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 4. Loa thông minh là thiết bị ra. Tuy nhiên, nó còn có tính năng nào trong các tính năng sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Trao đổi dữ liệu." },
+            { "id": "b", "label": "B", "text": "Xử lí hình ảnh." },
+            { "id": "c", "label": "C", "text": "Chia sẻ dữ liệu." },
+            { "id": "d", "label": "D", "text": "Xử lí văn bản." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Loa thông minh ngoài phát âm thanh còn có thể trao đổi dữ liệu/nhận lệnh qua mạng."
+        },
+        {
+          "id": "l7-th-chk1-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 5. Màn hình cảm ứng là thiết bị gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thiết bị vào." },
+            { "id": "b", "label": "B", "text": "Thiết bị ra." },
+            { "id": "c", "label": "C", "text": "Thiết bị vào – ra." },
+            { "id": "d", "label": "D", "text": "Thiết bị đầu cuối." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Màn hình cảm ứng vừa hiển thị thông tin (thiết bị ra) vừa nhận thao tác chạm (thiết bị vào)."
+        },
+        {
+          "id": "l7-th-chk1-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 6. Em hãy chỉ ra phần mềm ứng dụng trong các phần mềm sau:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Windows 11." },
+            { "id": "b", "label": "B", "text": "MacOS." },
+            { "id": "c", "label": "C", "text": "Android." },
+            { "id": "d", "label": "D", "text": "Paint." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Paint là phần mềm ứng dụng (vẽ và xử lí ảnh đơn giản); Windows 11, MacOS và Android là hệ điều hành."
+        },
+        {
+          "id": "l7-th-chk1-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 7. Tệp có phần mở rộng .exe thuộc loại tệp gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Không có loại tệp này." },
+            { "id": "b", "label": "B", "text": "Tệp chương trình máy tính." },
+            { "id": "c", "label": "C", "text": "Tệp dữ liệu phần mềm Word." },
+            { "id": "d", "label": "D", "text": "Tệp dữ liệu Video." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Phần mở rộng .exe thường là của tệp chương trình thực thi trên máy tính."
+        },
+        {
+          "id": "l7-th-chk1-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 8. Phần mở rộng nào là phần mở rộng của tệp dữ liệu âm thanh?",
+          "options": [
+            { "id": "a", "label": "A", "text": ".sb3" },
+            { "id": "b", "label": "B", "text": ".mp3" },
+            { "id": "c", "label": "C", "text": ".avi" },
+            { "id": "d", "label": "D", "text": ".com." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. .mp3 là định dạng tệp âm thanh phổ biến (.sb3 là tệp Scratch, .avi là tệp video)."
+        },
+        {
+          "id": "l7-th-chk1-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 9. Em hãy cho biết máy ảnh nhập dữ liệu dạng nào vào máy tính?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Con số." },
+            { "id": "b", "label": "B", "text": "Văn bản." },
+            { "id": "c", "label": "C", "text": "Hình ảnh." },
+            { "id": "d", "label": "D", "text": "Âm thanh." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Máy ảnh số đưa dữ liệu hình ảnh vào máy tính."
+        },
+        {
+          "id": "l7-th-chk1-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 10. Phần mềm nào sau đây không phải là một hệ điều hành?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Windows 7." },
+            { "id": "b", "label": "B", "text": "Windows 10." },
+            { "id": "c", "label": "C", "text": "Windows Explorer." },
+            { "id": "d", "label": "D", "text": "Windows Phone." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Windows Explorer là trình quản lí tệp và thư mục, không phải hệ điều hành."
+        },
+        {
+          "id": "l7-th-chk1-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 11. Chức năng nào sau đây không phải của hệ điều hành?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Điều khiển thiết bị vào." },
+            { "id": "b", "label": "B", "text": "Tạo và chỉnh sửa một tệp hình ảnh." },
+            { "id": "c", "label": "C", "text": "Quản lí giao diện giữa người sử dụng và máy tính." },
+            { "id": "d", "label": "D", "text": "Quản lí các tệp dữ liệu trên USB." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Tạo và chỉnh sửa tệp hình ảnh là chức năng của phần mềm ứng dụng, không phải chức năng cơ bản của hệ điều hành."
+        },
+        {
+          "id": "l7-th-chk1-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 12. Em hãy cho biết máy quét nhập dữ liệu dạng nào vào máy tính?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Con số." },
+            { "id": "b", "label": "B", "text": "Văn bản." },
+            { "id": "c", "label": "C", "text": "Hình ảnh." },
+            { "id": "d", "label": "D", "text": "Con số, văn bản, hình ảnh." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Máy quét số hóa hình ảnh/tài liệu để đưa vào máy tính dưới dạng hình ảnh."
+        },
+        {
+          "id": "l7-th-chk1-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 13. Em nghe nhạc bằng phần mềm nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Windows Media Player." },
+            { "id": "b", "label": "B", "text": "Microsoft Word." },
+            { "id": "c", "label": "C", "text": "Microsoft Excel." },
+            { "id": "d", "label": "D", "text": "Microsoft PowerPoint." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Windows Media Player là phần mềm phát nhạc và video (Word soạn thảo văn bản, Excel xử lí bảng tính, PowerPoint trình chiếu)."
+        },
+        {
+          "id": "l7-th-chk1-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 14. Trong các mật khẩu sau đây, mật khẩu nào là mạnh nhất khi đặt mật khẩu cho tài khoản?",
+          "options": [
+            { "id": "a", "label": "A", "text": "123456" },
+            { "id": "b", "label": "B", "text": "Abc123." },
+            { "id": "c", "label": "C", "text": "matkha u (theo bản scan: matkhau)." },
+            { "id": "d", "label": "D", "text": "MTDT2022a@" }
+          ],
+          "correctOptionId": "d",
+          "reviewNote": "Lưu ý bản scan: phương án C chữ in hơi nhòe nhưng không ảnh hưởng đáp án mạnh nhất là D.",
+          "explanation": "Đáp án đúng là D. Mật khẩu MTDT2022a@ có độ dài tốt, kết hợp chữ hoa, chữ thường, chữ số và kí tự đặc biệt nên mạnh hơn các chuỗi đơn giản còn lại."
+        },
+        {
+          "id": "l7-th-chk1-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 15. Việc nào sau đây là chức năng của phần mềm ứng dụng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Sao chép tệp văn bản CaDao.docx từ ổ cứng sang USB." },
+            { "id": "b", "label": "B", "text": "Tìm kiếm từ “quê hương” trong tệp văn bản CaDao.docx." },
+            { "id": "c", "label": "C", "text": "Đổi tên tệp CaDao.docx trên USB thành CaDao-DanCa.docx." },
+            { "id": "d", "label": "D", "text": "Xóa tệp dữ liệu CaDao.docx khỏi ổ đĩa cứng." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Tìm kiếm nội dung bên trong tài liệu là chức năng của phần mềm ứng dụng xử lí văn bản; các thao tác sao chép, đổi tên, xóa tệp do hệ điều hành quản lí."
+        },
+        {
+          "id": "l7-th-chk1-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 16. Máy tính của em đang làm việc với một tệp trên thẻ nhớ. Em hãy sắp xếp lại thứ tự các thao tác sau để tắt máy tính an toàn, không làm mất dữ liệu:\n1. Chọn nút lệnh Shutdown (turn off) để tắt máy tính.\n2. Đóng tệp đang mở trên thẻ nhớ.\n3. Chọn “Safe To Remove Hardware” để ngắt kết nối với thẻ nhớ.\n4. Lưu lại nội dung của tệp.\nCác phương án thứ tự trong bản scan cần đối chiếu lại do ảnh chụp bị khuất một phần.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án A (bị khuất ở mép ảnh scan — đối chiếu đề gốc)." },
+            { "id": "b", "label": "B", "text": "Phương án B (bị khuất ở mép ảnh scan — đối chiếu đề gốc)." },
+            { "id": "c", "label": "C", "text": "Phương án C (bị khuất ở mép ảnh scan — đối chiếu đề gốc)." },
+            { "id": "d", "label": "D", "text": "Phương án D (bị khuất ở mép ảnh scan — đối chiếu đề gốc)." }
+          ],
+          "correctOptionId": null,
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "MC16: Đáp án tham khảo chưa gán chữ cái A–D và không chấm tự động vì phần lựa chọn A–D bị khuất ở mép ảnh scan; cần giáo viên đối chiếu đề gốc.",
+          "explanation": "Thứ tự hợp lí về thao tác là: (4) Lưu lại nội dung của tệp → (2) Đóng tệp đang mở trên thẻ nhớ → (3) Chọn “Safe To Remove Hardware” để ngắt kết nối với thẻ nhớ an toàn → (1) Chọn nút lệnh Shutdown (turn off) để tắt máy tính. Cần kiểm tra lại các phương án A–D trên đề gốc vì ảnh scan bị khuất."
+        },
+        {
+          "id": "l7-th-chk1-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 17. Trong hệ điều hành Windows, tên tệp nào trong các tên tệp sau đây là không hợp lệ?",
+          "options": [
+            { "id": "a", "label": "A", "text": "onthitotnghiep.doc" },
+            { "id": "b", "label": "B", "text": "bai8.pas" },
+            { "id": "c", "label": "C", "text": "lop?cao.a" },
+            { "id": "d", "label": "D", "text": "bangdiem.xlsx." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Tên tệp trong Windows không được chứa kí tự đặc biệt như dấu ? (cũng như \\ / : * \" < > |)."
+        },
+        {
+          "id": "l7-th-chk1-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 18. Giả sử tại ô E4 có công thức =C4+D4/2. Nếu sao chép công thức này đến ô E10 thì công thức thu được là:\n(Lưu ý: biểu thức gốc được in là =C4 + D4/2; cần giữ đúng cách viết khi làm bài.)",
+          "options": [
+            { "id": "a", "label": "A", "text": "=(C10+D10)/2" },
+            { "id": "b", "label": "B", "text": "=(C10+D10/2)" },
+            { "id": "c", "label": "C", "text": "=C10+D10/2" },
+            { "id": "d", "label": "D", "text": "=(C10+D10):2." }
+          ],
+          "correctOptionId": "c",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "MC18: Tham chiếu tương đối đổi từ hàng 4 sang hàng 10 thành =C10+D10/2 (C); tuy nhiên trên bản scan phương án B =(C10+D10/2) và C =C10+D10/2 có giá trị tính tương đương/có vẻ trùng nội dung. Hệ thống không chấm tự động cho tới khi giáo viên xác nhận.",
+          "explanation": "Đáp án tham khảo: C (=C10+D10/2). Khi sao chép công thức từ ô E4 xuống ô E10, địa chỉ tương đối tăng từ hàng 4 lên hàng 10 nên =C4+D4/2 thành =C10+D10/2. Lưu ý phương án B và C trong bản scan có vẻ trùng/tương đương nội dung nên cần giáo viên kiểm tra lại đề gốc."
+        },
+        {
+          "id": "l7-th-chk1-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 19. Để việc tìm kiếm dữ liệu trong máy tính được dễ dàng và nhanh chóng, khi đặt tên cho tệp và thư mục em nên:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đặt tên theo ý thích như tên người thân hay thú cưng." },
+            { "id": "b", "label": "B", "text": "Đặt tên sao cho dễ nhớ và dễ biết trong đó chứa gì." },
+            { "id": "c", "label": "C", "text": "Đặt tên giống như trong ví dụ sách giáo khoa." },
+            { "id": "d", "label": "D", "text": "Đặt tên tùy ý, không cần theo qui tắc gì." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Tên tệp và thư mục nên dễ nhớ và phản ánh nội dung bên trong để tìm kiếm nhanh chóng."
+        },
+        {
+          "id": "l7-th-chk1-mc20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 20. Em không nên làm gì để tránh gặp thông tin xấu trên mạng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chỉ truy cập các trang thông tin có nội dung phù hợp với lứa tuổi." },
+            { "id": "b", "label": "B", "text": "Nháy chuột vào các thông tin quảng cáo gây tò mò, giật gân, dụ dỗ kiếm tiền." },
+            { "id": "c", "label": "C", "text": "Xác định rõ mục tiêu mỗi lần vào mạng để không sa đà vào các thông tin không liên quan." },
+            { "id": "d", "label": "D", "text": "Bảo mật thông tin cá nhân." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Không nên nháy chuột vào quảng cáo giật gân hoặc lời dụ dỗ kiếm tiền vì dễ dẫn tới trang lừa đảo, mã độc hoặc nội dung độc hại."
+        },
+        {
+          "id": "l7-th-chk1-mc21",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 21. Theo em dữ liệu cần bao lâu thì sao lưu lên thiết bị lưu trữ để tránh bị mất hoặc bị hỏng dữ liệu?",
+          "options": [
+            { "id": "a", "label": "A", "text": "1 tháng" },
+            { "id": "b", "label": "B", "text": "3 tháng" },
+            { "id": "c", "label": "C", "text": "6 tháng" },
+            { "id": "d", "label": "D", "text": "Thường xuyên." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Cần sao lưu dữ liệu thường xuyên để giảm nguy cơ mất mát khi gặp sự cố thiết bị hoặc virus."
+        },
+        {
+          "id": "l7-th-chk1-mc22",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 22. Đâu là chương trình máy tính giúp em soạn thảo văn bản?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Microsoft Windows." },
+            { "id": "b", "label": "B", "text": "Windows Defender." },
+            { "id": "c", "label": "C", "text": "Microsoft Paint." },
+            { "id": "d", "label": "D", "text": "Microsoft Word." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Microsoft Word là phần mềm soạn thảo văn bản."
+        },
+        {
+          "id": "l7-th-chk1-mc23",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 23. Mạng xã hội là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Một cộng đồng cùng chung sở thích." },
+            { "id": "b", "label": "B", "text": "Một cộng đồng trực tuyến." },
+            { "id": "c", "label": "C", "text": "Một cộng đồng cùng chung mục đích." },
+            { "id": "d", "label": "D", "text": "Một cộng đồng máy tính." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Mạng xã hội là một cộng đồng trực tuyến cho phép người dùng kết nối, chia sẻ và tương tác qua Internet."
+        },
+        {
+          "id": "l7-th-chk1-mc24",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 24. Phương án nào sau đây là lợi ích của việc sử dụng Internet?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Sức khỏe thể chất và sức khỏe tâm thần giảm sút. Khó tập trung vào công việc, học tập." },
+            { "id": "b", "label": "B", "text": "Thiếu kết nối với thế giới thực, mất dần các mối quan hệ bạn bè, người thân." },
+            { "id": "c", "label": "C", "text": "Dễ bị lôi kéo vào các việc xấu trên mạng. Lãng phí thời gian của bản thân." },
+            { "id": "d", "label": "D", "text": "Tiếp thu nhiều kiến thức thuộc tập tin bổ, có nhiều bạn mới." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Internet hỗ trợ tiếp thu kiến thức và kết nối với nhiều bạn mới; các lựa chọn A, B, C đều mô tả tác hại/rủi ro."
+        },
+        {
+          "id": "l7-th-chk1-mc25",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 25. Tệp văn bản Word có phần mở rộng là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": ".jpg" },
+            { "id": "b", "label": "B", "text": ".exe" },
+            { "id": "c", "label": "C", "text": ".mp3" },
+            { "id": "d", "label": "D", "text": ".docx." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. .docx là phần mở rộng phổ biến của tệp văn bản Microsoft Word."
+        },
+        {
+          "id": "l7-th-chk1-mc26",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 26. Website nào sau đây là mạng xã hội?",
+          "options": [
+            { "id": "a", "label": "A", "text": "https://youtube.com" },
+            { "id": "b", "label": "B", "text": "https://mail.yahoo.com" },
+            { "id": "c", "label": "C", "text": "https://thethao247.vn" },
+            { "id": "d", "label": "D", "text": "https://vietjack.com." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. YouTube là nền tảng mạng xã hội/chia sẻ video trực tuyến cho phép đăng tải, bình luận và tương tác."
+        },
+        {
+          "id": "l7-th-chk1-mc27",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 27. Không nên dùng mạng xã hội cho mục đích nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Giao lưu với bạn bè." },
+            { "id": "b", "label": "B", "text": "Chia sẻ các hình ảnh phù hợp của mình." },
+            { "id": "c", "label": "C", "text": "Học hỏi kiến thức." },
+            { "id": "d", "label": "D", "text": "Bình luận xấu về người khác." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Không nên dùng mạng xã hội để bình luận xấu hoặc xúc phạm người khác."
+        },
+        {
+          "id": "l7-th-chk1-mc28",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 28. Vị trí giao của một hàng và một cột trong phần mềm bảng tính được gọi là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ô tính." },
+            { "id": "b", "label": "B", "text": "Trang tính." },
+            { "id": "c", "label": "C", "text": "Hộp địa chỉ." },
+            { "id": "d", "label": "D", "text": "Bảng tính." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Giao điểm của một hàng và một cột trong trang tính được gọi là ô tính."
+        },
+        {
+          "id": "l7-th-chk1-mc29",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 29. Các hàng của trang tính được đặt tên theo:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Các kí tự đặc biệt." },
+            { "id": "b", "label": "B", "text": "Các số: 1, 2, 3, … theo thứ tự từ trên xuống dưới." },
+            { "id": "c", "label": "C", "text": "Không có tên." },
+            { "id": "d", "label": "D", "text": "Các chữ cái in hoa: A, B, C, …" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Các hàng được đánh số 1, 2, 3,... theo thứ tự từ trên xuống dưới (còn các cột được đặt tên bằng chữ cái A, B, C,...)."
+        },
+        {
+          "id": "l7-th-chk1-mc30",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 30. Để chọn (đánh dấu) một ô, ta cần:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Nháy chuột vào tên hàng cần chọn." },
+            { "id": "b", "label": "B", "text": "Nháy chuột vào tên cột cần chọn." },
+            { "id": "c", "label": "C", "text": "Kéo thả chuột." },
+            { "id": "d", "label": "D", "text": "Nháy chuột vào ô cần chọn." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Để chọn một ô tính, ta nháy chuột trực tiếp vào ô cần chọn."
+        },
+        {
+          "id": "l7-th-chk1-mc31",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 31. Có mấy bước để nhập dữ liệu trong trang tính?",
+          "options": [
+            { "id": "a", "label": "A", "text": "1" },
+            { "id": "b", "label": "B", "text": "2" },
+            { "id": "c", "label": "C", "text": "3" },
+            { "id": "d", "label": "D", "text": "4." }
+          ],
+          "correctOptionId": "b",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "MC31: JSON tạm ghi B (2) nhưng giải thích ghi thông thường nhập dữ liệu gồm 3 thao tác (chọn ô, nhập dữ liệu, nhấn Enter — có thể là C). Cần giáo viên xác nhận theo cách đếm trong SGK nên hệ thống không chấm tự động.",
+          "explanation": "Đáp án tham khảo tạm thời trong JSON: B (2), tuy nhiên thông thường nhập dữ liệu gồm chọn ô, nhập dữ liệu, rồi nhấn Enter (3 thao tác — tương ứng C). Cần giáo viên xác nhận lại theo cách trình bày trong SGK đang học."
+        },
+        {
+          "id": "l7-th-chk1-mc32",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 32. Để định dạng kiểu chữ in đậm, ta sử dụng tổ hợp phím nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ctrl+A" },
+            { "id": "b", "label": "B", "text": "Ctrl+I" },
+            { "id": "c", "label": "C", "text": "Ctrl+B" },
+            { "id": "d", "label": "D", "text": "Ctrl+E." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Tổ hợp phím Ctrl+B bật/tắt định dạng chữ in đậm (Bold)."
+        },
+        {
+          "id": "l7-th-chk1-mc33",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 33. Đâu không là chức năng của phần mềm bảng tính?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Lưu lại và trình bày thông tin dưới dạng bảng." },
+            { "id": "b", "label": "B", "text": "Thực hiện các tính toán." },
+            { "id": "c", "label": "C", "text": "Xây dựng các biểu đồ biểu diễn một cách trực quan các số liệu trong bảng." },
+            { "id": "d", "label": "D", "text": "Chỉnh sửa ảnh." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Chỉnh sửa ảnh không phải chức năng chính của phần mềm bảng tính."
+        },
+        {
+          "id": "l7-th-chk1-mc34",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 34. Kí hiệu phép nhân và phép chia trong phần mềm bảng tính kí hiệu là:\n(Bản scan có phương án A/C in khá giống nhau; cần giáo viên kiểm tra lại nguyên bản.)",
+          "options": [
+            { "id": "a", "label": "A", "text": "Dấu “*” và “:”." },
+            { "id": "b", "label": "B", "text": "Dấu “:” và “/”." },
+            { "id": "c", "label": "C", "text": "Dấu “*” và “:”." },
+            { "id": "d", "label": "D", "text": "Dấu “*” và “/”." }
+          ],
+          "correctOptionId": "d",
+          "reviewNote": "MC34: Phương án A và C trên bản scan in giống nhau; đáp án đúng về kiến thức là dấu * và / (phương án D).",
+          "explanation": "Đáp án đúng là D. Trong Excel/phần mềm bảng tính, phép nhân dùng dấu * và phép chia dùng dấu /."
+        },
+        {
+          "id": "l7-th-chk1-mc35",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 35. Trên trang tính, muốn nhập dữ liệu vào ô tính, đầu tiên ta thực hiện thao tác:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Nháy chuột chọn hàng cần nhập." },
+            { "id": "b", "label": "B", "text": "Nháy chuột chọn cột cần nhập." },
+            { "id": "c", "label": "C", "text": "Nháy chuột chọn khối ô cần nhập." },
+            { "id": "d", "label": "D", "text": "Nháy chuột chọn ô cần nhập." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Trước hết phải nháy chuột chọn ô tính cần nhập dữ liệu."
+        },
+        {
+          "id": "l7-th-chk1-mc36",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 36. Trong màn hình Excel, ngoài bảng chọn File và các dải lệnh giống Word thì màn hình Excel còn có:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Trang tính, thanh công thức." },
+            { "id": "b", "label": "B", "text": "Thanh công thức, các dải lệnh Formulas." },
+            { "id": "c", "label": "C", "text": "Các dải lệnh Formulas và bảng chọn Data." },
+            { "id": "d", "label": "D", "text": "Trang tính, thanh công thức, các dải lệnh Formulas và bảng chọn Data." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Màn hình làm việc của Excel có đầy đủ trang tính, thanh công thức, các dải lệnh Formulas và bảng chọn Data."
+        },
+        {
+          "id": "l7-th-chk1-mc37",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 37. Trong các công thức dưới đây công thức viết đúng trong Excel là?",
+          "options": [
+            { "id": "a", "label": "A", "text": "=(5^2+10)*5" },
+            { "id": "b", "label": "B", "text": "=(25-10):3*7" },
+            { "id": "c", "label": "C", "text": "=22+16:3" },
+            { "id": "d", "label": "D", "text": "=(13+23)^3*5." }
+          ],
+          "correctOptionId": null,
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "MC37: Cả phương án A =(5^2+10)*5 và phương án D =(13+23)^3*5 đều đúng cú pháp công thức Excel (có khả năng có hai đáp án đúng trên bản scan); hệ thống không chấm tự động cho tới khi giáo viên chỉnh/xác nhận.",
+          "explanation": "Chưa xác định một đáp án duy nhất để tự động chấm: theo nội dung trên bản scan, cả A =(5^2+10)*5 và D =(13+23)^3*5 đều là cú pháp công thức Excel hợp lệ; còn B và C sai vì dùng dấu : thay cho phép chia /. Giáo viên sẽ xác nhận phương án đúng trên đề gốc."
+        },
+        {
+          "id": "l7-th-chk1-mc38",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 38. Hình dạng của vùng được chọn trong phần mềm bảng tính là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Hình chữ nhật." },
+            { "id": "b", "label": "B", "text": "Hình tam giác." },
+            { "id": "c", "label": "C", "text": "Hình tròn." },
+            { "id": "d", "label": "D", "text": "Hình ô van." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Vùng ô được chọn trong phần mềm bảng tính luôn có dạng hình chữ nhật."
+        },
+        {
+          "id": "l7-th-chk1-mc39",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 39. Có mấy kiểu dữ liệu trong bảng tính?",
+          "options": [
+            { "id": "a", "label": "A", "text": "1" },
+            { "id": "b", "label": "B", "text": "2" },
+            { "id": "c", "label": "C", "text": "3" },
+            { "id": "d", "label": "D", "text": "4." }
+          ],
+          "correctOptionId": "b",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "MC39: Đáp án tham khảo B (2 kiểu: dữ liệu số và dữ liệu văn bản) dựa trên cách phân loại cơ bản thường học ở lớp 7; tuy nhiên một số tài liệu/SGK tách thêm kiểu ngày tháng hoặc công thức nên cần giáo viên xác nhận theo SGK đang dùng.",
+          "explanation": "Đáp án tham khảo: B (2). Theo nội dung cơ bản thường học ở lớp 7, dữ liệu trong bảng tính gồm dữ liệu số và dữ liệu văn bản. Cần đối chiếu lại cách phân loại trong SGK đang dùng để giáo viên xác nhận."
+        },
+        {
+          "id": "l7-th-chk1-mc40",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 40. Trong phần mềm bảng tính, công thức tính nào dưới đây sai?",
+          "options": [
+            { "id": "a", "label": "A", "text": "=5*2+3*3" },
+            { "id": "b", "label": "B", "text": "=2(3+5)" },
+            { "id": "c", "label": "C", "text": "=1^2+2^2" },
+            { "id": "d", "label": "D", "text": "=10/5+2+1*3." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Công thức =2(3+5) viết sai vì thiếu dấu nhân *; phải viết là =2*(3+5)."
+        },
+        {
+          "id": "l7-th-chk1-mc41",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 41. Ô A1, B1, C1 lần lượt được gán giá trị 7, 9, 2. Muốn kết quả của ô D1 tự động cập nhật khi thay đổi dữ liệu của các ô A1, B1, C1 thì công thức ô D1 phải là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "=(A1+B1)/C1" },
+            { "id": "b", "label": "B", "text": "=A1-B1/C1" },
+            { "id": "c", "label": "C", "text": "=(A1-B1)/C1" },
+            { "id": "d", "label": "D", "text": "=(7-9)/C1." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Dùng tham chiếu ô =(A1+B1)/C1 để kết quả ô D1 tự động cập nhật khi dữ liệu ở cả ba ô A1, B1, C1 thay đổi (phương án D dùng hằng số 7, 9 nên không cập nhật khi sửa A1, B1)."
+        },
+        {
+          "id": "l7-th-chk1-mc42",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 42. Để tính tổng, em dùng hàm nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "MIN" },
+            { "id": "b", "label": "B", "text": "COUNT" },
+            { "id": "c", "label": "C", "text": "SUM" },
+            { "id": "d", "label": "D", "text": "AVERAGE." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Hàm SUM dùng để tính tổng (MIN tìm giá trị nhỏ nhất, COUNT đếm số, AVERAGE tính trung bình cộng)."
+        },
+        {
+          "id": "l7-th-chk1-mc43",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 43. Một nhóm ô liền kề nhau tạo thành hình chữ nhật gọi là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Cột" },
+            { "id": "b", "label": "B", "text": "Hàng" },
+            { "id": "c", "label": "C", "text": "Ô" },
+            { "id": "d", "label": "D", "text": "Vùng dữ liệu." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Một nhóm các ô liền kề nhau tạo thành hình chữ nhật được gọi là vùng dữ liệu."
+        },
+        {
+          "id": "l7-th-chk1-mc44",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 44. Cách tốt nhất em nên làm khi bị bắt nạt trên mạng là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Nhờ bố mẹ, thầy cô giúp đỡ, tư vấn." },
+            { "id": "b", "label": "B", "text": "Cố quên đi và tiếp tục chịu đựng." },
+            { "id": "c", "label": "C", "text": "Đe dọa người bắt nạt mình." },
+            { "id": "d", "label": "D", "text": "Nói lời xúc phạm trên mạng." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Khi bị bắt nạt trên mạng, nên báo cho bố mẹ hoặc thầy cô đáng tin cậy để được hỗ trợ và xử lí an toàn."
+        },
+        {
+          "id": "l7-th-chk1-mc45",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 45. Theo em hoạt động nào trên mạng sau đây dễ gây nghiện Internet nhất?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Học tập trực tuyến." },
+            { "id": "b", "label": "B", "text": "Chơi trò chơi trực tuyến." },
+            { "id": "c", "label": "C", "text": "Trao đổi thông tin qua hộp thư điện tử." },
+            { "id": "d", "label": "D", "text": "Đọc tin tức." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Chơi trò chơi trực tuyến có nguy cơ gây nghiện cao nếu sử dụng quá mức."
+        },
+        {
+          "id": "l7-th-chk1-mc46",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 46. Khi nhập số vào ô tính thì dữ liệu được tự động căn lề như thế nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Căn đều hai bên." },
+            { "id": "b", "label": "B", "text": "Căn giữa." },
+            { "id": "c", "label": "C", "text": "Căn trái." },
+            { "id": "d", "label": "D", "text": "Căn phải." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Dữ liệu số mặc định được căn thẳng lề phải trong ô tính (dữ liệu văn bản mặc định căn trái)."
+        },
+        {
+          "id": "l7-th-chk1-mc47",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 47. Đâu là hậu quả của những người nghiện trò chơi trực tuyến?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thường xuyên nhắn tin, gọi điện cho bạn bè." },
+            { "id": "b", "label": "B", "text": "Học hỏi được nhiều kiến thức về nhiều lĩnh vực trên mạng." },
+            { "id": "c", "label": "C", "text": "Tàn phá sức khỏe thể chất và tinh thần." },
+            { "id": "d", "label": "D", "text": "Thường xuyên nói xấu người khác trên mạng." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Nghiện trò chơi trực tuyến làm suy giảm sức khỏe thể chất và tinh thần, ảnh hưởng học tập và sinh hoạt."
+        },
+        {
+          "id": "l7-th-chk1-mc48",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 48. Trong phần mềm bảng tính, thao tác nào dùng để gộp nhiều ô thành một ô và căn giữa nội dung?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Wrap Text." },
+            { "id": "b", "label": "B", "text": "Merge & Center." },
+            { "id": "c", "label": "C", "text": "Conditional Formatting." },
+            { "id": "d", "label": "D", "text": "Sort & Filter." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Lệnh Merge & Center dùng để gộp các ô được chọn thành một ô và căn giữa nội dung."
+        },
+        {
+          "id": "l7-th-chk1-mc49",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 49. Hộp địa chỉ dùng làm gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Nhập dữ liệu." },
+            { "id": "b", "label": "B", "text": "Chỉnh sửa dữ liệu." },
+            { "id": "c", "label": "C", "text": "Thực hiện phép tính." },
+            { "id": "d", "label": "D", "text": "Xem địa chỉ ô tính." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Hộp địa chỉ (Name Box) hiển thị địa chỉ của ô tính hoặc vùng ô đang được chọn."
+        },
+        {
+          "id": "l7-th-chk1-mc50",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 50. Các tham số của hàm ngăn cách nhau bằng dấu gì?\n(Cần kiểm tra theo thiết lập vùng của phần mềm và cách trình bày trong SGK; bản scan không đủ rõ để khẳng định lựa chọn.)",
+          "options": [
+            { "id": "a", "label": "A", "text": "Dấu chấm, dấu phẩy." },
+            { "id": "b", "label": "B", "text": "Dấu chấm phẩy, dấu phẩy." },
+            { "id": "c", "label": "C", "text": "Dấu chấm, dấu chấm phẩy." },
+            { "id": "d", "label": "D", "text": "Dấu chấm, dấu ngoặc đơn." }
+          ],
+          "correctOptionId": null,
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "MC50: Dấu phân cách tham số hàm phụ thuộc thiết lập vùng của phần mềm (Excel thường dùng dấu phẩy ',' hoặc chấm phẩy ';'); bản scan chưa đủ rõ và cần đối chiếu thiết lập/SGK nên hệ thống không chấm tự động.",
+          "explanation": "Chưa tự động chấm: dấu phân cách tham số hàm phụ thuộc thiết lập vùng của phần mềm; Excel thường dùng dấu phẩy (,) hoặc dấu chấm phẩy (;) tùy cấu hình. Cần đối chiếu phiên bản/thiết lập trên máy và đáp án dự kiến của giáo viên."
+        },
+        {
+          "id": "l7-th-chk1-es1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 1. Em hãy nêu các chức năng của phần mềm bảng tính?",
+          "sampleAnswer": "Phần mềm bảng tính có các chức năng chính sau:\n- Lưu trữ và trình bày dữ liệu dưới dạng bảng.\n- Thực hiện tính toán tự động bằng công thức và hàm.\n- Sắp xếp, lọc và xử lí dữ liệu.\n- Tạo biểu đồ để minh họa dữ liệu trực quan.",
+          "keyPoints": [
+            "Lưu trữ và trình bày dữ liệu dưới dạng bảng.",
+            "Thực hiện tính toán tự động bằng công thức và hàm.",
+            "Sắp xếp, lọc và xử lí dữ liệu.",
+            "Tạo biểu đồ để minh họa dữ liệu trực quan."
+          ],
+          "explanation": "Đáp án định hướng theo kiến thức phần mềm bảng tính (câu tự luận không tự động chấm cứng, học sinh đối chiếu các ý chính với bài làm)."
+        },
+        {
+          "id": "l7-th-chk1-es2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 2. Phần mềm bảng tính mặc định căn phải các giá trị số và ngày tháng, căn trái dữ liệu văn bản. Em có thể thay đổi lại cách căn lề cho dữ liệu số, ngày tháng và văn bản được không? Nếu có thì bằng lệnh nào?",
+          "sampleAnswer": "Có. Chọn ô hoặc vùng ô cần định dạng, mở các lệnh căn lề (Alignment/Căn lề) trên thanh công cụ hoặc hộp thoại Format Cells, rồi chọn căn trái, căn giữa hoặc căn phải theo yêu cầu.",
+          "keyPoints": [
+            "Trả lời rõ: Có thể thay đổi lại cách căn lề mặc định.",
+            "Bước 1: Chọn ô hoặc vùng ô cần định dạng.",
+            "Bước 2: Sử dụng các lệnh căn lề trong nhóm Alignment trên dải lệnh Home (hoặc mở hộp thoại Format Cells → thẻ Alignment) để chọn căn trái, căn giữa hoặc căn phải."
+          ],
+          "explanation": "Học sinh cần nêu đủ hai ý: khẳng định có thể thay đổi căn lề và nêu đúng thao tác/lệnh căn lề (nhóm Alignment hoặc Format Cells)."
+        },
+        {
+          "id": "l7-th-chk1-es3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 3. Nếu em nhận được một đường link lạ từ một người bạn trên mạng xã hội, gửi kèm lời nhắn “Nhấn vào đây để nhận quà”, em sẽ xử lí như thế nào? Vì sao?",
+          "sampleAnswer": "Cách xử lí:\n- Không nhấn vào đường link và không tải tệp từ nguồn lạ.\n- Không cung cấp mật khẩu, mã OTP hoặc thông tin cá nhân.\n- Xác minh lại với người gửi qua kênh liên lạc khác vì tài khoản của bạn có thể bị giả mạo/chiếm quyền.\n- Báo cáo, chặn hoặc xóa tin nhắn đáng ngờ; hỏi cha mẹ/thầy cô khi cần.\n\nGiải thích: Đường link lạ có thể dẫn đến trang giả mạo, mã độc hoặc lừa đảo lấy thông tin cá nhân và chiếm đoạt tài khoản.",
+          "keyPoints": [
+            "Không nhấn vào đường link và không tải tệp từ nguồn lạ.",
+            "Không cung cấp mật khẩu, mã OTP hoặc thông tin cá nhân.",
+            "Xác minh lại với người gửi qua kênh liên lạc khác vì tài khoản của bạn có thể bị giả mạo/chiếm quyền.",
+            "Báo cáo, chặn hoặc xóa tin nhắn đáng ngờ; hỏi cha mẹ/thầy cô khi cần.",
+            "Giải thích vì sao: đường link có thể dẫn đến trang giả mạo, mã độc hoặc lừa đảo lấy thông tin."
+          ],
+          "explanation": "Đáp án cần nêu đủ cả hai phần: cách xử lí an toàn và lí do (nguy cơ giả mạo, mã độc, lừa đảo đánh cắp thông tin)."
+        },
+        {
+          "id": "l7-th-chk1-es4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 4. Nếu một trong những người bạn của em có biểu hiện nghiện trò chơi trực tuyến, em sẽ làm gì để giúp bạn?",
+          "sampleAnswer": "Để giúp bạn vượt qua tình trạng nghiện trò chơi trực tuyến, em có thể:\n- Trao đổi nhẹ nhàng, không chế giễu hay trách móc.\n- Khuyên bạn lập thời gian biểu và giới hạn thời gian chơi hợp lí.\n- Khuyến khích tham gia thể thao, hoạt động ngoài trời và sinh hoạt cùng bạn bè/gia đình.\n- Nhờ cha mẹ, giáo viên hoặc người lớn đáng tin cậy hỗ trợ nếu tình trạng ảnh hưởng học tập, sức khỏe hoặc sinh hoạt.",
+          "keyPoints": [
+            "Trao đổi nhẹ nhàng, không chế giễu hay trách móc.",
+            "Khuyên bạn lập thời gian biểu và giới hạn thời gian chơi.",
+            "Khuyến khích tham gia thể thao, hoạt động ngoài trời và sinh hoạt cùng bạn bè/gia đình.",
+            "Nhờ cha mẹ, giáo viên hoặc người lớn đáng tin cậy hỗ trợ nếu tình trạng ảnh hưởng học tập, sức khỏe hoặc sinh hoạt."
+          ],
+          "explanation": "Đáp án khuyến khích thái độ chia sẻ, tôn trọng bạn và kết hợp giải pháp điều chỉnh thói quen cùng sự hỗ trợ của gia đình, thầy cô."
+        },
+        {
+          "id": "l7-th-chk1-es5",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 5. Để tính tổng số sản phẩm làm được trong 5 ngày tại ô C8 ở bảng dữ liệu:\nNgày 1: 20; Ngày 2: 17; Ngày 3: 13; Ngày 4: 9; Ngày 5: 18.\nCác công thức được đề xuất:\n- Bạn Minh: =C3+C4+C5+C6+C7\n- Bạn Hoa: =SUM(C3;C4;C5;C6;C7)\n- Bạn Quân: =SUM(20;17;13;9;18)\nHãy cho biết các công thức trên có cho kết quả đúng không? Nhược điểm khi dùng công thức trên là gì? Em sử dụng công thức nào cho dễ dàng và nhanh chóng?",
+          "sampleAnswer": "Với các giá trị C3:C7 = 20, 17, 13, 9, 18, tổng bằng 77.\n1. Về kết quả và nhược điểm:\n- Công thức của bạn Minh (=C3+C4+C5+C6+C7): cho kết quả đúng (77) nhưng viết dài và phải sửa thủ công nếu thêm/bớt ô dữ liệu.\n- Công thức của bạn Hoa (=SUM(C3;C4;C5;C6;C7)): cho kết quả đúng (77) nếu thiết lập Excel dùng dấu chấm phẩy làm dấu phân cách đối số, nhưng vẫn dài khi có nhiều ô.\n- Công thức của bạn Quân (=SUM(20;17;13;9;18)): cho kết quả 77 nhưng nhập trực tiếp các số nên không tự cập nhật khi dữ liệu trong bảng thay đổi.\n2. Công thức nhanh gọn và dễ bảo trì nhất: =SUM(C3:C7) (dù công thức này chưa có trong ba ví dụ của đề).",
+          "keyPoints": [
+            "Cả ba công thức đều cho kết quả tổng bằng 77 (với điều kiện thiết lập dấu phân cách đối số phù hợp ở hàm SUM).",
+            "Nhược điểm của bạn Minh và bạn Hoa: liệt kê từng ô nên dài dòng, bất tiện khi vùng dữ liệu lớn.",
+            "Nhược điểm của bạn Quân: dùng hằng số trực tiếp nên kết quả không tự động cập nhật khi thay đổi số liệu trong ô.",
+            "Đề xuất công thức gọn, nhanh và tự cập nhật: =SUM(C3:C7)."
+          ],
+          "explanation": "Cần trả lời đủ 3 ý: đánh giá tính đúng của 3 công thức, chỉ rõ nhược điểm từng cách viết (đặc biệt là không tự cập nhật khi dùng số trực tiếp) và đề xuất hàm theo vùng =SUM(C3:C7)."
+        },
+        {
+          "id": "l7-th-chk1-es6",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 6. Em hãy sử dụng các thao tác để tạo bảng tính như bảng mẫu gồm TT, Họ và tên, Điểm; sau đó:\na) Tính tổng điểm của các môn học.\nb) Tìm điểm cao nhất, điểm thấp nhất trong các điểm môn học.\nDữ liệu mẫu:\n1 Nguyễn Châu Anh 7,5\n2 Nguyễn Phương Chi 9,0\n3 Hà Minh Đức 8,0\n4 Nguyễn Thị Hằng 8,5\n5 Nguyễn Phương Thảo 9,5\n6 Nguyễn Thanh Mai 10",
+          "referenceTable": {
+            "title": "Bảng dữ liệu mẫu Câu 6",
+            "headers": ["TT", "Họ và tên", "Điểm"],
+            "rows": [
+              ["1", "Nguyễn Châu Anh", "7,5"],
+              ["2", "Nguyễn Phương Chi", "9,0"],
+              ["3", "Hà Minh Đức", "8,0"],
+              ["4", "Nguyễn Thị Hằng", "8,5"],
+              ["5", "Nguyễn Phương Thảo", "9,5"],
+              ["6", "Nguyễn Thanh Mai", "10"]
+            ],
+            "note": "Giả sử cột Điểm nằm ở các ô C3:C8 (có thể đổi địa chỉ vùng ô tương ứng với vị trí thực tế khi em lập bảng tính)."
+          },
+          "sampleAnswer": "Tạo các cột TT, Họ và tên, Điểm; nhập sáu dòng dữ liệu theo bảng mẫu. Giả sử cột Điểm nằm trong vùng C3:C8:\na) Tính tổng điểm: dùng hàm =SUM(C3:C8) → kết quả = 52,5.\nb) Tìm điểm cao nhất và thấp nhất:\n- Điểm cao nhất: dùng hàm =MAX(C3:C8) → kết quả = 10.\n- Điểm thấp nhất: dùng hàm =MIN(C3:C8) → kết quả = 7,5.",
+          "keyPoints": [
+            "Trình bày thao tác lập bảng với 3 cột (TT, Họ và tên, Điểm) và nhập đúng 6 dòng dữ liệu.",
+            "Dùng hàm =SUM(vùng_điểm) (ví dụ =SUM(C3:C8)) để tính tổng điểm, kết quả 52,5.",
+            "Dùng hàm =MAX(vùng_điểm) để tìm điểm cao nhất, kết quả 10.",
+            "Dùng hàm =MIN(vùng_điểm) để tìm điểm thấp nhất, kết quả 7,5."
+          ],
+          "explanation": "Học sinh cần viết đúng tên hàm (SUM, MAX, MIN), cú pháp vùng ô (như C3:C8) và tính đúng giá trị: tổng = 52,5; cao nhất = 10; thấp nhất = 7,5."
+        },
+        {
+          "id": "l7-th-chk1-es7",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 7. Mỗi hàm sau cho kết quả như thế nào?\na) =SUM(1,3,\"Hà Nội\",\"Hưng Yên\",5)\nb) =MIN(2025,2026,\"One\",1)\nc) =COUNT(1,2,5,7,9)",
+          "sampleAnswer": "a) =SUM(1,3,\"Hà Nội\",\"Hưng Yên\",5) cho kết quả là 9 (vì hàm SUM cộng các giá trị số 1 + 3 + 5 = 9 và bỏ qua đối số dạng văn bản trong danh sách đối số).\nb) =MIN(2025,2026,\"One\",1) cho kết quả là 1 (vì hàm MIN tìm giá trị nhỏ nhất trong các số 2025, 2026, 1 và bỏ qua đối số văn bản).\nc) =COUNT(1,2,5,7,9) cho kết quả là 5 (vì có 5 đối số là dữ liệu số).",
+          "keyPoints": [
+            "Câu a: kết quả bằng 9 (SUM bỏ qua chuỗi văn bản trong vùng/danh sách đối số, 1 + 3 + 5 = 9).",
+            "Câu b: kết quả bằng 1 (MIN bỏ qua chuỗi văn bản, giá trị nhỏ nhất là 1).",
+            "Câu c: kết quả bằng 5 (COUNT đếm số lượng các đối số là số: 1, 2, 5, 7, 9 gồm 5 số)."
+          ],
+          "explanation": "Lưu ý: Khi viết trực tiếp trong bảng tính, cần kiểm tra thiết lập dấu phân cách đối số (dấu phẩy hoặc chấm phẩy) và tránh truyền chuỗi văn bản rời nếu phần mềm báo lỗi #VALUE! tùy ngữ cảnh; ở mức hàm tổng hợp theo chương trình Tin học 7, kết quả lần lượt là 9, 1 và 5."
+        },
+        {
+          "id": "l7-th-chk1-es8",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 8. Các công thức sau đây có kết quả bằng nhau hay không?\na) =SUM(C3:K3)\nb) =C3+SUM(D3:J3)+K3\nc) =SUM(C3:G3)+SUM(H3:K3)",
+          "sampleAnswer": "Ba công thức cho kết quả bằng nhau (khi các ô từ C3 đến K3 chứa dữ liệu số hợp lệ):\n- a) =SUM(C3:K3) tính tổng toàn bộ các ô liên tiếp từ C3 đến K3.\n- b) =C3+SUM(D3:J3)+K3 cộng ô đầu C3, tổng các ô ở giữa D3:J3 và ô cuối K3.\n- c) =SUM(C3:G3)+SUM(H3:K3) tách thành tổng hai vùng nối tiếp nhau từ C3 đến G3 và từ H3 đến K3.\nCả ba biểu thức đều tính tổng toàn bộ các ô từ C3 đến K3 nên kết quả giống nhau.",
+          "keyPoints": [
+            "Khẳng định: Ba công thức có kết quả bằng nhau.",
+            "Giải thích: (a) cộng cả vùng C3:K3; (b) cộng C3 + tổng D3:J3 + K3; (c) cộng hai vùng liền kề C3:G3 và H3:K3 — đều bao gồm đúng tập các ô từ C3 đến K3."
+          ],
+          "explanation": "Vì phép cộng có tính chất kết hợp và tất cả các công thức đều quét đúng các ô C3, D3, E3, F3, G3, H3, I3, J3, K3 không trùng lặp, không thiếu ô nên kết quả luôn bằng nhau."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-tin-hoc-giua-hk2",
+      "gradeId": "lop-7",
+      "subjectId": "tin-hoc",
+      "termId": "giua-hk2",
+      "title": "Đề mẫu thử nghiệm — Tin học 7 (Giữa học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử cho học phần Giữa học kỳ II môn Tin học Lớp 7.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-th-ghk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Lựa chọn phương án C để kiểm tra trạng thái chấm đúng ở học phần Giữa học kỳ II.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C (đáp án đúng mẫu)." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Giải thích mẫu: Đáp án mẫu đúng của câu này là C."
+        },
+        {
+          "id": "l7-th-ghk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Chọn Đúng hoặc Sai cho từng phát biểu mẫu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Thanh tiến độ cho biết em đang ở câu hỏi số mấy trên tổng số câu.",
+              "isTrue": true,
+              "explanation": "Đúng. Thanh tiến độ luôn hiển thị số thứ tự câu hiện tại và số câu đã trả lời."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Không thể quay lại câu hỏi trước đó khi đang làm bài.",
+              "isTrue": false,
+              "explanation": "Sai. Học sinh có thể dùng nút Câu trước hoặc bảng điều hướng số câu để di chuyển tự do."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử cấu trúc câu hỏi Đúng/Sai linh hoạt số lượng phát biểu."
+        },
+        {
+          "id": "l7-th-ghk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho học phần Giữa học kỳ II môn Tin học 7.",
+          "sampleAnswer": "Nội dung gợi ý mẫu cho câu hỏi tự luận Giữa học kỳ II môn Tin học 7.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Nội dung cốt lõi theo đề cương ôn tập.",
+            "Ý chính mẫu 2: Kết luận ngắn gọn và chính xác."
+          ],
+          "explanation": "Giải thích mẫu: Học sinh có thể tự đánh dấu Đã nắm vững hoặc Cần ôn lại sau khi xem gợi ý."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-tin-hoc-cuoi-hk2",
+      "gradeId": "lop-7",
+      "subjectId": "tin-hoc",
+      "termId": "cuoi-hk2",
+      "title": "Đề mẫu thử nghiệm — Tin học 7 (Cuối học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử cho học phần Cuối học kỳ II môn Tin học Lớp 7.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-th-chk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án D để kiểm tra đề ôn tập mẫu Cuối học kỳ II môn Tin học 7.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D (đáp án đúng mẫu)." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Giải thích mẫu: Phương án D là đáp án chuẩn trong câu hỏi mẫu này."
+        },
+        {
+          "id": "l7-th-chk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Kiểm tra các nhận định mẫu Cuối học kỳ II:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Bốn học phần của mỗi môn bao gồm Giữa HK I, Cuối HK I, Giữa HK II và Cuối HK II.",
+              "isTrue": true,
+              "explanation": "Đúng. Đây là cấu trúc chuẩn áp dụng cho tất cả các môn học trên Vườn Tri Thức."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Giao diện chỉ hỗ trợ màn hình máy tính để bàn.",
+              "isTrue": false,
+              "explanation": "Sai. Giao diện hiển thị tương thích tốt trên máy tính, máy tính bảng và điện thoại."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Câu hỏi mẫu giúp kiểm tra tính năng hiển thị Đúng/Sai trên nhiều kích thước màn hình."
+        },
+        {
+          "id": "l7-th-chk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Thử nghiệm phần trả lời tự luận cho đề Cuối học kỳ II môn Tin học 7.",
+          "sampleAnswer": "Đáp án gợi ý mẫu cho câu hỏi tự luận Cuối học kỳ II môn Tin học Lớp 7.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Đảm bảo đủ nội dung trả lời.",
+            "Ý chính mẫu 2: So sánh với đáp án mẫu để tự rút kinh nghiệm."
+          ],
+          "explanation": "Giải thích mẫu: Dữ liệu này sẽ được thay thế bằng đề cương chính thức khi có tài liệu Word/PDF."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1223 @@
+{
+  "gradeId": "lop-9",
+  "subjectId": "cong-nghe",
+  "subjectName": "Công nghệ",
+  "shortDescription": "Thiết kế kỹ thuật, mạch điện, cơ khí và ứng dụng đời sống.",
+  "accentColor": "amber",
+  "imageUrl": "/src/assets/images/subject_technology_1796829845038.jpg",
+  "imageAlt": "Minh họa môn Công nghệ với bánh răng, mạch điện và pin mặt trời",
+  "subjectOrder": 2,
+  "units": [
+    {
+      "id": "lop-9-cong-nghe-giua-hk1",
+      "gradeId": "lop-9",
+      "subjectId": "cong-nghe",
+      "termId": "giua-hk1",
+      "title": "Đề mẫu thử nghiệm — Công nghệ 9 (Giữa học kỳ I)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử các dạng bài môn Công nghệ Lớp 9 — Giữa học kỳ I.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-cn-ghk1-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm 1] Chọn phương án A để kiểm thử trắc nghiệm môn Công nghệ 9 (Giữa HK I).",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A (đáp án đúng mẫu)." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là A."
+        },
+        {
+          "id": "l9-cn-ghk1-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Chọn Đúng hoặc Sai cho từng phát biểu kiểm thử môn Công nghệ 9:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Phát biểu mẫu c: Chế độ Kiểm tra cho phép rà soát tất cả câu trước khi nộp bài.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Phát biểu mẫu d: Các câu hỏi mẫu này thay thế sách giáo khoa chính thức.",
+              "isTrue": false,
+              "explanation": "Sai. Đây chỉ là câu hỏi mẫu để kiểm thử hệ thống."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử chấm từng ý Đúng/Sai."
+        },
+        {
+          "id": "l9-cn-ghk1-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời thử nghiệm cho môn Công nghệ 9 (Giữa học kỳ I).",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Công nghệ 9 — Giữa học kỳ I.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Đúng yêu cầu thực hành hoặc lý thuyết.",
+            "Ý chính mẫu 2: Trình bày khoa học."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-cong-nghe-cuoi-hk1",
+      "gradeId": "lop-9",
+      "subjectId": "cong-nghe",
+      "termId": "cuoi-hk1",
+      "termName": "Ôn tập cuối học kỳ I (2026–2027)",
+      "order": 2,
+      "title": "Ôn tập cuối học kỳ I (2026–2027) — Công nghệ 9",
+      "description": "Đề cương ôn tập cuối học kì I môn Công nghệ 9 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 51 câu trắc nghiệm, 3 câu đúng/sai (13 nhận định) và 4 câu tự luận (vẽ sơ đồ mạch điện và tính toán chi phí). Các câu được gắn cờ chờ giáo viên xác nhận không chấm điểm tự động.",
+      "isSamplePack": false,
+      "questions": [
+        {
+          "id": "l9-cn-chk1-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 1: Thiết bị đóng cắt điện gồm:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phích cắm điện, cầu dao." },
+            { "id": "b", "label": "B", "text": "Ổ cắm điện, Aptomat." },
+            { "id": "c", "label": "C", "text": "Cầu dao, ổ cắm điện." },
+            { "id": "d", "label": "D", "text": "Công tắc điện, cầu dao, Aptomat." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Nhóm thiết bị đóng cắt điện trong mạng điện gia đình gồm công tắc điện, cầu dao và aptomat. Ổ cắm điện và phích cắm điện thuộc nhóm thiết bị lấy điện."
+        },
+        {
+          "id": "l9-cn-chk1-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 2: Aptomat có cấu tạo gồm những bộ phận nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Nút bật tắt, vỏ, các cực nối điện." },
+            { "id": "b", "label": "B", "text": "Các cực tiếp điện, vỏ." },
+            { "id": "c", "label": "C", "text": "Cần đóng cắt, vỏ, các cực nối điện." },
+            { "id": "d", "label": "D", "text": "Chấu tiếp điện, vỏ." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Theo SGK Công nghệ 9, aptomat có 3 bộ phận chính bên ngoài gồm: cần đóng cắt (tay gạt), vỏ cách điện và các cực nối điện (cực nguồn vào và cực tải ra)."
+        },
+        {
+          "id": "l9-cn-chk1-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 3: Hình ảnh dưới đây nói về thiết bị nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Cầu dao." },
+            { "id": "b", "label": "B", "text": "Aptomat." },
+            { "id": "c", "label": "C", "text": "Công tắc điện." },
+            { "id": "d", "label": "D", "text": "Ổ cắm điện." }
+          ],
+          "correctOptionId": "c",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Câu hỏi phụ thuộc hình ảnh thiết bị ở trang 1 tài liệu gốc; hình minh họa giống công tắc điện (đáp án dự kiến tham khảo: C). Cần giáo viên xác nhận theo hình gốc rõ nét trước khi chấm tự động.",
+          "explanation": "Theo đáp án tham khảo từ hình minh họa trong đề cương gốc, thiết bị là công tắc điện (dùng để đóng cắt điện cho từng đồ dùng điện). Vì câu hỏi phụ thuộc hình in gốc nên hệ thống không chấm tự động."
+        },
+        {
+          "id": "l9-cn-chk1-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 4: Cầu dao được dùng để:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đóng cắt điện khi cần kiểm tra, lắp đặt, sửa chữa mạng điện." },
+            { "id": "b", "label": "B", "text": "Đóng cắt điện cho các đồ dùng, thiết bị điện trong gia đình." },
+            { "id": "c", "label": "C", "text": "Cắt mạch điện khi gặp sự cố ngắn mạch hoặc quá tải." },
+            { "id": "d", "label": "D", "text": "Đóng cắt điện cho toàn bộ hoặc một phần mạng điện trong nhà." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Cầu dao là thiết bị đóng cắt bằng tay dùng để đóng hoặc ngắt nguồn điện cho toàn bộ hoặc một phần nhánh của mạng điện trong nhà (tự ngắt khi quá tải/ngắn mạch là chức năng của aptomat)."
+        },
+        {
+          "id": "l9-cn-chk1-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 5: Aptomat có chức năng gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đóng, cắt điện cho toàn bộ hoặc một phần mạng điện trong nhà." },
+            { "id": "b", "label": "B", "text": "Lấy điện dùng để cắm vào ổ cắm điện, lấy điện cung cấp cho các đồ dùng điện." },
+            { "id": "c", "label": "C", "text": "Đóng cắt điện cho các đồ dùng, thiết bị điện trong gia đình." },
+            { "id": "d", "label": "D", "text": "Đóng cắt điện khi cần kiểm tra, lắp đặt, sửa chữa mạng điện." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Aptomat là thiết bị đóng cắt tự động, có chức năng đóng, cắt điện cho toàn bộ hoặc một phần mạng điện trong nhà và tự động cắt mạch khi xảy ra sự cố quá tải, ngắn mạch."
+        },
+        {
+          "id": "l9-cn-chk1-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 6: Dụng cụ đo điện ở Hình 3 là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đồng hồ vạn năng." },
+            { "id": "b", "label": "B", "text": "Cầu dao 1 pha." },
+            { "id": "c", "label": "C", "text": "Ampe kìm." },
+            { "id": "d", "label": "D", "text": "Công tơ điện 1 pha." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Theo hình minh họa dụng cụ đo điện trong đề cương (Hình 3), đây là ampe kìm — dụng cụ có hàm kẹp giúp đo cường độ dòng điện xoay chiều mà không cần cắt mạch."
+        },
+        {
+          "id": "l9-cn-chk1-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 7: Bước đầu tiên khi tiến hành sử dụng các dụng cụ đo điện như đồng hồ vạn năng hoặc ampe kìm là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chọn đại lượng đo và thang đo." },
+            { "id": "b", "label": "B", "text": "Đọc kết quả." },
+            { "id": "c", "label": "C", "text": "Tiến hành đo." },
+            { "id": "d", "label": "D", "text": "Ngắt điện trong mạch khi đo." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Quy trình chuẩn khi dùng đồng hồ vạn năng hoặc ampe kìm gồm 3 bước: (1) Chọn đại lượng đo và thang đo phù hợp -> (2) Tiến hành đo -> (3) Đọc kết quả đo."
+        },
+        {
+          "id": "l9-cn-chk1-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 8: Cho một số lưu khi sử dụng đồng hồ vạn năng:\n(1) Khi chuyển đổi thang đo phải ngắt đầu đo ra khỏi điểm đang đo.\n(2) Khi không sử dụng đồng hồ phải tắt nguồn.\n(3) Chọn chức năng và thang đo phù hợp với đại lượng đo. Khi chưa biết giá trị của đại lượng cần đo phải chọn thang đo thấp nhất.\n(4) Nối que đo đúng với vị trí cổng giắc cắm: que đo màu đỏ luôn nối với cổng COM, que đo màu đen nối với cổng khác tùy thuộc vào thông số đo.\nHỏi có bao nhiêu lưu ý đúng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "1." },
+            { "id": "b", "label": "B", "text": "2." },
+            { "id": "c", "label": "C", "text": "3." },
+            { "id": "d", "label": "D", "text": "4." }
+          ],
+          "correctOptionId": "b",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Lưu ý (1) và (2) đúng; lưu ý (3) sai vì khi chưa biết giá trị đại lượng phải chọn thang đo cao nhất (không phải thấp nhất); lưu ý (4) sai vì que đen nối cổng COM, que đỏ nối cổng V/Ω/A. Đáp án dự kiến tham khảo: B (2 lưu ý đúng), chờ giáo viên xác nhận.",
+          "explanation": "Có 2 lưu ý đúng là (1) và (2). Lưu ý (3) nêu chọn thang đo thấp nhất khi chưa biết giá trị đo là không an toàn (đúng ra phải chọn thang đo cao nhất rồi giảm dần); lưu ý (4) bị đảo ngược màu que đo (que đen vào COM). Câu hỏi chờ giáo viên xác nhận trước khi chấm tự động."
+        },
+        {
+          "id": "l9-cn-chk1-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 9: Dụng cụ đo điện ở Hình 1 là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Cầu dao 1 pha." },
+            { "id": "b", "label": "B", "text": "Công tơ điện 1 pha." },
+            { "id": "c", "label": "C", "text": "Đồng hồ vạn năng." },
+            { "id": "d", "label": "D", "text": "Ampe kìm." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Hình 1 trong đề cương gốc minh họa đồng hồ vạn năng (VOM), dụng cụ đa năng dùng để đo điện áp (AC/DC), cường độ dòng điện và điện trở."
+        },
+        {
+          "id": "l9-cn-chk1-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 10: Khi sử dụng đồng hồ vạn năng để đo điện trở, tại sao không chạm tay vào đầu đo hoặc các phần tử đo?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Để có kết quả đo chính xác." },
+            { "id": "b", "label": "B", "text": "Để tiết kiệm thời gian." },
+            { "id": "c", "label": "C", "text": "Để đảm bảo an toàn cho người sử dụng." },
+            { "id": "d", "label": "D", "text": "Để đồng hồ vạn năng hoạt động đúng cách." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Cơ thể người cũng có điện trở; nếu chạm tay vào hai đầu que đo hoặc phần tử cần đo, điện trở cơ thể sẽ mắc song song với vật đo làm sai lệch kết quả đo điện trở."
+        },
+        {
+          "id": "l9-cn-chk1-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 11: Thiết bị nào có kí hiệu như hình bên?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ổ lấy điện." },
+            { "id": "b", "label": "B", "text": "Bóng đèn." },
+            { "id": "c", "label": "C", "text": "Công tắc hai cực." },
+            { "id": "d", "label": "D", "text": "Công tắc ba cực." }
+          ],
+          "correctOptionId": "a",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Câu hỏi nhận diện kí hiệu điện từ hình minh họa trong đề cương gốc (đáp án dự kiến tham khảo: A — Ổ lấy điện). Cần giáo viên kiểm tra lại bản in rõ nét trước khi chấm tự động.",
+          "explanation": "Theo bảng đáp án tham khảo từ hình minh họa trong đề cương gốc, kí hiệu được hỏi là Ổ lấy điện (phương án A). Do phụ thuộc hình in gốc nên câu hỏi chờ giáo viên xác nhận."
+        },
+        {
+          "id": "l9-cn-chk1-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 12: Khi tiến hành đo đồng hồ vạn năng, 2 đầu đo được đặt ở đâu?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Điểm không cần đo." },
+            { "id": "b", "label": "B", "text": "2 điểm cần đo phù hợp." },
+            { "id": "c", "label": "C", "text": "Bất kỳ điểm nào." },
+            { "id": "d", "label": "D", "text": "Chỉ cần đặt một đầu đo." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Khi đo bằng đồng hồ vạn năng, cần đặt hai đầu que đo tiếp xúc chắc chắn vào đúng 2 điểm cần đo phù hợp trong mạch điện hoặc trên linh kiện (đo điện áp mắc song song, đo điện trở đặt vào 2 đầu phần tử khi đã ngắt điện)."
+        },
+        {
+          "id": "l9-cn-chk1-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 13: Ampe kìm có mấy bộ phận cơ bản?",
+          "options": [
+            { "id": "a", "label": "A", "text": "8." },
+            { "id": "b", "label": "B", "text": "3." },
+            { "id": "c", "label": "C", "text": "7." },
+            { "id": "d", "label": "D", "text": "5." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Theo SGK Công nghệ 9, ampe kìm gồm 5 bộ phận cơ bản: hàm kẹp, lẫy mở hàm kẹp, núm xoay chọn đại lượng/thang đo, màn hình hiển thị và giắc cắm que đo."
+        },
+        {
+          "id": "l9-cn-chk1-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 14: Dụng cụ đo điện ở Hình 2 là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Công tơ điện 1 pha." },
+            { "id": "b", "label": "B", "text": "Ampe kìm." },
+            { "id": "c", "label": "C", "text": "Đồng hồ vạn năng." },
+            { "id": "d", "label": "D", "text": "Cầu dao 1 pha." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Hình 2 trong đề cương gốc minh họa công tơ điện 1 pha — thiết bị đo lượng điện năng tiêu thụ của mạng điện gia đình (tính theo đơn vị kWh)."
+        },
+        {
+          "id": "l9-cn-chk1-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 15: Khi sử dụng đồng hồ vạn năng để đo điện áp xoay chiều, cần phải để đồng hồ ở thang đo   và cần chú ý điều gì khi chọn mức thang đo?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chọn thang đo ở mức thấp nhất để tiết kiệm thời gian." },
+            { "id": "b", "label": "B", "text": "Chọn mức thang đo cao nhất để đảm bảo an toàn cho người sử dụng." },
+            { "id": "c", "label": "C", "text": "Chọn mức thang đo lớn hơn nhưng gần giá trị cần đo nhất." },
+            { "id": "d", "label": "D", "text": "Chọn mức thang đo tùy thuộc vào người đo." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Khi đo điện áp xoay chiều (thang ACV / V~), cần chọn mức thang đo lớn hơn nhưng gần với giá trị ước lượng cần đo nhất để vừa bảo vệ đồng hồ vừa thu được kết quả có độ chính xác cao."
+        },
+        {
+          "id": "l9-cn-chk1-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 16: Cho sơ đồ nguyên lí mạng điện công tắc điều khiển bóng đèn và kết quả các bước thiết kế dưới đây:\n(1) Mô tả mạng điện: nguồn điện, cầu chì, công tắc, bóng đèn.\n(2) Mô tả mạng điện: nguồn điện, aptomat, công tắc, bóng đèn.\n(3) Số lượng thiết bị và đồ dùng điện: 1 công tắc, 1 bóng đèn, trong đó công tắc nối gián tiếp với bóng đèn.\n(4) Số lượng thiết bị và đồ dùng điện: 1 công tắc, 1 bóng đèn, trong đó công tắc nối trực tiếp với bóng đèn.\nKết quả các bước thiết kế đúng là",
+          "options": [
+            { "id": "a", "label": "A", "text": "(1) và (4)." },
+            { "id": "b", "label": "B", "text": "(1) và (3)." },
+            { "id": "c", "label": "C", "text": "(2) và (3)." },
+            { "id": "d", "label": "D", "text": "(2) và (4)." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Trong sơ đồ nguyên lí mạch công tắc điều khiển bóng đèn cơ bản: (1) mô tả đầy đủ thiết bị bảo vệ là cầu chì cùng nguồn, công tắc, bóng đèn; (4) nêu đúng 1 công tắc nối trực tiếp (nối tiếp) để đóng cắt cho 1 bóng đèn."
+        },
+        {
+          "id": "l9-cn-chk1-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 17: Thiết bị nào có kí hiệu như hình bên?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ổ lấy điện." },
+            { "id": "b", "label": "B", "text": "Hai dây dẫn chéo nhau." },
+            { "id": "c", "label": "C", "text": "Hai dây dẫn nối nhau." },
+            { "id": "d", "label": "D", "text": "Quạt trần." }
+          ],
+          "correctOptionId": "d",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Câu hỏi nhận diện kí hiệu điện từ hình minh họa trong đề cương gốc (đáp án dự kiến tham khảo: D — Quạt trần). Cần giáo viên đối chiếu bản in rõ nét trước khi chấm tự động.",
+          "explanation": "Theo đáp án tham khảo từ hình minh họa trong đề cương gốc, kí hiệu tương ứng với quạt trần (phương án D). Do câu hỏi phụ thuộc hình minh họa gốc nên tạm thời chờ giáo viên xác nhận."
+        },
+        {
+          "id": "l9-cn-chk1-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 18: Tiêu chí nào dưới đây không phải là tiêu chí khi lựa chọn vật liệu cách điện?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Điện áp cách điện." },
+            { "id": "b", "label": "B", "text": "Chống ẩm tốt." },
+            { "id": "c", "label": "C", "text": "Độ bền cơ học cao." },
+            { "id": "d", "label": "D", "text": "Môi trường chịu nhiệt kém." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Vật liệu cách điện tốt phải có điện áp cách điện phù hợp, khả năng chống ẩm tốt, độ bền cơ học cao và chịu nhiệt tốt. \"Môi trường chịu nhiệt kém\" không phải là tiêu chí lựa chọn."
+        },
+        {
+          "id": "l9-cn-chk1-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 19: Với mạng điện trong nhà cấp điện cho các phụ tải không quá lớn, có thể sử dụng ổ cắm điện và phích cắm điện với dòng điện định mức bao nhiêu?",
+          "options": [
+            { "id": "a", "label": "A", "text": "5 A hoặc 10 A." },
+            { "id": "b", "label": "B", "text": "5,5 A hoặc 6 A." },
+            { "id": "c", "label": "C", "text": "6 A hoặc 9,3 A." },
+            { "id": "d", "label": "D", "text": "6,3 A hoặc 10 A." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đối với các đồ dùng điện sinh hoạt có công suất vừa và nhỏ trong gia đình, người ta thường dùng ổ cắm và phích cắm điện có dòng điện định mức phổ biến là 5 A hoặc 10 A."
+        },
+        {
+          "id": "l9-cn-chk1-mc20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 20: Dụng cụ trong hình bên là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Kìm tuốt dây điện." },
+            { "id": "b", "label": "B", "text": "Tua vít." },
+            { "id": "c", "label": "C", "text": "Bút thử điện." },
+            { "id": "d", "label": "D", "text": "Kìm cách điện." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Theo hình minh họa dụng cụ lắp đặt mạng điện trong đề cương, đây là kìm tuốt dây điện (dùng để bóc lớp vỏ cách điện bên ngoài lõi dây dẫn mà không làm đứt sợi lõi đồng)."
+        },
+        {
+          "id": "l9-cn-chk1-mc21",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 21: Mục đích của việc thiết kế sơ đồ nguyên lí mạng điện là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đảm bảo tiện lợi và thẩm mĩ trong lắp đặt." },
+            { "id": "b", "label": "B", "text": "Xác định số lượng và loại ổ cắm cần thiết." },
+            { "id": "c", "label": "C", "text": "Xác định vị trí lắp đặt của bảng điện chính." },
+            { "id": "d", "label": "D", "text": "Mô tả về cách thức kết nối các thiết bị và đồ dùng điện với nguồn cấp điện." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Sơ đồ nguyên lí chỉ thể hiện mối liên hệ điện và cách thức kết nối các thiết bị đóng cắt, bảo vệ và đồ dùng điện với nguồn cấp điện (chưa thể hiện vị trí lắp đặt thực tế)."
+        },
+        {
+          "id": "l9-cn-chk1-mc22",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 22: Cho một số lưu ý khi sử dụng ampe kìm:\n(1) Khi bấm lẫy mở hàm kẹp của ampe kìm, cần đảm bảo đoạn dây dẫn cần đo phải thẳng và được đưa hẳn vào bên trong của hàm kẹp.\n(2) Kẹp cùng một lúc hai đường dây khi thực hiện đo.\n(3) Cách sử dụng ampe kìm để đo điện áp, điện trở như đồng hồ vạn năng.\n(4) Trang bị đầy đủ đồ bảo hộ khi làm việc.\nTrong các lưu ý trên, có bao nhiêu lưu ý không đúng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "4." },
+            { "id": "b", "label": "B", "text": "3." },
+            { "id": "c", "label": "C", "text": "2." },
+            { "id": "d", "label": "D", "text": "1." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Có 2 lưu ý không đúng là (2) và (3) (hoặc lưu ý (1) và (4) đúng: khi đo dòng điện bằng ampe kìm chỉ kẹp MỘT dây dẫn riêng lẻ — kẹp cả 2 dây sẽ triệt tiêu từ trường bằng 0; tùy chức năng/quy trình cụ thể của ampe kìm, theo đáp án tham khảo có 2 lưu ý không đúng là đáp án C)."
+        },
+        {
+          "id": "l9-cn-chk1-mc23",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 23: Tại sao phải lựa chọn dây dẫn điện phù hợp với công suất mạng điện trong nhà?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Để đảm bảo an toàn điện và truyền tải tốt nhất điện năng, tiết kiệm chi phí đầu tư cho công trình." },
+            { "id": "b", "label": "B", "text": "Để đảm bảo an toàn điện và truyền tải ít điện năng, tốn nhiều chi phí đầu tư cho công trình." },
+            { "id": "c", "label": "C", "text": "Để đảm bảo an toàn điện và truyền tải tốt nhất điện năng, tốn nhiều chi phí đầu tư cho công trình." },
+            { "id": "d", "label": "D", "text": "Để đảm bảo an toàn điện và để dòng điện được ổn định, tiết kiệm chi phí đầu tư cho công trình." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Nếu dây quá nhỏ sẽ nóng chảy gây chập cháy, sụt áp; nếu dây quá lớn lại gây lãng phí. Chọn đúng tiết diện dây giúp truyền tải điện năng tốt nhất, đảm bảo an toàn điện và tiết kiệm chi phí đầu tư."
+        },
+        {
+          "id": "l9-cn-chk1-mc24",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 24: Chọn đáp án đúng nhất.\nAptomat có thông số bao nhiêu thì phù hợp với nồi cơm điện (thông số 220V – 800W)?",
+          "options": [
+            { "id": "a", "label": "A", "text": "1A." },
+            { "id": "b", "label": "B", "text": "2 A." },
+            { "id": "c", "label": "C", "text": "5 A." },
+            { "id": "d", "label": "D", "text": "10 A." }
+          ],
+          "correctOptionId": "c",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Dòng điện định mức của nồi cơm điện: I = P / U = 800 / 220 ≈ 3,64 A. Nhân hệ số 130% (theo quy tắc chọn aptomat): 3,64 × 1,3 ≈ 4,73 A, nên cấp định mức phù hợp là 5 A (đáp án dự kiến tham khảo: C). Cần giáo viên xác nhận quy tắc chọn dòng định mức giảng dạy trên lớp.",
+          "explanation": "Ta tính được cường độ dòng điện chạy qua nồi cơm điện là I = P / U = 800 / 220 ≈ 3,64 A. Tính thêm 130% dòng điện khởi động/an toàn: 3,64 × 130% ≈ 4,73 A → chọn Aptomat có dòng định mức 5 A (phương án C). Câu hỏi chờ giáo viên xác nhận theo quy ước bài giảng."
+        },
+        {
+          "id": "l9-cn-chk1-mc25",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 25: Bước đầu tiên cần thực hiện khi tính toán chi phí lắp đặt mạng điện trong nhà là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Lập bảng thống kê số lượng thiết bị." },
+            { "id": "b", "label": "B", "text": "Lập bảng thống kê số lượng vật liệu." },
+            { "id": "c", "label": "C", "text": "Nghiên cứu sơ đồ lắp đặt mạng điện." },
+            { "id": "d", "label": "D", "text": "Lập bảng tính toán chi phí." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Quy trình 3 bước tính toán chi phí lắp đặt mạng điện trong nhà bắt đầu từ Bước 1: Nghiên cứu sơ đồ lắp đặt mạng điện (để nắm số lượng và thông số vật tư, thiết bị)."
+        },
+        {
+          "id": "l9-cn-chk1-mc26",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 26: “Xác định dây dẫn, thiết bị và dụng cụ điện” được thực hiện ở bước nào dưới đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Nghiên cứu sơ đồ lắp đặt mạng điện." },
+            { "id": "b", "label": "B", "text": "Lập bảng kê số lượng thiết bị." },
+            { "id": "c", "label": "C", "text": "Lập bảng kê số lượng vật liệu." },
+            { "id": "d", "label": "D", "text": "Lập bảng tính toán chi phí." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Theo quy trình tính toán chi phí lắp đặt mạng điện trong nhà ở SGK, bước 2 là lập bảng kê số lượng thiết bị, vật liệu (xác định cụ thể dây dẫn, ống luồn dây, thiết bị đóng cắt, lấy điện...)."
+        },
+        {
+          "id": "l9-cn-chk1-mc27",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 27: Bước cuối cùng cần thực hiện khi tính toán chi phí mạng điện trong nhà là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Lập bảng kê số lượng thiết bị." },
+            { "id": "b", "label": "B", "text": "Nghiên cứu sơ đồ lắp đặt mạng điện." },
+            { "id": "c", "label": "C", "text": "Lập bảng tính toán chi phí." },
+            { "id": "d", "label": "D", "text": "Lập bảng kê số lượng vật liệu." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Sau khi đã nghiên cứu sơ đồ lắp đặt và lập bảng thống kê số lượng thiết bị, vật liệu, bước cuối cùng (Bước 3) là lập bảng tính toán chi phí (nhân số lượng với đơn giá và cộng tổng)."
+        },
+        {
+          "id": "l9-cn-chk1-mc28",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 28: Có mấy bước để tính toán chi phí lắp đặt mạng điện trong nhà?",
+          "options": [
+            { "id": "a", "label": "A", "text": "1." },
+            { "id": "b", "label": "B", "text": "2." },
+            { "id": "c", "label": "C", "text": "3." },
+            { "id": "d", "label": "D", "text": "4." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Quy trình tính toán chi phí lắp đặt mạng điện trong nhà gồm 3 bước cơ bản: (1) Nghiên cứu sơ đồ lắp đặt; (2) Lập bảng kê số lượng thiết bị, vật liệu; (3) Lập bảng tính toán chi phí."
+        },
+        {
+          "id": "l9-cn-chk1-mc29",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 29: Vật liệu nào dưới đây là vật liệu cách điện?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ống nhựa PVC 16 mm." },
+            { "id": "b", "label": "B", "text": "Dây dẫn điện 2 x 2,5 mm2" },
+            { "id": "c", "label": "C", "text": "Công tắc 5 A." },
+            { "id": "d", "label": "D", "text": "Ổ cắm điện 20 A." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Ống nhựa PVC 16 mm dùng để luồn và bảo vệ dây dẫn, thuộc nhóm vật liệu cách điện. Công tắc và ổ cắm là thiết bị điện; dây dẫn điện 2 x 2,5 mm² có phần lõi dẫn điện."
+        },
+        {
+          "id": "l9-cn-chk1-mc30",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 30: Kết quả cần đạt được ở bước thứ hai khi thiết kế sơ đồ lắp đặt là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bản mô tả chung về mạng điện cần thiết kế." },
+            { "id": "b", "label": "B", "text": "Bản vẽ sơ đồ lắp đặt mạng điện." },
+            { "id": "c", "label": "C", "text": "Bản danh sách thiết bị và đồ dùng điện cần lắp đặt." },
+            { "id": "d", "label": "D", "text": "Bản vẽ có vị trí của các thiết bị và đồ dùng điện theo thực tế." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Ở bước 2 của thiết kế sơ đồ lắp đặt (xác định vị trí lắp đặt các thiết bị, đồ dùng điện), kết quả thu được là bản vẽ thể hiện vị trí thực tế của các thiết bị và đồ dùng điện trên mặt bằng."
+        },
+        {
+          "id": "l9-cn-chk1-mc31",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 31: Thiết bị nào có kí hiệu như hình bên?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Công tắc một cực." },
+            { "id": "b", "label": "B", "text": "Công tắc ba cực." },
+            { "id": "c", "label": "C", "text": "Công tắc hai cực." },
+            { "id": "d", "label": "D", "text": "Ổ lấy điện." }
+          ],
+          "correctOptionId": "b",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Câu hỏi nhận diện kí hiệu điện từ hình minh họa trong đề cương gốc (đáp án dự kiến tham khảo: B — Công tắc ba cực). Cần giáo viên xác nhận theo hình in rõ nét trước khi chấm tự động.",
+          "explanation": "Theo đáp án tham khảo từ hình minh họa trong đề cương gốc, kí hiệu thể hiện công tắc ba cực (phương án B). Do phụ thuộc hình in gốc nên câu hỏi chờ giáo viên xác nhận."
+        },
+        {
+          "id": "l9-cn-chk1-mc32",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 32: Kết quả cần đạt được ở bước đầu tiên khi thiết kế sơ đồ lắp đặt là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Mô tả về số lượng và cách kết nối các thiết bị và đồ dùng điện." },
+            { "id": "b", "label": "B", "text": "Bản danh sách thiết bị và đồ dùng điện cần lắp đặt." },
+            { "id": "c", "label": "C", "text": "Mối liên hệ giữa các thiết bị và đồ dùng điện." },
+            { "id": "d", "label": "D", "text": "Bản vẽ có vị trí của các thiết bị và đồ dùng điện thực tế." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Bước 1 khi thiết kế sơ đồ lắp đặt là nghiên cứu sơ đồ nguyên lí để thống kê, kết quả cần đạt được là bản danh sách các thiết bị và đồ dùng điện cần lắp đặt."
+        },
+        {
+          "id": "l9-cn-chk1-mc33",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 33: Để thiết kế sơ đồ nguyên lí mạng điện, đầu tiên cần phải thực hiện bước nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Xác định thiết bị, đồ dùng điện và mối liên hệ giữa chúng." },
+            { "id": "b", "label": "B", "text": "Xác định nhiệm vụ thiết kế." },
+            { "id": "c", "label": "C", "text": "Xác định vị trí lắp đặt thiết bị và đồ dùng điện." },
+            { "id": "d", "label": "D", "text": "Vẽ sơ đồ nguyên lí mạch điện." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Quy trình thiết kế sơ đồ nguyên lí gồm 3 bước: (1) Xác định nhiệm vụ thiết kế -> (2) Xác định thiết bị, đồ dùng điện và mối liên hệ giữa chúng -> (3) Vẽ sơ đồ nguyên lí mạch điện."
+        },
+        {
+          "id": "l9-cn-chk1-mc34",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 34: Thiết bị nào có kí hiệu như hình bên?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Hai dây dẫn chéo nhau." },
+            { "id": "b", "label": "B", "text": "Hai dây dẫn nối nhau." },
+            { "id": "c", "label": "C", "text": "Bóng đèn." },
+            { "id": "d", "label": "D", "text": "Ổ lấy điện." }
+          ],
+          "correctOptionId": "c",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Câu hỏi nhận diện kí hiệu điện từ hình minh họa trong đề cương gốc (đáp án dự kiến tham khảo: C — Bóng đèn). Cần giáo viên xác nhận theo bản in rõ nét trước khi chấm tự động.",
+          "explanation": "Theo đáp án tham khảo từ hình minh họa trong đề cương gốc, kí hiệu hình tròn gạch chéo chữ X biểu thị Bóng đèn (phương án C). Do phụ thuộc hình in gốc nên câu hỏi chờ giáo viên xác nhận."
+        },
+        {
+          "id": "l9-cn-chk1-mc35",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 35: Kết quả cần đạt được ở bước đầu tiên khi thiết kế sơ đồ nguyên lí là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bản vẽ sơ đồ nguyên lí mạng điện." },
+            { "id": "b", "label": "B", "text": "Bản danh sách thiết bị và đồ dùng điện cần lắp đặt." },
+            { "id": "c", "label": "C", "text": "Bản mô tả chung về mạng điện cần thiết kế." },
+            { "id": "d", "label": "D", "text": "Mối liên hệ giữa các thiết bị và đồ dùng điện." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Ở bước 1 (Xác định nhiệm vụ thiết kế sơ đồ nguyên lí), kết quả cần đạt được là bản mô tả chung về mạng điện cần thiết kế (mục đích sử dụng, nguồn điện, các thiết bị và đồ dùng điện chính)."
+        },
+        {
+          "id": "l9-cn-chk1-mc36",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 36: Tiêu chí nào sau đây để lựa chọn dây dẫn trong mạch điện?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Mức điện áp." },
+            { "id": "b", "label": "B", "text": "Loại điện áp." },
+            { "id": "c", "label": "C", "text": "Cường độ dòng điện tiêu thụ." },
+            { "id": "d", "label": "D", "text": "Loại vật liệu cách điện." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Để chọn tiết diện dây dẫn điện phù hợp, tiêu chí kỹ thuật quan trọng nhất là căn cứ vào cường độ dòng điện tiêu thụ (tính từ công suất của các đồ dùng điện trong mạch)."
+        },
+        {
+          "id": "l9-cn-chk1-mc37",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 37: Tại sao dòng điện định mức của thiết bị đóng cắt thường được tính bằng 130% dòng điện tính toán?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Để bù trường hợp thiết bị điện tắt nguồn." },
+            { "id": "b", "label": "B", "text": "Để bù trường hợp thiết bị điện khởi động." },
+            { "id": "c", "label": "C", "text": "Để tiết kiệm năng lượng điện." },
+            { "id": "d", "label": "D", "text": "Để dòng điện chạy ổn định." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Khi mới khởi động (đặc biệt với động cơ như quạt, máy bơm, tủ lạnh), dòng điện thường tăng vọt cao hơn dòng làm việc bình thường. Tính mức 130% giúp thiết bị đóng cắt không bị ngắt nhầm lúc khởi động."
+        },
+        {
+          "id": "l9-cn-chk1-mc38",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 38: Dụng cụ trong hình dưới đây là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Kìm tuốt dây điện." },
+            { "id": "b", "label": "B", "text": "Tua vít." },
+            { "id": "c", "label": "C", "text": "Bút thử điện." },
+            { "id": "d", "label": "D", "text": "Kìm cách điện." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Hình minh họa trong đề cương gốc là kìm cách điện (tay cầm bọc nhựa cách điện chịu điện áp cao, dùng để cắt, uốn, giữ dây điện an toàn khi thi công)."
+        },
+        {
+          "id": "l9-cn-chk1-mc39",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 39: Thông số kĩ thuật nào đúng với công tắc điện?",
+          "options": [
+            { "id": "a", "label": "A", "text": "5 A – 250 V." },
+            { "id": "b", "label": "B", "text": "16 A – 600 V." },
+            { "id": "c", "label": "C", "text": "30 A – 240 V." },
+            { "id": "d", "label": "D", "text": "10 A – 220 V." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Trong mạng điện sinh hoạt 220 V, công tắc điện chiếu sáng thông dụng thường có dòng điện định mức và điện áp định mức là 5 A – 250 V (hoặc 6 A – 250 V)."
+        },
+        {
+          "id": "l9-cn-chk1-mc40",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 40: Hình ảnh dưới đây nói về thiết bị nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ổ cắm điện." },
+            { "id": "b", "label": "B", "text": "Aptomat." },
+            { "id": "c", "label": "C", "text": "Phích cắm điện." },
+            { "id": "d", "label": "D", "text": "Ổ cắm điện." }
+          ],
+          "correctOptionId": "b",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Phương án A và D trong đề cương gốc đều ghi trùng \"Ổ cắm điện\"; hình minh họa ở trang 6 giống Aptomat (đáp án dự kiến tham khảo: B). Cần giáo viên xác nhận và sửa phương án D bị lặp trước khi chấm tự động.",
+          "explanation": "Theo đáp án tham khảo từ hình minh họa trong đề cương gốc, thiết bị là Aptomat (phương án B). Do phương án A và D bị trùng lặp và câu phụ thuộc hình gốc nên hệ thống không chấm tự động."
+        },
+        {
+          "id": "l9-cn-chk1-mc41",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 41: Vật liệu cách điện trong hình dưới đây là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Băng dính cách điện." },
+            { "id": "b", "label": "B", "text": "Ống luồn dây điện." },
+            { "id": "c", "label": "C", "text": "Ống kim loại cách điện." },
+            { "id": "d", "label": "D", "text": "Ống đồng cách điện." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Theo hình minh họa vật liệu cách điện trong đề cương gốc, hình vẽ biểu thị ống luồn dây điện (làm bằng nhựa PVC cách điện, chống ẩm và bảo vệ dây dẫn)."
+        },
+        {
+          "id": "l9-cn-chk1-mc42",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 42: Chọn đáp án đúng nhất.\nAptomat có thông số bao nhiêu thì phù hợp với đèn chiếu sáng (thông số 220V – 200W)?",
+          "options": [
+            { "id": "a", "label": "A", "text": "2 A." },
+            { "id": "b", "label": "B", "text": "15 A." },
+            { "id": "c", "label": "C", "text": "12 A." },
+            { "id": "d", "label": "D", "text": "10 A." }
+          ],
+          "correctOptionId": "a",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Dòng điện của tải: I = P / U = 200 / 220 ≈ 0,91 A; nhân 130% được ≈ 1,18 A nên cấp Aptomat gần và phù hợp nhất trong các lựa chọn là 2 A (đáp án dự kiến tham khảo: A). Cần giáo viên xác nhận quy tắc chọn dòng định mức.",
+          "explanation": "Dòng điện làm việc của đèn chiếu sáng là I = P / U = 200 / 220 ≈ 0,91 A. Tính hệ số an toàn 130%: 0,91 × 1,3 ≈ 1,18 A, do đó chọn Aptomat 2 A (phương án A) là phù hợp nhất. Câu hỏi chờ giáo viên xác nhận."
+        },
+        {
+          "id": "l9-cn-chk1-mc43",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 43: Bước đầu tiên cần thực hiện khi tính toán chi phí lắp đặt mạng điện trong nhà là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Lập bảng thống kê số lượng thiết bị." },
+            { "id": "b", "label": "B", "text": "Lập bảng thống kê số lượng vật liệu." },
+            { "id": "c", "label": "C", "text": "Nghiên cứu sơ đồ lắp đặt mạng điện." },
+            { "id": "d", "label": "D", "text": "Lập bảng tính toán chi phí." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Bước đầu tiên trong quy trình tính toán chi phí lắp đặt mạng điện trong nhà là nghiên cứu sơ đồ lắp đặt để nắm rõ cấu trúc mạch, loại và số lượng thiết bị, chiều dài dây dẫn."
+        },
+        {
+          "id": "l9-cn-chk1-mc44",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 44: Sơ đồ ở hình bên không chứa thiết bị nào dưới đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bóng đèn." },
+            { "id": "b", "label": "B", "text": "Aptomat." },
+            { "id": "c", "label": "C", "text": "Ổ cắm." },
+            { "id": "d", "label": "D", "text": "Quạt trần." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Theo sơ đồ mạch điện minh họa trong đề cương (gồm aptomat, ổ cắm điện và bóng đèn chiếu sáng), sơ đồ không chứa thiết bị quạt trần."
+        },
+        {
+          "id": "l9-cn-chk1-mc45",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 45: “Xác định dây dẫn, thiết bị và dụng cụ điện” được thực hiện ở bước nào dưới đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Nghiên cứu sơ đồ lắp đặt mạng điện." },
+            { "id": "b", "label": "B", "text": "Lập bảng kê số lượng thiết bị." },
+            { "id": "c", "label": "C", "text": "Lập bảng kê số lượng vật liệu." },
+            { "id": "d", "label": "D", "text": "Lập bảng tính toán chi phí." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Việc xác định đầy đủ chủng loại, thông số và số lượng dây dẫn, ống luồn dây, thiết bị và dụng cụ được thực hiện ở bước lập bảng kê số lượng vật liệu."
+        },
+        {
+          "id": "l9-cn-chk1-mc46",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 46: Công tắc điện là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thiết bị dùng để đóng cắt điện cho các đồ dùng, thiết bị điện trong gia đình." },
+            { "id": "b", "label": "B", "text": "Thiết bị đóng cắt điện cho toàn bộ hoặc một phần mạng điện trong nhà." },
+            { "id": "c", "label": "C", "text": "Thiết bị dùng để đóng cắt điện cho toàn bộ hoặc một phần mạng điện trong nhà." },
+            { "id": "d", "label": "D", "text": "Thiết bị lấy điện cho các đồ dùng điện: quạt điện, nồi cơm điện, bàn là điện,…" }
+          ],
+          "correctOptionId": "a",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Định nghĩa công tắc điện ở phương án A (đóng cắt cho từng đồ dùng, thiết bị điện) là phù hợp nhất, phân biệt với cầu dao/aptomat ở B và C (đóng cắt toàn bộ hoặc một phần mạng điện). Cần giáo viên xác nhận trước khi chấm tự động.",
+          "explanation": "Công tắc điện là thiết bị đóng cắt trực tiếp cho từng đồ dùng hoặc thiết bị điện riêng lẻ (như bóng đèn, quạt trần), khác với cầu dao hoặc aptomat dùng để đóng cắt cho toàn bộ hoặc một phần mạng điện. Câu hỏi chờ giáo viên xác nhận."
+        },
+        {
+          "id": "l9-cn-chk1-mc47",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 47: Hình ảnh dưới đây nói về thiết bị nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Cầu dao." },
+            { "id": "b", "label": "B", "text": "Aptomat." },
+            { "id": "c", "label": "C", "text": "Công tắc điện." },
+            { "id": "d", "label": "D", "text": "Ổ cắm điện." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Hình minh họa trong đề cương gốc là Aptomat (CB) với cần gạt đóng/ngắt và các cực đấu dây trên, dưới."
+        },
+        {
+          "id": "l9-cn-chk1-mc48",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 48: Bước cuối cùng cần thực hiện khi tính toán chi phí mạng điện trong nhà là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Lập bảng kê số lượng thiết bị." },
+            { "id": "b", "label": "B", "text": "Nghiên cứu sơ đồ lắp đặt mạng điện." },
+            { "id": "c", "label": "C", "text": "Lập bảng tính toán chi phí." },
+            { "id": "d", "label": "D", "text": "Lập bảng kê số lượng vật liệu." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Bước cuối cùng của quy trình tính toán chi phí mạng điện trong nhà là lập bảng tính toán chi phí dựa trên bảng thống kê số lượng và đơn giá thị trường."
+        },
+        {
+          "id": "l9-cn-chk1-mc49",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 49: Có mấy bước để tính toán chi phí lắp đặt mạng điện trong nhà?",
+          "options": [
+            { "id": "a", "label": "A", "text": "1." },
+            { "id": "b", "label": "B", "text": "2." },
+            { "id": "c", "label": "C", "text": "3." },
+            { "id": "d", "label": "D", "text": "4." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Có 3 bước để tính toán chi phí lắp đặt mạng điện trong nhà: nghiên cứu sơ đồ lắp đặt, lập bảng kê số lượng vật liệu/thiết bị và lập bảng tính toán chi phí."
+        },
+        {
+          "id": "l9-cn-chk1-mc50",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 50: Vật liệu nào dưới đây là vật liệu cách điện?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ống nhựa PVC 16 mm." },
+            { "id": "b", "label": "B", "text": "Dây dẫn điện 2 x 2,5 mm2" },
+            { "id": "c", "label": "C", "text": "Công tắc 5 A." },
+            { "id": "d", "label": "D", "text": "Ổ cắm điện 20 A." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Ống nhựa PVC 16 mm thuộc nhóm vật liệu cách điện dùng để luồn dây dẫn điện, giúp bảo vệ dây dẫn khỏi ẩm ướt và va chạm cơ học."
+        },
+        {
+          "id": "l9-cn-chk1-mc51",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 51: Các bộ phận của công tắc điện gồm:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Cần đóng cắt, vỏ, các cực nối điện." },
+            { "id": "b", "label": "B", "text": "Nút bật tắt, vỏ, các cực nối điện." },
+            { "id": "c", "label": "C", "text": "Các cực tiếp điện, vỏ." },
+            { "id": "d", "label": "D", "text": "Các chốt (chấu) tiếp điện, vỏ." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Cấu tạo của công tắc điện gồm 3 bộ phận cơ bản: cần đóng cắt (nút bấm/bật), vỏ cách điện và các cực nối điện bên trong để đấu dây."
+        },
+        {
+          "id": "l9-cn-chk1-tf52",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 52: Đây là các tiêu chí được dùng để đánh giá kết quả thực hành tính toán chi phí lắp đặt mạng điện :",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "1",
+              "text": "(1) Kết quả tính chính xác chi phí lắp đặt mạng điện.",
+              "isTrue": true,
+              "explanation": "Đúng. Tính đúng và chính xác bảng tổng chi phí là tiêu chí trọng tâm khi đánh giá bài thực hành tính toán chi phí lắp đặt mạng điện."
+            },
+            {
+              "id": "s2",
+              "label": "2",
+              "text": "(2) Đảm bảo an toàn điện.",
+              "isTrue": false,
+              "explanation": "Sai. Đảm bảo an toàn điện là tiêu chí đánh giá trong bài thực hành lắp đặt/vận hành mạch điện, không phải tiêu chí riêng của bước tính toán chi phí."
+            },
+            {
+              "id": "s3",
+              "label": "3",
+              "text": "(3) Đúng chức năng.",
+              "isTrue": false,
+              "explanation": "Sai. Đúng chức năng là tiêu chí đánh giá của bước thiết kế hoặc kiểm thử hoạt động mạch điện, không thuộc nhóm tiêu chí tính toán chi phí."
+            },
+            {
+              "id": "s4",
+              "label": "4",
+              "text": "(4) Xác định đúng thông số, số lượng vật tư và thiết bị điện.",
+              "isTrue": true,
+              "explanation": "Đúng. Việc bóc tách đúng thông số kĩ thuật và số lượng vật tư, thiết bị là cơ sở bắt buộc để lập bảng tính toán chi phí chính xác."
+            },
+            {
+              "id": "s5",
+              "label": "5",
+              "text": "(5) Thực hiện đủ và đúng trình tự các bước tính toán chi phí lắp đặt mạng điện.",
+              "isTrue": true,
+              "explanation": "Đúng. Thực hiện đầy đủ và đúng quy trình 3 bước là tiêu chí đánh giá kĩ năng lập dự toán chi phí lắp đặt mạng điện."
+            }
+          ],
+          "explanation": "Ba tiêu chí đánh giá kết quả thực hành tính toán chi phí lắp đặt mạng điện là: (1) tính chính xác chi phí, (4) xác định đúng thông số/số lượng vật tư thiết bị, và (5) thực hiện đủ và đúng trình tự các bước."
+        },
+        {
+          "id": "l9-cn-chk1-tf53",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 53: Quan sát sơ đồ lắp đặt dưới đây và chọn phát biểu đúng, sai điền vào ô trống đứng",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Câu hỏi phụ thuộc hình sơ đồ lắp đặt ở trang 7 tài liệu gốc (thể hiện 2 đèn sợi đốt, 2 quạt trần và các công tắc riêng trên bảng điện). Đáp án dự kiến tham khảo: A Đúng, B Sai, C Sai, D Đúng — không chấm tự động trước khi giáo viên xác nhận hình gốc.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "A",
+              "text": "A. Đồ dùng điện bao gồm: 2 đèn sợi đốt, 2 quạt trần.",
+              "isTrue": true,
+              "explanation": "Theo đáp án tham khảo từ hình sơ đồ trang 7 đề cương gốc: mạch có 2 bóng đèn sợi đốt và 2 quạt trần (dự kiến: Đúng)."
+            },
+            {
+              "id": "s2",
+              "label": "B",
+              "text": "B. Đồ dùng điện bao gồm: 2 đèn led, 2 bóng đèn.",
+              "isTrue": false,
+              "explanation": "Theo đáp án tham khảo từ hình sơ đồ trang 7 đề cương gốc: phụ tải là 2 đèn sợi đốt và 2 quạt trần, không phải 2 đèn led và 2 bóng đèn (dự kiến: Sai)."
+            },
+            {
+              "id": "s3",
+              "label": "C",
+              "text": "C. Bảng điện gồm công tắc chung cho các đèn, các quạt.",
+              "isTrue": false,
+              "explanation": "Theo đáp án tham khảo từ hình sơ đồ trang 7 đề cương gốc: các công tắc trên bảng điện điều khiển độc lập từng thiết bị, không dùng công tắc chung (dự kiến: Sai)."
+            },
+            {
+              "id": "s4",
+              "label": "D",
+              "text": "D. Bảng điện gồm công tắc riêng cho các đèn, các quạt.",
+              "isTrue": true,
+              "explanation": "Theo đáp án tham khảo từ hình sơ đồ trang 7 đề cương gốc: bảng điện bố trí các công tắc riêng rẽ cho từng đèn và từng quạt (dự kiến: Đúng)."
+            }
+          ],
+          "explanation": "Theo sơ đồ lắp đặt ở trang 7 tài liệu gốc, mạch gồm 2 đèn sợi đốt và 2 quạt trần được điều khiển bằng các công tắc riêng trên bảng điện. Cần giáo viên đối chiếu hình in gốc để xác nhận."
+        },
+        {
+          "id": "l9-cn-chk1-tf54",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 54: Các thiết bị có trong sơ đồ hình bên.",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Câu hỏi phụ thuộc sơ đồ mạch điện ở trang 8 tài liệu gốc (cho thấy nguồn xoay chiều 1 pha, thiết bị bảo vệ/đóng cắt, ổ cắm và bóng đèn sợi đốt). Đáp án dự kiến tham khảo: A Đúng, B Sai, C Sai, D Đúng — không chấm tự động trước khi giáo viên xác nhận hình gốc.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "A",
+              "text": "A. Nguồn điện xoay chiều một pha.",
+              "isTrue": true,
+              "explanation": "Theo đáp án tham khảo từ sơ đồ trang 8 đề cương gốc: mạch cấp điện từ nguồn xoay chiều một pha gồm dây pha và dây trung tính (dự kiến: Đúng)."
+            },
+            {
+              "id": "s2",
+              "label": "B",
+              "text": "B. Công tắc ba cực.",
+              "isTrue": false,
+              "explanation": "Theo đáp án tham khảo từ sơ đồ trang 8 đề cương gốc: mạch dùng công tắc hai cực thường, không có công tắc ba cực (dự kiến: Sai)."
+            },
+            {
+              "id": "s3",
+              "label": "C",
+              "text": "C. Bóng đền huỳnh quang.",
+              "isTrue": false,
+              "explanation": "Theo đáp án tham khảo từ sơ đồ trang 8 đề cương gốc: kí hiệu phụ tải chiếu sáng trong mạch là bóng đèn sợi đốt, không phải bóng đèn huỳnh quang (dự kiến: Sai)."
+            },
+            {
+              "id": "s4",
+              "label": "D",
+              "text": "D. Bóng đèn sợi đốt.",
+              "isTrue": true,
+              "explanation": "Theo đáp án tham khảo từ sơ đồ trang 8 đề cương gốc: mạch có kí hiệu bóng đèn sợi đốt (hình tròn gạch chéo chữ X) được điều khiển bởi công tắc (dự kiến: Đúng)."
+            }
+          ],
+          "explanation": "Theo sơ đồ ở trang 8 tài liệu gốc, mạch gồm nguồn xoay chiều một pha, cầu chì/thiết bị bảo vệ, ổ cắm, công tắc thường và bóng đèn sợi đốt (không có công tắc ba cực hay đèn huỳnh quang). Cần giáo viên đối chiếu hình in gốc để xác nhận."
+        },
+        {
+          "id": "l9-cn-chk1-es1",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 1.  Hãy vẽ sơ đồ nguyên lí và sơ đồ lắp đặt mạch đèn cầu thang.",
+          "diagramType": "staircase_circuit",
+          "sampleAnswer": "Để vẽ đúng cả hai sơ đồ mạch đèn cầu thang (điều khiển 1 bóng đèn từ 2 vị trí bằng 2 công tắc ba cực), thực hiện theo các bước sau:\n\n1. Vẽ sơ đồ nguyên lí:\n- Bước 1: Vẽ hai đường dây nguồn xoay chiều một pha: dây pha (A) ở trên, dây trung tính (O) ở dưới.\n- Bước 2: Từ dây pha (A), vẽ cầu chì (CC) hoặc thiết bị bảo vệ nối tiếp vào cực chung (C) của công tắc ba cực thứ nhất (CT1).\n- Bước 3: Nối 2 cực tĩnh (cực 1 và cực 2) của CT1 bằng 2 dây liên lạc tương ứng với 2 cực tĩnh (1 và 2) của công tắc ba cực thứ hai (CT2).\n- Bước 4: Nối cực chung (C) của CT2 tới một đầu của bóng đèn (Đ); đầu còn lại của bóng đèn nối trực tiếp về dây trung tính (O).\n\n2. Vẽ sơ đồ lắp đặt:\n- Bước 1: Vẽ hai đường dây nguồn (A, O) chạy song song ở phía trên.\n- Bước 2: Xác định vị trí thực tế và vẽ khung nét đứt cho Bảng điện 1 (tầng 1: đặt cầu chì CC và CT1), Bảng điện 2 (tầng 2: đặt CT2) và vị trí bóng đèn (Đ) ở khu vực cầu thang.\n- Bước 3: Vẽ đường đi dây thực tế theo máng/ống luồn dây: dây pha A đi vào CC → cực chung CT1; 2 dây liên lạc từ CT1 chạy lên máng dây sang 2 cực tĩnh của CT2; dây từ cực chung CT2 đi tới bóng đèn Đ; dây trung tính từ bóng đèn Đ nối lên dây nguồn O.",
+          "keyPoints": [
+            "Sơ đồ nguyên lí: thể hiện đủ nguồn điện (dây pha A, dây trung tính O), cầu chì/thiết bị bảo vệ trên dây pha, 2 công tắc ba cực đấu qua 2 dây liên lạc, cực chung công tắc thứ hai tới bóng đèn và về dây trung tính.",
+            "Sơ đồ lắp đặt: thể hiện đúng vị trí các bảng điện, thiết bị (cầu chì, 2 công tắc ba cực), bóng đèn và đường đi dây thực tế gọn gàng, đúng quy ước kĩ thuật và an toàn điện."
+          ],
+          "explanation": "Hướng dẫn chi tiết: Khi vẽ sơ đồ nguyên lí và lắp đặt cần chú ý: thiết bị bảo vệ (cầu chì/aptomat) và công tắc luôn mắc trên dây pha (A) để khi tắt đèn mạch không còn điện áp nguy hiểm tại đui đèn; kiểm tra lại hai trạng thái bật/tắt của hai công tắc ba cực để chắc chắn có thể bật tắt đèn độc lập ở cả tầng 1 và tầng 2 (xem hình minh họa ở trên)."
+        },
+        {
+          "id": "l9-cn-chk1-es2",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 2. Cho sơ đồ nguyên lí mạch điện bảng điện. Hãy vẽ sơ đồ lắp đặt mạch điện này",
+          "diagramType": "board_circuit",
+          "sampleAnswer": "Dựa vào sơ đồ nguyên lí mạch điện bảng điện ở trang 8 (gồm nguồn xoay chiều một pha, cầu chì/thiết bị bảo vệ trên dây pha, 1 ổ lấy điện và 1 công tắc điều khiển 1 bóng đèn), tiến hành vẽ sơ đồ lắp đặt theo 4 bước chuẩn:\n\n- Bước 1 (Vẽ đường dây nguồn): Vẽ hai đường dây nguồn A (dây pha) và O (dây trung tính) nằm ngang song song phía trên.\n- Bước 2 (Xác định vị trí để bảng điện, bóng đèn): Vẽ khung chữ nhật nét đứt biểu thị Bảng điện ở vị trí thuận tiện thao tác và đặt kí hiệu Bóng đèn (Đ) ở vị trí chiếu sáng phía bên phải.\n- Bước 3 (Xác định vị trí các thiết bị trên bảng điện): Bố trí hợp lí từ trái sang phải trên bảng điện: Cầu chì (CC) → Ổ lấy điện → Công tắc hai cực (CT).\n- Bước 4 (Vẽ đường dây dẫn điện theo sơ đồ nguyên lí):\n  + Dây pha (A) đi xuống đầu vào Cầu chì (CC).\n  + Từ đầu ra Cầu chì chia làm 2 nhánh: một nhánh nối vào một cực của Ổ lấy điện, nhánh còn lại nối vào cực tĩnh của Công tắc (CT).\n  + Từ cực còn lại của Công tắc dẫn dây ra khỏi bảng điện tới một đầu của Bóng đèn (Đ).\n  + Dây trung tính (O) chia nhánh nối xuống cực còn lại của Ổ lấy điện và nối thẳng tới đầu còn lại của Bóng đèn (Đ).",
+          "keyPoints": [
+            "Xác định đúng cấu trúc mạch từ sơ đồ nguyên lí: nguồn 1 pha (A, O), cầu chì bảo vệ trên dây pha, 1 ổ cắm điện mắc song song nguồn, 1 công tắc mắc nối tiếp điều khiển bóng đèn.",
+            "Thể hiện đúng bố cục bảng điện (khung nét đứt), sắp xếp gọn cầu chì, ổ cắm, công tắc và đường đi dây nối đúng cực tính an toàn."
+          ],
+          "explanation": "Hướng dẫn chi tiết: Luôn thực hiện đủ 4 bước vẽ sơ đồ lắp đặt (vẽ dây nguồn → định vị bảng điện & đồ dùng điện → bố trí thiết bị trên bảng điện → nối dây theo sơ đồ nguyên lí). Lưu ý ổ cắm lấy điện được bảo vệ chung qua cầu chì và mắc song song với nhánh công tắc – đèn (xem hình minh họa ở trên)."
+        },
+        {
+          "id": "l9-cn-chk1-es3",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 3. Mạng điện trong nhà dùng bật tắt bóng đèn chiếu sáng và ổ cắm lấy điện có sơ đồ lắp đặt như trong hình bên.\nBiết:\n- Dây dẫn điện được chọn: đoạn từ nguồn đến bảng điện khoảng cách 8 m, loại 2 x 2,5 mm2, đoạn từ bảng điện đến bóng đèn khoảng cách 15 m, loại 2 x 1,5 mm2.\n- Thiết bị được chọn:\n+ 1 aptomat loại hai pha 20A,\n+ 1 ổ cắm điện loại đơn 20A,\n+ 1 công tắc loại 5A.\n- Ống luồn dây nhựa PVC được chọn: đoạn từ nguồn đến bảng điện loại 20 mm, đoạn từ bảng điện đến bóng đèn loại 16 mm.\nCho bảng giá tham khảo dưới đây:\nYêu cầu lập bảng tính toán chi phí lắp đặt mạng điện trên.",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Đề nêu các chiều dài dây và ống (8 m từ nguồn đến bảng điện, 15 m từ bảng điện đến đèn) nhưng không nêu rõ hao hụt hoặc phụ kiện đi kèm (cút nối, băng dính, bảng điện...). Bảng tính dưới đây bóc tách trực tiếp theo chiều dài đoạn dây đã cho; cần giáo viên xác nhận quy ước tính chiều dài ống luồn dây trước khi chốt tổng tiền.",
+          "referenceTable": {
+            "title": "Bảng giá tham khảo theo đề cương (Câu 3)",
+            "headers": [
+              "Vật liệu, thiết bị",
+              "Đơn giá tham khảo (đồng)"
+            ],
+            "rows": [
+              ["Dây dẫn điện loại 2 x 2,5 mm²", "20.000 / m"],
+              ["Dây dẫn điện loại 2 x 1,5 mm²", "10.000 / m"],
+              ["Ống nhựa PVC loại 20 mm", "20.000 / m"],
+              ["Ống nhựa PVC loại 16 mm", "15.000 / m"],
+              ["Aptomat 20 A", "200.000 / cái"],
+              ["Ổ cắm điện 20 A", "60.000 / cái"],
+              ["Công tắc loại 5 A", "25.000 / cái"]
+            ]
+          },
+          "solutionTable": {
+            "title": "Bảng tính toán chi phí lắp đặt mạng điện trong nhà",
+            "headers": [
+              "STT",
+              "Tên vật liệu, thiết bị",
+              "Đơn vị",
+              "Số lượng",
+              "Đơn giá (đồng)",
+              "Thành tiền (đồng)"
+            ],
+            "rows": [
+              ["1", "Dây dẫn điện loại 2 x 2,5 mm²", "m", "8", "20.000", "160.000"],
+              ["2", "Dây dẫn điện loại 2 x 1,5 mm²", "m", "15", "10.000", "150.000"],
+              ["3", "Ống nhựa PVC loại 20 mm", "m", "8", "20.000", "160.000"],
+              ["4", "Ống nhựa PVC loại 16 mm", "m", "15", "15.000", "225.000"],
+              ["5", "Aptomat hai pha 20 A", "cái", "1", "200.000", "200.000"],
+              ["6", "Ổ cắm điện đơn 20 A", "cái", "1", "60.000", "60.000"],
+              ["7", "Công tắc loại 5 A", "cái", "1", "25.000", "25.000"]
+            ],
+            "totalRow": [
+              "",
+              "Tổng chi phí dự kiến (chưa gồm hao hụt/phụ kiện)",
+              "",
+              "",
+              "",
+              "980.000"
+            ],
+            "note": "Cách tính từng dòng: (1) 8 × 20.000 = 160.000; (2) 15 × 10.000 = 150.000; (3) 8 × 20.000 = 160.000; (4) 15 × 15.000 = 225.000; (5) 1 × 200.000 = 200.000; (6) 1 × 60.000 = 60.000; (7) 1 × 25.000 = 25.000 → Tổng = 980.000 đồng."
+          },
+          "sampleAnswer": "Thực hiện quy trình 3 bước tính toán chi phí lắp đặt mạng điện:\n- Bước 1: Nghiên cứu dữ kiện sơ đồ lắp đặt mạng điện.\n- Bước 2: Thống kê số lượng từng loại dây dẫn, ống nhựa PVC tương ứng với chiều dài từng đoạn (8 m cho đoạn nguồn → bảng điện; 15 m cho đoạn bảng điện → bóng đèn) và số lượng thiết bị điện.\n- Bước 3: Lập bảng tính toán chi phí bằng cách lấy Số lượng × Đơn giá cho từng mục, sau đó cộng tổng toàn bộ được 980.000 đồng (chi tiết xem bảng tính bên dưới).",
+          "keyPoints": [
+            "Thống kê đầy đủ và đúng số lượng: dây 2×2,5 mm² (8 m), dây 2×1,5 mm² (15 m), ống PVC 20 mm (8 m), ống PVC 16 mm (15 m), 1 aptomat 20 A, 1 ổ cắm 20 A, 1 công tắc 5 A.",
+            "Trình bày bảng tính rõ các cột: STT, Tên vật liệu/thiết bị, Đơn vị, Số lượng, Đơn giá, Thành tiền.",
+            "Tính đúng thành tiền từng dòng và tổng chi phí là 980.000 đồng (có ghi chú về quy ước hao hụt/phụ kiện nếu chưa nêu trong đề)."
+          ],
+          "explanation": "Hướng dẫn giải: Chú ý ghép đúng loại ống nhựa với đoạn dây tương ứng (đoạn nguồn → bảng điện dài 8 m dùng ống 20 mm; đoạn bảng điện → đèn dài 15 m dùng ống 16 mm). Nhân đúng số lượng với đơn giá từng loại rồi cộng tổng 7 dòng để kiểm tra chéo tránh sót hạng mục."
+        },
+        {
+          "id": "l9-cn-chk1-es4",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 4. Mạng điện trong bếp dùng bật tắt bóng đèn chiếu sáng và ổ cắm lấy điện có sơ đồ lắp đặt như trong hình bên.\nBiết:\n- Dây dẫn điện được chọn: đoạn từ nguồn đến bảng điện khoảng cách 10 m loại 2 x 4,0 mm2, đoạn từ bảng điện đến bóng đèn khoảng cách 12 m loại 2 x 1,5 mm2.\n- Thiết bị được chọn:\n+ 1 aptomat loại một pha 25A,\n+ 1 aptomat loại một pha 10A\n+ 1 ổ cắm điện loại đơn 20A,\n+ 2 công tắc loại 6A.\n- Ống luồn dây nhựa PVC được chọn: đoạn từ nguồn đến bảng điện loại 20 mm, đoạn từ bảng điện đến bóng đèn loại 16 mm.\nCho bảng giá tham khảo dưới đây:\nYêu cầu lập bảng tính toán chi phí lắp đặt mạng điện trên",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Đề bài ghi nhận có 2 công tắc 6A nhưng chỉ nêu một khoảng cách đoạn bảng điện đến bóng đèn (12 m) và chưa nêu rõ hao hụt/phụ kiện. Bảng dưới đây tính trực tiếp theo đúng số đo đã cho trong đề; cần giáo viên xác nhận có nhân/tách thêm chiều dài dây, ống cho nhánh đèn thứ hai hay không.",
+          "referenceTable": {
+            "title": "Bảng giá tham khảo theo đề cương (Câu 4)",
+            "headers": [
+              "Vật liệu, thiết bị",
+              "Đơn giá tham khảo (đồng)"
+            ],
+            "rows": [
+              ["Dây dẫn điện loại 2 x 4,0 mm²", "24.500 / m"],
+              ["Dây dẫn điện loại 2 x 1,5 mm²", "9.800 / m"],
+              ["Ống nhựa PVC loại 20 mm", "20.000 / m"],
+              ["Ống nhựa PVC loại 16 mm", "15.000 / m"],
+              ["Aptomat 25 A", "67.000 / cái"],
+              ["Aptomat 10 A", "60.000 / cái"],
+              ["Ổ cắm điện 20 A", "50.000 / cái"],
+              ["Công tắc 6 A", "27.000 / cái"]
+            ]
+          },
+          "solutionTable": {
+            "title": "Bảng tính toán chi phí lắp đặt mạng điện trong bếp",
+            "headers": [
+              "STT",
+              "Tên vật liệu, thiết bị",
+              "Đơn vị",
+              "Số lượng",
+              "Đơn giá (đồng)",
+              "Thành tiền (đồng)"
+            ],
+            "rows": [
+              ["1", "Dây dẫn điện loại 2 x 4,0 mm²", "m", "10", "24.500", "245.000"],
+              ["2", "Dây dẫn điện loại 2 x 1,5 mm²", "m", "12", "9.800", "117.600"],
+              ["3", "Ống nhựa PVC loại 20 mm", "m", "10", "20.000", "200.000"],
+              ["4", "Ống nhựa PVC loại 16 mm", "m", "12", "15.000", "180.000"],
+              ["5", "Aptomat một pha 25 A", "cái", "1", "67.000", "67.000"],
+              ["6", "Aptomat một pha 10 A", "cái", "1", "60.000", "60.000"],
+              ["7", "Ổ cắm điện đơn 20 A", "cái", "1", "50.000", "50.000"],
+              ["8", "Công tắc loại 6 A", "cái", "2", "27.000", "54.000"]
+            ],
+            "totalRow": [
+              "",
+              "Tổng chi phí dự kiến (theo số liệu đề bài)",
+              "",
+              "",
+              "",
+              "973.600"
+            ],
+            "note": "Cách tính từng dòng: (1) 10 × 24.500 = 245.000; (2) 12 × 9.800 = 117.600; (3) 10 × 20.000 = 200.000; (4) 12 × 15.000 = 180.000; (5) 1 × 67.000 = 67.000; (6) 1 × 60.000 = 60.000; (7) 1 × 50.000 = 50.000; (8) 2 × 27.000 = 54.000 → Tổng = 973.600 đồng."
+          },
+          "sampleAnswer": "Thực hiện lập bảng tính toán chi phí lắp đặt mạng điện trong bếp theo đúng 8 hạng mục vật tư, thiết bị từ dữ kiện đề bài và bảng giá tham khảo:\n- Đoạn nguồn đến bảng điện (10 m): dùng 10 m dây 2 × 4,0 mm² và 10 m ống PVC 20 mm.\n- Đoạn bảng điện đến bóng đèn (12 m): dùng 12 m dây 2 × 1,5 mm² và 12 m ống PVC 16 mm.\n- Thiết bị điện gồm: 1 aptomat 25 A, 1 aptomat 10 A, 1 ổ cắm đơn 20 A và 2 công tắc 6 A.\n- Tổng thành tiền theo số liệu đã cho bằng 973.600 đồng (chi tiết xem bảng tính bên dưới).",
+          "keyPoints": [
+            "Liệt kê đủ 8 hạng mục vật tư và thiết bị kèm đúng số lượng và đơn vị tính.",
+            "Trình bày bảng tính rõ ràng gồm Số lượng, Đơn giá, Thành tiền cho từng hạng mục.",
+            "Tính chính xác thành tiền từng dòng (đặc biệt 2 công tắc 6 A = 54.000 đồng) và tổng cộng 973.600 đồng."
+          ],
+          "explanation": "Hướng dẫn giải: Cần chú ý có 2 loại aptomat khác nhau (25 A cho mạch nguồn/ổ cắm bếp công suất lớn và 10 A cho mạch chiếu sáng) và số lượng công tắc loại 6 A là 2 cái. Nếu giáo viên trên lớp quy ước cộng thêm chiều dài nhánh cho bóng đèn thứ hai hoặc cộng phụ kiện thì điều chỉnh lại cột Số lượng ở dòng 2 và dòng 4 tương ứng."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-cong-nghe-giua-hk2",
+      "gradeId": "lop-9",
+      "subjectId": "cong-nghe",
+      "termId": "giua-hk2",
+      "title": "Đề mẫu thử nghiệm — Công nghệ 9 (Giữa học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Giữa học kỳ II môn Công nghệ Lớp 9.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-cn-ghk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án C cho câu hỏi Giữa học kỳ II môn Công nghệ 9.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C (đáp án đúng mẫu)." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là C."
+        },
+        {
+          "id": "l9-cn-ghk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Đánh giá hai phát biểu mẫu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử Giữa HK II."
+        },
+        {
+          "id": "l9-cn-ghk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Giữa HK II môn Công nghệ 9.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Công nghệ 9 — Giữa học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Đúng câu hỏi.",
+            "Ý chính mẫu 2: Rõ ràng."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-cong-nghe-cuoi-hk2",
+      "gradeId": "lop-9",
+      "subjectId": "cong-nghe",
+      "termId": "cuoi-hk2",
+      "title": "Đề mẫu thử nghiệm — Công nghệ 9 (Cuối học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Cuối học kỳ II môn Công nghệ Lớp 9.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-cn-chk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án D cho câu hỏi Cuối học kỳ II môn Công nghệ 9.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D (đáp án đúng mẫu)." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là D."
+        },
+        {
+          "id": "l9-cn-chk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Kiểm tra các phát biểu mẫu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử Cuối HK II."
+        },
+        {
+          "id": "l9-cn-chk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Cuối HK II môn Công nghệ 9.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Công nghệ 9 — Cuối học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Tổng hợp kiến thức.",
+            "Ý chính mẫu 2: Tự đánh giá."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,988 @@
+{
+  "gradeId": "lop-7",
+  "subjectId": "lich-su-dia-li",
+  "subjectName": "Lịch sử và Địa lí",
+  "shortDescription": "Dòng chảy lịch sử dân tộc, thế giới và không gian địa lí tự nhiên.",
+  "accentColor": "terracotta",
+  "imageUrl": "/src/assets/images/subject_history_geo_1796829847201.jpg",
+  "imageAlt": "Minh họa môn Lịch sử và Địa lí với địa bàn, bản đồ địa hình và quả địa cầu",
+  "subjectOrder": 4,
+  "units": [
+    {
+      "id": "lop-7-lsdl-giua-hk1",
+      "gradeId": "lop-7",
+      "subjectId": "lich-su-dia-li",
+      "termId": "giua-hk1",
+      "title": "Đề mẫu thử nghiệm — Lịch sử và Địa lí 7 (Giữa học kỳ I)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử các dạng bài môn Lịch sử và Địa lí Lớp 7 — Giữa học kỳ I.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-lsdl-ghk1-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm 1] Chọn phương án D để kiểm thử trắc nghiệm môn Lịch sử và Địa lí 7 (Giữa HK I).",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D (đáp án đúng mẫu)." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Giải thích mẫu: Đáp án mẫu đúng là D. Phần giải thích hỗ trợ học sinh hiểu rõ bối cảnh lịch sử hoặc địa lí."
+        },
+        {
+          "id": "l7-lsdl-ghk1-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Chọn Đúng hoặc Sai cho từng phát biểu kiểm thử:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu về Lịch sử và Địa lí 7.",
+              "isTrue": true,
+              "explanation": "Đúng. Phát biểu mẫu a được đánh dấu Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu về Lịch sử và Địa lí 7.",
+              "isTrue": false,
+              "explanation": "Sai. Phát biểu mẫu b được đánh dấu Sai."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Phát biểu mẫu c: Học sinh có thể xem lại tất cả các ý sau khi hoàn thành bài làm.",
+              "isTrue": true,
+              "explanation": "Đúng. Màn hình kết quả hiển thị đầy đủ từng nhận định."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Phát biểu mẫu d: Dữ liệu mẫu là nội dung giáo khoa chính thức đã xuất bản.",
+              "isTrue": false,
+              "explanation": "Sai. Đây là dữ liệu mẫu thử nghiệm để kiểm tra chức năng trước khi nhập tài liệu Word/PDF."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử chấm điểm chi tiết từng ý Đúng/Sai."
+        },
+        {
+          "id": "l7-lsdl-ghk1-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Viết câu trả lời thử nghiệm cho môn Lịch sử và Địa lí 7 (Giữa học kỳ I).",
+          "sampleAnswer": "Đây là đáp án tham khảo mẫu môn Lịch sử và Địa lí 7 — Giữa học kỳ I.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Nêu mốc thời gian hoặc đặc điểm địa lí chính.",
+            "Ý chính mẫu 2: Nhận xét ý nghĩa hoặc tác động."
+          ],
+          "explanation": "Giải thích mẫu: Hỗ trợ học sinh tự đánh giá phần tự luận."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-lsdl-cuoi-hk1",
+      "gradeId": "lop-7",
+      "subjectId": "lich-su-dia-li",
+      "termId": "cuoi-hk1",
+      "termName": "Ôn tập cuối học kỳ I (2026–2027)",
+      "order": 2,
+      "title": "Ôn tập cuối học kỳ I (2026–2027) — Lịch sử và Địa lí 7",
+      "description": "Đề cương ôn tập cuối học kì I môn Lịch sử & Địa lí khối 7 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 35 câu trắc nghiệm Lịch sử, 15 câu trắc nghiệm Địa lí và 5 câu tự luận. Đáp án tham khảo (các câu 22, 29, 36 chờ giáo viên xác nhận).",
+      "isSamplePack": false,
+      "questions": [
+        {
+          "id": "l7-lsdl-chk1-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 1. Hệ tư tưởng chính thống của chế độ phong kiến Trung Quốc là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phật giáo." },
+            { "id": "b", "label": "B", "text": "Nho giáo." },
+            { "id": "c", "label": "C", "text": "Thiên Chúa giáo." },
+            { "id": "d", "label": "D", "text": "Hồi giáo." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Nho giáo đề cao trật tự đẳng cấp, lễ nghĩa và quyền uy tuyệt đối của hoàng đế nên được giai cấp phong kiến Trung Quốc chọn làm hệ tư tưởng chính thống để thống trị xã hội."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 2. Chính sách lấy ruộng đất công và ruộng bỏ hoang chia cho nông dân dưới thời Đường, được gọi là chế độ",
+          "options": [
+            { "id": "a", "label": "A", "text": "công điền." },
+            { "id": "b", "label": "B", "text": "tịch điền." },
+            { "id": "c", "label": "C", "text": "quân điền." },
+            { "id": "d", "label": "D", "text": "doanh điền." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Dưới thời Đường, nhà nước thực hiện chế độ quân điền (lấy ruộng đất công và ruộng bỏ hoang chia đều cho nông dân cày cấy), giúp nông dân có ruộng sản xuất và nộp tô thuế đầy đủ."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 3. Chính sách đối ngoại của nhà Đường là",
+          "options": [
+            { "id": "a", "label": "A", "text": "hòa hảo với các nước láng giềng." },
+            { "id": "b", "label": "B", "text": "đóng cửa, không giao lưu với bên ngoài." },
+            { "id": "c", "label": "C", "text": "sẵn sàng đặt quan hệ ngoại giao với các nước." },
+            { "id": "d", "label": "D", "text": "xâm lược mở rộng lãnh thổ." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Bên cạnh phát triển kinh tế, nhà Đường thực hiện chính sách đối ngoại bành trướng, thường xuyên đem quân xâm lược để mở rộng lãnh thổ sang các nước láng giềng, tạo nên một đế quốc rộng lớn."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 4. Đặc điểm nào minh chứng kinh tế thủ công nghiệp thời Minh - Thanh đã xuất hiện bước ngoặt về quan hệ sản xuất so với thời Đường?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bắt đầu chế tạo được la bàn và thuốc súng." },
+            { "id": "b", "label": "B", "text": "Phát triển nghề luyện sắt và đóng thuyền vừa và nhỏ." },
+            { "id": "c", "label": "C", "text": "Sự hình thành các xưởng lớn chuyên môn hóa, có thuê nhiều nhân công lao động." },
+            { "id": "d", "label": "D", "text": "Sản phẩm thủ công bắt đầu được xuất khẩu sang châu Á." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Thời Minh - Thanh xuất hiện các xưởng thủ công quy mô lớn, chuyên môn hóa cao và có thuê mướn nhiều nhân công, phản ánh sự nảy sinh mầm mống quan hệ sản xuất tư bản chủ nghĩa."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 5. Các thương cảng Quảng Châu, Phúc Kiến dưới thời Minh - Thanh có vai trò gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Là những trung tâm tôn giáo lớn nhất châu Á." },
+            { "id": "b", "label": "B", "text": "Nơi chuyên tổ chức các khoa thi tuyển chọn nhân tài." },
+            { "id": "c", "label": "C", "text": "Trở thành những trung tâm buôn bán sầm uất giao thương với quốc tế." },
+            { "id": "d", "label": "D", "text": "Là những căn cứ quân sự bảo vệ vùng biển Nội Mông." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Dưới thời Minh - Thanh, thương nghiệp phát triển mạnh; Quảng Châu và Phúc Kiến là những thương cảng lớn, sầm uất, nơi diễn ra hoạt động trao đổi, buôn bán với thương nhân nước ngoài."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 6. Các công trình kiến trúc thời phong kiến Trung Quốc như Vạn Lý Trường Thành, Tử Cấm Thành thể hiện điều gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phong cách kiến trúc sao chép hoàn toàn từ Ấn Độ." },
+            { "id": "b", "label": "B", "text": "Sự tài hoa, sáng tạo của nghệ nhân và phong cách kiến trúc đặc sắc, đồ sộ." },
+            { "id": "c", "label": "C", "text": "Sự sụp đổ của nền kinh tế phong kiến trước sức ép từ phương Tây." },
+            { "id": "d", "label": "D", "text": "Chính sách tiết kiệm, đơn giản hóa đời sống của các bậc đế vương." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Vạn Lý Trường Thành, Tử Cấm Thành là những kiệt tác kiến trúc tiêu biểu, thể hiện trình độ kĩ thuật xây dựng cao, tài hoa, sức sáng tạo của người lao động và nghệ nhân Trung Quốc thời phong kiến."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 7. Trong lịch sử phong kiến Ấn Độ, vương triều nào được coi là thời kì phát triển hoàng kim?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Vương triều Gúp-ta." },
+            { "id": "b", "label": "B", "text": "Vương triều Hồi giáo Đê-li." },
+            { "id": "c", "label": "C", "text": "Vương triều Mô-gôn." },
+            { "id": "d", "label": "D", "text": "Vương triều Hác-sa." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Vương triều Gúp-ta (thế kỉ IV – VI) được xem là thời kì phát triển hoàng kim của Ấn Độ phong kiến với sự ổn định chính trị, thịnh vượng kinh tế và những thành tựu văn hóa rực rỡ."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 8. Vương triều Hồi giáo Đê-li và vương triều Mô-gôn ở Ấn Độ đều",
+          "options": [
+            { "id": "a", "label": "A", "text": "do người Thổ Nhĩ Kì lập nên." },
+            { "id": "b", "label": "B", "text": "sùng bái Hin-đu giáo." },
+            { "id": "c", "label": "C", "text": "là vương triều ngoại tộc." },
+            { "id": "d", "label": "D", "text": "có nguồn gốc từ Mông Cổ." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Cả Vương triều Hồi giáo Đê-li (do người Thổ theo Hồi giáo lập nên) và Vương triều Mô-gôn (do quý tộc gốc Mông Cổ - Đột Quyết lập nên) đều là những vương triều ngoại tộc cai trị Ấn Độ."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 9. Vị vua kiệt xuất nhất của Vương triều Mô-gôn là ai?",
+          "options": [
+            { "id": "a", "label": "A", "text": "San-đra Gúp-ta I." },
+            { "id": "b", "label": "B", "text": "A-cơ-ba." },
+            { "id": "c", "label": "C", "text": "Bra-man." },
+            { "id": "d", "label": "D", "text": "Pháp Hiển." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Hoàng đế A-cơ-ba (trị vì 1556 – 1605) là vị vua kiệt xuất nhất của Vương triều Mô-gôn; ông thực hiện nhiều chính sách tiến bộ về hành chính, thuế khóa và hòa hợp tôn giáo, đưa Ấn Độ phát triển ổn định."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 10. Hai bộ sử thi nổi tiếng nhất của Ấn Độ là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Krixna-Rađa và Mê-ga-đu-ta." },
+            { "id": "b", "label": "B", "text": "I-li-at và Ô-đi-xê." },
+            { "id": "c", "label": "C", "text": "Ra-ma-ya-na và Ma-ha-bha-ra-ta." },
+            { "id": "d", "label": "D", "text": "Xat-sai-a và Prit-si-cat." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Ra-ma-ya-na và Ma-ha-bha-ra-ta là hai bộ sử thi đồ sộ, nổi tiếng nhất của văn học Ấn Độ (I-li-at và Ô-đi-xê là sử thi Hy Lạp cổ đại)."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 11. Vì sao Ấn Độ lại được ví như một \"tiểu lục địa\"?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Vì quốc gia này có diện tích bằng toàn bộ các nước châu Á cộng lại." },
+            { "id": "b", "label": "B", "text": "Vì phía bắc bị ngăn cách bởi dãy Hi-ma-lay-a, ba mặt còn lại giáp biển." },
+            { "id": "c", "label": "C", "text": "Vì Ấn Độ không có giao thương với bất kì quốc gia nào khác." },
+            { "id": "d", "label": "D", "text": "Vì đây là một quốc gia hoàn toàn tách biệt nằm giữa Thái Bình Dương." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Ấn Độ nằm ở khu vực Nam Á với diện tích rộng lớn, phía bắc có dãy núi Hi-ma-lay-a hùng vĩ ngăn cách với phần còn lại của châu Á và ba mặt Đông, Tây, Nam giáp Ấn Độ Dương nên được ví như một \"tiểu lục địa\"."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 12. Đặc điểm nổi bật nhất trong tình hình xã hội dưới thời Vương triều Hồi giáo Đê-li là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đạt được sự hòa hợp tuyệt đối giữa các tầng lớp nhân dân." },
+            { "id": "b", "label": "B", "text": "Xóa bỏ hoàn toàn chế độ phân biệt đẳng cấp." },
+            { "id": "c", "label": "C", "text": "Sự phân biệt sắc tộc và tôn giáo làm bùng nổ mâu thuẫn dân tộc gay gắt." },
+            { "id": "d", "label": "D", "text": "Quyền lợi của các tín đồ Hin-đu giáo được ưu tiên hàng đầu." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Tầng lớp thống trị Hồi giáo Đê-li thực hiện chính sách kì thị, áp đặt Hồi giáo và phân biệt đối xử với người bản địa theo Hin-đu giáo, làm bùng nổ mâu thuẫn sắc tộc và tôn giáo sâu sắc."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 13. Hai vương quốc A-út-thay-a và Su-khô-thay là tiền thân của quốc gia nào ngày nay?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Cam-pu-chia." },
+            { "id": "b", "label": "B", "text": "Thái Lan." },
+            { "id": "c", "label": "C", "text": "Ma-lai-xi-a." },
+            { "id": "d", "label": "D", "text": "Lào." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Người Thái di cư xuống lưu vực sông Mê Nam và lập nên các vương quốc Su-khô-thay và A-út-thay-a, đặt nền móng hình thành quốc gia Thái Lan ngày nay."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 14. Chữ viết của phần lớn các dân tộc Đông Nam Á được hình thành dựa trên cơ sở",
+          "options": [
+            { "id": "a", "label": "A", "text": "chữ tượng hình của Ai Cập." },
+            { "id": "b", "label": "B", "text": "chữ Hán của Trung Quốc." },
+            { "id": "c", "label": "C", "text": "chữ Phạn của Ấn Độ." },
+            { "id": "d", "label": "D", "text": "chữ Nôm của Việt Nam." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Trên cơ sở tiếp thu chữ Phạn (và chữ Pa-li) của Ấn Độ, cư dân nhiều quốc gia Đông Nam Á như Chăm-pa, Khơ-me, Thái, Lào đã cải tiến để sáng tạo ra chữ viết riêng của dân tộc mình."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 15. Điểm chung trong nền kinh tế của các vương quốc phong kiến Đông Nam Á là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "mậu dịch hàng hải là ngành kinh tế chủ đạo." },
+            { "id": "b", "label": "B", "text": "phát triển công - thương nghiệp là chủ yếu." },
+            { "id": "c", "label": "C", "text": "kinh tế nông nghiệp trồng lúa nước là ngành chính." },
+            { "id": "d", "label": "D", "text": "chăn nuôi gia súc theo hình thức du mục là ngành chủ đạo." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Do điều kiện tự nhiên nhiệt đới ẩm gió mùa, nhiều đồng bằng châu thổ màu mỡ và hệ thống sông lớn, nông nghiệp trồng lúa nước là ngành kinh tế chính của hầu hết các vương quốc phong kiến Đông Nam Á."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 16. Trên cơ sở cải tiến chữ Hán (Trung Quốc), người Việt đã sáng tạo ra",
+          "options": [
+            { "id": "a", "label": "A", "text": "chữ Chăm cổ." },
+            { "id": "b", "label": "B", "text": "chữ Nôm." },
+            { "id": "c", "label": "C", "text": "chữ La-tinh." },
+            { "id": "d", "label": "D", "text": "chữ Khơ-me cổ." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Người Việt đã tiếp thu các thành tố chữ Hán và sáng tạo ra chữ Nôm để ghi lại tiếng nói của dân tộc mình, góp phần phát triển văn học chữ Nôm đặc sắc."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 17. Văn hóa Lào và Cam-pu-chia đều chịu ảnh hưởng sâu sắc của nền văn hóa nào dưới đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Trung Quốc." },
+            { "id": "b", "label": "B", "text": "Ấn Độ." },
+            { "id": "c", "label": "C", "text": "Đại Việt." },
+            { "id": "d", "label": "D", "text": "Ai Cập." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Văn hóa Lào và Cam-pu-chia chịu ảnh hưởng đậm nét của văn hóa Ấn Độ về tôn giáo (Phật giáo, Hin-đu giáo), chữ viết và nghệ thuật kiến trúc, điêu khắc."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 18. Nền tảng kinh tế cơ bản của các quốc gia phong kiến Đông Nam Á là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Nông nghiệp lúa nước." },
+            { "id": "b", "label": "B", "text": "Thủ công nghiệp." },
+            { "id": "c", "label": "C", "text": "Thương mại đường bộ." },
+            { "id": "d", "label": "D", "text": "Khai thác khoáng sản." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Nông nghiệp trồng lúa nước giữ vai trò nền tảng kinh tế cơ bản ở các quốc gia phong kiến Đông Nam Á, bên cạnh hoạt động thủ công nghiệp và giao lưu buôn bán đường biển."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 19. Tôn giáo nào được truyền bá và phổ biến ở Đông Nam Á từ thế kỉ XIII, dẫn đến việc xây dựng nhiều ngôi chùa mới?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phật giáo Đại thừa." },
+            { "id": "b", "label": "B", "text": "Phật giáo Tiểu thừa." },
+            { "id": "c", "label": "C", "text": "Nho giáo." },
+            { "id": "d", "label": "D", "text": "Đạo giáo." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Từ thế kỉ XIII, Phật giáo Tiểu thừa (Phật giáo Nguyên thủy) được truyền bá rộng rãi và trở thành tôn giáo phổ biến ở nhiều nước Đông Nam Á lục địa như Mi-an-ma, Thái Lan, Lào, Cam-pu-chia."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 20. Đầu thế kỉ XIII, đội quân nào đã mở rộng xâm lược xuống Đông Nam Á?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Quân Tống." },
+            { "id": "b", "label": "B", "text": "Quân Minh." },
+            { "id": "c", "label": "C", "text": "Quân Mông - Nguyên." },
+            { "id": "d", "label": "D", "text": "Quân Thanh." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Vào thế kỉ XIII, đế chế Mông - Nguyên mở rộng các cuộc chiến tranh xâm lược xuống Đông Nam Á, tác động mạnh mẽ tới quá trình thống nhất và hình thành các vương quốc mới trong khu vực."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc21",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 21. Nội dung nào dưới đây không phản ánh đúng sự phát triển kinh tế của Lào trong các thế kỉ XV - XVII?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Sản xuất nông nghiệp, thủ công nghiệp khá phát triển." },
+            { "id": "b", "label": "B", "text": "Phát triển mạnh về buôn bán, trao đổi qua đường biển." },
+            { "id": "c", "label": "C", "text": "Việc khai thác các sản vật quý được chú trọng." },
+            { "id": "d", "label": "D", "text": "Trao đổi, buôn bán vượt ra ngoài biên giới." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Lào là quốc gia nằm sâu trong lục địa, không giáp biển nên không phát triển mạnh về buôn bán đường biển; kinh tế Lan Xang chủ yếu phát triển nông nghiệp, thủ công nghiệp, khai thác sản vật quý và buôn bán với các nước láng giềng."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc22",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 22. Đâu là công trình kiến trúc Phật giáo biểu tượng của Lào, được công nhận là Di sản văn hóa thế giới vào năm 1992?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chùa Vàng." },
+            { "id": "b", "label": "B", "text": "Thạt Luổng." },
+            { "id": "c", "label": "C", "text": "Chùa hang A-gian-ta." },
+            { "id": "d", "label": "D", "text": "Đền Ăng-co Vát." }
+          ],
+          "correctOptionId": "b",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Đề nêu Thạt Luổng được công nhận là Di sản văn hóa thế giới năm 1992. Thông tin này có dấu hiệu không chính xác; Thạt Luổng là biểu tượng kiến trúc Phật giáo của Lào nhưng không nên giữ mệnh đề UNESCO 1992 làm căn cứ chấm tự động trước khi giáo viên xác nhận. Đáp án dự kiến tham khảo: B.",
+          "explanation": "Thạt Luổng (ở Viêng Chăn) là công trình kiến trúc Phật giáo tiêu biểu và là biểu tượng văn hóa của Lào. Tuy nhiên, chi tiết năm 1992 trong đề cần được giáo viên xác minh nên hệ thống tạm thời không chấm điểm tự động câu này."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc23",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 23. Nhóm cư dân sinh sống từ xa xưa tại lưu vực sông Mê Công (đất nước Lào) được gọi là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Người Lào Lùm." },
+            { "id": "b", "label": "B", "text": "Người Khơ-me." },
+            { "id": "c", "label": "C", "text": "Người Lào Thơng." },
+            { "id": "d", "label": "D", "text": "Người Chăm." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Chủ nhân đầu tiên sinh sống từ xa xưa ở đất nước Lào, gắn liền với lưu vực sông Mê Công là người Lào Thơng; đến thế kỉ XIII mới có thêm nhóm người Thái di cư đến (gọi là người Lào Lùm)."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc24",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 24. Lực lượng quân đội của Vương quốc Lan Xang bao gồm",
+          "options": [
+            { "id": "a", "label": "A", "text": "chỉ có quân thường trực của nhà vua." },
+            { "id": "b", "label": "B", "text": "lính đánh thuê từ các quốc gia láng giềng." },
+            { "id": "c", "label": "C", "text": "quân thường trực của nhà vua và quân địa phương." },
+            { "id": "d", "label": "D", "text": "lực lượng thủy binh và tượng binh." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Về tổ chức quân sự, Vương quốc Lan Xang xây dựng lực lượng quân đội khá hùng mạnh gồm quân thường trực của nhà vua kết hợp với quân ở các địa phương."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc25",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 25. Quần thể kiến trúc nào ở Việt Nam chịu ảnh hưởng đậm nét từ văn hóa Hin-đu của Ấn Độ?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chùa Một Cột." },
+            { "id": "b", "label": "B", "text": "Ngọ Môn (Huế)." },
+            { "id": "c", "label": "C", "text": "Tháp Phổ Minh." },
+            { "id": "d", "label": "D", "text": "Thánh địa Mỹ Sơn." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Thánh địa Mỹ Sơn (Quảng Nam) là quần thể đền tháp Chăm-pa chịu ảnh hưởng sâu sắc của kiến trúc và tôn giáo Hin-đu Ấn Độ."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc26",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 26. Cho các dữ liệu sau:\n- Là công trình kiến trúc Phật giáo; gồm 31 hang động, chủ yếu được xây dựng từ thế kỉ IV đến thế kỉ VIII.\n- Năm 1983, công trình này được UNESCO công nhận là Di sản văn hóa thế giới.\nNhững dữ liệu trên đề cập đến công trình kiến trúc nào của Ấn Độ?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đền Kha-giu-ha-rô." },
+            { "id": "b", "label": "B", "text": "Đền Tát-ma-han." },
+            { "id": "c", "label": "C", "text": "Bảo tháp San-chi." },
+            { "id": "d", "label": "D", "text": "Chùa hang A-gian-ta." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Chùa hang A-gian-ta là quần thể kiến trúc Phật giáo nổi tiếng của Ấn Độ gồm hàng chục hang động đục vào vách núi đá với nhiều tượng Phật và bích họa đặc sắc, được UNESCO công nhận là Di sản văn hóa thế giới năm 1983."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc27",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 27. Vương quốc Pa-gan là tiền thân của quốc gia nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Lào." },
+            { "id": "b", "label": "B", "text": "Mi-an-ma." },
+            { "id": "c", "label": "C", "text": "Cam-pu-chia." },
+            { "id": "d", "label": "D", "text": "Ma-lai-xi-a." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Vương quốc Pa-gan hình thành ở lưu vực sông I-ra-oa-đi từ nửa sau thế kỉ XI là tiền thân của quốc gia Mi-an-ma ngày nay."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc28",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 28. Vương triều nào đã thống nhất được In-đô-nê-xi-a?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Xu-ma-tơ-ra." },
+            { "id": "b", "label": "B", "text": "Xu-la-vê-di." },
+            { "id": "c", "label": "C", "text": "Mô-giô-pa-hít." },
+            { "id": "d", "label": "D", "text": "Ca-li-man-tan." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Cuối thế kỉ XIII, nhiều nước nhỏ trên hai đảo Xu-ma-tơ-ra và Gia-va đã được thống nhất dưới thời Vương triều Mô-giô-pa-hít, đặt cơ sở cho quốc gia In-đô-nê-xi-a."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc29",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 29. Từ thế kỉ XIII, người Thái di cư từ phía bắc xuống phía nam đã dẫn tới sự hình thành của hai quốc gia nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Cham-pa và Su-khô-thay." },
+            { "id": "b", "label": "B", "text": "Su-khô-thay và Lan Xang." },
+            { "id": "c", "label": "C", "text": "Pa-gan và Cham-pa." },
+            { "id": "d", "label": "D", "text": "Mô-giô-pa-hít và Gia-va." }
+          ],
+          "correctOptionId": null,
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Câu hỏi hỏi hai quốc gia hình thành do người Thái di cư xuống phía nam. Theo nội dung kiến thức, cặp thường được nêu là Su-khô-thay và A-út-thay-a, nhưng không có phương án này; phương án B lại ghép Su-khô-thay với Lan Xang. Không chấm tự động câu này; cần giáo viên rà soát phương án chính thức.",
+          "explanation": "Trong kiến thức bài 6, người Thái di cư xuống phía nam đã lập ra hai vương quốc Su-khô-thay và A-út-thay-a (tiền thân của Thái Lan), đồng thời một bộ phận di cư sang Lào góp phần hình thành Vương quốc Lan Xang. Vì phương án chưa khớp cặp Su-khô-thay và A-út-thay-a, câu hỏi này chờ giáo viên xác nhận."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc30",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 30. “Con đường tơ lụa” là tuyến đường giao thương kết nối hai phương nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đông - Tây." },
+            { "id": "b", "label": "B", "text": "Đông - Nam." },
+            { "id": "c", "label": "C", "text": "Đông - Bắc." },
+            { "id": "d", "label": "D", "text": "Bắc - Tây." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "\"Con đường tơ lụa\" là mạng lưới giao thương nổi tiếng từ thời cổ - trung đại nối liền Trung Quốc ở phương Đông với khu vực Địa Trung Hải và châu Âu ở phương Tây."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc31",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 31. “Tứ đại phát minh” của Trung Quốc bao gồm các thành tựu về kĩ thuật nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thuốc nhuộm, mực in, giấy vẽ, đúc tiền." },
+            { "id": "b", "label": "B", "text": "Giấy, nghề in, la bàn, thuốc súng." },
+            { "id": "c", "label": "C", "text": "Luyện sắt, đúc đồng, chế tạo súng, giấy." },
+            { "id": "d", "label": "D", "text": "Bản đồ, giấy, đúc tiền, mực in." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"Tứ đại phát minh\" vĩ đại của người Trung Quốc thời cổ - trung đại gồm: kĩ thuật làm giấy, nghề in, la bàn và thuốc súng, có đóng góp to lớn đối với văn minh nhân loại."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc32",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 32. Cuối thế kỉ XIX, Ấn Độ trở thành thuộc địa của nước nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Pháp." },
+            { "id": "b", "label": "B", "text": "Anh." },
+            { "id": "c", "label": "C", "text": "Tây Ban Nha." },
+            { "id": "d", "label": "D", "text": "Đức." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Từ giữa thế kỉ XIX, thực dân Anh đẩy mạnh xâm lược và đặt ách thống trị trực tiếp, biến Ấn Độ thành thuộc địa quan trọng nhất của đế quốc Anh."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc33",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 33. Đến giữa thế kỉ XIX, quốc gia nào ở Đông Nam Á vẫn giữ được độc lập trước sự xâm lược của phương Tây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thái Lan." },
+            { "id": "b", "label": "B", "text": "Việt Nam." },
+            { "id": "c", "label": "C", "text": "Ma-lai-xi-a." },
+            { "id": "d", "label": "D", "text": "Phi-líp-pin." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Nhờ tiến hành cải cách đất nước và thực hiện chính sách ngoại giao mềm dẻo, Thái Lan (Xiêm) là quốc gia duy nhất ở Đông Nam Á giữ được nền độc lập trước làn sóng xâm lược của thực dân phương Tây."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc34",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 34. Vương quốc Cham-pa được thành lập tại vùng nào của Đông Nam Á?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Hạ lưu sông Mê Công." },
+            { "id": "b", "label": "B", "text": "Trung Bộ Việt Nam." },
+            { "id": "c", "label": "C", "text": "Hạ lưu sông Mê Nam." },
+            { "id": "d", "label": "D", "text": "Các đảo của In-đô-nê-xi-a." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Vương quốc Cham-pa ra đời trên vùng đất duyên hải miền Trung Việt Nam (Trung Bộ ngày nay), tồn tại và phát triển qua nhiều thế kỉ với nền văn hóa rực rỡ."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc35",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 35. Quốc gia Việt Nam ngày nay được xây dựng trên cơ sở của các quốc gia cổ đại nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Văn Lang, Phù Nam." },
+            { "id": "b", "label": "B", "text": "Âu Lạc, Cham-pa, Phù Nam." },
+            { "id": "c", "label": "C", "text": "Pa-gan, Cham-pa." },
+            { "id": "d", "label": "D", "text": "Phù Nam, Su-khô-thay, Lan Xang." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Lịch sử Việt Nam được hình thành và phát triển trên nền tảng các quốc gia cổ đại tiêu biểu trên lãnh thổ Việt Nam gồm: Văn Lang - Âu Lạc (ở Bắc Bộ và Bắc Trung Bộ), Cham-pa (ở Trung Bộ) và Phù Nam (ở Nam Bộ)."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc36",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 36. Diện tích rừng châu Phi suy giảm nghiêm trọng do đâu?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tốc độ khai thác quá nhanh." },
+            { "id": "b", "label": "B", "text": "Cháy rừng." },
+            { "id": "c", "label": "C", "text": "Khí hậu nóng." },
+            { "id": "d", "label": "D", "text": "Thiếu nước tưới tiêu." }
+          ],
+          "correctOptionId": "a",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Có thể có nhiều nguyên nhân làm suy giảm diện tích rừng (tốc độ khai thác quá nhanh và cháy rừng); phương án A là đáp án dự kiến tham khảo nhưng cần giáo viên đối chiếu nội dung bài học trước khi chấm tự động.",
+          "explanation": "Tài nguyên rừng ở châu Phi bị suy giảm nghiêm trọng chủ yếu do con người khai thác gỗ và đốt rừng làm nương rẫy với tốc độ quá nhanh (cùng tác động của cháy rừng). Câu hỏi này chờ giáo viên xác nhận đáp án chính thức."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc37",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 37. Đặc điểm nào sau đây không thuộc đặc điểm dân cư châu Phi?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Gia tăng nhanh." },
+            { "id": "b", "label": "B", "text": "Nạn đói." },
+            { "id": "c", "label": "C", "text": "Thu nhập cao." },
+            { "id": "d", "label": "D", "text": "Xung đột quân sự." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Các vấn đề dân cư - xã hội nổi cộm của châu Phi gồm tỉ lệ gia tăng dân số tự nhiên cao, nạn đói và xung đột quân sự. Đa số các nước châu Phi có thu nhập bình quân đầu người thấp nên \"Thu nhập cao\" không phải đặc điểm chung của châu Phi."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc38",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 38. Châu Á ngăn cách với châu Phi bởi kênh đào và biển nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Xuy-ê và biển Đỏ." },
+            { "id": "b", "label": "B", "text": "Xuy-ê và biển Đen." },
+            { "id": "c", "label": "C", "text": "Pa-na-ma và biển Đỏ." },
+            { "id": "d", "label": "D", "text": "Pa-na-ma và biển Đen." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Ở phía đông bắc, châu Phi tiếp giáp với châu Á qua eo đất Xuy-ê (nơi có kênh đào Xuy-ê) và ngăn cách bởi biển Đỏ."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc39",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 39. Ý nào sau đây không phải nguyên nhân chính dẫn đến sự kìm hãm sự phát triển kinh tế - xã hội châu Phi?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tỉ lệ gia tăng dân số cao." },
+            { "id": "b", "label": "B", "text": "Xung đột sắc tộc, tôn giáo thường xuyên xảy ra." },
+            { "id": "c", "label": "C", "text": "Trong thời gian dài chịu sự can thiệp nước ngoài." },
+            { "id": "d", "label": "D", "text": "Các thiên tai thường xuyên xảy ra." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Kinh tế - xã hội châu Phi chậm phát triển chủ yếu do tỉ lệ gia tăng dân số quá nhanh, xung đột sắc tộc - tôn giáo kéo dài và hậu quả của thời gian dài bị thực dân đô hộ, can thiệp từ bên ngoài."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc40",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 40. Khai thác, sử dụng và bảo vệ thiên nhiên ở môi trường nhiệt đới cần chú ý gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Xây dựng công trình thủy lợi." },
+            { "id": "b", "label": "B", "text": "Bảo vệ rừng và trồng rừng." },
+            { "id": "c", "label": "C", "text": "Chống khô hạn và hoang mạc hóa." },
+            { "id": "d", "label": "D", "text": "Diện tích hoang mạc ngày càng mở rộng." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Ở môi trường nhiệt đới châu Phi, việc chặt phá rừng và đốt nương rẫy diễn ra mạnh làm suy thoái đất và gia tăng hoang mạc hóa, do đó cần đặc biệt chú trọng bảo vệ rừng và trồng rừng."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc41",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 41. Khó khăn lớn nhất về vấn đề môi trường trong sử dụng thiên nhiên ở châu Phi là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ô nhiễm môi trường, nạn săn bắn động vật hoang dã." },
+            { "id": "b", "label": "B", "text": "Suy giảm tài nguyên rừng, nạn săn bắn động vật hoang dã." },
+            { "id": "c", "label": "C", "text": "Tốc độ hoang mạc hóa nhanh, suy giảm tài nguyên rừng." },
+            { "id": "d", "label": "D", "text": "Tài nguyên đất thoái hóa, nạn săn bắn động vật hoang dã." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Biến đổi khí hậu kết hợp khai thác thiếu bền vững khiến tốc độ hoang mạc hóa diễn ra nhanh và tài nguyên rừng suy giảm mạnh, gây khó khăn lớn cho sản xuất và đời sống ở châu Phi."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc42",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 42. Dạng địa hình chủ yếu của châu Phi là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đồng bằng châu thổ và núi cao." },
+            { "id": "b", "label": "B", "text": "Bồn địa và sơn nguyên." },
+            { "id": "c", "label": "C", "text": "Cao nguyên đá vôi và thung lũng." },
+            { "id": "d", "label": "D", "text": "Đồng bằng phù sa và đồi thấp." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Toàn bộ lục địa châu Phi có cấu trúc địa hình tương đối đơn giản, như một khối cao nguyên khổng lồ với các sơn nguyên xen kẽ các bồn địa lớn (như bồn địa Công-gô, bồn địa Sát...)."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc43",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 43. Do địa hình châu Phi chủ yếu là các cao nguyên lớn và bồn địa xen kẽ, các con sông ở đây có đặc điểm nổi bật nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Lòng sông rất nông và rộng khắp toàn bộ chiều dài." },
+            { "id": "b", "label": "B", "text": "Nước sông chảy rất chậm và êm đềm ở mọi đoạn." },
+            { "id": "c", "label": "C", "text": "Các con sông không có sự thay đổi mực nước giữa mùa mưa và mùa khô." },
+            { "id": "d", "label": "D", "text": "Có nhiều thác ghềnh (nhất là khi chảy từ cao nguyên xuống vùng thấp hoặc ven biển)." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Vì địa hình phân bậc gồm các sơn nguyên và bồn địa, các sông ở châu Phi thường có nhiều thác ghềnh khi vượt qua rìa cao nguyên xuống vùng thấp hoặc đổ ra biển, gây khó khăn cho giao thông đường thủy nhưng giàu tiềm năng thủy điện."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc44",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 44. Hoang mạc Xa-ha-ra nằm ở khu vực nào của châu Phi?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bắc Phi." },
+            { "id": "b", "label": "B", "text": "Trung Phi." },
+            { "id": "c", "label": "C", "text": "Nam Phi." },
+            { "id": "d", "label": "D", "text": "Đông Phi." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Hoang mạc Xa-ha-ra — hoang mạc nhiệt đới lớn nhất thế giới — nằm trải rộng trên khu vực Bắc Phi."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc45",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 45. Đâu không phải là đặc điểm khai thác, sử dụng và bảo vệ thiên nhiên ở môi trường xích đạo?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Các vùng chuyên canh cây công nghiệp theo quy mô lớn." },
+            { "id": "b", "label": "B", "text": "Nhiệt độ và độ ẩm cao." },
+            { "id": "c", "label": "C", "text": "Tầng mùn trong đất dễ bị nước mưa rửa trôi." },
+            { "id": "d", "label": "D", "text": "Hình thành vùng trồng cây ăn quả và cây lương thực." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"Nhiệt độ và độ ẩm cao\" là đặc điểm tự nhiên (khí hậu) của môi trường xích đạo ẩm, không phải hoạt động hay hệ quả trực tiếp của phương thức khai thác, sử dụng và bảo vệ thiên nhiên."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc46",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 46. Dân số đông, tăng nhanh cùng với số người trong độ tuổi lao động chiếm tỉ lệ cao đã tạo ra nhiều áp lực đối với vấn đề gì ở châu Phi?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Xung đột quân sự." },
+            { "id": "b", "label": "B", "text": "Giải quyết việc làm, đói nghèo." },
+            { "id": "c", "label": "C", "text": "Cạn kiệt tài nguyên." },
+            { "id": "d", "label": "D", "text": "Ô nhiễm môi trường." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Khi kinh tế phát triển chậm mà dân số tăng nhanh và lực lượng lao động đông, châu Phi chịu sức ép rất lớn về giải quyết việc làm, nâng cao thu nhập và xóa đói giảm nghèo."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc47",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 47. Nguyên nhân dẫn đến thiếu hụt lương thực ở châu Phi là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tăng dân số nhanh." },
+            { "id": "b", "label": "B", "text": "Đất chật người đông." },
+            { "id": "c", "label": "C", "text": "Điều kiện canh tác hạn chế, xung đột vũ trang." },
+            { "id": "d", "label": "D", "text": "Khí hậu quá nóng." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Nạn đói và thiếu hụt lương thực ở nhiều nước châu Phi bắt nguồn trực tiếp từ điều kiện canh tác lạc hậu, hạn hán kéo dài kết hợp với các cuộc xung đột vũ trang làm gián đoạn sản xuất và phân phối lương thực."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc48",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 48. Để bảo vệ tầng mùn trong đất ở môi trường xích đạo cần phải làm gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Xây dựng công trình thủy lợi." },
+            { "id": "b", "label": "B", "text": "Cải tạo đất bằng biện pháp tăng canh, gối vụ." },
+            { "id": "c", "label": "C", "text": "Bảo vệ rừng và trồng rừng." },
+            { "id": "d", "label": "D", "text": "Xây dựng các khu bảo tồn thiên nhiên." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Ở môi trường xích đạo lượng mưa rất lớn, dễ làm rửa trôi tầng mùn nếu đất bị trơ trọi. Bảo vệ rừng và trồng rừng giúp giữ tán che phủ, hạn chế xói mòn và bảo vệ tầng mùn hiệu quả."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc49",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 49. Các nước ngoài can thiệp vào các nước châu Phi do đâu?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Dân số đông, tỉ lệ gia tăng tự nhiên cao." },
+            { "id": "b", "label": "B", "text": "Nạn đói." },
+            { "id": "c", "label": "C", "text": "Nhiều di tích lịch sử." },
+            { "id": "d", "label": "D", "text": "Xung đột quân sự." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Tình trạng bất ổn và các cuộc xung đột quân sự kéo dài ở nhiều quốc gia châu Phi thường tạo điều kiện hoặc cái cớ để các nước bên ngoài can thiệp vào công việc nội bộ của khu vực."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc50",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 50. Các môi trường tự nhiên châu Phi nằm đối xứng qua xích đạo là do đâu?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Khí hậu nóng, thời tiết ổn định." },
+            { "id": "b", "label": "B", "text": "Đường xích đạo đi qua gần chính giữa lãnh thổ châu lục." },
+            { "id": "c", "label": "C", "text": "Biển và đại dương bao bọc xung quanh." },
+            { "id": "d", "label": "D", "text": "Cấu trúc địa hình tương đối đơn giản." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Châu Phi trải dài cân đối từ khoảng 37°B đến 35°N nên đường Xích đạo đi qua gần chính giữa lãnh thổ, làm cho các đới khí hậu và môi trường tự nhiên phân bố đối xứng qua Xích đạo."
+        },
+        {
+          "id": "l7-lsdl-chk1-es1",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 1. Ấn Độ thời phong kiến trải qua các vương triều tiêu biểu nào? Theo em, vương triều nào phát triển thịnh đạt nhất? Trình bày những biểu hiện của sự phát triển của vương triều đó.",
+          "sampleAnswer": "1. Các vương triều phong kiến tiêu biểu ở Ấn Độ:\n- Vương triều Gúp-ta (thế kỉ IV – VI).\n- Vương triều Hồi giáo Đê-li (thế kỉ XIII – đầu thế kỉ XVI).\n- Vương triều Mô-gôn (thế kỉ XVI – giữa thế kỉ XIX).\n\n2. Vương triều phát triển thịnh đạt nhất:\n- Theo em, Vương triều Gúp-ta được coi là thời kì phát triển hoàng kim (thịnh đạt nhất) trong lịch sử phong kiến Ấn Độ (học sinh cũng có thể chọn Vương triều Mô-gôn thời A-cơ-ba nếu phân tích đúng trọng tâm).\n\n3. Biểu hiện sự phát triển của Vương triều Gúp-ta:\n- Chính trị: Thống nhất hầu hết vùng Bắc Ấn, giữ được ổn định và hòa bình lâu dài.\n- Kinh tế: Nông nghiệp phát triển nhờ mở rộng thủy lợi; thủ công nghiệp (luyện kim, dệt vải, chế tác ngà voi...) và thương mại đường bộ, đường biển rất sầm uất.\n- Văn hóa: Đạt nhiều thành tựu rực rỡ trên mọi lĩnh vực như chữ Phạn, văn học cổ điển (sử thi, thơ ca của Ca-li-đa-sa), kiến trúc và điêu khắc Phật giáo – Hin-đu giáo (tiêu biểu là chùa hang A-gian-ta), cùng những phát minh khoa học (chữ số 0, toán học, thiên văn học, y học...).",
+          "keyPoints": [
+            "Kể đúng 3 vương triều tiêu biểu: Gúp-ta, Hồi giáo Đê-li, Mô-gôn.",
+            "Lựa chọn được vương triều phát triển thịnh đạt nhất (Vương triều Gúp-ta là thời kì phát triển hoàng kim).",
+            "Trình bày đầy đủ các biểu hiện về chính trị ổn định, kinh tế phát triển và thành tựu văn hóa rực rỡ (chữ viết, văn học, kiến trúc, khoa học)."
+          ],
+          "explanation": "Hướng dẫn trả lời: Chia bài làm thành 3 ý rõ ràng theo đúng 3 yêu cầu của câu hỏi: (1) Liệt kê 3 vương triều; (2) Khẳng định vương triều thịnh đạt nhất; (3) Nêu cụ thể biểu hiện trên ba mặt chính trị, kinh tế và văn hóa bám sát nội dung bài 5 SGK."
+        },
+        {
+          "id": "l7-lsdl-chk1-es2",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 2. Kinh tế Trung Quốc thời Minh - Thanh có điểm gì mới so với thời Đường?",
+          "sampleAnswer": "So với thời Đường, kinh tế Trung Quốc thời Minh - Thanh có những bước phát triển mới, mang tính bước ngoặt:\n- Về thủ công nghiệp: Xuất hiện các xưởng sản xuất quy mô lớn với trình độ chuyên môn hóa cao và có sử dụng lao động làm thuê (thuê nhiều nhân công), hình thành mầm mống của quan hệ sản xuất tư bản chủ nghĩa ở các trung tâm gốm sứ, dệt lụa, luyện kim.\n- Về thương nghiệp: Buôn bán trong nước và ngoại thương phát triển mạnh mẽ. Nhiều đô thị và thương cảng lớn như Quảng Châu, Phúc Kiến trở thành những trung tâm buôn bán sầm uất, giao thương nhộn nhịp với thương nhân quốc tế.",
+          "keyPoints": [
+            "Thủ công nghiệp: xuất hiện các xưởng sản xuất lớn, chuyên môn hóa cao và thuê nhiều nhân công lao động (mầm mống quan hệ sản xuất mới).",
+            "Thương nghiệp: phát triển mạnh; các thương cảng như Quảng Châu, Phúc Kiến trở thành trung tâm buôn bán, giao thương quốc tế sầm uất."
+          ],
+          "explanation": "Hướng dẫn trả lời: Học sinh cần tập trung làm nổi bật điểm mới (không kể chung chung giống thời Đường) trên 2 lĩnh vực chính là Thủ công nghiệp (xưởng lớn, chuyên môn hóa, thuê nhân công) và Thương nghiệp (các thương cảng giao thương quốc tế như Quảng Châu, Phúc Kiến)."
+        },
+        {
+          "id": "l7-lsdl-chk1-es3",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 3. Nhiều quốc gia Đông Nam Á sáng tạo ra chữ viết riêng có ý nghĩa như thế nào?",
+          "sampleAnswer": "Việc nhiều quốc gia Đông Nam Á tiếp thu văn tự bên ngoài (chữ Phạn, chữ Hán) để cải tiến và sáng tạo ra chữ viết riêng (như chữ Chăm cổ, chữ Khơ-me cổ, chữ Nôm...) có ý nghĩa to lớn:\n- Góp phần bảo tồn, phát triển ngôn ngữ và giữ gìn bản sắc văn hóa độc đáo của mỗi dân tộc.\n- Tạo điều kiện thuận lợi để ghi chép lịch sử, sáng tác các tác phẩm văn học dân tộc, truyền bá tri thức, khoa học – kĩ thuật từ thế hệ này sang thế hệ khác.\n- Phục vụ hiệu quả cho hoạt động hành chính, ban hành luật pháp và quản lí nhà nước của các vương quốc phong kiến.",
+          "keyPoints": [
+            "Góp phần bảo tồn và phát triển ngôn ngữ, khẳng định bản sắc văn hóa dân tộc.",
+            "Tạo điều kiện ghi chép lịch sử, sáng tác văn học, lưu truyền tri thức và phục vụ công tác quản lí xã hội."
+          ],
+          "explanation": "Hướng dẫn trả lời: Nêu rõ hai nhóm ý nghĩa cốt lõi: ý nghĩa về mặt giữ gìn bản sắc văn hóa – ngôn ngữ dân tộc và ý nghĩa thực tiễn trong việc ghi chép sử sách, sáng tác văn học, truyền bá tri thức và quản lí đất nước."
+        },
+        {
+          "id": "l7-lsdl-chk1-es4",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 4. Trình bày đặc điểm vị trí địa lí, hình dạng và kích thước châu Phi. Vì sao Việt Nam có cùng vĩ độ với hoang mạc Xa-ha-ra (Bắc Phi) nhưng khí hậu lại không bị khô hạn như Bắc Phi?",
+          "sampleAnswer": "1. Đặc điểm vị trí địa lí, hình dạng và kích thước châu Phi:\n- Vị trí địa lí: Lãnh thổ kéo dài từ khoảng 37°B đến 35°N, phần lớn nằm giữa hai chí tuyến và đường Xích đạo đi qua gần chính giữa. Châu Phi tiếp giáp với Địa Trung Hải, biển Đỏ, Đại Tây Dương, Ấn Độ Dương và nằm gần châu Á, châu Âu.\n- Hình dạng: Có dạng hình khối rõ rệt, đường bờ biển ít bị chia cắt, rất ít vịnh biển và bán đảo lớn.\n- Kích thước: Diện tích khoảng 30,3 triệu km², là châu lục lớn thứ ba trên thế giới (sau châu Á và châu Mỹ).\n\n2. Giải thích vì sao Việt Nam cùng vĩ độ với hoang mạc Xa-ha-ra nhưng không bị khô hạn như Bắc Phi:\n- Khí hậu một khu vực không chỉ phụ thuộc vào vĩ độ mà còn chịu chi phối của hoàn lưu khí quyển, vị trí gần hay xa biển, địa hình và dòng biển.\n- Bắc Phi (Xa-ha-ra) quanh năm chịu ảnh hưởng của đai áp cao cận chí tuyến và gió Tín phong khô thổi từ lục địa Á - Âu sang; phía tây lại có dòng biển lạnh Ca-na-ri chảy ven bờ kết hợp diện tích lục địa rộng lớn làm hơi ẩm biển khó vào sâu.\n- Ngược lại, Việt Nam nằm ở rìa phía đông lục địa Á - Âu, giáp Biển Đông rộng lớn nên chịu ảnh hưởng mạnh mẽ của gió mùa và lượng ẩm dồi dào từ biển thổi vào, dẫn đến lượng mưa lớn và khí hậu nhiệt đới ẩm gió mùa, không bị khô hạn như Bắc Phi.",
+          "keyPoints": [
+            "Vị trí địa lí: kéo dài khoảng 37°B đến 35°N; tiếp giáp Địa Trung Hải, biển Đỏ, Đại Tây Dương, Ấn Độ Dương; gần châu Á, châu Âu.",
+            "Hình dạng và kích thước: dạng khối rõ rệt, bờ biển ít bị chia cắt; diện tích khoảng 30,3 triệu km² (lớn thứ ba thế giới).",
+            "Giải thích sự khác biệt khí hậu: không chỉ xét vĩ độ; Việt Nam chịu tác động của gió mùa và nguồn ẩm từ Biển Đông, còn Bắc Phi chịu ảnh hưởng áp cao cận chí tuyến, gió Tín phong khô và dòng biển lạnh ven bờ tây."
+          ],
+          "explanation": "Hướng dẫn trả lời: Phần 1 trình bày đủ 3 mục (vị trí – tiếp giáp, hình dạng, kích thước kèm số liệu 37°B – 35°N và 30,3 triệu km²). Phần 2 cần đối chiếu nguyên nhân gây mưa/ẩm ở Việt Nam (gió mùa, giáp Biển Đông) với nguyên nhân gây khô hạn ở Bắc Phi (áp cao cận chí tuyến, gió khô, dòng biển lạnh, hình khối)."
+        },
+        {
+          "id": "l7-lsdl-chk1-es5",
+          "type": "essay",
+          "isSample": false,
+          "prompt": "Câu 5. Trình bày khái quát đặc điểm khí hậu châu Phi. Giải thích tại sao châu Phi có khí hậu khô nóng bậc nhất thế giới?",
+          "sampleAnswer": "1. Khái quát đặc điểm khí hậu châu Phi:\n- Châu Phi có khí hậu nóng quanh năm và khô hạn, nhiều nơi có lượng mưa rất ít.\n- Nhờ đường Xích đạo đi qua gần chính giữa nên các đới khí hậu phân bố tương đối đối xứng qua Xích đạo, gồm: khí hậu xích đạo ẩm, khí hậu nhiệt đới, khí hậu hoang mạc và khí hậu cận nhiệt.\n\n2. Giải thích tại sao châu Phi có khí hậu khô nóng bậc nhất thế giới:\n- Vị trí địa lí: Phần lớn lãnh thổ nằm giữa hai chí tuyến (trong vòng đai nóng), nhận được lượng bức xạ Mặt Trời quanh năm lớn.\n- Kích thước và hình dạng: Châu Phi là một khối lục địa khổng lồ, bờ biển ít bị chia cắt và ít vũng vịnh ăn sâu nên ảnh hưởng điều hòa của biển và đại dương khó xâm nhập sâu vào nội địa.\n- Hoàn lưu khí quyển và dòng biển: Nhiều khu vực rộng lớn chịu tác động thường xuyên của các khối khí áp cao cận chí tuyến và gió Tín phong khô; ven bờ có nhiều dòng biển lạnh (như Ca-na-ri, Ben-ghê-la) làm giảm khả năng bốc hơi và gây mưa, khiến diện tích hoang mạc mở rộng (đặc biệt là Xa-ha-ra).",
+          "keyPoints": [
+            "Đặc điểm khí hậu: nóng và khô; các đới khí hậu phân bố tương đối đối xứng qua Xích đạo (xích đạo ẩm, nhiệt đới, hoang mạc, cận nhiệt).",
+            "Nguyên nhân khô nóng: phần lớn lãnh thổ nằm giữa hai chí tuyến; hình dạng khối, bờ biển ít bị chia cắt nên ảnh hưởng của biển khó vào sâu nội địa.",
+            "Tác động của hoàn lưu áp cao cận chí tuyến, gió khô và các dòng biển lạnh ven bờ khiến diện tích hoang mạc rộng lớn."
+          ],
+          "explanation": "Hướng dẫn trả lời: Chia bài làm rõ 2 phần: (1) Khái quát tính chất chung của khí hậu châu Phi và quy luật phân bố đối xứng qua Xích đạo của 4 đới khí hậu; (2) Giải thích đủ các nhân tố tác động: vĩ độ (nằm giữa hai chí tuyến), hình khối/bờ biển ít cắt xẻ, áp cao cận chí tuyến và dòng biển lạnh."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-lsdl-giua-hk2",
+      "gradeId": "lop-7",
+      "subjectId": "lich-su-dia-li",
+      "termId": "giua-hk2",
+      "title": "Đề mẫu thử nghiệm — Lịch sử và Địa lí 7 (Giữa học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Giữa học kỳ II môn Lịch sử và Địa lí Lớp 7.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-lsdl-ghk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án C cho câu hỏi trắc nghiệm Giữa HK II môn Lịch sử và Địa lí 7.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C (đáp án đúng mẫu)." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là C."
+        },
+        {
+          "id": "l7-lsdl-ghk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Chọn Đúng hoặc Sai cho từng phát biểu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử học phần Giữa HK II."
+        },
+        {
+          "id": "l7-lsdl-ghk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Giữa HK II môn Lịch sử và Địa lí 7.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Lịch sử và Địa lí 7 — Giữa học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Trọng tâm kiến thức.",
+            "Ý chính mẫu 2: So sánh đối chiếu."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-lsdl-cuoi-hk2",
+      "gradeId": "lop-7",
+      "subjectId": "lich-su-dia-li",
+      "termId": "cuoi-hk2",
+      "title": "Đề mẫu thử nghiệm — Lịch sử và Địa lí 7 (Cuối học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Cuối học kỳ II môn Lịch sử và Địa lí Lớp 7.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-lsdl-chk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án A cho câu hỏi trắc nghiệm Cuối HK II môn Lịch sử và Địa lí 7.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A (đáp án đúng mẫu)." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là A."
+        },
+        {
+          "id": "l7-lsdl-chk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Kiểm tra các phát biểu mẫu sau:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Dữ liệu kiểm thử Cuối học kỳ II."
+        },
+        {
+          "id": "l7-lsdl-chk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Cuối HK II môn Lịch sử và Địa lí 7.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Lịch sử và Địa lí 7 — Cuối học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Tổng hợp kiến thức.",
+            "Ý chính mẫu 2: Tự đánh giá mức độ hiểu bài."
+          ],
+          "explanation": "Giải thích mẫu: Dữ liệu kiểm thử phần tự luận."
+        }
+      ]
+    }
+  ]
+}

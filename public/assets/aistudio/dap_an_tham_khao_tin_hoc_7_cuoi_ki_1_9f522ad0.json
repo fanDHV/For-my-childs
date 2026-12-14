@@ -1,0 +1,381 @@
+{
+  "subject": "Tin học 7",
+  "semester": "Cuối học kì I, năm học 2026–2027",
+  "source": "Tin7 .pdf (bản scan 5 trang)",
+  "provisional": true,
+  "structure": {
+    "multiple_choice": 50,
+    "essay": 8
+  },
+  "multiple_choice": [
+    {
+      "question": 1,
+      "answer": "A",
+      "explanation": "Máy chiếu đưa thông tin từ máy tính ra ngoài nên là thiết bị ra.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 2,
+      "answer": "B",
+      "explanation": "Bàn phím là thiết bị nhập phổ biến để đưa chữ và số vào máy tính.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 3,
+      "answer": "D",
+      "explanation": "Bàn phím và chuột đều là thiết bị nhập.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 4,
+      "answer": "A",
+      "explanation": "Loa thông minh ngoài phát âm thanh còn có thể trao đổi dữ liệu/nhận lệnh qua mạng.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 5,
+      "answer": "C",
+      "explanation": "Màn hình cảm ứng vừa hiển thị thông tin vừa nhận thao tác chạm.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 6,
+      "answer": "D",
+      "explanation": "Paint là phần mềm ứng dụng; Windows 11, macOS và Android là hệ điều hành.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 7,
+      "answer": "B",
+      "explanation": ".exe thường là phần mở rộng của tệp chương trình thực thi.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 8,
+      "answer": "B",
+      "explanation": ".mp3 là định dạng tệp âm thanh.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 9,
+      "answer": "C",
+      "explanation": "Máy ảnh số đưa dữ liệu hình ảnh vào máy tính.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 10,
+      "answer": "C",
+      "explanation": "Windows Explorer là trình quản lí tệp, không phải hệ điều hành.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 11,
+      "answer": "B",
+      "explanation": "Tạo và chỉnh sửa tệp hình ảnh là chức năng của phần mềm ứng dụng, không phải chức năng cơ bản của hệ điều hành.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 12,
+      "answer": "C",
+      "explanation": "Máy quét số hóa hình ảnh/tài liệu để đưa vào máy tính.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 13,
+      "answer": "A",
+      "explanation": "Windows Media Player là phần mềm phát nhạc.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 14,
+      "answer": "D",
+      "explanation": "Mật khẩu có chữ hoa, chữ thường, số và kí tự đặc biệt mạnh hơn các chuỗi đơn giản.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 15,
+      "answer": "B",
+      "explanation": "Tìm kiếm nội dung bên trong tài liệu là chức năng của phần mềm ứng dụng xử lí văn bản.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 16,
+      "answer": null,
+      "explanation": "Thứ tự hợp lí về thao tác là lưu tệp (4), đóng tệp (2), ngắt kết nối thẻ nhớ an toàn (3), rồi tắt máy (1). Cần kiểm tra lại các phương án A–D vì ảnh scan bị khuất.",
+      "grading_status": "needs_teacher_review"
+    },
+    {
+      "question": 17,
+      "answer": "C",
+      "explanation": "Tên tệp Windows không được chứa kí tự ?.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 18,
+      "answer": "C",
+      "explanation": "Tham chiếu tương đối thay đổi từ hàng 4 sang hàng 10: =C10+D10/2. Lưu ý phương án B và C trong bản scan có vẻ trùng nội dung.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 19,
+      "answer": "B",
+      "explanation": "Tên tệp/thư mục nên dễ nhớ và phản ánh nội dung để tìm kiếm nhanh.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 20,
+      "answer": "B",
+      "explanation": "Không nhấp vào quảng cáo giật gân hoặc lời dụ dỗ kiếm tiền.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 21,
+      "answer": "D",
+      "explanation": "Nên sao lưu dữ liệu thường xuyên để giảm nguy cơ mất mát.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 22,
+      "answer": "D",
+      "explanation": "Microsoft Word là phần mềm soạn thảo văn bản.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 23,
+      "answer": "B",
+      "explanation": "Mạng xã hội là cộng đồng trực tuyến cho phép người dùng kết nối và tương tác.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 24,
+      "answer": "D",
+      "explanation": "Internet hỗ trợ tiếp thu kiến thức và kết nối với nhiều người; các lựa chọn còn lại mô tả rủi ro.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 25,
+      "answer": "D",
+      "explanation": ".docx là phần mở rộng phổ biến của tệp Word.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 26,
+      "answer": "A",
+      "explanation": "YouTube là nền tảng mạng xã hội/chia sẻ video.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 27,
+      "answer": "D",
+      "explanation": "Không nên dùng mạng xã hội để bình luận xấu hoặc xúc phạm người khác.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 28,
+      "answer": "A",
+      "explanation": "Giao điểm của hàng và cột là ô tính.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 29,
+      "answer": "B",
+      "explanation": "Các hàng được đánh số 1, 2, 3,... từ trên xuống.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 30,
+      "answer": "D",
+      "explanation": "Chọn một ô bằng cách nháy chuột vào ô đó.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 31,
+      "answer": "B",
+      "explanation": "Thông thường nhập dữ liệu gồm chọn ô, nhập dữ liệu, rồi nhấn Enter; đây là 3 thao tác. Tuy nhiên các lựa chọn trong bản scan cho thấy đáp án có thể là C (3), cần kiểm tra theo cách đếm trong SGK.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 32,
+      "answer": "C",
+      "explanation": "Ctrl+B bật/tắt định dạng chữ đậm.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 33,
+      "answer": "D",
+      "explanation": "Chỉnh sửa ảnh không phải chức năng chính của phần mềm bảng tính.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 34,
+      "answer": "D",
+      "explanation": "Trong Excel, phép nhân dùng * và phép chia dùng /.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 35,
+      "answer": "D",
+      "explanation": "Trước hết phải chọn ô cần nhập dữ liệu.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 36,
+      "answer": "D",
+      "explanation": "Excel có trang tính, thanh công thức, dải lệnh Formulas và bảng chọn Data.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 37,
+      "answer": null,
+      "explanation": "Cả A và D đều là cú pháp công thức Excel hợp lệ theo nội dung nhìn thấy trong bản scan; B và C dùng dấu : thay cho phép chia /. Câu hỏi có khả năng có hai đáp án đúng, cần giáo viên chỉnh.",
+      "grading_status": "needs_teacher_review"
+    },
+    {
+      "question": 38,
+      "answer": "A",
+      "explanation": "Vùng ô được chọn trong bảng tính có dạng hình chữ nhật.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 39,
+      "answer": "B",
+      "explanation": "Theo nội dung cơ bản thường học ở lớp 7, dữ liệu trong bảng tính gồm dữ liệu số và dữ liệu văn bản. Cần đối chiếu cách phân loại trong SGK đang dùng.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 40,
+      "answer": "B",
+      "explanation": "Công thức =2(3+5) thiếu dấu nhân; phải viết =2*(3+5).",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 41,
+      "answer": "A",
+      "explanation": "Dùng tham chiếu ô =(A1+B1)/C1 để kết quả tự cập nhật khi dữ liệu các ô thay đổi.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 42,
+      "answer": "C",
+      "explanation": "Hàm SUM dùng để tính tổng.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 43,
+      "answer": "D",
+      "explanation": "Một nhóm ô liền kề tạo thành hình chữ nhật được gọi là vùng dữ liệu.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 44,
+      "answer": "A",
+      "explanation": "Khi bị bắt nạt trên mạng, nên báo cho cha mẹ hoặc thầy cô đáng tin cậy để được hỗ trợ.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 45,
+      "answer": "B",
+      "explanation": "Trò chơi trực tuyến có nguy cơ gây nghiện nếu sử dụng quá mức.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 46,
+      "answer": "D",
+      "explanation": "Dữ liệu số thường được căn phải theo mặc định trong bảng tính.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 47,
+      "answer": "C",
+      "explanation": "Nghiện trò chơi trực tuyến có thể gây hại sức khỏe thể chất và tinh thần.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 48,
+      "answer": "B",
+      "explanation": "Merge & Center gộp các ô và căn giữa nội dung.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 49,
+      "answer": "D",
+      "explanation": "Hộp địa chỉ hiển thị địa chỉ ô hoặc vùng ô đang được chọn.",
+      "grading_status": "provisional"
+    },
+    {
+      "question": 50,
+      "answer": null,
+      "explanation": "Dấu phân cách tham số hàm phụ thuộc thiết lập vùng của phần mềm; Excel thường dùng dấu phẩy hoặc chấm phẩy tùy cấu hình. Cần đối chiếu phiên bản/thiết lập và đáp án dự kiến của giáo viên.",
+      "grading_status": "needs_teacher_review"
+    }
+  ],
+  "essay_reference_answers": [
+    {
+      "question": 1,
+      "topic": "Nêu các chức năng của phần mềm bảng tính",
+      "answer_points": [
+        "Lưu trữ và trình bày dữ liệu dưới dạng bảng.",
+        "Thực hiện tính toán tự động bằng công thức và hàm.",
+        "Sắp xếp, lọc và xử lí dữ liệu.",
+        "Tạo biểu đồ để minh họa dữ liệu trực quan."
+      ],
+      "note": "Đáp án định hướng theo kiến thức phần mềm bảng tính."
+    },
+    {
+      "question": 2,
+      "topic": "Có thể thay đổi cách căn lề mặc định không? Bằng lệnh nào?",
+      "answer": "Có. Chọn ô hoặc vùng ô cần định dạng, mở các lệnh căn lề (Alignment/Căn lề) trên thanh công cụ hoặc hộp thoại Format Cells, rồi chọn căn trái, căn giữa hoặc căn phải theo yêu cầu."
+    },
+    {
+      "question": 3,
+      "topic": "Xử lí đường link lạ kèm lời nhắn nhận quà",
+      "answer_points": [
+        "Không nhấn vào đường link và không tải tệp từ nguồn lạ.",
+        "Không cung cấp mật khẩu, mã OTP hoặc thông tin cá nhân.",
+        "Xác minh lại với người gửi qua kênh liên lạc khác vì tài khoản của bạn có thể bị giả mạo/chiếm quyền.",
+        "Báo cáo, chặn hoặc xóa tin nhắn đáng ngờ; hỏi cha mẹ/thầy cô khi cần."
+      ],
+      "explanation": "Đường link có thể dẫn đến trang giả mạo, mã độc hoặc lừa đảo lấy thông tin."
+    },
+    {
+      "question": 4,
+      "topic": "Giúp bạn có biểu hiện nghiện trò chơi trực tuyến",
+      "answer_points": [
+        "Trao đổi nhẹ nhàng, không chế giễu hay trách móc.",
+        "Khuyên bạn lập thời gian biểu và giới hạn thời gian chơi.",
+        "Khuyến khích tham gia thể thao, hoạt động ngoài trời và sinh hoạt cùng bạn bè/gia đình.",
+        "Nhờ cha mẹ, giáo viên hoặc người lớn đáng tin cậy hỗ trợ nếu tình trạng ảnh hưởng học tập, sức khỏe hoặc sinh hoạt."
+      ]
+    },
+    {
+      "question": 5,
+      "topic": "So sánh ba công thức tính tổng sản phẩm 5 ngày",
+      "answer": "Với các giá trị C3:C7 = 20, 17, 13, 9, 18, tổng là 77. Công thức =C3+C4+C5+C6+C7 cho kết quả đúng nhưng dài và phải sửa thủ công khi thêm/bớt ô. Công thức =SUM(C3;C4;C5;C6;C7) cũng cho kết quả 77 nếu thiết lập Excel dùng dấu chấm phẩy làm dấu phân cách đối số. Công thức =SUM(20;17;13;9;18) cũng cho 77 nhưng nhập trực tiếp các số nên không tự cập nhật khi dữ liệu trong bảng thay đổi. Cách gọn và dễ bảo trì nhất là =SUM(C3:C7), dù công thức này không được nêu trong ba ví dụ của đề."
+    },
+    {
+      "question": 6,
+      "topic": "Tạo bảng tính; tính tổng, điểm cao nhất và thấp nhất",
+      "answer": "Tạo các cột TT, Họ và tên, Điểm; nhập sáu dòng dữ liệu. Nếu điểm nằm trong C3:C8 thì dùng =SUM(C3:C8) để tính tổng, =MAX(C3:C8) để tìm điểm cao nhất và =MIN(C3:C8) để tìm điểm thấp nhất. Với các điểm 7,5; 9,0; 8,0; 8,5; 9,5; 10: tổng = 52,5; cao nhất = 10; thấp nhất = 7,5."
+    },
+    {
+      "question": 7,
+      "topic": "Kết quả các hàm",
+      "answer": "a) =SUM(1,3,\"Hà Nội\",\"Hưng Yên\",5) cho kết quả 9 vì SUM bỏ qua đối số dạng văn bản trong danh sách đối số. b) =MIN(2025,2026,\"One\",1) cho kết quả 1 vì MIN bỏ qua văn bản. c) =COUNT(1,2,5,7,9) cho kết quả 5 vì có năm đối số số."
+    },
+    {
+      "question": 8,
+      "topic": "So sánh ba công thức",
+      "answer": "Ba công thức cho kết quả bằng nhau nếu các ô C3:K3 chứa cùng dữ liệu: (a) cộng toàn bộ C3:K3; (b) cộng C3, tổng D3:J3 và K3; (c) cộng hai vùng C3:G3 và H3:K3. Cả ba đều tính tổng các ô từ C3 đến K3."
+    }
+  ],
+  "teacher_review_flags": [
+    "MC16: xác định đúng thứ tự thao tác là 4-2-3-1; phần lựa chọn A-D bị khuất ở mép ảnh nên không gán chữ cái.",
+    "MC18: hai phương án B và C có vẻ trùng công thức =C10+D10/2; giữ nguyên cảnh báo.",
+    "MC31: nội dung thao tác nhập dữ liệu có thể được đếm thành 3 bước; cần xác nhận đáp án theo SGK/giáo viên.",
+    "MC34: phương án A và C trên scan có vẻ trùng kí hiệu; đáp án đúng về kiến thức là * và / (phương án D thể hiện rõ).",
+    "MC37: A và D đều là công thức Excel hợp lệ; câu hỏi có thể có hai đáp án đúng.",
+    "MC39: đáp án B dựa trên phân loại dữ liệu số và văn bản thường dùng trong bài học; xác nhận theo SGK.",
+    "MC50: dấu phân cách tham số phụ thuộc thiết lập vùng/phiên bản Excel; cần giáo viên xác nhận.",
+    "MC14: phương án C chữ in hơi nhòe nhưng không ảnh hưởng đáp án mạnh nhất là D."
+  ]
+}

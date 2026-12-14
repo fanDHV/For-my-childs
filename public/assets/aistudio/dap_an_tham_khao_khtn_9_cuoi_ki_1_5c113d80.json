@@ -1,0 +1,291 @@
+{
+  "title": "Đề cương ôn tập cuối học kì I - Khoa học tự nhiên 9",
+  "school_year": "2026-2027",
+  "source_file": "ĐỀ CƯƠNG CKI - KHTN9 (26-27).docx",
+  "counts": {
+    "physics": {
+      "multiple_choice": 20,
+      "true_false_questions": 3,
+      "true_false_statements": 12,
+      "essay": 5
+    },
+    "chemistry": {
+      "multiple_choice": 19,
+      "true_false_questions": 1,
+      "true_false_statements": 20,
+      "essay": 10
+    },
+    "biology": {
+      "multiple_choice": 20,
+      "true_false_questions": 1,
+      "true_false_statements": 9,
+      "essay": 5
+    }
+  },
+  "answer_key": {
+    "physics_multiple_choice": {
+      "1": "B",
+      "2": "B",
+      "3": "B",
+      "4": "B",
+      "5": "B",
+      "6": "A",
+      "7": "B",
+      "8": "A",
+      "9": "C",
+      "10": "B",
+      "11": "B",
+      "12": "C",
+      "13": "A",
+      "14": "D",
+      "15": "B",
+      "16": "B",
+      "17": "C",
+      "18": "D",
+      "19": "A",
+      "20": "A"
+    },
+    "physics_true_false": {
+      "1": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "2": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "3": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    "chemistry_multiple_choice": {
+      "1": "B",
+      "2": "D",
+      "3": "B",
+      "4": "A",
+      "5": "C",
+      "6": "B",
+      "7": "A",
+      "8": "B",
+      "9": "D",
+      "10": "D",
+      "11": "B",
+      "12": "A",
+      "13": "C",
+      "14": "C",
+      "15": "A",
+      "16": "B",
+      "17": "D",
+      "18": {
+        "matching": {
+          "1": "c",
+          "2": "d",
+          "3": "e",
+          "4": "a"
+        }
+      },
+      "19": "B"
+    },
+    "chemistry_true_false": {
+      "20": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    "biology_multiple_choice": {
+      "1": "A",
+      "2": "A",
+      "3": "B",
+      "4": "A",
+      "5": "B",
+      "6": "B",
+      "7": "A",
+      "8": "B",
+      "9": "B",
+      "10": "C",
+      "11": "C",
+      "12": "D",
+      "13": "D",
+      "14": "C",
+      "15": "B",
+      "16": "D",
+      "17": "A",
+      "18": "B",
+      "19": "A",
+      "20": "D"
+    },
+    "biology_true_false": {
+      "1": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true
+      ]
+    }
+  },
+  "essay_reference_guidance": {
+    "physics": [
+      {
+        "id": 1,
+        "topic": "Lăng kính, góc lệch",
+        "guidance": "Dựa vào hình ở trang 3. Tia ló đi sát mặt BC nên góc ló tại mặt BC là 90° so với pháp tuyến; cần xác định góc chiết quang và góc tới từ hình để áp dụng hình học và định luật khúc xạ. Không đủ dữ kiện góc/chiết suất rõ ràng trong phần văn bản để chốt số nếu không đọc chính xác hình."
+      },
+      {
+        "id": 2,
+        "topic": "Dựng ảnh qua thấu kính",
+        "guidance": "Dựng hai tia đặc biệt (tia qua quang tâm truyền thẳng; tia song song trục chính sau khúc xạ qua tiêu điểm hoặc có đường kéo dài qua tiêu điểm). Giao điểm tia ló hoặc đường kéo dài xác định ảnh. Sáu hình ở trang 3 gồm thấu kính hội tụ và phân kì, vật ở các vị trí so với F."
+      },
+      {
+        "id": 3,
+        "topic": "Thấu kính hội tụ f=12 cm, d=15 cm, AB=2 cm",
+        "guidance": "Dùng 1/f=1/d+1/d'; d'=60 cm. Ảnh thật, ngược chiều; độ phóng đại |k|=d'/d=4 nên A'B'=8 cm."
+      },
+      {
+        "id": 4,
+        "topic": "Thấu kính hội tụ f=30 cm, ảnh thật d'=120 cm",
+        "guidance": "1/f=1/d+1/d' nên 1/d=1/30-1/120=1/40; khoảng cách vật d=40 cm."
+      },
+      {
+        "id": 5,
+        "topic": "Thấu kính phân kì f=12 cm, d=8 cm, AB=6 mm",
+        "guidance": "Lấy tiêu cự đại số f=-12 cm. 1/f=1/d+1/d' => d'=-4.8 cm. Ảnh ảo, cùng chiều; |k|=|d'/d|=0.6 nên A'B'=3.6 mm."
+      }
+    ],
+    "chemistry": [
+      {
+        "id": 1,
+        "topic": "Điều chế sắt từ hematite",
+        "guidance": "Phương pháp nhiệt luyện: Fe2O3 + 3CO -> 2Fe + 3CO2 (nhiệt độ cao)."
+      },
+      {
+        "id": 2,
+        "topic": "Điều chế kẽm từ ZnS",
+        "guidance": "2ZnS + 3O2 -> 2ZnO + 2SO2; ZnO + CO -> Zn + CO2."
+      },
+      {
+        "id": 3,
+        "topic": "Tính khối lượng Fe từ quặng 75% Fe2O3, 240 tấn, hiệu suất 90%",
+        "guidance": "m(Fe2O3)=180 tấn. Theo Fe2O3 -> 2Fe, mFe lý thuyết=180*(112/160)=126 tấn; thực tế=126*90%=113.4 tấn."
+      },
+      {
+        "id": 4,
+        "topic": "Sản xuất 54 tấn Al, hiệu suất 90%, quặng bauxite 60% Al2O3",
+        "guidance": "Khối lượng Al2O3 tinh khiết cần theo lý thuyết cho 54 tấn Al thực tế: 54/(0.90)*(102/54)=113.333... tấn Al2O3; quặng bauxite cần 113.333.../0.60=188.889 tấn."
+      },
+      {
+        "id": 5,
+        "topic": "Điện phân 1.53 tấn Al2O3, hiệu suất 96%",
+        "guidance": "mAl lý thuyết=1.53*(54/102)=0.81 tấn; thực tế=0.81*0.96=0.7776 tấn."
+      },
+      {
+        "id": 6,
+        "topic": "Lượng Fe2O3 để thu 1 tấn gang có 96.6% Fe",
+        "guidance": "Gang chứa 0.966 tấn Fe. Theo Fe2O3 -> 2Fe, mFe2O3=0.966*(160/112)=1.38 tấn."
+      },
+      {
+        "id": 7,
+        "topic": "Từ 2 tấn gang chứa 96% Fe thu thép 99% Fe",
+        "guidance": "Khối lượng Fe là 1.92 tấn. Khối lượng thép tối đa=1.92/0.99≈1.9394 tấn (nếu toàn bộ Fe được thu hồi)."
+      },
+      {
+        "id": 8,
+        "topic": "Hiệu suất khử 16 g Fe2O3 thu 8.96 g Fe",
+        "guidance": "Fe2O3 + 3CO -> 2Fe + 3CO2. mFe lý thuyết=16*(112/160)=11.2 g; hiệu suất=8.96/11.2*100%=80%."
+      },
+      {
+        "id": 9,
+        "topic": "20 tấn quặng 80% Fe2O3, hiệu suất 84%, gang 96% Fe",
+        "guidance": "mFe2O3=16 tấn; Fe lý thuyết=16*(112/160)=11.2 tấn; Fe thực tế=11.2*84%=9.408 tấn; gang=9.408/0.96=9.8 tấn."
+      },
+      {
+        "id": 10,
+        "topic": "194 kg quặng ZnS 80%, hiệu suất 85%",
+        "guidance": "mZnS=155.2 kg. Theo ZnS -> Zn, mZn lý thuyết=155.2*(65/97); thực tế nhân 85%."
+      }
+    ],
+    "biology": [
+      {
+        "id": 1,
+        "topic": "Tìm mạch DNA từ mRNA",
+        "guidance": "Từ mRNA 5'–A G U A U C G U–3', mạch mã hóa DNA tương ứng 5'–A G T A T C G T–3'; mạch khuôn bổ sung và ngược chiều 3'–T C A T A G C A–5'."
+      },
+      {
+        "id": 2,
+        "topic": "So sánh DNA và mRNA",
+        "guidance": "DNA thường gồm hai mạch xoắn kép, đường deoxyribose, base A-T-G-C, lưu giữ và truyền đạt thông tin di truyền. mRNA thường một mạch, đường ribose, base A-U-G-C, mang thông tin từ DNA đến ribosome làm khuôn tổng hợp protein."
+      },
+      {
+        "id": 3,
+        "topic": "DNA có 1200 cặp nucleotide, G=30% tổng số nucleotide",
+        "guidance": "Tổng nucleotide=2400; chiều dài=1200*0.34=408 nm. G=C=30%*2400=720 mỗi loại; A=T=480 mỗi loại. Liên kết H=2*480+3*720=3120."
+      },
+      {
+        "id": 4,
+        "topic": "Gene có 2346 liên kết H; hiệu số A với một loại nucleotide khác bằng 20% tổng số nucleotide",
+        "guidance": "Cần hiểu 'một loại nucleotide khác' là G/C theo quy tắc bổ sung. Gọi số cặp AT=x, GC=y: 2x+3y=2346; tổng nucleotide N=2(x+y), và |A-G|=0.2N. Từ đó giải hệ; đề chưa chỉ rõ loại nucleotide so sánh nên cần xác nhận cách hiểu trước khi chấm."
+      },
+      {
+        "id": 5,
+        "topic": "DNA dài 204 nm; mạch 1 có 15%A,18%G; mạch 2 có 20%G",
+        "guidance": "Số cặp nucleotide=204/0.34=600; mỗi mạch 600 nucleotide. Trên mạch 2 G=20%*600=120 nên mạch 1 C=120. Mạch 1 A=90, G=108. Suy ra mạch 1 T=600-90-108-120=282; mạch 2 bổ sung A=282,T=90,C=108,G=120. Toàn gene A=T=372; G=C=228."
+      }
+    ]
+  },
+  "review_required": [
+    {
+      "question": "Vật lí - Trắc nghiệm câu 2",
+      "issue": "Chiết suất tuyệt đối của môi trường trong suốt thường n≥1; phương án B (n>1) không bao quát chân không n=1, trong khi D (n>0) quá rộng. Cần xác nhận ngữ cảnh 'môi trường trong suốt' theo sách."
+    },
+    {
+      "question": "Vật lí - Trắc nghiệm câu 7",
+      "issue": "Đáp án B được chọn vì ánh sáng đỏ, vàng, tím là đơn sắc và không bị tán sắc thành dải; ánh sáng trắng mới bị tán sắc. Cách diễn đạt 'không bị lăng kính làm tán sắc' có thể cần phân biệt lệch tia với tán sắc."
+    },
+    {
+      "question": "Vật lí - Đúng/sai câu 1",
+      "issue": "Mệnh đề c liệt kê sáu màu, thiếu màu lam/xanh lam nếu dùng dải bảy màu chuẩn; tạm đánh Sai."
+    },
+    {
+      "question": "Hóa học - Trắc nghiệm câu 18",
+      "issue": "Câu ghép hợp kim có các mô tả đặc tính; đáp án tham khảo là (1)c, (2)d, (3)e, (4)a. Cần đối chiếu cách diễn đạt trong sách giáo khoa."
+    },
+    {
+      "question": "Sinh học - Trắc nghiệm câu 14",
+      "issue": "Cần xác nhận cụm 'mạch bổ sung 5’ AGCTTAGCA 3’' được hiểu là mạch mã hóa hay mạch bổ sung so với mạch khuôn. Đáp án tạm chọn C theo cách hiểu mạch mã hóa."
+    },
+    {
+      "question": "Sinh học - Tự luận câu 4",
+      "issue": "Cụm 'hiệu số giữa Adenine của gene với một loại nucleotide khác' không nêu rõ nucleotide nào; cần xác nhận trước khi giải duy nhất."
+    }
+  ],
+  "important_instruction": "Đây là đáp án tham khảo và hướng dẫn giải do AI xây dựng từ đề cương, không phải đáp án chính thức của nhà trường. Giữ nguyên toàn bộ câu hỏi, thứ tự, thuật ngữ và dữ liệu trong tệp gốc. Không tự ý sửa, thêm hoặc bỏ câu. Những câu gắn cờ cần giáo viên xác nhận không được chấm tự động."
+}

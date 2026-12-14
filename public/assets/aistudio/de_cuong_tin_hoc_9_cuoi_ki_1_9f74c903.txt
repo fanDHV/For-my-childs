@@ -1,0 +1,196 @@
+PHẠM VI KIẾN THỨC
+Bài 4. Một số vấn đề pháp lí về sử dụng dịch vụ Internet.
+Bài 5. Tìm hiểu phần mềm mô phỏng.
+Bài 6. Thực hành: Khai thác phần mềm mô phỏng.
+Bài 7. Trình bày thông tin trong trao đổi và hợp tác.
+Bài 8. Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác.
+NỘI DUNG ĐỀ CƯƠNG
+PHẦN I. CÂU HỎI TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN
+Khoanh tròn vào chữ cái đứng trước phương án trả lời đúng duy nhất cho mỗi câu hỏi dưới đây:
+Câu 1. Hành vi nào sau đây bị pháp luật nghiêm cấm khi sử dụng Internet?
+A. Chúc mừng sinh nhật bạn bè trên mạng xã hội.  B. Chia sẻ thông tin về lớp học lập trình trực tuyến.
+C. Phát tán phần mềm độc hại và virus máy tính.D. Trao đổi thông tin học tập cùng các bạn qua mạng.
+Câu 2. Việc học sinh quá lệ thuộc vào các công cụ Trí tuệ nhân tạo (AI) để làm bài tập gây ra tác động tiêu cực nào?
+A. Giảm khả năng tư duy và tự học của bản thân.	B. Làm hư hỏng toàn bộ phần cứng của máy tính.
+C. Làm mất hoàn toàn kết nối Internet của gia đình.	D. Tăng nguy cơ bị lây nhiễm virus vào thiết bị số.
+Câu 3. Phần mềm Trycolors giúp người học hạn chế hỏng màu thực tế nhờ chức năng nào?
+A. Biến đổi màu xỉn đục thành màu sắc ban đầu.	B. Thay đổi tỉ lệ màu và xem trước màu kết quả.
+C. Tự động trộn màu nước thực tế bằng máy móc.
+D. Cung cấp bộ màu vẽ thật miễn phí cho người dùng.
+Câu 4. Trong phần mềm MindMaple Lite, tệp sơ đồ tư duy mặc định được lưu với phần mở rộng nào?
+A. .docx     	B. .xlsx	C. .pptx     	D. .emm
+Câu 5. Trong mô phỏng chuyển hoá năng lượng PhET, thiết bị nào chuyển hoá năng lượng thành điện năng?
+A. Pin mặt trời và máy phát điện.	B. Bóng đèn sợi đốt và quạt điện.
+C. Vòi nước chảy và ấm nước sôi.	D. Bếp điện và bóng đèn compact.
+Câu 6. Phần mềm nào sau đây hỗ trợ chạy thử thuật toán dưới dạng sơ đồ khối trên máy tính?
+A. PhET Interactive Simulations. 	B. Flowgorithm.
+C. Trycolors Simulator.		D. Geometer’s Sketchpad.
+Câu 7. Nghị định nào sau đây hiện hành quy định về quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng?
+A. Luật Công nghệ thông tin 2006.	B. Nghị định số 72/2013/NĐ-CP.
+C. Nghị định số 147/2024/NĐ-CP.     	D. Nghị định số 67/2006/NĐ-CP.
+Câu 8. Trong phần mềm Geometer’s Sketchpad, tổ hợp phím tắt nào dùng để mở công cụ tính toán?
+A. Ctrl + C.	B. Ctrl + V.	C. Alt + =.	D. Shift + +.
+Câu 9. Hình thức nào cho phép mọi thành viên cùng chỉnh sửa đồng thời trên mạng?
+A. Trình bày trực tiếp trước nhóm.	B. Chia sẻ xem độc lập.
+C. Chia sẻ cập nhật độc lập.	D. Chia sẻ cộng tác theo thời gian thực.
+Câu 10. Ba màu cơ bản của hệ màu in ấn CMYK gồm những màu nào?
+A. Đỏ (Red), Lục (Green), Lam (Blue).         B. Xanh lơ (Cyan), Hồng sẫm (Magenta), Vàng (Yellow).
+C. Đỏ (Red), Vàng (Yellow), Lam (Blue).	D. Trắng (White), Đen (Black), Xám (Gray).
+Câu 11. Khi chọn người đạp xe, máy phát điện và bếp điện trên PhET, chuỗi chuyển hoá nào diễn ra?
+A. Nhiệt năng → Điện năng → Cơ năng.	B. Cơ năng → Điện năng → Nhiệt năng.
+C. Quang năng → Điện năng → Nhiệt năng.	D. Cơ năng → Nhiệt năng → Điện năng.
+Câu 12. Việc tự ý sử dụng hình ảnh hoặc giọng nói của người khác để tạo sản phẩm số giả mạo bằng AI vi phạm điều gì?
+A. Quyền sở hữu công nghiệp.	B. Quyền nhân thân và an toàn thông tin mạng.
+C. Quy định về bản quyền phần mềm máy tính.	D. Quy định về quản lí tài chính điện tử.
+Câu 13. Yêu cầu nào sau đây giúp đảm bảo chất lượng dữ liệu của công cụ trực quan?
+A. Sơ đồ tư duy chia tách thành nhiều trang.	B. Nội dung văn bản dài và cỡ chữ nhỏ.
+C. Hình ảnh sắc nét và xem được từ xa.	D. Màu chữ và màu nền hoàn toàn giống nhau.
+Câu 14. Để thể hiện tiến trình lịch sử máy tính trên bài trình chiếu, công cụ trực quan nào sau đây mang lại hiệu quả cao nhất?
+A. Bảng số liệu chi tiết nhiều cột.	B. Sơ đồ dòng thời gian (Timeline).
+C. Biểu đồ hình tròn phân đoạn.	D. Đoạn văn bản tường thuật đầy đủ.
+Câu 15. Trong phần mềm sơ đồ tư duy, thao tác nào bổ sung thông tin chi tiết cho một nhánh?
+A. Đính kèm tệp văn bản, hình ảnh, video, trang tính.
+B. Đổi màu nền và đường viền cho trang trình bày.
+C. Thay đổi kiểu dáng đường nối giữa các khối chữ.
+D. Thu nhỏ kích thước chữ của chủ đề trung tâm.
+Câu 16. Hành vi nào sau đây vi phạm quyền sở hữu trí tuệ khi tham gia môi trường số?
+A. Chia sẻ bài giảng trực tuyến do nhà trường đăng tải công khai.
+B. Tải phần mềm không có bản quyền về cài đặt và sử dụng.
+C. Tìm kiếm tài liệu học tập qua các trang web tìm kiếm tin cậy.
+D. Trích dẫn nguồn tài liệu tham khảo trong bài thuyết trình.
+Câu 17. Trong MindMaple Lite, lệnh nào dùng để đính kèm tệp vào nhánh sơ đồ tư duy?
+A. Insert/Hyperlink.	B. Insert/Picture.	C. Insert/Attachment.	D. Insert/Bookmark.
+Câu 18. Phát biểu nào sau đây nêu đúng một tác động tiêu cực của công nghệ kĩ thuật số đối với đời sống con người và xã hội?
+A. Rác thải từ các thiết bị công nghệ lỗi thời gây ô nhiễm môi trường.
+B. Giao dịch thương mại tăng nhanh nhờ các ứng dụng ngân hàng số.
+C. Mở ra nhiều cơ hội học tập trực tuyến cho mọi đối tượng người học.
+D. Giúp mọi việc trong lao động, giải trí diễn ra nhanh chóng, thuận tiện.
+Câu 19. Trong mô phỏng mạch điện PhET, ampe kế được mắc như thế nào?
+A. Mắc song song với hai đầu bóng đèn.	B. Mắc trực tiếp vào hai cực nguồn điện.
+C. Mắc nối tiếp với đoạn mạch cần đo.	D. Mắc song song với công tắc và pin.
+Câu 20. Trong Geometer’s Sketchpad, lệnh nào đo độ dài đoạn thẳng đã chọn?
+A. File/Open.	B. Number/Calculate.	C. Measure/Calculate. 	D. Measure/Length.
+Câu 21. Đăng địa chỉ nhà, biển số xe của người khác lên mạng khi chưa được đồng ý là hành vi nào?
+A. Vi phạm an ninh quốc gia.	B. Vi phạm quyền sở hữu trí tuệ.
+C. Vi phạm an toàn thông tin mạng.	D. Vi phạm quyền nhân thân, uy tín.
+Câu 22. Trong MindMaple Lite, lệnh nào chèn đường liên kết đến video trên Internet?
+A. Insert/Boundary.	B. Insert/Hyperlink.	C. Insert/Clip Art.	D. Insert/Label.
+Câu 23. Để chèn tệp video đã chuẩn bị vào trang chiếu, thao tác nào sau đây đúng?
+A. Chọn Home, chọn Video/Insert Video from This Device.
+B. Chọn View, chọn Video/Insert Video from This Device.
+C. Chọn Design, chọn Video/Insert Video from This Device.
+D. Chọn Insert, chọn Video/Insert Video from This Device.
+Câu 24. Khi gửi sản phẩm số sang máy tính khác, biện pháp nào giúp phòng ngừa lỗi gãy liên kết tệp đính kèm?
+A. Đổi tên toàn bộ các tệp nguồn trước khi sao chép.
+B. Chỉ sao chép duy nhất tệp sơ đồ tư duy chính.
+C. Lưu chung tệp sơ đồ và các tệp đính kèm vào cùng một thư mục.
+D. Chuyển đổi toàn bộ sơ đồ tư duy thành tệp văn bản thuần tuý.
+Câu 25. Để gắn tệp bảng tính KinhPhi.xlsx từ máy tính và địa chỉ trang web vào hai nhánh sơ đồ MindMaple Lite, em lần lượt dùng lệnh nào?
+A. Insert/Attachment và Insert/Hyperlink.	B. Insert/Hyperlink và Insert/Attachment.
+C. Insert/Picture và Insert/Bookmark.	D. Insert/Attachment và Insert/Label.
+Đọc kĩ từng đoạn ngữ liệu tình huống và chọn một phương án trả lời đúng nhất cho các câu hỏi đi kèm:
+Câu 26. Hành vi Tuấn tự ý lấy ảnh chân dung của Mai để tạo video bằng AI khi chưa được đồng ý vi phạm quy định nào?
+A. Quyền bảo vệ dữ liệu cá nhân.	B. Quyền sở hữu công nghiệp.
+C. Quy định về giao dịch thương mại.	D. Quy định về bản quyền phần mềm.
+Câu 27. Việc Tuấn đăng video giả mạo kèm lời rủ người khác bình luận xúc phạm Mai trên mạng xã hội thuộc hành vi nào?
+A. Tấn công từ chối dịch vụ mạng.	B. Bắt nạt và xâm phạm danh dự.
+C. Phát tán phần mềm độc hại.	D. Quảng cáo hàng hoá trái phép.
+Câu 28. Khi chứng kiến sự việc trên, bạn cùng lớp nên thực hiện việc làm nào sau đây để hỗ trợ Mai?
+A. Chia sẻ video để cảnh báo cả lớp.	B. Bình luận tranh cãi gay gắt với Tuấn.
+C. Tạo video khác chế giễu lại Tuấn.	D. Báo giáo viên và không chia sẻ video.
+Câu 29. Nguyên tắc đạo đức quan trọng nhất cần tuân thủ khi sử dụng AI với hình ảnh của người khác là gì?
+A. Chỉ chỉnh sửa ảnh ở độ phân giải thấp.	B. Chỉ gửi video trong nhóm bạn thân.
+C. Xin phép chủ sở hữu trước khi dùng.	D. Không gắn thẻ tên người đó vào bài.
+Câu 30. Nguyên nhân nào khiến nhiệt độ trong mô phỏng không đổi trong khi nhiệt độ thực tế lại tăng lên?
+A. Phần mềm bỏ qua hiện tượng tỏa nhiệt.	B. Phần mềm tính sai công thức hóa học.
+C. Axit ngoài đời tự động đóng băng nhanh.	D. Máy tính làm lạnh dung dịch mô phỏng.
+Câu 31. Yếu tố nào dẫn đến sự chênh lệch giữa giá trị pH đo thực tế và kết quả hiển thị trên phần mềm?
+A. Phần mềm không đo được độ pH axit.	B. Nhiệt độ thực tế ảnh hưởng đến máy đo.
+C. Dung dịch thực tế không có tính axit.	D. Màn hình máy tính làm đổi màu dung dịch.
+Câu 32. Trước ý kiến cho rằng có thể tự làm thí nghiệm pha loãng axit không cần giáo viên hướng dẫn, nhận định nào đúng?
+A. Đồng ý vì phần mềm đã chứng minh an toàn.	B. Đồng ý vì nhiệt độ dung dịch luôn ổn định.
+C. Không đồng ý vì axit không gây nguy hiểm.	D. Không đồng ý vì thực tế tiềm ẩn rủi ro.
+Câu 33. Học sinh cần tuân thủ điều gì khi tiến hành thí nghiệm hóa học thật ngoài phòng thực hành?
+A. Tự ý pha chế theo tỉ lệ tùy thích.	B. Thực hiện dưới sự giám sát của giáo viên.
+C. Bỏ qua mọi dụng cụ bảo hộ cá nhân.	D. Chỉ dựa vào kết quả nhiệt độ trên phần mềm.
+Câu 34. Hành vi sao chép nguyên văn bài viết của tác giả khác mà không ghi nguồn của Khoa vi phạm điều gì?
+A. Quyền tác giả và sở hữu trí tuệ.	B. Quy định về bảo mật hạ tầng mạng.
+C. Quyền tự do ngôn luận cá nhân.	D. Quy định về giao dịch ngân hàng số.
+Câu 35. Nguyên nhân chính khiến máy tính của Khoa chạy chậm và bị chiếm quyền tài khoản mạng xã hội là gì?
+A. Bài thuyết trình Lịch sử quá dài.	B. Phần mềm bẻ khóa chứa mã độc ẩn.
+C. Blog của tác giả làm hỏng phần cứng.	D. Tốc độ mạng Internet tăng quá cao.
+Câu 36. Khi phát hiện tài khoản mạng xã hội bị chiếm quyền và máy có dấu hiệu nhiễm mã độc, Khoa cần làm gì ngay?
+A. Tiếp tục cài thêm phần mềm bẻ khóa khác.	B. Gửi tệp cài đặt vừa tải cho bạn dùng thử.
+C. Ngắt mạng, quét virus và đổi mật khẩu.	D. Khởi động lại máy và giữ nguyên mật khẩu cũ.
+Câu 37. Giải pháp nào sau đây giúp học sinh thực hiện bài thuyết trình hợp pháp và an toàn nhất?
+A. Dùng phần mềm miễn phí uy tín và trích nguồn.
+B. Tắt phần mềm diệt virus trước khi cài phần mềm lậu.
+C. Dùng công cụ AI viết lại toàn bộ để giấu nguồn.
+D. Chia sẻ mật khẩu tài khoản cho người bán phần mềm.
+Câu 38. Hạn chế lớn nhất của việc nhóm Hà gửi tệp qua lại bằng email cá nhân để từng bạn sửa là gì?
+A. Không thể đính kèm tệp trình chiếu vào email.
+B. Gây xung đột phiên bản và dễ thất lạc dữ liệu.
+C. Email tự động xóa toàn bộ hình ảnh trong slide.
+D. Chỉ có trưởng nhóm mới mở được tệp trình chiếu.
+Câu 39. Để cả 4 thành viên cùng bổ sung nội dung đồng thời và tự động đồng bộ, nhóm Hà nên chọn giải pháp nào?
+A. Chép tệp vào USB rồi truyền tay nhau sửa.	B. Chia sẻ xem độc lập trên mạng xã hội.
+C. Chia sẻ cộng tác theo thời gian thực trên đám mây.D. In bài trình chiếu ra giấy để từng bạn viết tay.
+Câu 40. Trang chiếu dòng thời gian do Hà thiết kế mắc lỗi trực quan cơ bản nào về màu sắc và văn bản?
+A. Thiếu độ tương phản và cỡ chữ quá nhỏ.           B. Dùng quá nhiều hiệu ứng chuyển động âm thanh.
+C. Độ phân giải nền quá cao gây chậm máy.	D. Dòng thời gian không chứa mốc năm lịch sử.
+Câu 41. Phương án điều chỉnh nào phù hợp nhất cho video 12 phút trên trang chiếu để đảm bảo buổi báo cáo 7 phút?
+A. Tăng tốc độ phát video lên gấp đôi trên YouTube.
+B. Cắt trích đoạn ngắn cốt lõi và nhúng sẵn vào slide.
+C. Chiếu hết 7 phút video rồi kết thúc báo cáo.
+D. Giữ nguyên liên kết web và bỏ phần thuyết trình.
+PHẦN II. CÂU HỎI TRẮC NGHIỆM ĐÚNG / SAI (8 CÂU)
+Thí sinh trả lời từ Câu 1 đến Câu 8. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn Đúng (Đ) hoặc Sai (S).
+Câu 1. Khi tham gia môi trường số, Nam tải phần mềm không bản quyền về máy tính và tự ý đăng địa chỉ nhà của bạn lên mạng xã hội. Nam cũng chia sẻ một bài viết chưa kiểm chứng và gửi bình luận đả kích người khác.
+a) Việc Nam sử dụng phần mềm không bản quyền vi phạm quyền sở hữu trí tuệ.
+b) Hành vi tự ý đăng địa chỉ nhà của bạn lên mạng xã hội vi phạm quyền nhân thân.
+c) Nam nên chia sẻ ngay bài viết lên mạng xã hội dù chưa kiểm tra độ tin cậy của thông tin.
+d) Hành vi gửi bình luận đả kích người khác trên mạng xã hội là ứng xử có văn hoá.
+Câu 2. Bạn Lan sử dụng phần mềm trực tuyến Trycolors để tìm hiểu quy luật phối màu theo hệ màu in ấn CMYK.
+a) Phần mềm Trycolors hỗ trợ người dùng xem trước màu kết quả trên màn hình máy tính.
+b) Việc pha trộn hai màu Cyan và Magenta trên phần mềm tạo ra màu Lục (Green).
+c) Phần mềm Trycolors cho phép người dùng thay đổi tỉ lệ phần trăm của từng màu thành phần.
+d) Thao tác pha thử màu trên phần mềm gây lãng phí lượng lớn màu vẽ thật ngoài đời.
+Câu 3. Trong giờ học thực hành, nhóm của Bình sử dụng phần mềm PhET để mô phỏng thí nghiệm lắp ráp mạch điện một chiều gồm nguồn pin, công tắc, bóng đèn và ampe kế.
+a) Thí nghiệm mô phỏng cho phép quan sát chiều chuyển động của các hạt điện tích trong dây dẫn.
+b) Việc chỉnh tăng hiệu điện thế của nguồn pin trên phần mềm làm giảm độ sáng bóng đèn.
+c) Người dùng có thể thay đổi điện trở của bóng đèn để khảo sát quy luật dòng điện.
+d) Thao tác đo thử nghiệm trên phần mềm gây cháy nổ linh kiện thật trong phòng thực hành.
+Câu 4. Trong giờ thực hành, bạn Hùng chọn nguồn năng lượng ánh sáng mặt trời, tấm pin mặt trời và quạt điện trên phần mềm PhET.
+a) Nguồn ánh sáng mặt trời cung cấp quang năng cho hệ thống mô phỏng.
+b) Tấm pin mặt trời biến đổi trực tiếp cơ năng thành điện năng.
+c) Quạt điện quay biến đổi điện năng thành cơ năng và nhiệt năng.
+Câu 5. Nhóm của Mai thiết kế sơ đồ tư duy trực tuyến và bài trình chiếu để báo cáo dự án trước lớp, sau đó chia sẻ sản phẩm số lên không gian lưu trữ chung cho các bạn cùng theo dõi.
+a) Hình thức chia sẻ cập nhật độc lập cho phép các thành viên cùng chỉnh sửa đồng thời nội dung.
+b) Việc chèn tệp hình ảnh có dung lượng lớn bảo đảm chất lượng dữ liệu xem được rõ từ khoảng cách xa.
+c) Việc sử dụng đồng thời nhiều màu sắc tương phản mạnh trên một trang chiếu giúp tăng sự tập trung của người xem.
+d) Hình thức chia sẻ cộng tác theo thời gian thực tự động đồng bộ mọi thay đổi của các thành viên.
+Câu 6. Để tìm hiểu tỉ lệ vàng, bạn Tuấn mở tệp TyLeVang.gsp trên phần mềm Geometer’s Sketchpad và thực hiện đo đạc các đoạn thẳng trong ngôi sao năm cánh.
+a) Lệnh Measure/Length trong Geometer’s Sketchpad dùng để đo độ dài đoạn thẳng đã chọn.
+b) Tổ hợp phím Ctrl + C dùng để mở công cụ tính toán số học trên phần mềm.
+c) Khi kéo thả một đỉnh của ngôi sao, tỉ số giữa các đoạn thẳng tương ứng luôn xấp xỉ giá trị 1,618.
+d) Phần mềm Geometer’s Sketchpad chỉ vẽ được các hình học phẳng tĩnh và không cho phép kéo thả tương tác.
+Câu 7. Bạn Trang nhận được tin nhắn từ một tài khoản lạ xưng là người quen của gia đình, gửi liên kết yêu cầu bình chọn cuộc thi ảnh và hứa tặng thẻ nạp điện thoại.
+a) Việc nhấp vào liên kết lạ từ người chưa xác thực tiềm ẩn nguy cơ bị chiếm đoạt tài khoản cá nhân.
+b) Bạn Trang nên chia sẻ ngay liên kết này vào nhóm lớp để nhận thẻ nạp điện thoại miễn phí.
+c) Tin nhắn hứa hẹn phần thưởng bất thường là dấu hiệu nhận biết thủ đoạn lừa đảo trên mạng.
+d) Mọi thông tin gửi qua tin nhắn trên mạng xã hội đều bảo đảm độ chính xác tuyệt đối.
+Câu 8. Để chuẩn bị báo cáo dự án, nhóm của Huy dùng phần mềm MindMaple Lite đính kèm tệp bảng tính ChiPhi.xlsx vào sơ đồ tư duy, chèn đường liên kết video trực tuyến vào trang trình chiếu, sau đó sao chép toàn bộ sản phẩm sang máy tính của phòng thực hành để thuyết trình.
+a) Nếu một nhánh của sơ đồ tư duy liên kết đến tệp ChiPhi.xlsx qua đường dẫn, việc đổi tên tệp mà không cập nhật đường dẫn sẽ khiến liên kết cũ không mở được tệp.
+b) Việc xuất sơ đồ tư duy sang định dạng hình ảnh cho phép các bạn trong nhóm tiếp tục chỉnh sửa các nhánh nội dung trên máy tính khác.
+c) Trang chiếu chứa đường liên kết video trực tuyến vẫn phát được nội dung bình thường khi phòng thực hành bị ngắt kết nối Internet.
+d) Nếu sơ đồ tư duy dùng đường dẫn tương đối để liên kết đến các tệp tài liệu, việc sao chép cả thư mục chứa sơ đồ và các tệp đó sang máy khác, đồng thời giữ nguyên cấu trúc thư mục, giúp hạn chế lỗi mất liên kết.
+[BẢNG 1]
+UBND PHƯỜNG DƯƠNG NỘI / TRƯỜNG THCS LÊ QUÝ ĐÔN | ĐỀ CƯƠNG ÔN TẬP HỌC KỲ I / MÔN: TIN HỌC LỚP 9  /  NĂM HỌC 2026 – 2027
+[BẢNG 2]
+Ngữ liệu tình huống: Để trêu chọc Mai, một bạn cùng lớp, Tuấn lấy ảnh chân dung từ trang cá nhân của Mai và dùng công cụ trí tuệ nhân tạo (AI) để ghép khuôn mặt của Mai vào một video chế giễu. Tuấn đăng video lên mạng xã hội kèm lời rủ người khác vào trêu chọc Mai. Nhiều người đã để lại bình luận xúc phạm Mai. Tuấn thực hiện các việc trên khi chưa được Mai đồng ý.
+[BẢNG 3]
+Ngữ liệu tình huống: Một học sinh dùng phần mềm mô phỏng để tìm hiểu sự thay đổi độ pH khi pha loãng một dung dịch axit. Phần mềm hiển thị ngay giá trị pH và cho thấy nhiệt độ dung dịch không đổi. Khi quan sát giáo viên thực hiện thí nghiệm tương ứng trong phòng thực hành, học sinh thấy nhiệt độ dung dịch tăng và giá trị pH đo được hơi khác so với kết quả mô phỏng. Biết rằng số đo của máy đo pH có thể chịu ảnh hưởng của nhiệt độ dung dịch.
+[BẢNG 4]
+Ngữ liệu tình huống: Để kịp nộp bài thuyết trình Lịch sử, bạn Khoa truy cập một trang web lạ tải phần mềm dựng video “bẻ khóa” (không bản quyền) về cài đặt trên máy tính cá nhân. Đồng thời, Khoa sao chép nguyên văn một bài viết nghiên cứu trên blog của một tác giả đưa vào nội dung thuyết trình mà không ghi nguồn. Ngay sau khi cài đặt phần mềm trên, máy tính của Khoa xuất hiện nhiều cửa sổ quảng cáo lạ, chạy chậm bất thường và tài khoản mạng xã hội bị chiếm quyền đăng nhập.
+[BẢNG 5]
+Ngữ liệu tình huống: Nhóm của Hà gồm 4 bạn cùng thực hiện bài trình chiếu báo cáo dự án “Triển lãm Tin học”. Ban đầu, nhóm gửi tệp bài trình chiếu qua email cá nhân lần lượt cho từng bạn tải về sửa rồi gửi tiếp, khiến nội dung bị thất lạc và nhầm lẫn các phiên bản. Khi thiết kế trang chiếu dòng thời gian lịch sử máy tính, Hà chọn nền xanh dương đậm, dùng chữ xanh tím than cỡ 14 và chèn liên kết video YouTube dài 12 phút để phát trong buổi thuyết trình chỉ có tổng thời gian 7 phút.

@@ -1,0 +1,347 @@
+{
+  "title": "Revision for the 1st Term Test – English Grade 9",
+  "school": "Le Quy Don Secondary School",
+  "school_year": "2026-2027",
+  "source_file": "ĐỀ CƯƠNG CUỐI KỲ 1 - ANH 9 ( 26-27).pdf",
+  "source_structure": {
+    "content_sections": [
+      "Phonetics",
+      "Word stress",
+      "Grammar",
+      "Speaking",
+      "Listening",
+      "Reading",
+      "Writing"
+    ],
+    "practice_tests": 5,
+    "questions_per_test": 40,
+    "total_questions": 200
+  },
+  "answer_key_status": "AI-generated reference key; not an official school answer key. Null means the answer is intentionally left for teacher verification.",
+  "practice_tests": {
+    "test_1": {
+      "answers": {
+        "1": "D",
+        "2": "A",
+        "3": "B",
+        "4": "D",
+        "5": "D",
+        "6": "A",
+        "7": "B",
+        "8": "C",
+        "9": "A",
+        "10": "C",
+        "11": "A",
+        "12": "C",
+        "13": "A",
+        "14": "B",
+        "15": "D",
+        "16": "C",
+        "17": "A",
+        "18": "C",
+        "19": "D",
+        "20": "A",
+        "21": "D",
+        "22": "B",
+        "23": "B",
+        "24": "B",
+        "25": "A",
+        "26": "D",
+        "27": "C",
+        "28": "B",
+        "29": "A",
+        "30": "B",
+        "31": "C",
+        "32": "D",
+        "33": "C",
+        "34": "B",
+        "35": "B",
+        "36": "D",
+        "37": "D",
+        "38": "B",
+        "39": "A",
+        "40": "C"
+      },
+      "review": [],
+      "notes": []
+    },
+    "test_2": {
+      "answers": {
+        "1": "D",
+        "2": "A",
+        "3": "C",
+        "4": "B",
+        "5": "D",
+        "6": "C",
+        "7": "D",
+        "8": "A",
+        "9": "B",
+        "10": "D",
+        "11": "A",
+        "12": "D",
+        "13": "D",
+        "14": "A",
+        "15": "B",
+        "16": "C",
+        "17": "B",
+        "18": "C",
+        "19": "D",
+        "20": "A",
+        "21": "C",
+        "22": "C",
+        "23": "B",
+        "24": "A",
+        "25": "B",
+        "26": "B",
+        "27": "A",
+        "28": "B",
+        "29": "C",
+        "30": "B",
+        "31": "B",
+        "32": "A",
+        "33": "C",
+        "34": "D",
+        "35": "C",
+        "36": "C",
+        "37": "D",
+        "38": "C",
+        "39": "A",
+        "40": "B"
+      },
+      "review": [],
+      "notes": []
+    },
+    "test_3": {
+      "answers": {
+        "1": "B",
+        "2": "B",
+        "3": "C",
+        "4": "A",
+        "5": "A",
+        "6": "A",
+        "7": "B",
+        "8": "D",
+        "9": "C",
+        "10": "D",
+        "11": "C",
+        "12": "C",
+        "13": "B",
+        "14": "D",
+        "15": "A",
+        "16": "C",
+        "17": "A",
+        "18": "A",
+        "19": "B",
+        "20": "D",
+        "21": "D",
+        "22": "C",
+        "23": "B",
+        "24": "A",
+        "25": "B",
+        "26": "D",
+        "27": "B",
+        "28": "B",
+        "29": "B",
+        "30": "A",
+        "31": "C",
+        "32": "B",
+        "33": "A",
+        "34": "B",
+        "35": "C",
+        "36": "B",
+        "37": "B",
+        "38": "D",
+        "39": "A",
+        "40": "C"
+      },
+      "review": [
+        4,
+        7,
+        27,
+        29
+      ],
+      "notes": []
+    },
+    "test_4": {
+      "answers": {
+        "1": null,
+        "2": "A",
+        "3": "A",
+        "4": "D",
+        "5": "A",
+        "6": "B",
+        "7": "A",
+        "8": "B",
+        "9": "A",
+        "10": "D",
+        "11": "A",
+        "12": "B",
+        "13": "B",
+        "14": "A",
+        "15": "D",
+        "16": "A",
+        "17": "C",
+        "18": "C",
+        "19": "D",
+        "20": "C",
+        "21": "A",
+        "22": "D",
+        "23": "A",
+        "24": "B",
+        "25": "B",
+        "26": "D",
+        "27": "B",
+        "28": "C",
+        "29": "B",
+        "30": "A",
+        "31": "A",
+        "32": "C",
+        "33": "C",
+        "34": "B",
+        "35": "D",
+        "36": "C",
+        "37": "D",
+        "38": "C",
+        "39": "B",
+        "40": "A"
+      },
+      "review": [
+        1,
+        13,
+        19,
+        21,
+        22,
+        23,
+        29,
+        30
+      ],
+      "notes": [
+        "Câu 1 phần phát âm: phần gạch chân trong bản scan không cho thấy một đáp án khác biệt duy nhất; đánh dấu null/không tự động chấm."
+      ]
+    },
+    "test_5": {
+      "answers": {
+        "1": "B",
+        "2": "D",
+        "3": "C",
+        "4": "A",
+        "5": "A",
+        "6": "B",
+        "7": "C",
+        "8": "C",
+        "9": "A",
+        "10": "D",
+        "11": "C",
+        "12": "A",
+        "13": "C",
+        "14": "B",
+        "15": "D",
+        "16": "C",
+        "17": "D",
+        "18": "B",
+        "19": "B",
+        "20": "D",
+        "21": "A",
+        "22": "B",
+        "23": "B",
+        "24": "A",
+        "25": "A",
+        "26": "B",
+        "27": "D",
+        "28": "C",
+        "29": "D",
+        "30": "A",
+        "31": "B",
+        "32": "A",
+        "33": "C",
+        "34": "B",
+        "35": "A",
+        "36": "A",
+        "37": "B",
+        "38": "D",
+        "39": "B",
+        "40": "A"
+      },
+      "review": [
+        17,
+        18,
+        19,
+        22,
+        29,
+        30,
+        33
+      ],
+      "notes": []
+    }
+  },
+  "global_review_notes": [
+    "Đã đối chiếu các câu phát âm với file scan Anh9-scan.pdf.",
+    "Đáp án câu phát âm test 1, test 2 có tham khảo dấu khoanh viết tay trên bản scan; giáo viên nên xác nhận trước khi bật chấm tự động.",
+    "Test 3: Q1 B (whole: wh /h/); Q2 B (supply: y /aɪ/).",
+    "Test 4: Q1 có dấu hiệu lỗi/không xác định được một đáp án duy nhất từ phần gạch chân; giữ null và không tự động chấm. Q2 A.",
+    "Test 5: Q1 B (appliance); Q2 D (sure).",
+    "Các đáp án còn lại là đáp án tham khảo do AI xây dựng, không phải đáp án chính thức của nhà trường. Giáo viên cần duyệt trước khi sử dụng."
+  ],
+  "integration_instructions": {
+    "preserve_question_text": true,
+    "preserve_options_and_order": true,
+    "preserve_images_and_notices": true,
+    "do_not_rewrite_source": true,
+    "practice_mode_only": true,
+    "immediate_feedback": true,
+    "no_exam_mode": true,
+    "unresolved_questions_must_not_be_auto_graded": true
+  },
+  "phonetics_review": {
+    "test_1": {
+      "1": {
+        "answer": "D",
+        "explanation": "Theo dấu khoanh trên bản scan; phần gạch chân nhỏ nên cần giáo viên xác nhận lại."
+      },
+      "2": {
+        "answer": "A",
+        "explanation": "Theo dấu khoanh trên bản scan; cần xác nhận phần gạch chân khi chấm chính thức."
+      }
+    },
+    "test_2": {
+      "1": {
+        "answer": "D",
+        "explanation": "Bản scan có đánh dấu D (calm); âm a trong calm khác nhóm còn lại theo phần được gạch chân."
+      },
+      "2": {
+        "answer": "A",
+        "explanation": "Bản scan có đánh dấu A (answer); cần đối chiếu phát âm của phần gạch chân."
+      }
+    },
+    "test_3": {
+      "1": {
+        "answer": "B",
+        "explanation": "Phần wh trong whole phát âm /h/, khác với wh trong wheat, wheel, whether thường phát âm /w/."
+      },
+      "2": {
+        "answer": "B",
+        "explanation": "Chữ y trong supply phát âm /aɪ/, khác âm /i/ trong mystery, easy, silly."
+      }
+    },
+    "test_4": {
+      "1": {
+        "answer": null,
+        "explanation": "Bản scan cho thấy các phần gạch chân không tạo thành một nhóm ba từ có cùng cách phát âm rõ ràng; câu có khả năng lỗi ra đề. Không tự động chấm."
+      },
+      "2": {
+        "answer": "A",
+        "explanation": "Phần u trong occur phát âm khác với u trong humor, unique, commune (nhóm sau có âm /juː/)."
+      }
+    },
+    "test_5": {
+      "1": {
+        "answer": "B",
+        "explanation": "Chữ i trong appliance có cách phát âm /aɪ/, khác với phần gạch chân trong music, attractive, lyrics theo nhóm âm /ɪ/."
+      },
+      "2": {
+        "answer": "D",
+        "explanation": "Chữ s trong sure phát âm /ʃ/, khác s trong console, system, sensor phát âm /s/."
+      }
+    }
+  }
+}

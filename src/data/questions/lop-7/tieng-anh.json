@@ -1,0 +1,82 @@
+{
+  "gradeId": "lop-7",
+  "subjectId": "tieng-anh",
+  "subjectName": "Tiếng Anh",
+  "shortDescription": "Phát âm, trọng âm, từ vựng, ngữ pháp, đọc hiểu, viết và đề kiểm tra Tiếng Anh 7.",
+  "accentColor": "rose",
+  "subjectOrder": 5,
+  "units": [
+    {
+      "id": "lop-7-tieng-anh-hk1-pronunciation",
+      "gradeId": "lop-7",
+      "subjectId": "tieng-anh",
+      "termId": "cuoi-hk1",
+      "termName": "Học kì I — Pronunciation",
+      "order": 1,
+      "title": "Pronunciation — Ôn tập học kì I (Tiếng Anh 7)",
+      "description": "Bài tập phát âm nguyên âm/phụ âm, đuôi -ed, âm ch và trọng âm (Exercise 1–2). Chờ đối chiếu ảnh PDF gốc TA7.pdf để nạp câu hỏi và phần gạch chân chính xác.",
+      "isSamplePack": false,
+      "questions": []
+    },
+    {
+      "id": "lop-7-tieng-anh-hk1-vocab-grammar",
+      "gradeId": "lop-7",
+      "subjectId": "tieng-anh",
+      "termId": "cuoi-hk1",
+      "termName": "Học kì I — Vocabulary & Grammar",
+      "order": 2,
+      "title": "Vocabulary & Grammar — Ôn tập học kì I (Tiếng Anh 7)",
+      "description": "Bài tập từ vựng và ngữ pháp (Exercise 1–5): trắc nghiệm, hội thoại, tìm lỗi sai, điền từ trong khung và sắp xếp câu. Chờ bản câu hỏi đầy đủ từ TA7.pdf.",
+      "isSamplePack": false,
+      "questions": []
+    },
+    {
+      "id": "lop-7-tieng-anh-hk1-reading",
+      "gradeId": "lop-7",
+      "subjectId": "tieng-anh",
+      "termId": "cuoi-hk1",
+      "termName": "Học kì I — Reading",
+      "order": 3,
+      "title": "Reading — Ôn tập học kì I (Tiếng Anh 7)",
+      "description": "Bài đọc hiểu điền từ và trả lời câu hỏi về hoạt động cộng đồng, thói quen lành mạnh, chuyến tham quan trường học. Chờ văn bản câu hỏi đầy đủ từ TA7.pdf.",
+      "isSamplePack": false,
+      "questions": []
+    },
+    {
+      "id": "lop-7-tieng-anh-hk1-writing",
+      "gradeId": "lop-7",
+      "subjectId": "tieng-anh",
+      "termId": "cuoi-hk1",
+      "termName": "Học kì I — Writing",
+      "order": 4,
+      "title": "Writing — Ôn tập học kì I (Tiếng Anh 7)",
+      "description": "Bài tập viết (Exercise 1–3): chia động từ, sắp xếp từ thành câu và viết lại câu giữ nguyên nghĩa. Chờ đề bài đầy đủ từ TA7.pdf.",
+      "isSamplePack": false,
+      "questions": []
+    },
+    {
+      "id": "lop-7-tieng-anh-hk1-mock-test-1",
+      "gradeId": "lop-7",
+      "subjectId": "tieng-anh",
+      "termId": "cuoi-hk1",
+      "termName": "Học kì I — Mock Test 1",
+      "order": 5,
+      "title": "Mock Test 1 — Ôn tập học kì I (Tiếng Anh 7)",
+      "description": "Đề kiểm tra tham khảo số 1 (Listening, Pronunciation, Vocabulary/Grammar, Reading, Writing). Chờ câu hỏi từ TA7.pdf, tệp audio cho phần Listening và đáp án xác nhận từ giáo viên.",
+      "isSamplePack": false,
+      "questions": []
+    },
+    {
+      "id": "lop-7-tieng-anh-hk1-mock-test-2",
+      "gradeId": "lop-7",
+      "subjectId": "tieng-anh",
+      "termId": "cuoi-hk1",
+      "termName": "Học kì I — Mock Test 2",
+      "order": 6,
+      "title": "Mock Test 2 — Ôn tập học kì I (Tiếng Anh 7)",
+      "description": "Đề kiểm tra tham khảo số 2 (Listening, Pronunciation, Vocabulary/Grammar, Reading, Writing). Chờ câu hỏi từ TA7.pdf, tệp audio cho phần Listening và đáp án xác nhận từ giáo viên.",
+      "isSamplePack": false,
+      "questions": []
+    }
+  ]
+}

@@ -1,0 +1,1767 @@
+{
+  "gradeId": "lop-9",
+  "subjectId": "khoa-hoc-tu-nhien",
+  "subjectName": "Khoa học tự nhiên",
+  "shortDescription": "Tổng hợp kiến thức Vật lí, Hóa học và Sinh học trung học cơ sở.",
+  "accentColor": "emerald",
+  "imageUrl": "/src/assets/images/subject_science_1796829847078.jpg",
+  "imageAlt": "Minh họa môn Khoa học tự nhiên với kính hiển vi, ống nghiệm và cấu trúc tế bào",
+  "subjectOrder": 3,
+  "units": [
+    {
+      "id": "lop-9-khtn-giua-hk1",
+      "gradeId": "lop-9",
+      "subjectId": "khoa-hoc-tu-nhien",
+      "termId": "giua-hk1",
+      "title": "Đề mẫu thử nghiệm — Khoa học tự nhiên 9 (Giữa học kỳ I)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử các dạng bài môn Khoa học tự nhiên Lớp 9 — Giữa học kỳ I.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-khtn-ghk1-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm 1] Chọn phương án C để kiểm thử câu hỏi trắc nghiệm môn Khoa học tự nhiên 9 (Giữa HK I).",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C (đáp án đúng mẫu)." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là C."
+        },
+        {
+          "id": "l9-khtn-ghk1-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Học sinh chọn Đúng hoặc Sai cho từng phát biểu kiểm thử môn Khoa học tự nhiên 9:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Phát biểu mẫu c: Hệ thống hỗ trợ ôn tập đồng thời cả Vật lí, Hóa học và Sinh học trong cùng môn học.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Phát biểu mẫu d: Đề mẫu này yêu cầu nhập mã khóa trả phí.",
+              "isTrue": false,
+              "explanation": "Sai. Cổng ôn tập hoàn toàn miễn phí và không yêu cầu tài khoản."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử bộ phát biểu Đúng/Sai."
+        },
+        {
+          "id": "l9-khtn-ghk1-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời thử nghiệm cho môn Khoa học tự nhiên 9 (Giữa học kỳ I).",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Khoa học tự nhiên 9 — Giữa học kỳ I.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Đúng phương trình hoặc định luật khoa học.",
+            "Ý chính mẫu 2: Giải thích rõ đơn vị và kết quả."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-khtn-cuoi-hk1",
+      "gradeId": "lop-9",
+      "subjectId": "khoa-hoc-tu-nhien",
+      "termId": "cuoi-hk1",
+      "termName": "Ôn tập cuối học kỳ I (2026–2027)",
+      "order": 2,
+      "title": "Ôn tập cuối học kỳ I (2026–2027) — Khoa học tự nhiên 9",
+      "description": "Đề cương ôn tập cuối học kì I môn KHTN 9 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 3 phân môn: Vật lí (20 trắc nghiệm, 3 đúng/sai – 12 ý, 5 tự luận), Hóa học (19 trắc nghiệm, 1 đúng/sai – 20 ý, 10 tự luận) và Sinh học (20 trắc nghiệm, 1 đúng/sai – 9 ý, 5 tự luận). Các câu gắn cờ chờ giáo viên xác nhận không chấm tự động.",
+      "isSamplePack": false,
+      "questions": [
+        {
+          "id": "l9-khtn-chk1-phy-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 1: Khi tia sáng truyền từ môi trường (1) có chiết suất n1 sang môi trường (2) có chiết suất n2 với góc tới i thì góc khúc xạ là r. Chọn biểu thức đúng",
+          "options": [
+            { "id": "a", "label": "A", "text": "n1sinr = n2sini." },
+            { "id": "b", "label": "B", "text": "n1sini = n2sinr." },
+            { "id": "c", "label": "C", "text": "n1cosr = n2cosi." },
+            { "id": "d", "label": "D", "text": "n1tanr = n2tani." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Theo định luật khúc xạ ánh sáng dạng đối xứng, tích giữa chiết suất của mỗi môi trường với sin của góc hợp bởi tia sáng và pháp tuyến trong môi trường đó luôn bằng nhau: n₁·sin(i) = n₂·sin(r)."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 2 Chiết suất tuyệt đối của môi trường trong suốt là n thì",
+          "options": [
+            { "id": "a", "label": "A", "text": "n = 1" },
+            { "id": "b", "label": "B", "text": "n > 1" },
+            { "id": "c", "label": "C", "text": "n < 1" },
+            { "id": "d", "label": "D", "text": "n > 0" }
+          ],
+          "correctOptionId": "b",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Chiết suất tuyệt đối n = c / v của mọi môi trường vật chất trong suốt (không khí, nước, thủy tinh...) đều lớn hơn 1; riêng chân không có n = 1 (nên tổng quát là n ≥ 1). Đáp án dự kiến tham khảo: B (n > 1), chờ giáo viên xác nhận ngữ cảnh trong SGK.",
+          "explanation": "Chiết suất tuyệt đối của một môi trường là n = c / v. Vì tốc độ ánh sáng trong các môi trường vật chất trong suốt luôn nhỏ hơn tốc độ ánh sáng trong chân không (v < c) nên n > 1 (chân không có n = 1). Câu hỏi chờ giáo viên xác nhận trước khi chấm tự động."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 3: Điều kiện cần để xảy ra hiện tượng phản xạ toàn phần nào sau đây là đúng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tia sáng tới đi từ môi trường có chiết suất nhỏ sang môi trường có chiết suất lớn hơn." },
+            { "id": "b", "label": "B", "text": "Tia sáng tới đi từ môi trường có chiết suất lớn hơn đến mặt phân cách với môi trường có chiết suất nhỏ hơn." },
+            { "id": "c", "label": "C", "text": "Tia sáng tới phải đi vuông góc với mặt phân cách giữa hai môi trường trong suốt" },
+            { "id": "d", "label": "D", "text": "Tia sáng tới phải đi song song với mặt phân cách giữa hai môi trường trong suốt" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Để xảy ra hiện tượng phản xạ toàn phần cần thỏa mãn 2 điều kiện: (1) ánh sáng truyền từ môi trường chiết suất lớn hơn sang môi trường chiết suất nhỏ hơn (n₁ > n₂); (2) góc tới i ≥ i_gh."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 4: Khi ánh sáng truyền từ môi trường chiết suất lớn sang môi trường có chiết suất nhỏ hơn thì",
+          "options": [
+            { "id": "a", "label": "A", "text": "không thể có hiện tượng phản xạ toàn phần" },
+            { "id": "b", "label": "B", "text": "có thể xảy ra hiện tượng phản xạ toàn phần" },
+            { "id": "c", "label": "C", "text": "hiện tượng phản xạ toàn phần xảy ra khi góc tới lớn nhất" },
+            { "id": "d", "label": "D", "text": "luôn luôn xảy ra hiện tượng phản xạ toàn phần" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Khi truyền từ môi trường có chiết suất lớn sang môi trường có chiết suất nhỏ hơn, hiện tượng phản xạ toàn phần CÓ THỂ xảy ra nếu góc tới i lớn hơn hoặc bằng góc giới hạn phản xạ toàn phần (i ≥ i_gh); nếu i < i_gh thì vẫn có tia khúc xạ."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 5: Chiếu một tia sáng tới một mặt bên của lăng kính thì",
+          "options": [
+            { "id": "a", "label": "A", "text": "luôn luôn có tia sáng ló ra ở mặt bên thứ hai của lăng kính." },
+            { "id": "b", "label": "B", "text": "tia ló lệch về phía đáy của lăng kính so với tia tới." },
+            { "id": "c", "label": "C", "text": "tia ló lệch về phía đỉnh của lăng kính so với tia tới." },
+            { "id": "d", "label": "D", "text": "đường đi của tia sáng đối xứng qua mặt phân giác của góc ở đỉnh." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Với lăng kính làm bằng chất liệu có chiết suất lớn hơn môi trường xung quanh (như thủy tinh trong không khí), khi có tia ló ra ở mặt bên thứ hai thì tia ló luôn bị lệch về phía đáy của lăng kính so với tia tới."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 6: Hiện tượng tán sắc xảy ra là do:",
+          "options": [
+            { "id": "a", "label": "A", "text": "chiết suất của một môi trường đối với các ánh sáng đơn sắc khác nhau có giá trị khác nhau" },
+            { "id": "b", "label": "B", "text": "các ánh sáng đơn sắc khác nhau thì có màu khác nhau" },
+            { "id": "c", "label": "C", "text": "chùm sáng trắng gồm vô số các chùm sáng có màu khác nhau" },
+            { "id": "d", "label": "D", "text": "chùm sáng bị khúc xạ khi truyền không vuông góc với mặt giới hạn" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Nguyên nhân của hiện tượng tán sắc ánh sáng qua lăng kính là chiết suất của thủy tinh (hoặc môi trường trong suốt) đối với các ánh sáng đơn sắc có màu khác nhau thì khác nhau (tăng dần từ đỏ đến tím), nên góc lệch khác nhau."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 7: Cho các loại ánh sáng sau: Ánh sáng trắng(I); Ánh sáng đỏ(II); Ánh sáng vàng(III); Ánh sáng tím(IV) thì loại ánh sáng nào không bị lăng kính làm tán sắc?",
+          "options": [
+            { "id": "a", "label": "A", "text": "I; II; III; IV" },
+            { "id": "b", "label": "B", "text": "II; III; IV" },
+            { "id": "c", "label": "C", "text": "I; II; IV" },
+            { "id": "d", "label": "D", "text": "I;II; III" }
+          ],
+          "correctOptionId": "b",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Ánh sáng đỏ (II), vàng (III) và tím (IV) là các ánh sáng đơn sắc nên không bị tán sắc thành dải màu khi qua lăng kính (chỉ bị lệch tia); ánh sáng trắng (I) là tập hợp nhiều ánh sáng đơn sắc nên bị tán sắc. Đáp án dự kiến tham khảo: B, chờ giáo viên xác nhận cách diễn đạt.",
+          "explanation": "Ánh sáng đơn sắc (đỏ, vàng, tím) khi đi qua lăng kính chỉ bị khúc xạ lệch về phía đáy chứ không bị phân tách thành nhiều màu khác nhau (không bị tán sắc). Câu hỏi chờ giáo viên xác nhận trước khi chấm tự động."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 8: Điền từ thích hợp vào chỗ trống sau đây:\nVật màu ....(1)...... hấp thụ tất cả các ánh sáng màu và không có ánh sáng .....(2)......",
+          "options": [
+            { "id": "a", "label": "A", "text": "đen – phản xạ" },
+            { "id": "b", "label": "B", "text": "trắng – phản xạ" },
+            { "id": "c", "label": "C", "text": "đen – hấp thụ" },
+            { "id": "d", "label": "D", "text": "trắng – hấp thụ" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Vật có màu đen vì nó hấp thụ hầu hết tất cả các ánh sáng màu chiếu tới và không có ánh sáng phản xạ truyền tới mắt người quan sát."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 9: Chiếu ánh sáng màu đỏ qua tấm lọc màu vàng, ánh sáng thu được có màu gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Màu da cam" },
+            { "id": "b", "label": "B", "text": "Màu vàng" },
+            { "id": "c", "label": "C", "text": "Màu đỏ" },
+            { "id": "d", "label": "D", "text": "Thấy tối, không có màu đỏ hoặc vàng." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Theo bài học về màu sắc và tấm lọc màu trong chương trình KHTN 9 (theo đáp án tham khảo: C — Màu đỏ; lưu ý trong thực tế lọc màu phổ rộng màu vàng thường cho truyền qua đỏ và lục, nên tấm lọc vàng cho ánh sáng đỏ truyền qua)."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 10: Thấu kính hội tụ có đặc điểm biến đổi chùm tia tới song song thành",
+          "options": [
+            { "id": "a", "label": "A", "text": "chùm tia phản xạ." },
+            { "id": "b", "label": "B", "text": "chùm tia ló hội tụ." },
+            { "id": "c", "label": "C", "text": "chùm tia ló phân kỳ." },
+            { "id": "d", "label": "D", "text": "chùm tia ló song song khác." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Khi chiếu chùm tia tới song song vào thấu kính hội tụ, chùm tia ló sẽ hội tụ tại một điểm trên mặt phẳng tiêu (nếu song song trục chính thì hội tụ tại tiêu điểm F')."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 11: Thấu kính hội tụ là loại thấu kính có",
+          "options": [
+            { "id": "a", "label": "A", "text": "phần rìa dày hơn phần giữa." },
+            { "id": "b", "label": "B", "text": "phần rìa mỏng hơn phần giữa." },
+            { "id": "c", "label": "C", "text": "phần rìa và phần giữa bằng nhau." },
+            { "id": "d", "label": "D", "text": "hình dạng bất kì." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đặc điểm nhận dạng hình học của thấu kính hội tụ (làm bằng chất trong suốt đặt trong không khí) là có phần rìa mỏng hơn phần ở giữa."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 12: Tia tới đi qua quang tâm của thấu kính hội tụ cho tia ló",
+          "options": [
+            { "id": "a", "label": "A", "text": "đi qua tiêu điểm" },
+            { "id": "b", "label": "B", "text": "song song với trục chính" },
+            { "id": "c", "label": "C", "text": "truyền thẳng theo phương của tia tới" },
+            { "id": "d", "label": "D", "text": "có đường kéo dài đi qua tiêu điểm" }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Mọi tia sáng đi qua quang tâm O của thấu kính (cả hội tụ và phân kì) đều tiếp tục truyền thẳng theo phương của tia tới mà không bị đổi hướng."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 13: Thấu kính phân kì là loại thấu kính:",
+          "options": [
+            { "id": "a", "label": "A", "text": "có phần rìa dày hơn phần giữa." },
+            { "id": "b", "label": "B", "text": "có phần rìa mỏng hơn phần giữa." },
+            { "id": "c", "label": "C", "text": "biến chùm tia tới song song thành chùm tia ló hộ tụ." },
+            { "id": "d", "label": "D", "text": "có thể làm bằng chất rắn trong suốt." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Thấu kính phân kì có phần rìa dày hơn phần ở giữa và biến đổi chùm tia tới song song thành chùm tia ló phân kì."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 14: Tia tới song song với trục chính của thấu kính phân kì cho tia ló:",
+          "options": [
+            { "id": "a", "label": "A", "text": "đi qua tiêu điểm của thấu kính." },
+            { "id": "b", "label": "B", "text": "song song với trục chính của thấu kính." },
+            { "id": "c", "label": "C", "text": "cắt trục chính của thấu kính tại một điểm bất kì." },
+            { "id": "d", "label": "D", "text": "có đường kéo dài đi qua tiêu điểm." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Với thấu kính phân kì, tia tới song song với trục chính cho tia ló loe rộng ra sao cho đường kéo dài của tia ló đi qua tiêu điểm (nằm cùng phía với tia tới)."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 15: Khoảng cách giữa hai tiêu điểm của thấu kính phân kì bằng",
+          "options": [
+            { "id": "a", "label": "A", "text": "tiêu cự của thấu kính." },
+            { "id": "b", "label": "B", "text": "hai lần tiêu cự của thấu kính." },
+            { "id": "c", "label": "C", "text": "bốn lần tiêu cự của thấu kính." },
+            { "id": "d", "label": "D", "text": "một nửa tiêu cự của thấu kính." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Hai tiêu điểm chính F và F' nằm đối xứng qua quang tâm O, mỗi điểm cách O một khoảng bằng tiêu cự f (OF = OF' = f). Do đó khoảng cách FF' = 2f (hai lần tiêu cự)."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 16: Chiếu chùm tia tới song song với trục chính của một thấu kính phân kì thì:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chùm tia ló là chùm sáng song song." },
+            { "id": "b", "label": "B", "text": "Chùm tia ló là chùm sáng phân kì." },
+            { "id": "c", "label": "C", "text": "Chùm tia ló là chùm sáng hội tụ." },
+            { "id": "d", "label": "D", "text": "Không có chùm tia ló vì ánh sáng bị phản xạ toàn phần." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đúng với tên gọi, thấu kính phân kì biến đổi chùm tia tới song song trục chính thành chùm tia ló phân kì (có đường kéo dài cắt nhau tại tiêu điểm)."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 17: Khi 0 < d < f, ảnh của vật qua thấu kính hội tụ là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ảnh thật, cùng chiều và lớn hơn vật" },
+            { "id": "b", "label": "B", "text": "Ảnh ảo, cùng chiều và nhỏ hơn vật" },
+            { "id": "c", "label": "C", "text": "Ảnh ảo, cùng chiều và lớn hơn vật" },
+            { "id": "d", "label": "D", "text": "Ảnh thật, ngược chiều và nhỏ hơn vật" }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Khi đặt vật trong khoảng tiêu cự của thấu kính hội tụ (0 < d < f), thấu kính hội tụ đóng vai trò như kính lúp, cho ảnh ảo, cùng chiều và lớn hơn vật."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 18: Khi d > f, ảnh của vật qua thấu kính hội tụ là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ảnh thật, cùng chiều" },
+            { "id": "b", "label": "B", "text": "Ảnh ảo, cùng chiều" },
+            { "id": "c", "label": "C", "text": "Ảnh ảo, ngược chiều" },
+            { "id": "d", "label": "D", "text": "Ảnh thật, ngược chiều" }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Khi đặt vật ngoài khoảng tiêu cự của thấu kính hội tụ (d > f), vật luôn cho ảnh thật, ngược chiều với vật (có thể hứng được trên màn chắn)."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 19: Vật sáng AB đặt trước thấu kính hội tụ có tiêu cự f = 18cm cho ảnh ảo A’B’ cách AB một đoạn 24cm. Khi đó khoảng cách d từ vật đến thấu kính là",
+          "options": [
+            { "id": "a", "label": "A", "text": "12cm" },
+            { "id": "b", "label": "B", "text": "15cm" },
+            { "id": "c", "label": "C", "text": "16cm" },
+            { "id": "d", "label": "D", "text": "8cm" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Ảnh ảo qua thấu kính hội tụ nằm cùng phía và xa thấu kính hơn vật nên d' - d = 24 (lấy giá trị đại số d' = -(d + 24)). Áp dụng 1/f = 1/d + 1/d' ⇒ 1/18 = 1/d - 1/(d + 24) ⇒ d(d + 24) = 432 ⇒ d = 12 cm."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-mc20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 20: Vật sáng AB vuông góc với trục chính của một thấu kính cho ảnh ngược chiều lớn gấp 4 lần AB và cách AB một đoạn 100cm. Tiêu cự của thấu kính đó là",
+          "options": [
+            { "id": "a", "label": "A", "text": "16cm" },
+            { "id": "b", "label": "B", "text": "25cm" },
+            { "id": "c", "label": "C", "text": "20cm" },
+            { "id": "d", "label": "D", "text": "40cm" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Ảnh ngược chiều là ảnh thật lớn gấp 4 lần vật nên d' = 4d. Khoảng cách từ vật đến ảnh thật là d + d' = 100 cm ⇒ 5d = 100 ⇒ d = 20 cm và d' = 80 cm. Tiêu cự của thấu kính là f = (d·d') / (d + d') = (20 × 80) / 100 = 16 cm."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-tf1",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 1. Một chùm sáng trắng hẹp truyền qua lăng kính thủy tinh có chiết suất n  1, 41 được đặt trong không khí",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Mệnh đề c trong đề liệt kê 6 màu (đỏ, da cam, vàng, lục, chàm, tím) — thiếu màu lam nếu xét dải 7 màu chuẩn nên đáp án tạm đánh Sai. Hệ thống ghi nhận lựa chọn và không chấm tự động cho đến khi giáo viên xác nhận.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a) Chùm sáng trắng bị tán sắc thành dải màu từ đỏ đến tím.",
+              "isTrue": true,
+              "explanation": "Đúng. Khi chiếu chùm sáng trắng hẹp qua lăng kính thủy tinh, chùm sáng bị phân tách (tán sắc) thành dải màu liên tục biến thiên từ đỏ đến tím."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Chùm sáng đỏ bị lệch nhiều nhất, chùm sáng tím bị lệch ít nhất về phía đáy của lăng kính.",
+              "isTrue": false,
+              "explanation": "Sai. Chiết suất của thủy tinh đối với ánh sáng đỏ nhỏ nhất và đối với ánh sáng tím lớn nhất, nên tia đỏ bị lệch ÍT nhất và tia tím bị lệch NHIỀU nhất."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Dải màu tán sắc gồm các màu đơn sắc: đỏ, da cam, vàng, lục, chàm, tím.",
+              "isTrue": false,
+              "explanation": "Sai (dự kiến). Dải bảy màu chính của quang phổ ánh sáng trắng là: đỏ, da cam, vàng, lục, lam, chàm, tím (mệnh đề đã bỏ sót màu lam)."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "d) Khi chiếu qua lăng kính, chỉ có chùm sáng trắng bị tán sắc, chùm sáng đơn sắc không bị tán sắc.",
+              "isTrue": true,
+              "explanation": "Đúng. Chùm sáng đơn sắc không bị phân tách thành các màu khác khi qua lăng kính mà chỉ bị khúc xạ (đổi phương truyền)."
+            }
+          ],
+          "explanation": "Khi truyền qua lăng kính thủy tinh trong không khí, chùm sáng trắng bị tán sắc thành 7 màu từ đỏ đến tím (tia đỏ lệch ít nhất, tia tím lệch nhiều nhất); chùm đơn sắc không bị tán sắc. Ý c cần giáo viên xác nhận nên câu này không chấm tự động."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-tf2",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 2. Cho thấu kính hội tụ có tiêu cự OF OF'  f 12cm và vật AB dạng mũi tên được đặt vuông góc với trục chính của thấu kính A",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a)Vật AB đặt ở vị trí bất kì trước thấu kính hội tụ đều cho ảnh ảo.",
+              "isTrue": false,
+              "explanation": "Sai. Thấu kính hội tụ cho ảnh ảo khi 0 < d < f, còn khi đặt vật ngoài khoảng tiêu cự (d > f) thì cho ảnh thật ngược chiều."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Vật AB đặt cách thấu kính một khoảng 10 cm thì cho ảnh ảo.",
+              "isTrue": true,
+              "explanation": "Đúng. Vì d = 10 cm < f = 12 cm (vật nằm trong khoảng tiêu cự) nên ảnh tạo thành là ảnh ảo, cùng chiều và lớn hơn vật."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Vật AB đặt cách thấu kính một khoảng 15cm thì cho ảnh thật.",
+              "isTrue": true,
+              "explanation": "Đúng. Vì d = 15 cm > f = 12 cm (vật nằm ngoài khoảng tiêu cự) nên ảnh tạo thành là ảnh thật, ngược chiều với vật."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "d) Ảnh ảo tạo bởi thấu kính hội tụ luôn luôn cùng chiều và lớn hơn vật.",
+              "isTrue": true,
+              "explanation": "Đúng. Mọi ảnh ảo tạo bởi thấu kính hội tụ (khi d < f) đều cùng chiều và lớn hơn vật."
+            }
+          ],
+          "explanation": "Với thấu kính hội tụ có f = 12 cm: vật ở trong khoảng tiêu cự (d = 10 cm < 12 cm) cho ảnh ảo, cùng chiều, lớn hơn vật; vật ngoài khoảng tiêu cự (d = 15 cm > 12 cm) cho ảnh thật, ngược chiều."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-tf3",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 3. Xét tính đúng – sai của các phát biểu sau",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a) Chùm tia tới song song qua thấu kính phân kì cho chùm tia ló song song.",
+              "isTrue": false,
+              "explanation": "Sai. Chùm tia tới song song qua thấu kính phân kì cho chùm tia ló phân kì (loe rộng ra)."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Thấu kính phân kì có phần rìa dày hơn phần giữa.",
+              "isTrue": true,
+              "explanation": "Đúng. Đây là đặc điểm hình học cơ bản giúp nhận biết thấu kính phân kì."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Tia sáng qua thấu kính phân kì mà không bị khúc xạ là tia sáng đi qua quang",
+              "isTrue": true,
+              "explanation": "Đúng. Tia sáng đi qua quang tâm O của thấu kính phân kì truyền thẳng, không bị đổi hướng."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "d) Thấu kính phân kì luôn cho ảnh ảo với bất kì vị trí nào của vật trước thấu kính.",
+              "isTrue": true,
+              "explanation": "Đúng. Vật đặt ở mọi vị trí trước thấu kính phân kì luôn cho ảnh ảo, cùng chiều và nhỏ hơn vật."
+            }
+          ],
+          "explanation": "Thấu kính phân kì có phần rìa dày hơn phần giữa, tia qua quang tâm truyền thẳng, chùm tới song song cho chùm ló phân kì và luôn cho ảnh ảo nhỏ hơn vật với mọi vị trí của vật."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-es1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 1: Cho tia sáng truyền tới lăng kính như hình vẽ. Tia ló truyền đi đi sát mặt BC. Tính góc lệch tạo bởi tia tới và tia ló?",
+          "diagramType": "prism_refraction",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Đề bài thiếu số đo góc chiết quang A (hoặc B), góc tới i₁ và chiết suất n của lăng kính do nằm trong hình vẽ trang 3 tài liệu gốc. Học sinh tham khảo công thức và các bước dựng hình tổng quát bên dưới; cần đối chiếu hình in gốc trên lớp để thay số.",
+          "sampleAnswer": "Phương pháp dựng hình và hệ thức tính góc lệch D khi tia ló đi sát mặt bên thứ hai (mặt BC):\n\n1. Công thức áp dụng:\n- Định luật khúc xạ tại mặt thứ nhất: sin(i₁) = n · sin(r₁)\n- Hệ thức góc trong lăng kính (với góc chiết quang A ở đỉnh): r₁ + i₂ = A\n- Điều kiện tia ló đi sát mặt bên thứ hai (giới hạn phản xạ toàn phần): góc khúc xạ ra không khí bằng 90° ⇒ sin(i₂) = 1 / n (hay i₂ = i_gh)\n- Công thức tính góc lệch D tạo bởi tia tới và tia ló:\n  D = i₁ + r₂ - A = i₁ + 90° - A\n\n2. Các bước thực hiện khi có số liệu từ hình vẽ trang 3:\n- Bước 1: Đọc góc tới i₁ (góc giữa tia tới SI và pháp tuyến N₁), góc chiết quang của lăng kính (và chiết suất n nếu cho).\n- Bước 2: Dùng tia ló đi sát mặt BC ⇒ r₂ = 90° (tại điểm ló trên mặt BC), từ đó tính i₂ = arcsin(1/n) nếu biết n, rồi suy ra r₁ = A - i₂ và i₁ từ định luật khúc xạ (hoặc đo/đọc trực tiếp i₁ và góc ở đỉnh từ hình).\n- Bước 3: Thay i₁, r₂ = 90° và góc chiết quang vào công thức D = i₁ + 90° - A để tìm góc lệch D (đơn vị độ).",
+          "keyPoints": [
+            "Nêu điều kiện tia ló đi sát mặt BC tương ứng góc ló r₂ = 90° (góc tới tại mặt BC bằng góc giới hạn i_gh).",
+            "Viết đúng các công thức lăng kính: sin(i₁) = n·sin(r₁), r₁ + i₂ = A và D = i₁ + r₂ - A.",
+            "Trình bày cách dựng tia tới, hai pháp tuyến, tia khúc xạ trong lăng kính, tia ló sát mặt BC và cách xác định góc lệch D."
+          ],
+          "explanation": "Hướng dẫn giải: Vì hình vẽ gốc ở trang 3 không hiển thị số đo cụ thể trong văn bản đề cương, học sinh cần nắm chắc quy trình dùng định luật khúc xạ và công thức góc lệch D = i₁ + 90° - A để thay đúng số đo góc trên hình in của trường."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-es2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 2: Bằng cách vẽ hình, hãy xác định vị trí ảnh của vật sáng AB trong những trường hợp dưới đây.",
+          "diagramType": "lens_cases",
+          "sampleAnswer": "Quy tắc chung để vẽ ảnh A'B' của vật sáng AB đặt vuông góc với trục chính (A nằm trên trục chính) qua thấu kính:\n\n1. Cách dựng ảnh từ điểm B bằng 2 tia sáng đặc biệt:\n- Tia 1 (tia đi qua quang tâm O): Truyền thẳng theo phương của tia tới.\n- Tia 2 (tia tới song song với trục chính):\n  + Với thấu kính hội tụ: Tia ló đi qua tiêu điểm F' ở phía bên kia thấu kính.\n  + Với thấu kính phân kì: Đường kéo dài của tia ló đi qua tiêu điểm F nằm cùng phía với tia tới.\n- Giao điểm của hai tia ló (hoặc đường kéo dài của chúng) là ảnh B' của B. Từ B' hạ đường vuông góc xuống trục chính ta được điểm A', cho ảnh A'B'.\n\n2. Nhận diện tính chất ảnh theo từng trường hợp (tương ứng 6 hình ở trang 3):\n- Trường hợp thấu kính hội tụ:\n  + Nếu d > 2f: Ảnh thật, ngược chiều, nhỏ hơn vật (f < d' < 2f).\n  + Nếu d = 2f: Ảnh thật, ngược chiều, bằng vật (d' = 2f).\n  + Nếu f < d < 2f: Ảnh thật, ngược chiều, lớn hơn vật (d' > 2f).\n  + Nếu d = f: Hai tia ló song song, ảnh ở vô cực.\n  + Nếu d < f: Hai tia ló loe rộng, đường kéo dài cắt nhau tạo ảnh ảo (nét đứt), cùng chiều và lớn hơn vật.\n- Trường hợp thấu kính phân kì:\n  + Với mọi vị trí đặt vật trước thấu kính: Luôn cho ảnh ảo (nét đứt), cùng chiều, nhỏ hơn vật và nằm trong khoảng tiêu cự (d' < f).",
+          "keyPoints": [
+            "Trình bày đúng 2 tia sáng đặc biệt qua thấu kính hội tụ và thấu kính phân kì.",
+            "Xác định giao điểm B' (thật dùng nét liền; ảo dùng nét đứt cho đường kéo dài và ảnh) rồi hạ vuông góc xuống trục chính tìm A'.",
+            "Phân biệt được kết quả ảnh qua từng vị trí vật so với tiêu điểm F và 2F."
+          ],
+          "explanation": "Hướng dẫn giải: Khi vẽ vào vở hoặc giấy kiểm tra cần chú ý dùng thước kẻ đúng tỉ lệ các đoạn OF = OF' = f; vẽ mũi tên chiều truyền ánh sáng trên các tia sáng và dùng nét đứt cho đường kéo dài của tia ló cũng như ảnh ảo."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-es3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 3: Một vật sáng AB cao 2 cm đặt vuông góc với trục chính của một thấu kính hội tụ có tiêu cự bằng 12 cm, A nằm trên trục chính và cách quang tâm của thấu kính 15 cm.\na. Vẽ ảnh  của AB qua thấu kính. Ảnh  là ảnh thật hay ảnh ảo?\nb. Xác định khoảng cách từ ảnh  đến thấu kính?\nc. Xác định chiều cao ảnh?",
+          "diagramType": "converging_lens_real",
+          "sampleAnswer": "Tóm tắt:\n- Thấu kính hội tụ: f = 12 cm\n- Vật AB cao h = 2 cm, đặt cách thấu kính d = OA = 15 cm\n\na. Cách dựng ảnh và nhận xét:\n- Chọn tỉ lệ thích hợp (ví dụ 1 ô tương ứng 3 cm → f = 4 ô, d = 5 ô).\n- Vẽ tia BI song song trục chính cho tia ló đi qua tiêu điểm F'; vẽ tia BO qua quang tâm O truyền thẳng.\n- Hai tia ló cắt nhau tại B', hạ B'A' vuông góc trục chính thu được ảnh A'B'.\n- Vì d = 15 cm > f = 12 cm nên A'B' là ẢNH THẬT, ngược chiều và lớn hơn vật.\n\nb. Xác định khoảng cách từ ảnh đến thấu kính (d' = OA'):\nÁp dụng công thức thấu kính hội tụ (hoặc tam giác đồng dạng ΔOAB ~ ΔOA'B' và ΔOIF' ~ ΔA'B'F'):\n1/f = 1/d + 1/d'\n⇒ 1/12 = 1/15 + 1/d'\n⇒ 1/d' = 1/12 - 1/15 = (5 - 4)/60 = 1/60\n⇒ d' = 60 cm.\nVậy ảnh A'B' cách thấu kính 60 cm.\n\nc. Xác định chiều cao ảnh (h' = A'B'):\nTừ cặp tam giác đồng dạng ΔOAB ~ ΔOA'B':\nA'B' / AB = OA' / OA = d' / d\n⇒ A'B' / 2 = 60 / 15 = 4\n⇒ A'B' = 2 × 4 = 8 cm.\nVậy chiều cao ảnh A'B' là 8 cm.",
+          "keyPoints": [
+            "a) Dựng đúng 2 tia đặc biệt cho ảnh thật A'B' ngược chiều với vật (vì d > f).",
+            "b) Áp dụng 1/f = 1/d + 1/d' (hoặc tam giác đồng dạng) tính chính xác d' = 60 cm.",
+            "c) Áp dụng h'/h = d'/d tính đúng chiều cao ảnh A'B' = 8 cm."
+          ],
+          "explanation": "Hướng dẫn giải: Đối với bài tập KHTN 9 có thể dùng trực tiếp công thức 1/f = 1/d + 1/d' hoặc chứng minh bằng hai cặp tam giác đồng dạng ΔOAB ~ ΔOA'B' và ΔOIF' ~ ΔA'B'F' tùy yêu cầu của giáo viên trên lớp; cả hai cách đều cho kết quả d' = 60 cm và A'B' = 8 cm."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-es4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 4: Một vật sáng AB đặt vuông góc với trục chính của một thấu kính hội tụ có tiêu cự 30 cm cho ảnh thật  cách thấu kính 120 cm.\na. Vẽ hình minh họa sự tạo ảnh qua thấu kính?\nb. Xác định khoảng cách từ vật đến thấu kính?",
+          "diagramType": "converging_lens_real",
+          "sampleAnswer": "Tóm tắt:\n- Thấu kính hội tụ: f = 30 cm\n- Ảnh thật A'B' cách thấu kính: d' = OA' = 120 cm\n\na. Vẽ hình minh họa:\n- Vẽ trục chính, thấu kính hội tụ tại quang tâm O, lấy hai tiêu điểm F và F' với OF = OF' = 30 cm (theo tỉ lệ xích).\n- Đặt vật AB vuông góc trục chính ngoài khoảng tiêu cự (d > f).\n- Dựng tia tới BI song song trục chính cho tia ló qua F', và tia BO qua quang tâm O truyền thẳng. Hai tia cắt nhau tại B', hạ vuông góc xuống trục chính được ảnh thật A'B' ngược chiều (tại OA' = 120 cm = 4f).\n\nb. Xác định khoảng cách từ vật đến thấu kính (d = OA):\nÁp dụng công thức thấu kính hội tụ cho ảnh thật:\n1/f = 1/d + 1/d'\n⇒ 1/30 = 1/d + 1/120\n⇒ 1/d = 1/30 - 1/120 = (4 - 1)/120 = 3/120 = 1/40\n⇒ d = 40 cm.\nVậy khoảng cách từ vật AB đến thấu kính là 40 cm.",
+          "keyPoints": [
+            "a) Dựng hình đúng quy ước cho ảnh thật A'B' ngược chiều qua thấu kính hội tụ (có F, F', O và 2 tia đặc biệt).",
+            "b) Áp dụng đúng công thức 1/f = 1/d + 1/d' (hoặc hệ thức từ 2 cặp tam giác đồng dạng) tính ra d = 40 cm."
+          ],
+          "explanation": "Hướng dẫn giải: Kiểm tra lại tính hợp lí của đáp số: với f = 30 cm thì d = 40 cm thỏa mãn f < d < 2f, nên ảnh phải là ảnh thật nằm ngoài 2f (d' = 120 cm > 60 cm) và lớn gấp 3 lần vật — hoàn toàn khớp với bản vẽ."
+        },
+        {
+          "id": "l9-khtn-chk1-phy-es5",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 5. Đặt vật sáng AB có chiều cao 6mm trước một thấu kính phân kì có tiêu cự\nf = 12cm, và cách thấu kính một khoảng d = 8 cm nằm trên trục chính .\na) Hãy trình bày cách dựng ảnh A’B’ của AB qua thấu kính.và dựng ảnh của AB.\nb) Tính độ cao của ảnh ?\nc) Tính khoảng cách từ ảnh đến thấu kính ?",
+          "diagramType": "diverging_lens",
+          "sampleAnswer": "Tóm tắt:\n- Thấu kính phân kì: f = 12 cm (quy ước đại số f = -12 cm)\n- Vật AB cao h = 6 mm, khoảng cách d = OA = 8 cm\n\na) Cách dựng ảnh A'B' của AB qua thấu kính phân kì:\n- Bước 1: Vẽ trục chính (Δ), thấu kính phân kì đặt tại quang tâm O, xác định hai tiêu điểm F và F' cách O đoạn 12 cm (ví dụ chọn 1 ô = 2 cm ⇒ OF = 6 ô, OA = 4 ô).\n- Bước 2: Đặt vật AB vuông góc với trục chính tại A (A nằm trên trục chính).\n- Bước 3: Từ B vẽ hai tia đặc biệt:\n  + Tia BI song song với trục chính cho tia ló có đường kéo dài (nét đứt) đi qua tiêu điểm F.\n  + Tia BO đi qua quang tâm O truyền thẳng.\n- Bước 4: Đường kéo dài của tia ló IK và tia BO cắt nhau tại B'. Từ B' hạ đường vuông góc xuống trục chính (bằng nét đứt) ta được ảnh ảo A'B' cùng chiều, nhỏ hơn vật.\n\nb) & c) Tính khoảng cách từ ảnh đến thấu kính (d') và độ cao ảnh (h' = A'B'):\nCách 1 (dùng công thức đại số thấu kính phân kì, f = -12 cm):\n1/f = 1/d + 1/d'\n⇒ 1/(-12) = 1/8 + 1/d'\n⇒ 1/d' = -1/12 - 1/8 = -5/24\n⇒ d' = -4,8 cm (dấu trừ cho biết ảnh ảo nằm cùng phía với vật, cách thấu kính 4,8 cm).\n\nCách 2 (dùng tam giác đồng dạng):\n- ΔOAB ~ ΔOA'B' ⇒ A'B' / AB = OA' / OA = d' / d  (1)\n- ΔOIF ~ ΔA'B'F ⇒ A'B' / OI = A'F / OF ⇒ A'B' / AB = (f - d') / f  (2)\nTừ (1) và (2): d' / d = (f - d') / f ⇒ d' / 8 = (12 - d') / 12 ⇒ 12d' = 96 - 8d' ⇒ 20d' = 96 ⇒ d' = 4,8 cm.\n\nTính độ cao của ảnh A'B':\nA'B' / AB = d' / d = 4,8 / 8 = 0,6\n⇒ A'B' = 6 × 0,6 = 3,6 mm.\nVậy ảnh A'B' cao 3,6 mm và cách thấu kính 4,8 cm.",
+          "keyPoints": [
+            "a) Trình bày đủ 4 bước dựng ảnh qua thấu kính phân kì và vẽ đúng nét đứt cho đường kéo dài và ảnh ảo A'B'.",
+            "c) Tính đúng khoảng cách từ ảnh đến thấu kính: d' = 4,8 cm (với d' đại số = -4,8 cm).",
+            "b) Tính đúng chiều cao của ảnh: A'B' = 3,6 mm."
+          ],
+          "explanation": "Hướng dẫn giải: Học sinh có thể làm phần (c) trước phần (b) hoặc đặt hệ phương trình tam giác đồng dạng để tìm d' = 4,8 cm rồi suy ra A'B' = 3,6 mm. Luôn nhớ giữ nguyên đơn vị mm cho chiều cao ảnh và cm cho các khoảng cách."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 1. Cho các thí nghiệm sau:\n(a) Cho Fe vào nước ở nhiệt độ thường.       (b) Cho Mg vào dung dịch HCl.\n(c) Cho Cu vào dung dịch H2SO4 loãng.       (d) Cho Fe vào dung dịch MgCl2.\n(e) Đốt Fe trong không khí.\nSố thí nghiệm xảy ra phản ứng hóa học là",
+          "options": [
+            { "id": "a", "label": "A", "text": "1." },
+            { "id": "b", "label": "B", "text": "2." },
+            { "id": "c", "label": "C", "text": "3." },
+            { "id": "d", "label": "D", "text": "4." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Có 2 thí nghiệm xảy ra phản ứng là (b) Mg + 2HCl → MgCl₂ + H₂↑ và (e) 3Fe + 2O₂ —(t°)→ Fe₃O₄. (a) Fe không tác dụng với nước ở nhiệt độ thường; (c) Cu đứng sau H nên không tác dụng H₂SO₄ loãng; (d) Fe hoạt động hóa học yếu hơn Mg nên không đẩy được Mg ra khỏi MgCl₂."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 2. Cho dãy các kim loại: Al, Cu, Fe, Ag. Số kim loại trong dãy phản ứng được với dung dịch H2SO4 loãng là",
+          "options": [
+            { "id": "a", "label": "A", "text": "3." },
+            { "id": "b", "label": "B", "text": "4." },
+            { "id": "c", "label": "C", "text": "1." },
+            { "id": "d", "label": "D", "text": "2." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Trong dãy hoạt động hóa học, chỉ có kim loại đứng trước H mới phản ứng được với dung dịch H₂SO₄ loãng. Trong 4 kim loại trên, Al và Fe đứng trước H (xảy ra phản ứng), còn Cu và Ag đứng sau H (không phản ứng) → có 2 kim loại."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 3. Cho các kim loại: K, Na, Mg, Zn, Fe, Cu, Ag. Có bao nhiêu kim loại tác dụng được với nước ở nhiệt độ thường",
+          "options": [
+            { "id": "a", "label": "A", "text": "1." },
+            { "id": "b", "label": "B", "text": "2." },
+            { "id": "c", "label": "C", "text": "3." },
+            { "id": "d", "label": "D", "text": "4." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Ở nhiệt độ thường, chỉ các kim loại kiềm/kiềm thổ mạnh đầu dãy (như K, Na, Ba, Ca) tác dụng mạnh với nước tạo dung dịch kiềm và khí H₂. Trong dãy đã cho có 2 kim loại là K và Na."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 4. Dãy kim loại được sắp xếp theo chiều hoạt động hóa học giảm dần:",
+          "options": [
+            { "id": "a", "label": "A", "text": "Na, Mg, Zn" },
+            { "id": "b", "label": "B", "text": "Al, Zn, Na" },
+            { "id": "c", "label": "C", "text": "Mg, Al, Na" },
+            { "id": "d", "label": "D", "text": "Pb, Al, Mg" }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Theo dãy hoạt động hóa học của kim loại (K, Na, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au), chiều giảm dần mức độ hoạt động hóa học đúng là Na > Mg > Zn."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 5. Dãy kim loại được sắp xếp theo chiều hoạt động hóa học tăng dần:",
+          "options": [
+            { "id": "a", "label": "A", "text": "K, Al, Mg, Cu, Fe" },
+            { "id": "b", "label": "B", "text": "Cu, Fe, Mg, Al, K" },
+            { "id": "c", "label": "C", "text": "Cu, Fe, Al, Mg, K" },
+            { "id": "d", "label": "D", "text": "K, Cu, Al, Mg, Fe" }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Sắp xếp theo chiều hoạt động hóa học TĂNG DẦN (từ kim loại yếu nhất đến mạnh nhất): Cu < Fe < Al < Mg < K (phương án C, trích từ bảng lựa chọn của đề gốc)."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 6. Hợp kim là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Một chất được tạo thành từ một nguyên tố hóa học." },
+            { "id": "b", "label": "B", "text": "Một chất được tạo thành từ ít nhất một kim loại cơ bản và các nguyên tố khác." },
+            { "id": "c", "label": "C", "text": "Một chất được tạo thành từ phi kim." },
+            { "id": "d", "label": "D", "text": "Một chất có thành phần hoàn toàn là kim loại nguyên chất." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Hợp kim là vật liệu kim loại có chứa một kim loại cơ bản (thành phần chính) và một số nguyên tố hóa học khác (có thể là kim loại khác hoặc phi kim như carbon)."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 7. Thành phần chính của thép là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Sắt và carbon" },
+            { "id": "b", "label": "B", "text": "Nhôm và đồng" },
+            { "id": "c", "label": "C", "text": "Sắt và đồng" },
+            { "id": "d", "label": "D", "text": "Nhôm và carbon." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Thép là hợp kim của sắt (Fe) với carbon (C) và một số nguyên tố khác, trong đó hàm lượng carbon chiếm dưới 2%."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 8. Kim loại cở bản của hợp kim duralumin là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Sắt" },
+            { "id": "b", "label": "B", "text": "Nhôm" },
+            { "id": "c", "label": "C", "text": "Kẽm" },
+            { "id": "d", "label": "D", "text": "Chì" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Duralumin (đuy-ra) là hợp kim nhẹ, bền của nhôm (chứa khoảng 94% Al, cùng 4% Cu và một lượng nhỏ Mg, Mn, Fe, Si) nên kim loại cơ bản là Nhôm."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 9. Hợp kim nào sau đây không chứa sắt?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thép" },
+            { "id": "b", "label": "B", "text": "Gang" },
+            { "id": "c", "label": "C", "text": "Inox" },
+            { "id": "d", "label": "D", "text": "Duralumin" }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Thép, gang và inox (thép không gỉ) đều là hợp kim có kim loại cơ bản là sắt. Duralumin là hợp kim của nhôm nên không dùng sắt làm thành phần cơ bản."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 10. Chất nào sau đây không phải là nguyên liệu sản xuất gang?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Quặng sắt." },
+            { "id": "b", "label": "B", "text": "Than cốc." },
+            { "id": "c", "label": "C", "text": "Đá vôi." },
+            { "id": "d", "label": "D", "text": "Đất sét." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Nguyên liệu sản xuất gang trong lò cao gồm: quặng sắt (thường là hematit chứa Fe₂O₃), than cốc (tạo nhiệt và chất khử CO) và chất tạo xỉ (đá vôi CaCO₃). Đất sét không phải nguyên liệu luyện gang."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 11. Thành phần chính của quặng bauxite là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Fe3O4." },
+            { "id": "b", "label": "B", "text": "Al2O3." },
+            { "id": "c", "label": "C", "text": "AlCl3." },
+            { "id": "d", "label": "D", "text": "Al2(SO4)3." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Quặng bauxite là nguyên liệu chính để sản xuất nhôm trong công nghiệp, có thành phần chính là aluminium oxide (Al₂O₃)."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 12. Phương pháp nhiệt luyện với chất phản ứng là CO có thể tách được kim loại nào sau đây ra khỏi oxide của nó?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Fe." },
+            { "id": "b", "label": "B", "text": "K." },
+            { "id": "c", "label": "C", "text": "Ca." },
+            { "id": "d", "label": "D", "text": "Al." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Phương pháp nhiệt luyện dùng CO, H₂, C chỉ khử được oxide của các kim loại hoạt động trung bình và yếu (đứng sau Al trong dãy hoạt động hóa học, như Zn, Fe, Cu, Pb). Các kim loại mạnh như K, Ca, Al phải điện phân nóng chảy."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 13. Phát biểu nào sau đây đúng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Các phi kim thường dẫn điện, dẫn nhiệt tốt." },
+            { "id": "b", "label": "B", "text": "Các phi kim chỉ tồn tại ở trạng thái rắn và trạng thái khí." },
+            { "id": "c", "label": "C", "text": "Các phi kim thường có nhiệt độ nóng chảy thấp." },
+            { "id": "d", "label": "D", "text": "Các phi kim đều ít tan trong nước, rất độc." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Phần lớn các phi kim thường có nhiệt độ nóng chảy thấp (nhiều phi kim ở thể khí/lỏng ở điều kiện thường), dẫn điện và dẫn nhiệt kém (trừ than chì dẫn điện), tồn tại ở cả 3 thể rắn (S, C, P), lỏng (Br₂), khí (O₂, N₂, Cl₂)."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 14. Tính chất nào sau đây là của than hoạt tính?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Oxi hóa." },
+            { "id": "b", "label": "B", "text": "Tính acid." },
+            { "id": "c", "label": "C", "text": "Tính hấp phụ." },
+            { "id": "d", "label": "D", "text": "Tính base." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Than hoạt tính có cấu trúc xốp với rất nhiều lỗ rỗng li ti, diện tích bề mặt riêng cực lớn nên có khả năng hấp phụ mạnh các chất khí độc, chất màu và tạp chất hòa tan trong nước."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 15. Loại than nào sau đây có tính hấp phụ cao dùng để khử mùi?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Than hoạt tính." },
+            { "id": "b", "label": "B", "text": "Than cốc" },
+            { "id": "c", "label": "C", "text": "Than chì." },
+            { "id": "d", "label": "D", "text": "Than đá." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Nhờ tính hấp phụ cao, than hoạt tính được ứng dụng rộng rãi để khử mùi trong tủ lạnh, máy lọc không khí, lõi lọc nước và mặt nạ phòng độc."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 16. Dạng đơn chất nào của carbon có thể dẫn được điện?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Kim cương." },
+            { "id": "b", "label": "B", "text": "Than chì." },
+            { "id": "c", "label": "C", "text": "Carbon vô định hình." },
+            { "id": "d", "label": "D", "text": "Than hoạt tính." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Trong các dạng thù hình của carbon, than chì (graphite) có cấu trúc lớp với các electron tự do linh động nên dẫn được điện (thường dùng làm điện cực)."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 17. Phát biểu nào sau đây sai?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Trong hợp kim, có một kim loại đóng vai trò là thành phần chính, được gọi là kim loại cơ bản." },
+            { "id": "b", "label": "B", "text": "Trong thành phần của hợp kim có thể có phi kim." },
+            { "id": "c", "label": "C", "text": "Hợp kim được sử dụng phổ biến hơn kim loại do có nhiều tính chất vật lí vượt trội hơn." },
+            { "id": "d", "label": "D", "text": "Trộn bột Al và Cu ta được hợp kim Al-Cu." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Trộn cơ học bột Al và bột Cu ở nhiệt độ thường chỉ tạo ra hỗn hợp vật lí, chưa phải hợp kim. Để tạo hợp kim Al–Cu cần nấu chảy các thành phần rồi để nguội (hoặc thiêu kết ở nhiệt độ thích hợp)."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 18. Ghép tên hợp kim ở cột A phù hợp với đặc tính của nó ở cột B.\nCột A (Hợp kim): (1) duralumin; (2) Inox; (3) Gang; (4) Thép.\nCột B (Đặc tính):\n(a) Cứng, đàn hồi, khả năng chịu lực tốt hơn sắt.\n(b) mềm hơn sắt nhưng khó bị gỉ hơn.\n(c) nhẹ tương đương nhôm nhưng bền và cứng hơn nhôm.\n(d) cứng và khó bị gỉ hơn sắt.\n(e) cứng và giòn hơn sắt.\n(g) nặng hơn nhôm nhưng mềm hơn.",
+          "options": [
+            { "id": "a", "label": "A", "text": "(1)-c, (2)-d, (3)-e, (4)-a." },
+            { "id": "b", "label": "B", "text": "(1)-b, (2)-d, (3)-a, (4)-e." },
+            { "id": "c", "label": "C", "text": "(1)-c, (2)-a, (3)-e, (4)-d." },
+            { "id": "d", "label": "D", "text": "(1)-g, (2)-b, (3)-d, (4)-c." }
+          ],
+          "correctOptionId": null,
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Câu 18 trong đề gốc là bài tập ghép cột A – cột B (đáp án ghép tham khảo: (1)-c, (2)-d, (3)-e, (4)-a). Vì đề gốc không kèm sẵn 4 phương án A/B/C/D nên hệ thống hiển thị dạng chọn tổ hợp tham khảo và không chấm tự động.",
+          "explanation": "Ghép đúng tham khảo: (1) duralumin → c (nhẹ tương đương nhôm nhưng bền và cứng hơn nhôm); (2) Inox → d (cứng và khó bị gỉ hơn sắt); (3) Gang → e (cứng và giòn hơn sắt); (4) Thép → a (cứng, đàn hồi, khả năng chịu lực tốt hơn sắt). Câu hỏi chờ giáo viên xác nhận."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 19. Nhận định nào sau đây nêu đúng sự khác nhau cơ bản giữa phi kim và kim loại?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tất cả phi kim đều là chất khí ở điều kiện thường." },
+            { "id": "b", "label": "B", "text": "Kim loại dẫn điện tốt hơn hầu hết các phi kim." },
+            { "id": "c", "label": "C", "text": "Phi kim luôn có ánh kim và tính dẻo." },
+            { "id": "d", "label": "D", "text": "Kim loại không phản ứng được với phi kim." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Kim loại có tính dẫn điện, dẫn nhiệt tốt, có ánh kim và tính dẻo; trong khi hầu hết phi kim không dẫn điện (trừ than chì), không có tính dẻo và nhiều chất tồn tại ở thể rắn hoặc lỏng (Br₂) chứ không phải tất cả đều là khí."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-tf20",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 20. Các nhận định về kết quả phản ứng sau đây đúng hay sai? (Đánh dấu “X” vào lựa chọn). Giải thích đối với những nhận định sai.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "1",
+              "text": "1) Kim loại dẻo nhất là vàng, kim loại dẫn điện tốt nhất là bạc.",
+              "isTrue": true,
+              "explanation": "Đúng. Trong các kim loại, vàng (Au) có tính dẻo cao nhất (dễ dát cực mỏng) và bạc (Ag) có độ dẫn điện tốt nhất."
+            },
+            {
+              "id": "s2",
+              "label": "2",
+              "text": "2) Iron là kim loại có màu trắng hơi xám, độ cứng cao, có tính nhiễm từ.",
+              "isTrue": true,
+              "explanation": "Đúng. Iron (sắt) có màu trắng hơi xám, dẻo và dai, độ cứng tương đối cao và có tính nhiễm từ (bị nam châm hút)."
+            },
+            {
+              "id": "s3",
+              "label": "3",
+              "text": "3) Cho Fe tác dụng với dung dịch HCl có khí không màu thoát ra.",
+              "isTrue": true,
+              "explanation": "Đúng. Fe + 2HCl → FeCl₂ + H₂↑ (khí hydrogen không màu)."
+            },
+            {
+              "id": "s4",
+              "label": "4",
+              "text": "4) Cho K vào nước thu được dung dịch làm đổi màu quỳ tím thành đỏ.",
+              "isTrue": false,
+              "explanation": "Sai. Giải thích: 2K + 2H₂O → 2KOH + H₂↑; dung dịch KOH là base (kiềm) nên làm quỳ tím hóa XANH, không phải hóa đỏ."
+            },
+            {
+              "id": "s5",
+              "label": "5",
+              "text": "5) Kim loại Na, K được điều chế bằng phương pháp nhiệt luyện.",
+              "isTrue": false,
+              "explanation": "Sai. Giải thích: Na, K là những kim loại hoạt động hóa học rất mạnh, chỉ có thể điều chế bằng phương pháp ĐIỆN PHÂN NÓNG CHẢY (không dùng nhiệt luyện)."
+            },
+            {
+              "id": "s6",
+              "label": "6",
+              "text": "6) CO có thể tách được Fe, Zn, Cu ra khỏi oxide của nó.",
+              "isTrue": true,
+              "explanation": "Đúng. Vì Zn, Fe, Cu đều đứng sau Al trong dãy hoạt động hóa học nên CO có thể khử các oxide của chúng ở nhiệt độ cao."
+            },
+            {
+              "id": "s7",
+              "label": "7",
+              "text": "7) Thành phần chính của quặng hematit là Al2O3.",
+              "isTrue": false,
+              "explanation": "Sai. Giải thích: Thành phần chính của quặng hematit là Fe₂O₃ (còn Al₂O₃ là thành phần chính của quặng bauxite)."
+            },
+            {
+              "id": "s8",
+              "label": "8",
+              "text": "8) Nguyên liệu để sản xuất thép là gang và khí oxygen.",
+              "isTrue": true,
+              "explanation": "Đúng. Để luyện thép từ gang, người ta thổi khí oxygen vào gang lỏng để oxi hóa bớt carbon và các tạp chất (Si, Mn, S, P)."
+            },
+            {
+              "id": "s9",
+              "label": "9",
+              "text": "9) Các chất dùng để tách Zn ra khỏi zinc sulfide là O2 và C.",
+              "isTrue": true,
+              "explanation": "Đúng. Đốt ZnS trong O₂ tạo ZnO (2ZnS + 3O₂ → 2ZnO + 2SO₂), sau đó dùng C (hoặc CO) khử ZnO ở nhiệt độ cao để thu Zn."
+            },
+            {
+              "id": "s10",
+              "label": "10",
+              "text": "10) Phi kim có tính dẫn điện là lưu huỳnh.",
+              "isTrue": false,
+              "explanation": "Sai. Giải thích: Lưu huỳnh không dẫn điện; phi kim dẫn được điện là THAN CHÌ (graphite, dạng thù hình của carbon)."
+            },
+            {
+              "id": "s11",
+              "label": "11",
+              "text": "11) Quá trình sản xuất gang sinh ra khí CO2.",
+              "isTrue": true,
+              "explanation": "Đúng. Trong lò cao, than cốc cháy và CO khử Fe₂O₃ (Fe₂O₃ + 3CO → 2Fe + 3CO₂), đá vôi phân hủy (CaCO₃ → CaO + CO₂) đều sinh ra khí CO₂."
+            },
+            {
+              "id": "s12",
+              "label": "12",
+              "text": "12) Quá trình sản xuất thép không sinh ra khí CO2.",
+              "isTrue": false,
+              "explanation": "Sai. Giải thích: Trong quá trình luyện thép, khí oxygen oxi hóa lượng carbon dư có trong gang tạo ra khí CO và CO₂ thoát ra ngoài."
+            },
+            {
+              "id": "s13",
+              "label": "13",
+              "text": "13) Khí oxygen là nguyên liệu cần thiết trong cả quá trình sản xuất gang và thép.",
+              "isTrue": true,
+              "explanation": "Đúng. Trong luyện gang cần thổi không khí giàu O₂ để đốt than cốc tạo nhiệt và khí CO; trong luyện thép cần O₂ để oxi hóa giảm bớt hàm lượng carbon và tạp chất."
+            },
+            {
+              "id": "s14",
+              "label": "14",
+              "text": "14) Trong quá trình sản xuất thép từ gang, các tạp chất trong gang bị đốt",
+              "isTrue": true,
+              "explanation": "Đúng. Khi thổi khí oxygen vào lò luyện thép, phần lớn các tạp chất (C, Si, Mn, P, S...) trong gang bị oxi hóa (đốt cháy thành oxide khí hoặc xỉ) để thu được thép."
+            },
+            {
+              "id": "s15",
+              "label": "15",
+              "text": "15) Tất cả các kim loại đều có thể điều chế bằng phương pháp nhiệt luyện.",
+              "isTrue": false,
+              "explanation": "Sai. Giải thích: Các kim loại hoạt động hóa học mạnh (từ K đến Al) không thể điều chế bằng phương pháp nhiệt luyện mà phải dùng phương pháp điện phân nóng chảy."
+            },
+            {
+              "id": "s16",
+              "label": "16",
+              "text": "16) Kim loại hoạt động hóa học mạnh như Al, Na, K thường được điều chế bằng phương pháp điện phân nóng chảy hợp chất của chúng.",
+              "isTrue": true,
+              "explanation": "Đúng. Ion của các kim loại mạnh (K⁺, Na⁺, Ca²⁺, Mg²⁺, Al³⁺) rất bền nên chỉ có thể khử bằng dòng điện ở trạng thái nóng chảy."
+            },
+            {
+              "id": "s17",
+              "label": "17",
+              "text": "17) Có thể dùng CO để khử Fe₂O₃ thành Fe ở nhiệt độ cao.",
+              "isTrue": true,
+              "explanation": "Đúng. Đây là phản ứng chính trong lò cao luyện gang: Fe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂."
+            },
+            {
+              "id": "s18",
+              "label": "18",
+              "text": "18) Có thể dùng CO để khử Al₂O₃ thành Al bằng phương pháp nhiệt luyện thông thường.",
+              "isTrue": false,
+              "explanation": "Sai. Giải thích: Al đứng trước vùng kim loại khử được bởi CO; liên kết trong Al₂O₃ rất bền nên CO không thể khử Al₂O₃ ở nhiệt độ cao thông thường (phải điện phân nóng chảy Al₂O₃)."
+            },
+            {
+              "id": "s19",
+              "label": "19",
+              "text": "19) Trong phương pháp thủy luyện, người ta có thể dùng kim loại có tính khử mạnh hơn để đẩy kim loại yếu hơn ra khỏi dung dịch muối.",
+              "isTrue": true,
+              "explanation": "Đúng. Ví dụ dùng Fe đẩy Cu ra khỏi dung dịch muối CuSO₄ (Fe + CuSO₄ → FeSO₄ + Cu) là ứng dụng tiêu biểu của phương pháp thủy luyện."
+            },
+            {
+              "id": "s20",
+              "label": "20",
+              "text": "20) Khi điều chế kẽm từ ZnS, cần chuyển ZnS thành ZnO trước khi dùng CO khử.",
+              "isTrue": true,
+              "explanation": "Đúng. Đầu tiên đốt quặng kẽm blende trong khí oxygen (2ZnS + 3O₂ → 2ZnO + 2SO₂), sau đó dùng CO hoặc C khử ZnO thành kim loại kẽm."
+            }
+          ],
+          "explanation": "Hệ thống 20 nhận định ôn tập toàn diện tính chất vật lí, hóa học của kim loại/phi kim và quy trình điều chế kim loại (nhiệt luyện, thủy luyện, điện phân nóng chảy, sản xuất gang – thép)."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-es1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Bài 1. Nêu phương pháp thích hợp để điều chế sắt từ quặng hematite (Fe₂O₃). Viết phương trình hóa học minh họa.",
+          "sampleAnswer": "1. Phương pháp thích hợp:\n- Sắt (Fe) là kim loại có mức độ hoạt động hóa học trung bình, do đó phương pháp thích hợp nhất để điều chế sắt từ quặng hematite (chứa Fe₂O₃) là phương pháp NHIỆT LUYỆN (dùng chất khử như CO, C hoặc H₂ khử oxide sắt ở nhiệt độ cao).\n\n2. Phương trình hóa học minh họa (trong lò cao dùng khí CO):\nFe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂",
+          "keyPoints": [
+            "Nêu đúng phương pháp: phương pháp nhiệt luyện (dùng CO hoặc C, H₂ khử ở nhiệt độ cao).",
+            "Viết và cân bằng đúng phương trình hóa học: Fe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂."
+          ],
+          "explanation": "Hướng dẫn giải: Nhớ phân loại phương pháp tách kim loại: từ K đến Al dùng điện phân nóng chảy; sau Al (như Zn, Fe, Pb, Cu) có thể dùng phương pháp nhiệt luyện bằng CO ở nhiệt độ cao."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-es2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Bài 2. Từ quặng zinc blende (ZnS), người ta điều chế kẽm theo hai giai đoạn:\nGiai đoạn 1: Nung ZnS trong oxygen để chuyển thành ZnO.\nGiai đoạn 2: Dùng CO khử ZnO ở nhiệt độ cao.\nViết các phương trình hóa học xảy ra.",
+          "sampleAnswer": "Các phương trình hóa học xảy ra trong hai giai đoạn điều chế kẽm từ quặng zinc blende:\n\n- Giai đoạn 1 (đốt quặng ZnS trong oxygen):\n  2ZnS + 3O₂ —(t°)→ 2ZnO + 2SO₂\n\n- Giai đoạn 2 (khử ZnO bằng khí CO ở nhiệt độ cao):\n  ZnO + CO —(t°)→ Zn + CO₂",
+          "keyPoints": [
+            "Viết và cân bằng đúng PTHH giai đoạn 1: 2ZnS + 3O₂ —(t°)→ 2ZnO + 2SO₂ (có ghi rõ điều kiện nhiệt độ t°).",
+            "Viết và cân bằng đúng PTHH giai đoạn 2: ZnO + CO —(t°)→ Zn + CO₂ (có điều kiện t°)."
+          ],
+          "explanation": "Hướng dẫn giải: Chú ý sản phẩm phụ ở giai đoạn 1 là khí lưu huỳnh đioxide (SO₂) và ở giai đoạn 2 là khí carbon dioxide (CO₂); kiểm tra cân bằng số nguyên tử O hai vế cẩn thận."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-es3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Bài 3. Quặng hematite chứa 75% Fe₂O₃, còn lại là tạp chất không chứa sắt. Dùng CO khử hoàn toàn Fe₂O₃ trong 240 tấn quặng. Tính khối lượng Fe lý thuyết và thực tế nếu hiệu suất đạt 90%.",
+          "sampleAnswer": "- Bước 1: Tính khối lượng Fe₂O₃ có trong 240 tấn quặng hematite:\n  m(Fe₂O₃) = 240 × 75% = 180 (tấn)\n\n- Bước 2: Phương trình hóa học:\n  Fe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂\n  Theo tỉ lệ mol/khối lượng phản ứng: 160 gam Fe₂O₃ tạo ra 2 × 56 = 112 gam Fe.\n\n- Bước 3: Tính khối lượng Fe thu được theo lý thuyết:\n  m(Fe lý thuyết) = 180 × (112 / 160) = 126 (tấn)\n\n- Bước 4: Tính khối lượng Fe thực tế thu được với hiệu suất H = 90%:\n  m(Fe thực tế) = m(Fe lý thuyết) × H = 126 × 90% = 113,4 (tấn)\n\nĐáp số: m(Fe lý thuyết) = 126 tấn; m(Fe thực tế) = 113,4 tấn.",
+          "keyPoints": [
+            "Tính đúng khối lượng Fe₂O₃ nguyên chất trong quặng: m(Fe₂O₃) = 180 tấn.",
+            "Viết đúng PTHH Fe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂ và tính khối lượng Fe lý thuyết = 126 tấn.",
+            "Nhân hiệu suất 90% tính ra khối lượng Fe thực tế = 113,4 tấn."
+          ],
+          "explanation": "Hướng dẫn giải: Có thể tính theo số mol (n(Fe₂O₃) = 180/160 = 1,125 triệu mol ⇒ n(Fe) = 2,25 triệu mol ⇒ m(Fe) = 126 tấn) hoặc tính trực tiếp theo tỉ lệ khối lượng 160 tấn Fe₂O₃ → 112 tấn Fe; với sản phẩm thì nhân hiệu suất (× 90%)."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-es4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Bài 4. Nhà máy cần sản xuất 54 tấn Al bằng điện phân nóng chảy Al₂O₃, hiệu suất 90%. Tính khối lượng Al₂O₃ cần dùng và khối lượng quặng bauxite chứa 60% Al₂O₃.",
+          "sampleAnswer": "- Bước 1: Viết phương trình hóa học điện phân nóng chảy:\n  2Al₂O₃ —(đpnc, criolit)→ 4Al + 3O₂↑\n  Theo phương trình: 2 × 102 = 204 tấn Al₂O₃ tạo ra 4 × 27 = 108 tấn Al.\n\n- Bước 2: Tính khối lượng Al cần tính theo lí thuyết (ứng với 54 tấn Al thực tế, hiệu suất H = 90%):\n  m(Al lý thuyết) = 54 / 90% = 60 (tấn)\n\n- Bước 3: Tính khối lượng Al₂O₃ thực tế cần dùng:\n  m(Al₂O₃ cần dùng) = 60 × (204 / 108) = 60 × (102 / 54) = 340 / 3 ≈ 113,33 (tấn)\n\n- Bước 4: Tính khối lượng quặng bauxite (chứa 60% Al₂O₃):\n  m(quặng bauxite) = m(Al₂O₃) / 60% = (340 / 3) / 0,6 = 1700 / 9 ≈ 188,89 (tấn)\n\nĐáp số: m(Al₂O₃) ≈ 113,33 tấn; m(quặng bauxite) ≈ 188,89 tấn.",
+          "keyPoints": [
+            "Viết đúng PTHH: 2Al₂O₃ —(đpnc, criolit)→ 4Al + 3O₂↑.",
+            "Tính lượng chất tham gia khi có hiệu suất 90%: chia cho 0,9 để thu được m(Al₂O₃) = 340/3 ≈ 113,33 tấn.",
+            "Tính khối lượng quặng chứa 60% Al₂O₃: chia cho 0,6 để thu được m(quặng) = 1700/9 ≈ 188,89 tấn."
+          ],
+          "explanation": "Hướng dẫn giải: Lưu ý quy tắc ngược: tính khối lượng chất ĐẦU VÀO (Al₂O₃ và quặng bauxite) từ lượng sản phẩm đầu ra (54 tấn Al) khi có hiệu suất H < 100% và tạp chất thì phải CHIA cho H (0,9) và CHIA cho hàm lượng (0,6)."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-es5",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Bài 5. Điện phân nóng chảy 1,53 tấn Al2O3, biết hiệu suất phản ứng là 96%. Tính khối lượng Al thu được.",
+          "sampleAnswer": "- Bước 1: Viết phương trình hóa học:\n  2Al₂O₃ —(đpnc, criolit)→ 4Al + 3O₂↑\n  Theo tỉ lệ: 2 × 102 = 204 tấn Al₂O₃ tạo ra 4 × 27 = 108 tấn Al.\n\n- Bước 2: Tính khối lượng Al theo lí thuyết:\n  m(Al lý thuyết) = 1,53 × (108 / 204) = 1,53 × (54 / 102) = 0,81 (tấn)\n\n- Bước 3: Tính khối lượng Al thực tế thu được với hiệu suất 96%:\n  m(Al thực tế) = 0,81 × 96% = 0,7776 (tấn) (hay 777,6 kg)\n\nĐáp số: 0,7776 tấn Al.",
+          "keyPoints": [
+            "Viết đúng phương trình điện phân nóng chảy Al₂O₃.",
+            "Tính đúng m(Al lý thuyết) = 0,81 tấn từ 1,53 tấn Al₂O₃.",
+            "Nhân hiệu suất 96% tính chính xác khối lượng Al thu được = 0,7776 tấn."
+          ],
+          "explanation": "Hướng dẫn giải: Đây là bài toán thuận (tính lượng sản phẩm từ lượng chất phản ứng ban đầu), nên sau khi tìm được khối lượng Al theo lý thuyết (0,81 tấn), ta nhân trực tiếp với hiệu suất 96%."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-es6",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Bài 6. Cần ít nhất bao nhiêu tấn Fe2O3 để thu được 1 tấn gang có hàm lượng sắt là 96,6%.",
+          "sampleAnswer": "- Bước 1: Tính khối lượng sắt nguyên chất có trong 1 tấn gang:\n  m(Fe) = 1 × 96,6% = 0,966 (tấn)\n\n- Bước 2: Viết phương trình hóa học (hoặc bảo toàn nguyên tố Fe):\n  Fe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂\n  Theo phương trình: 160 tấn Fe₂O₃ tạo ra 112 tấn Fe.\n\n- Bước 3: Tính khối lượng Fe₂O₃ ít nhất cần dùng (ứng với hiệu suất 100%):\n  m(Fe₂O₃) = 0,966 × (160 / 112) = 1,38 (tấn)\n\nĐáp số: 1,38 tấn Fe₂O₃.",
+          "keyPoints": [
+            "Tính đúng khối lượng Fe nguyên chất trong 1 tấn gang là 0,966 tấn.",
+            "Viết đúng PTHH điều chế Fe từ Fe₂O₃ (hoặc sơ đồ bảo toàn Fe: Fe₂O₃ → 2Fe).",
+            "Tính đúng khối lượng Fe₂O₃ tối thiểu = 1,38 tấn."
+          ],
+          "explanation": "Hướng dẫn giải: Từ 1 tấn gang chứa 96,6% Fe, tính lượng Fe nguyên chất rồi suy ngược lại khối lượng Fe₂O₃ theo tỉ lệ M(Fe₂O₃)/(2·M(Fe)) = 160/112."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-es7",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Bài 7. Từ 2 tấn gang có hàm lượng sắt là 96% có thể thu được tối đa bao nhiêu kg thép có hàm lượng sắt 99%.",
+          "sampleAnswer": "- Bước 1: Đổi đơn vị và tính khối lượng sắt nguyên chất trong 2 tấn gang:\n  2 tấn = 2000 kg\n  m(Fe trong gang) = 2000 × 96% = 1920 (kg)\n\n- Bước 2: Áp dụng bảo toàn khối lượng sắt tối đa (khi toàn bộ sắt được chuyển vào thép):\n  m(Fe trong thép) = 1920 (kg)\n\n- Bước 3: Tính khối lượng thép tối đa thu được (chứa 99% Fe):\n  m(thép tối đa) = 1920 / 99% = 64000 / 33 ≈ 1939,39 (kg) (tương đương 1,9394 tấn)\n\nĐáp số: Khoảng 1939,39 kg thép.",
+          "keyPoints": [
+            "Đổi đơn vị 2 tấn = 2000 kg theo đúng yêu cầu tính bằng kg của đề bài.",
+            "Tính khối lượng Fe có trong gang = 1920 kg.",
+            "Chia cho hàm lượng Fe trong thép (99%) để ra khối lượng thép tối đa ≈ 1939,39 kg."
+          ],
+          "explanation": "Hướng dẫn giải: Lưu ý đơn vị câu hỏi yêu cầu là \"kg\", nên cần đổi 2 tấn = 2000 kg. Trong quá trình luyện thép lý tưởng (không hao hụt sắt), toàn bộ 1920 kg Fe sẽ đi vào thép chiếm 99% khối lượng thép."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-es8",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Bài 8. Nung nóng 16 gam Fe2O3 với khí CO dư ở nhiệt độ cao (giả sử chỉ xảy ra phản ứng khử Fe2O3 thành Fe), sau phản ứng thu được 8,96 gam Fe.\na) Viết phương trình hóa học xảy ra.\nb) Tính hiệu suất của phản ứng khử Fe2O3.",
+          "sampleAnswer": "a) Phương trình hóa học xảy ra:\nFe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂\n\nb) Tính hiệu suất của phản ứng:\n- Bước 1: Tính số mol Fe₂O₃ ban đầu:\n  n(Fe₂O₃) = 16 / 160 = 0,1 (mol)\n- Bước 2: Theo PTHH, số mol Fe thu được theo lí thuyết (vì CO dư):\n  n(Fe lý thuyết) = 2 × n(Fe₂O₃) = 2 × 0,1 = 0,2 (mol)\n  ⇒ m(Fe lý thuyết) = 0,2 × 56 = 11,2 (gam)\n- Bước 3: Tính hiệu suất phản ứng:\n  H = [m(Fe thực tế) / m(Fe lý thuyết)] × 100% = (8,96 / 11,2) × 100% = 80%\n\nĐáp số: H = 80%.",
+          "keyPoints": [
+            "a) Viết và cân bằng đúng phương trình: Fe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂.",
+            "b) Tính đúng khối lượng Fe lý thuyết = 11,2 g (hoặc số mol thực tế n(Fe) = 0,16 mol).",
+            "Tính đúng hiệu suất phản ứng H = 80%."
+          ],
+          "explanation": "Hướng dẫn giải: Học sinh cũng có thể tính theo số mol: n(Fe thực tế) = 8,96 / 56 = 0,16 mol, so với n(Fe lý thuyết) = 0,2 mol ⇒ H = (0,16 / 0,2) × 100% = 80%."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-es9",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Bài 9. Một nhà máy luyện kim sử dụng 20 tấn quặng hematite chứa 80% Fe2O3 về khối lượng (phần còn lại là tạp chất không chứa sắt) để sản xuất gang trong lò cao. Biết hiệu suất của toàn bộ quá trình chuyển hóa sắt từ quặng thành sắt trong gang đạt 84%, và loại gang thành phẩm chứa 96% Fe về khối lượng (còn lại là carbon và các nguyên tố khác).\na) Viết phương trình hóa học chính của phản ứng khử Fe2O3 thành Fe bằng khí CO trong lò cao.\nb) Tính khối lượng sắt nguyên chất có trong gang thu được.\nc) Tính khối lượng gang thành phẩm thu được sau quá trình luyện kim trên.",
+          "sampleAnswer": "a) Phương trình hóa học chính:\nFe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂\n\nb) Tính khối lượng sắt nguyên chất có trong gang thu được:\n- Khối lượng Fe₂O₃ có trong 20 tấn quặng hematite:\n  m(Fe₂O₃) = 20 × 80% = 16 (tấn)\n- Khối lượng Fe thu được theo lí thuyết (từ 16 tấn Fe₂O₃):\n  m(Fe lý thuyết) = 16 × (112 / 160) = 11,2 (tấn)\n- Khối lượng Fe nguyên chất thực tế thu được (H = 84%):\n  m(Fe thực tế) = 11,2 × 84% = 9,408 (tấn)\n\nc) Tính khối lượng gang thành phẩm (chứa 96% Fe):\n  m(gang) = 9,408 / 96% = 9,8 (tấn)\n\nĐáp số: b) 9,408 tấn Fe; c) 9,8 tấn gang.",
+          "keyPoints": [
+            "a) Viết đúng PTHH: Fe₂O₃ + 3CO —(t°)→ 2Fe + 3CO₂.",
+            "b) Tính đúng m(Fe₂O₃) = 16 tấn, m(Fe lý thuyết) = 11,2 tấn và m(Fe thực tế) = 9,408 tấn.",
+            "c) Chia lượng sắt thực tế cho 96% để tìm đúng m(gang) = 9,8 tấn."
+          ],
+          "explanation": "Hướng dẫn giải: Bài toán gồm 3 bước nối tiếp rõ ràng: lọc lượng Fe₂O₃ tinh khiết trong quặng (× 80%) → tính Fe thực tế có kể hiệu suất (× 112/160 × 84%) → quy đổi ra khối lượng gang thành phẩm (/ 96%)."
+        },
+        {
+          "id": "l9-khtn-chk1-chem-es10",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Bài 10. Một mẫu quặng ZnS có khối lượng 194 kg, chứa 80% ZnS. Sau khi nung quặng trong oxygen và khử hoàn toàn ZnO bằng CO, thu được kẽm. Biết hiệu suất chung của cả quá trình là 85%. Tính khối lượng kẽm thu được?",
+          "sampleAnswer": "- Bước 1: Tính khối lượng ZnS nguyên chất trong 194 kg quặng:\n  m(ZnS) = 194 × 80% = 155,2 (kg)\n  Số mol ZnS (tính theo kmol): n(ZnS) = 155,2 / (65 + 32) = 155,2 / 97 = 1,6 (kmol)\n\n- Bước 2: Viết hai phương trình hóa học của quá trình:\n  2ZnS + 3O₂ —(t°)→ 2ZnO + 2SO₂\n  ZnO + CO —(t°)→ Zn + CO₂\n\n- Bước 3: Tính khối lượng kẽm theo lí thuyết:\n  Theo bảo toàn nguyên tố Zn (ZnS → ZnO → Zn):\n  n(Zn lý thuyết) = n(ZnS) = 1,6 (kmol)\n  ⇒ m(Zn lý thuyết) = 1,6 × 65 = 104 (kg)\n\n- Bước 4: Tính khối lượng kẽm thực tế thu được với hiệu suất H = 85%:\n  m(Zn thực tế) = 104 × 85% = 88,4 (kg)\n\nĐáp số: 88,4 kg Zn.",
+          "keyPoints": [
+            "Tính đúng m(ZnS) = 155,2 kg (ứng với 1,6 kmol ZnS; M(ZnS) = 97).",
+            "Viết đúng cả 2 PTHH hoặc sơ đồ chuyển hóa ZnS → ZnO → Zn.",
+            "Tính đúng m(Zn lý thuyết) = 104 kg và m(Zn thực tế) = 88,4 kg (khi nhân hiệu suất 85%)."
+          ],
+          "explanation": "Hướng dẫn giải: Chú ý khối lượng mol của ZnS = 65 + 32 = 97 g/mol, rất vừa chia cho 155,2 kg (155,2 / 97 = 1,6 kmol). Dùng sơ đồ bảo toàn nguyên tố Zn cho hai phản ứng nối tiếp giúp tính nhanh và tránh nhầm lẫn hệ số."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 1. Kết quả của một phép lai có tỷ lệ kiểu hình là 9: 3: 3: 1. Hãy xác định kiểu gene của phép lai trên?",
+          "options": [
+            { "id": "a", "label": "A", "text": "AaBb x AaBb." },
+            { "id": "b", "label": "B", "text": "AABB x aabb." },
+            { "id": "c", "label": "C", "text": "Aabb x aaBb." },
+            { "id": "d", "label": "D", "text": "AAbb x aabb." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Tỉ lệ kiểu hình 9 : 3 : 3 : 1 = (3 : 1) × (3 : 1) là kết quả đặc trưng của phép lai hai cặp tính trạng dị hợp phân li độc lập, trội hoàn toàn: AaBb × AaBb."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 2. Ở một loài thực vật, allele A quy định thân cao trội hoàn toàn so với allele a quy định thân thấp; allele B quy định quả đỏ trội hoàn toàn so với allele b quy định quả vàng. Theo lý thuyết, phép lai: AaBb × aaBb cho đời con có kiểu hình thân cao, quả đỏ chiếm tỷ lệ",
+          "options": [
+            { "id": "a", "label": "A", "text": "37,5%." },
+            { "id": "b", "label": "B", "text": "12,5%." },
+            { "id": "c", "label": "C", "text": "18,75%." },
+            { "id": "d", "label": "D", "text": "56,25%." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Tách riêng từng cặp gene: Aa × aa → 1/2 thân cao (Aa); Bb × Bb → 3/4 quả đỏ (B_). Tỉ lệ cây thân cao, quả đỏ (A_B_) ở đời con là 1/2 × 3/4 = 3/8 = 37,5%."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 3. Lai cặp bố mẹ thuần chủng, bố có kiểu hình hạt vàng trơn, mẹ có kiểu hình hạt lục nhăn, ở F1 được toàn kiểu hình hạt vàng trơn, sau đó cho F1 tự thụ. Giả sử mỗi tính trạng chỉ do một cặp gene quy định, các gene trội là gene trội hoàn toàn. Hãy cho biết, ở F2 kiểu gene AaBb chiếm tỉ lệ",
+          "options": [
+            { "id": "a", "label": "A", "text": "1/2." },
+            { "id": "b", "label": "B", "text": "1/4." },
+            { "id": "c", "label": "C", "text": "1/8." },
+            { "id": "d", "label": "D", "text": "1/16." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "F1 đồng loạt có kiểu hình trội (AaBb). Khi F1 tự thụ phấn (AaBb × AaBb), tách từng cặp: Aa × Aa cho 1/2 Aa; Bb × Bb cho 1/2 Bb. Vậy tỉ lệ kiểu gene AaBb ở F2 là 1/2 × 1/2 = 1/4."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 4. Cho A: cây cao, a: cây thấp, B: quả tròn, b: quả bầu. Nếu thế hệ F1 xuất hiện tỉ lệ kiểu hình 1 : 1 : 1 : 1 thì P có kiểu gene nào sau đây?\n(1) AaBb × aabb.\n(2) Aabb × aaBb.\n(3) aaBb × AaBb.\n(4) AaBb × aabb.",
+          "options": [
+            { "id": "a", "label": "A", "text": "1, 2 và 4." },
+            { "id": "b", "label": "B", "text": "1, 3 và 4." },
+            { "id": "c", "label": "C", "text": "1 và 4." },
+            { "id": "d", "label": "D", "text": "1, 2, 3 và 4." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Phép lai (1) và (4) là AaBb × aabb cho (1/2 : 1/2) × (1/2 : 1/2) = 1 : 1 : 1 : 1. Phép lai (2) Aabb × aaBb cho (1/2 : 1/2) × (1/2 : 1/2) = 1 : 1 : 1 : 1. Phép lai (3) aaBb × AaBb cho (1/2 : 1/2) × (3/4 : 1/4) = 3 : 3 : 1 : 1. Vậy các phép lai đúng là 1, 2 và 4."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 5. Phép lai P : AaBb × aabb cho F1 có tỉ lệ kiểu gene",
+          "options": [
+            { "id": "a", "label": "A", "text": "9 : 3 : 3 : 1" },
+            { "id": "b", "label": "B", "text": "1 : 1 : 1 : 1" },
+            { "id": "c", "label": "C", "text": "1 : 2 : 1 : 2 : 1" },
+            { "id": "d", "label": "D", "text": "3 : 3 : 1 : 1" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đây là phép lai phân tích cá thể dị hợp hai cặp gene (AaBb × aabb): Aa × aa cho 1 Aa : 1 aa; Bb × bb cho 1 Bb : 1 bb. Nhân lại ta thu được 4 kiểu gene với tỉ lệ 1 AaBb : 1 Aabb : 1 aaBb : 1 aabb (1 : 1 : 1 : 1)."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 6. Trình tự các đơn phân trên mạch 1 của một đoạn DNA xoắn kép là – GATGGCAA –. Trình tự các đơn phân ở đoạn mạch kia sẽ là",
+          "options": [
+            { "id": "a", "label": "A", "text": "– TAACCGTT –" },
+            { "id": "b", "label": "B", "text": "– CTACCGTT –" },
+            { "id": "c", "label": "C", "text": "– UAACGGTT –" },
+            { "id": "d", "label": "D", "text": "– UAACCGTT –" }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Theo nguyên tắc bổ sung trong cấu trúc DNA hai mạch: A liên kết với T và G liên kết với C (không có U trong DNA). Từ mạch 1: – G A T G G C A A – suy ra mạch còn lại là – C T A C C G T T –."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 7. Cấu trúc không gian của phân tử DNA có đường kính không đổi do",
+          "options": [
+            { "id": "a", "label": "A", "text": "Một nitrogenous base có kích thước lớn (A hoặc G) liên kết bổ sung với một nitrogenous base có kích thước nhỏ (T hoặc C)." },
+            { "id": "b", "label": "B", "text": "Các nucleotide trên một mạch đơn liên kết theo nguyên tắc đa phân." },
+            { "id": "c", "label": "C", "text": "Các nitrogenous base giữa hai mạch đơn liên kết với nhau bằng liên kết hydrogen." },
+            { "id": "d", "label": "D", "text": "Hai nitrogenous base có kích thước bé liên kết với nhau, hai nitrogenous base có kích thước lớn liên kết với nhau." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Nhờ nguyên tắc bổ sung giữa 2 mạch (một base kích thước lớn là A hoặc G luôn cặp đôi với một base kích thước nhỏ là T hoặc C), chiều rộng của cặp base luôn đồng nhất nên đường kính vòng xoắn kép DNA luôn không đổi (khoảng 2 nm)."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 8. Trong cấu trúc không gian của phân tử DNA, các nucleotide giữa 2 mạch liên kết với nhau bằng các",
+          "options": [
+            { "id": "a", "label": "A", "text": "liên kết glycoside." },
+            { "id": "b", "label": "B", "text": "liên kết hydrogen." },
+            { "id": "c", "label": "C", "text": "liên kết phosphodiester." },
+            { "id": "d", "label": "D", "text": "liên kết peptide." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Các nucleotide trên cùng một mạch liên kết bằng liên kết hóa học (phosphodiester), còn giữa hai mạch đơn đối diện của DNA thì liên kết với nhau bằng các liên kết hydrogen (A=T có 2 liên kết, G≡C có 3 liên kết)."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 9. Một gene có 480 adenine và 3120 liên kết hydrogen. Gene đó có số lượng nucleotide là",
+          "options": [
+            { "id": "a", "label": "A", "text": "1200 nucleotide." },
+            { "id": "b", "label": "B", "text": "2400 nucleotide." },
+            { "id": "c", "label": "C", "text": "3600 nucleotide." },
+            { "id": "d", "label": "D", "text": "3120 nucleotide." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Áp dụng công thức H = 2A + 3G ⇒ 3120 = 2 × 480 + 3G ⇒ 3G = 3120 - 960 = 2160 ⇒ G = 720. Tổng số nucleotide của gene là N = 2A + 2G = 2 × (480 + 720) = 2400 nucleotide."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 10. Một gene có chiều dài 4080Å và trên mạch thứ hai của gene có tỉ lệ A : T : G : C = 3 : 1 : 2 : 4. Số nucleotide loại A của gene là",
+          "options": [
+            { "id": "a", "label": "A", "text": "720." },
+            { "id": "b", "label": "B", "text": "960." },
+            { "id": "c", "label": "C", "text": "480." },
+            { "id": "d", "label": "D", "text": "1440." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Tổng số nucleotide của gene: N = (2 × L) / 3,4 = (2 × 4080) / 3,4 = 2400 (nu) ⇒ số nucleotide trên mỗi mạch là 1200 nu. Trên mạch 2: A₂/3 = T₂/1 = G₂/2 = C₂/4 = 1200 / (3+1+2+4) = 120 ⇒ A₂ = 360, T₂ = 120. Theo nguyên tắc bổ sung: A của gene = A₂ + T₂ = 360 + 120 = 480."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 11. Quá trình tổng hợp RNA được thực hiện từ khuôn mẫu của",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phân tử protein." },
+            { "id": "b", "label": "B", "text": "Ribosome." },
+            { "id": "c", "label": "C", "text": "Phân tử DNA." },
+            { "id": "d", "label": "D", "text": "Phân tử RNA mẹ." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Quá trình phiên mã (tổng hợp phân tử RNA) sử dụng một mạch đơn (mạch khuôn 3'→5') của phân tử DNA làm khuôn mẫu theo nguyên tắc bổ sung."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 12. Quá trình truyền đạt thông tin di truyền từ DNA sang RNA được gọi là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Quá trình tái bản DNA." },
+            { "id": "b", "label": "B", "text": "Quá trình đột biến DNA." },
+            { "id": "c", "label": "C", "text": "Quá trình dịch mã." },
+            { "id": "d", "label": "D", "text": "Quá trình phiên mã." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Phiên mã là quá trình tổng hợp phân tử RNA dựa trên mạch khuôn của gene (DNA), qua đó truyền đạt thông tin di truyền từ DNA sang RNA."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 13. Có 1 phân tử DNA tự nhân đôi 3 lần thì số phân tử DNA được tạo ra sau quá trình nhân đôi bằng:",
+          "options": [
+            { "id": "a", "label": "A", "text": "5." },
+            { "id": "b", "label": "B", "text": "6." },
+            { "id": "c", "label": "C", "text": "7." },
+            { "id": "d", "label": "D", "text": "8." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "1 phân tử DNA nhân đôi liên tiếp k lần sẽ tạo ra 2^k phân tử DNA con. Với k = 3, số phân tử DNA tạo thành là 2³ = 8."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 14. Trình tự phù hợp với trình tự các nucleotide được phiên mã từ một gene có đoạn mạch bổ sung 5’ AGCTTAGCA 3’ là",
+          "options": [
+            { "id": "a", "label": "A", "text": "3’AGCUUAGCA5’." },
+            { "id": "b", "label": "B", "text": "3’UCGAAUCGU5’." },
+            { "id": "c", "label": "C", "text": "5’AGCUUAGCA3’." },
+            { "id": "d", "label": "D", "text": "5’UCGAAUCGU3’." }
+          ],
+          "correctOptionId": "c",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Cụm \"mạch bổ sung 5’ AGCTTAGCA 3’\" được hiểu là mạch mã hóa (mạch bổ sung với mạch khuôn 3'→5'), nên phân tử mRNA phiên mã có cùng chiều 5'→3' và trình tự giống mạch mã hóa (chỉ thay T bằng U): 5’AGCUUAGCA3’ (đáp án dự kiến tham khảo: C). Cần giáo viên xác nhận trước khi chấm tự động.",
+          "explanation": "Nếu mạch 5'–AGCTTAGCA–3' là mạch mã hóa (mạch không làm khuôn), thì mạch khuôn là 3'–TCGAATCGT–5', từ đó phiên mã ra mRNA theo chiều 5'→3' là 5'–AGCUUAGCA–3' (phương án C). Do cần xác nhận quy ước thuật ngữ \"mạch bổ sung\", câu hỏi không chấm tự động."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 15. Có một số phân tử DNA thực hiện tái bản 5 lần. Nếu môi trường nội bào cung cấp nguyên liệu để tổng hợp 62 mạch polynucleotide mới thì số phân tử DNA đã tham gia quá trình tái bản nói trên là",
+          "options": [
+            { "id": "a", "label": "A", "text": "2." },
+            { "id": "b", "label": "B", "text": "1." },
+            { "id": "c", "label": "C", "text": "3." },
+            { "id": "d", "label": "D", "text": "4." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Gọi a là số phân tử DNA ban đầu. Mỗi phân tử có 2 mạch cũ; sau 5 lần tái bản tạo a × 2⁵ = 32a phân tử DNA (tức 64a mạch), trong đó số mạch polynucleotide MỚI hoàn toàn được tổng hợp là 64a - 2a = 62a. Theo đề: 62a = 62 ⇒ a = 1."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 16. Kết quả của quá trình dịch mã là",
+          "options": [
+            { "id": "a", "label": "A", "text": "tạo ra phân tử mRNA mới." },
+            { "id": "b", "label": "B", "text": "tạo ra phân tử tRNA mới." },
+            { "id": "c", "label": "C", "text": "tạo ra phân tử rRNA mới." },
+            { "id": "d", "label": "D", "text": "tạo ra chuỗi polypeptide mới." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Dịch mã là quá trình tổng hợp chuỗi polypeptide (từ đó hình thành phân tử protein hoàn chỉnh) dựa trên trình tự các bộ ba mã sao (codon) trên mRNA tại ribosome."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 17. Trong 64 bộ ba có bao nhiêu bộ ba mã hóa cho 20 loại amino acid?",
+          "options": [
+            { "id": "a", "label": "A", "text": "61." },
+            { "id": "b", "label": "B", "text": "62." },
+            { "id": "c", "label": "C", "text": "63." },
+            { "id": "d", "label": "D", "text": "64." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Trong tổng số 4³ = 64 bộ ba của mã di truyền, có 3 bộ ba kết thúc (5'–UAA–3', 5'–UAG–3', 5'–UGA–3') không mã hóa amino acid; 61 bộ ba còn lại mã hóa cho 20 loại amino acid."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 18. Bộ ba mã mở đầu trên mạch khuôn của gene có trình tự nucleotide là",
+          "options": [
+            { "id": "a", "label": "A", "text": "5'–ATG–3'." },
+            { "id": "b", "label": "B", "text": "3'–TAC–5'." },
+            { "id": "c", "label": "C", "text": "3'–ATG–5'." },
+            { "id": "d", "label": "D", "text": "5'–AUG–3'." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Bộ ba mở đầu trên phân tử mRNA là 5'–AUG–3'. Phiên mã ngược theo nguyên tắc bổ sung và ngược chiều trên mạch khuôn của gene, trình tự tương ứng là 3'–TAC–5'."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 19. Sơ đồ mối quan hệ giữa gene và protein trong việc biểu hiện các tính trạng ở sinh vật là",
+          "options": [
+            { "id": "a", "label": "A", "text": "gene (DNA) – mRNA – protein – tính trạng." },
+            { "id": "b", "label": "B", "text": "gene DNA – protein – mRNA – tính trạng." },
+            { "id": "c", "label": "C", "text": "mRNA – gene (DNA) – protein – tính trạng." },
+            { "id": "d", "label": "D", "text": "protein – gene (DNA) – mRNA – tính trạng." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Thông tin di truyền trên gene (DNA) được phiên mã thành mRNA, mRNA tham gia dịch mã tạo nên protein, và protein trực tiếp tham gia cấu trúc hoặc xúc tác sinh hóa để biểu hiện thành tính trạng."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-mc20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 20. Cho đoạn mạch gốc của phân tử DNA có trình tự nucleotide như sau:\n3’ TAC TAT TAT TAT TAT TAT TAT TAT ATT 5’\nPhân tử DNA này thực hiện phiên mã và dịch mã thì số amino acid trong chuỗi polypeptide tương ứng sẽ là:",
+          "options": [
+            { "id": "a", "label": "A", "text": "7." },
+            { "id": "b", "label": "B", "text": "5." },
+            { "id": "c", "label": "C", "text": "3." },
+            { "id": "d", "label": "D", "text": "8." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Mạch gốc (9 bộ ba): 3'–TAC | TAT | TAT | TAT | TAT | TAT | TAT | TAT | ATT–5' phiên mã thành mRNA: 5'–AUG (mở đầu) + 7 bộ ba AUA + UAA (kết thúc)–3'. Bộ ba kết thúc UAA không mã hóa amino acid, nên chuỗi polypeptide tạo thành có 1 + 7 = 8 amino acid (tính cả amino acid mở đầu)."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-tf1",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Các nhận định về kết quả phản ứng sau đây đúng hay sai?",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "1",
+              "text": "1. Phép lai phân tích giúp xác định kiểu gene của cá thể mang tính trạng trội.",
+              "isTrue": true,
+              "explanation": "Đúng. Lai phân tích là phép lai giữa cá thể mang tính trạng trội cần kiểm tra kiểu gene với cá thể mang tính trạng lặn (đồng hợp lặn)."
+            },
+            {
+              "id": "s2",
+              "label": "2",
+              "text": "2. Mendel đã phát hiện ra rằng các tính trạng lặn không bao giờ xuất hiện trong thế hệ F2.",
+              "isTrue": false,
+              "explanation": "Sai. Ở F1 tính trạng lặn bị che lấp, nhưng khi cho F1 tự thụ phấn, tính trạng lặn xuất hiện trở lại ở F2 theo tỉ lệ xấp xỉ 3 trội : 1 lặn."
+            },
+            {
+              "id": "s3",
+              "label": "3",
+              "text": "3. Nucleic acid được cấu tạo từ các nguyên tố C, H, O, N, P.",
+              "isTrue": true,
+              "explanation": "Đúng. Nucleic acid (DNA và RNA) là đại phân tử sinh học được cấu tạo từ 5 nguyên tố hóa học chính là C, H, O, N và P."
+            },
+            {
+              "id": "s4",
+              "label": "4",
+              "text": "4. mRNA mang thông tin di truyền từ DNA đến ribosome để tổng hợp protein.",
+              "isTrue": true,
+              "explanation": "Đúng. Đây là chức năng sinh học chính của RNA thông tin (mRNA)."
+            },
+            {
+              "id": "s5",
+              "label": "5",
+              "text": "5. Nguyên tắc bổ sung không áp dụng cho quá trình phiên mã vì RNA là mạch đơn.",
+              "isTrue": false,
+              "explanation": "Sai. Quá trình phiên mã tổng hợp mạch RNA dựa trên mạch khuôn DNA vẫn tuân thủ chặt chẽ nguyên tắc bổ sung: A(khuôn)–U, T(khuôn)–A, G–C, C–G."
+            },
+            {
+              "id": "s6",
+              "label": "6",
+              "text": "6. Tái bản DNA là quá trình tạo ra hai phân tử DNA giống nhau từ một phân tử DNA ban đầu.",
+              "isTrue": true,
+              "explanation": "Đúng. Tái bản DNA theo nguyên tắc bán bảo toàn và bổ sung tạo ra 2 phân tử DNA con giống hệt nhau và giống phân tử DNA mẹ ban đầu."
+            },
+            {
+              "id": "s7",
+              "label": "7",
+              "text": "7. Quá trình tái bản DNA xảy ra sau mỗi lần phân chia tế bào để đảm bảo thông tin di truyền được phân chia đều.",
+              "isTrue": false,
+              "explanation": "Sai. Tái bản DNA xảy ra TRƯỚC khi tế bào bước vào quá trình phân chia (ở kì trung gian), không phải sau khi phân chia."
+            },
+            {
+              "id": "s8",
+              "label": "8",
+              "text": "8. Bộ ba UAA, UAG và UGA đóng vai trò là mã mở đầu cho quá trình dịch mã.",
+              "isTrue": false,
+              "explanation": "Sai. UAA, UAG, UGA là 3 bộ ba KẾT THÚC; bộ ba mở đầu là AUG."
+            },
+            {
+              "id": "s9",
+              "label": "9",
+              "text": "9. mRNA tham gia vào quá trình dịch mã bằng cách cung cấp khuôn mẫu cho trình tự amino acid.",
+              "isTrue": true,
+              "explanation": "Đúng. Trình tự các bộ ba trên mRNA quy định trực tiếp trình tự sắp xếp các amino acid trong chuỗi polypeptide."
+            }
+          ],
+          "explanation": "9 nhận định tổng hợp trọng tâm phần Di truyền Mendel, cấu trúc và cơ chế tái bản DNA, phiên mã và dịch mã trong chương trình KHTN 9."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-es1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 1. Một đoạn mRNA có trình tự sắp xếp của các nucleotide như sau: –A–G–U–A–U–C–G–U–\nXác định trình tự các nucleotide trong đoạn gene đã tổng hợp ra đoạn mạch mRNA trên?",
+          "sampleAnswer": "1. Quy tắc bổ sung trong quá trình phiên mã (tổng hợp mRNA từ mạch khuôn DNA 3'→5'):\n- A của mạch khuôn liên kết với U của mRNA (A_khuôn — U_mRNA)\n- T của mạch khuôn liên kết với A của mRNA (T_khuôn — A_mRNA)\n- G của mạch khuôn liên kết với C của mRNA (G_khuôn — C_mRNA)\n- C của mạch khuôn liên kết với G của mRNA (C_khuôn — G_mRNA)\n\n2. Các bước xác định hai mạch của đoạn gene:\n- Bước 1: Đoạn mRNA có chiều 5'→3': 5'–A–G–U–A–U–C–G–U–3'\n- Bước 2: Suy ra MẠCH KHUÔN của gene (ngược chiều 3'→5') theo nguyên tắc bổ sung:\n  3'–T–C–A–T–A–G–C–A–5'\n- Bước 3: Suy ra MẠCH MÃ HÓA (mạch bổ sung của gene, chiều 5'→3') theo nguyên tắc bổ sung của DNA (A–T, G–C):\n  5'–A–G–T–A–T–C–G–T–3'\n\nVậy đoạn gene đã tổng hợp ra mRNA trên là:\nMạch 1 (khuôn):   3'–T–C–A–T–A–G–C–A–5'\nMạch 2 (bổ sung): 5'–A–G–T–A–T–C–G–T–3'",
+          "keyPoints": [
+            "Nêu rõ quy tắc bổ sung khi phiên mã (A–U, T–A, G–C, C–G) và khi tạo mạch bổ sung DNA (A–T, G–C).",
+            "Xác định chính xác mạch khuôn (3'→5'): –T–C–A–T–A–G–C–A–.",
+            "Xác định chính xác mạch còn lại của gene (5'→3'): –A–G–T–A–T–C–G–T–."
+          ],
+          "explanation": "Hướng dẫn giải: Một đoạn gene (DNA) luôn gồm 2 mạch liên kết bổ sung nhau. Để giải đầy đủ, cần viết cả trình tự mạch khuôn (dùng phiên mã tạo mRNA) và trình tự mạch bổ sung còn lại của đoạn gene đó."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-es2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 2. So sánh cấu tạo, chức năng của phân tử DNA và mRNA?",
+          "solutionTable": {
+            "title": "Bảng so sánh cấu tạo và chức năng của DNA và mRNA",
+            "headers": [
+              "Tiêu chí so sánh",
+              "Phân tử DNA",
+              "Phân tử mRNA"
+            ],
+            "rows": [
+              [
+                "Điểm giống nhau",
+                "Đều là đại phân tử sinh học (nucleic acid) cấu tạo theo nguyên tắc đa phân từ các đơn phân nucleotide chứa các nguyên tố C, H, O, N, P; gồm gốc đường 5C, nhóm phosphate và base (cùng có A, G, C).",
+                "Đều là đại phân tử sinh học (nucleic acid) cấu tạo theo nguyên tắc đa phân từ các đơn phân nucleotide chứa các nguyên tố C, H, O, N, P; gồm gốc đường 5C, nhóm phosphate và base (cùng có A, G, C)."
+              ],
+              [
+                "Số mạch & cấu trúc không gian",
+                "Gồm 2 mạch polynucleotide xoắn kép đều quanh một trục, kích thước và khối lượng phân tử rất lớn.",
+                "Chỉ gồm 1 mạch đơn polynucleotide, kích thước và khối lượng nhỏ hơn nhiều so với DNA."
+              ],
+              [
+                "Đơn phân & đường",
+                "Đường deoxyribose (C₅H₁₀O₄); 4 loại base: A, T, G, C.",
+                "Đường ribose (C₅H₁₀O₅); 4 loại base: A, U, G, C (có U thay cho T)."
+              ],
+              [
+                "Chức năng chính",
+                "Lưu giữ, bảo quản và truyền đạt thông tin di truyền qua các thế hệ tế bào và cơ thể.",
+                "Truyền đạt thông tin di truyền từ DNA (ở nhân) đến ribosome (ở tế bào chất) để làm khuôn tổng hợp protein."
+              ]
+            ]
+          },
+          "sampleAnswer": "Phân tử DNA và mRNA có những điểm giống và khác nhau cơ bản về cấu tạo cũng như chức năng:\n- Điểm giống nhau: Đều là đại phân tử sinh học thuộc nhóm nucleic acid, cấu tạo theo nguyên tắc đa phân từ các đơn phân nucleotide (chứa các nguyên tố C, H, O, N, P), có các nitrogenous base A, G, C.\n- Điểm khác nhau:\n  + Về cấu tạo: DNA có 2 mạch xoắn kép, kích thước lớn, chứa đường deoxyribose và 4 loại base A, T, G, C; còn mRNA chỉ có 1 mạch đơn, kích thước nhỏ hơn nhiều, chứa đường ribose và 4 loại base A, U, G, C.\n  + Về chức năng: DNA có chức năng lưu giữ, bảo quản và truyền đạt thông tin di truyền; còn mRNA trực tiếp làm khuôn truyền thông tin từ gene trên DNA đến ribosome để tổng hợp protein.",
+          "keyPoints": [
+            "Nêu được điểm giống nhau: cùng thuộc nucleic acid, cấu tạo theo nguyên tắc đa phân gồm các nguyên tố C, H, O, N, P.",
+            "So sánh đúng cấu tạo khác nhau: số mạch (2 mạch xoắn kép vs 1 mạch đơn), loại đường (deoxyribose vs ribose), loại base (A, T, G, C vs A, U, G, C).",
+            "So sánh đúng chức năng: DNA lưu giữ/bảo quản/truyền đạt thông tin di truyền; mRNA mang thông tin từ DNA đến ribosome làm khuôn dịch mã."
+          ],
+          "explanation": "Hướng dẫn giải: Khi trình bày bài so sánh trong Sinh học nên nêu cả điểm giống nhau rồi kẻ bảng hoặc chia rõ ý khác nhau về cấu tạo (số mạch, kích thước, thành phần đơn phân) và chức năng sinh học."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-es3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 3. Một đoạn DNA có tổng số 1200 cặp nucleotide và số nucleotide loại G chiếm 30% tổng số nucleotide của đoạn DNA. Hãy xác định:\na) Chiều dài của đoạn DNA.\nb) Số nucleotide mỗi loại của đoạn DNA.\nc) Số liên kết hydrogen của đoạn DNA.",
+          "sampleAnswer": "Tóm tắt: Đoạn DNA có 1200 cặp nucleotide; %G = 30%.\n\na) Tính chiều dài của đoạn DNA (L):\n- Số nucleotide trên một mạch (bằng số cặp nucleotide) là: N / 2 = 1200 (nucleotide)\n- Tổng số nucleotide của đoạn DNA: N = 1200 × 2 = 2400 (nucleotide)\n- Chiều dài của đoạn DNA:\n  L = (N / 2) × 0,34 nm = 1200 × 0,34 = 408 (nm) (hay 4080 Å)\n\nb) Tính số nucleotide mỗi loại của đoạn DNA:\n- Theo nguyên tắc bổ sung: %G = %C = 30%, %A = %T = 50% - 30% = 20%\n- Số nucleotide mỗi loại:\n  G = C = 30% × 2400 = 720 (nucleotide)\n  A = T = 20% × 2400 = 480 (nucleotide)\n  (Kiểm tra: 2×480 + 2×720 = 960 + 1440 = 2400 nucleotide).\n\nc) Tính số liên kết hydrogen của đoạn DNA (H):\n- Áp dụng công thức (A nối T bằng 2 liên kết H; G nối C bằng 3 liên kết H):\n  H = 2A + 3G = 2 × 480 + 3 × 720 = 960 + 2160 = 3120 (liên kết)\n\nĐáp số: a) 408 nm; b) A = T = 480, G = C = 720; c) 3120 liên kết hydrogen.",
+          "keyPoints": [
+            "a) Quy đổi tổng số nucleotide N = 2400 và tính đúng L = 408 nm (hoặc 4080 Å).",
+            "b) Vận dụng nguyên tắc bổ sung (%A + %G = 50%) tính đúng A = T = 480, G = C = 720.",
+            "c) Áp dụng công thức H = 2A + 3G tính đúng H = 3120 liên kết hydrogen."
+          ],
+          "explanation": "Hướng dẫn giải: Ghi nhớ mỗi cặp nucleotide dài 0,34 nm (= 3,4 Å) nên L = (N/2) × 0,34 nm; các bước dùng nguyên tắc bổ sung A = T, G = C và A + G = 50% N."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-es4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 4. Một gene có 2346 liên kết hydrogen. Hiệu số giữa Adenine của gene với một loại nucleotide khác bằng 20% tổng số nucleotide của gene đó. Tính chiều dài của gene.",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Đề nêu \"Hiệu số giữa Adenine của gene với một loại nucleotide khác bằng 20% tổng số nucleotide\" nhưng không chỉ rõ loại nucleotide nào (tất nhiên phải là G hoặc C vì A = T nên |A - T| = 0; tuy nhiên có 2 khả năng A - G = 20% N hoặc G - A = 20% N, trong đó chỉ A - G = 20% N cho số nucleotide nguyên). Cần giáo viên xác nhận cách hiểu trước khi chốt kết quả duy nhất.",
+          "sampleAnswer": "Theo nguyên tắc bổ sung trong DNA: A = T và G = C, nên hiệu số giữa A với T bằng 0. Do đó \"một loại nucleotide khác\" có hiệu số với A bằng 20% N chính là G (hoặc C).\nTa có hệ phương trình phần trăm: %A + %G = 50%.\n\n- Trường hợp 1: %A - %G = 20%\n  Giải hệ: %A = (50% + 20%) / 2 = 35% ⇒ A = T = 0,35N\n            %G = 50% - 35% = 15% ⇒ G = C = 0,15N\n  Thay vào công thức số liên kết hydrogen (H = 2A + 3G):\n  2(0,35N) + 3(0,15N) = 2346\n  ⇒ 0,70N + 0,45N = 2346\n  ⇒ 1,15N = 2346\n  ⇒ N = 2346 / 1,15 = 2040 (nucleotide — giá trị nguyên chẵn, nhận!)\n\n  Khi đó chiều dài của gene là:\n  L = (N / 2) × 0,34 = (2040 / 2) × 0,34 = 1020 × 0,34 = 346,8 (nm) (hay 3468 Å).\n\n- Trường hợp 2 (kiểm tra loại trừ): Nếu %G - %A = 20% ⇒ %G = 35%, %A = 15% ⇒ 2(0,15N) + 3(0,35N) = 1,35N = 2346 ⇒ N ≈ 1737,78 (không phải số nguyên chẵn, loại).\n\nĐáp số tham khảo: L = 346,8 nm (hay 3468 Å).",
+          "keyPoints": [
+            "Lập luận theo nguyên tắc bổ sung (A = T nên loại nucleotide khác là G hoặc C) và %A + %G = 50%.",
+            "Thiết lập hệ phương trình kết hợp H = 2A + 3G = 2346 để tìm tổng số nucleotide N = 2040.",
+            "Tính đúng chiều dài gene L = (2040 / 2) × 0,34 = 346,8 nm (3468 Å) và nêu rõ lý do chọn nghiệm nguyên."
+          ],
+          "explanation": "Hướng dẫn giải: Trong dạng bài tập có \"hiệu số giữa A và một loại nucleotide khác\", luôn biện luận vì A = T nên loại kia là G (= C) và xét hai trường hợp A > G hoặc G > A để chọn nghiệm N là số nguyên dương chia hết cho 2."
+        },
+        {
+          "id": "l9-khtn-chk1-bio-es5",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 5. Một đoạn DNA có chiều dài 204 nm. Trên mạch 1 của đoạn DNA này có 15%A, 18%G. Trên mạch 2 có 20%G. Hãy xác định:\na) Số lượng mỗi loại nucleotide của mạch 1.\nb) Số lượng mỗi loại nucleotide của đoạn DNA.",
+          "sampleAnswer": "Tóm tắt: L = 204 nm; Mạch 1: A₁ = 15%, G₁ = 18%; Mạch 2: G₂ = 20%.\n\n- Bước chuẩn bị: Tính tổng số nucleotide của DNA (N) và số nucleotide trên mỗi mạch (N/2):\n  N / 2 = L / 0,34 = 204 / 0,34 = 600 (nucleotide trên mỗi mạch)\n  N = 600 × 2 = 1200 (nucleotide cho cả đoạn DNA)\n\na) Xác định số lượng mỗi loại nucleotide trên mạch 1:\n- Áp dụng nguyên tắc bổ sung giữa 2 mạch (A₁ = T₂, T₁ = A₂, G₁ = C₂, C₁ = G₂):\n  + A₁ = 15% × 600 = 90 (nucleotide)\n  + G₁ = 18% × 600 = 108 (nucleotide)\n  + C₁ = G₂ = 20% × 600 = 120 (nucleotide)\n  + T₁ = 600 - (A₁ + G₁ + C₁) = 600 - (90 + 108 + 120) = 282 (nucleotide) (chiếm 47%).\n\nb) Xác định số lượng mỗi loại nucleotide của cả đoạn DNA:\n- Theo nguyên tắc bổ sung (A = A₁ + T₁; G = G₁ + C₁):\n  + A = T = A₁ + T₁ = 90 + 282 = 372 (nucleotide)\n  + G = C = G₁ + C₁ = 108 + 120 = 228 (nucleotide)\n  (Kiểm tra lại: 2 × 372 + 2 × 228 = 744 + 456 = 1200 nucleotide).\n\nĐáp số:\na) Mạch 1: A₁ = 90, T₁ = 282, G₁ = 108, C₁ = 120.\nb) Đoạn DNA: A = T = 372, G = C = 228.",
+          "keyPoints": [
+            "Tính đúng số nucleotide mỗi mạch = 204 / 0,34 = 600 và tổng N = 1200.",
+            "a) Vận dụng %G₂ = %C₁ = 20% để tìm đủ 4 loại trên mạch 1: A₁ = 90, G₁ = 108, C₁ = 120, T₁ = 282.",
+            "b) Tính đúng số lượng mỗi loại của cả đoạn DNA: A = T = 372, G = C = 228."
+          ],
+          "explanation": "Hướng dẫn giải: Mấu chốt của bài toán tỉ lệ phần trăm trên từng mạch là nhớ các tỉ lệ 15%, 18%, 20% được tính theo tổng số nucleotide CỦA MỘT MẠCH (600 nu), và áp dụng C₁ = G₂ để quy toàn bộ dữ kiện về cùng mạch 1."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-khtn-giua-hk2",
+      "gradeId": "lop-9",
+      "subjectId": "khoa-hoc-tu-nhien",
+      "termId": "giua-hk2",
+      "title": "Đề mẫu thử nghiệm — Khoa học tự nhiên 9 (Giữa học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Giữa học kỳ II môn Khoa học tự nhiên Lớp 9.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-khtn-ghk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án B cho câu hỏi Giữa học kỳ II môn Khoa học tự nhiên 9.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B (đáp án đúng mẫu)." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là B."
+        },
+        {
+          "id": "l9-khtn-ghk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Kiểm tra các nhận định mẫu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử Giữa HK II."
+        },
+        {
+          "id": "l9-khtn-ghk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Giữa HK II môn Khoa học tự nhiên 9.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Khoa học tự nhiên 9 — Giữa học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Đúng nội dung.",
+            "Ý chính mẫu 2: Tự đánh giá."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-khtn-cuoi-hk2",
+      "gradeId": "lop-9",
+      "subjectId": "khoa-hoc-tu-nhien",
+      "termId": "cuoi-hk2",
+      "title": "Đề mẫu thử nghiệm — Khoa học tự nhiên 9 (Cuối học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Cuối học kỳ II môn Khoa học tự nhiên Lớp 9.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-khtn-chk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án D cho câu hỏi Cuối học kỳ II môn Khoa học tự nhiên 9.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D (đáp án đúng mẫu)." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là D."
+        },
+        {
+          "id": "l9-khtn-chk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Đánh giá hai phát biểu mẫu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử Cuối HK II."
+        },
+        {
+          "id": "l9-khtn-chk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Cuối HK II môn Khoa học tự nhiên 9.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Khoa học tự nhiên 9 — Cuối học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Tổng hợp kiến thức.",
+            "Ý chính mẫu 2: Kiểm tra lại đơn vị và lập luận."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    }
+  ]
+}

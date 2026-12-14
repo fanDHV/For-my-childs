@@ -1,0 +1,294 @@
+TRƯỜNG THCS LÊ QUÝ ĐÔN 	ĐỀ CƯƠNG ÔN TẬP CUỐI HỌC KÌ I
+MÔN: KHTN 9
+NĂM HỌC: 2026-2027
+A. PHÂN MÔN VẬT LÍ
+I. TRẮC NGHIỆM NHIỀU ĐÁP ÁN
+Câu 1: Khi tia sáng truyền từ môi trường (1) có chiết suất n1 sang môi trường (2) có chiết suất n2 với góc tới i thì góc khúc xạ là r. Chọn biểu thức đúng
+A. n1sinr = n2sini.					B. n1sini = n2sinr.
+C. n1cosr = n2cosi.					D. n1tanr = n2tani.
+Câu 2 Chiết suất tuyệt đối của môi trường trong suốt là n thì
+A. n = 1			B. n > 1			C. n < 1		D. n > 0
+Câu 3: Điều kiện cần để xảy ra hiện tượng phản xạ toàn phần nào sau đây là đúng?
+A. Tia sáng tới đi từ môi trường có chiết suất nhỏ sang môi trường có chiết suất lớn hơn.
+B. Tia sáng tới đi từ môi trường có chiết suất lớn hơn đến mặt phân cách với môi trường có chiết suất nhỏ hơn.
+C. Tia sáng tới phải đi vuông góc với mặt phân cách giữa hai môi trường trong suốt
+D. Tia sáng tới phải đi song song với mặt phân cách giữa hai môi trường trong suốt
+Câu 4: Khi ánh sáng truyền từ môi trường chiết suất lớn sang môi trường có chiết suất nhỏ hơn thì
+A. không thể có hiện tượng phản xạ toàn phần
+B. có thể xảy ra hiện tượng phản xạ toàn phần
+C. hiện tượng phản xạ toàn phần xảy ra khi góc tới lớn nhất
+D. luôn luôn xảy ra hiện tượng phản xạ toàn phần
+Câu 5: Chiếu một tia sáng tới một mặt bên của lăng kính thì
+A. luôn luôn có tia sáng ló ra ở mặt bên thứ hai của lăng kính.
+B. tia ló lệch về phía đáy của lăng kính so với tia tới.
+C. tia ló lệch về phía đỉnh của lăng kính so với tia tới.
+D. đường đi của tia sáng đối xứng qua mặt phân giác của góc ở đỉnh.
+Câu 6: Hiện tượng tán sắc xảy ra là do:
+A. chiết suất của một môi trường đối với các ánh sáng đơn sắc khác nhau có giá trị khác nhau
+B. các ánh sáng đơn sắc khác nhau thì có màu khác nhau
+C. chùm sáng trắng gồm vô số các chùm sáng có màu khác nhau
+D. chùm sáng bị khúc xạ khi truyền không vuông góc với mặt giới hạn
+Câu 7: Cho các loại ánh sáng sau: Ánh sáng trắng(I); Ánh sáng đỏ(II); Ánh sáng vàng(III); Ánh sáng tím(IV) thì loại ánh sáng nào không bị lăng kính làm tán sắc?
+A. I; II; III; IV		B. II; III; IV			C. I; II; IV			D. I;II; III
+Câu 8: Điền từ thích hợp vào chỗ trống sau đây:
+Vật màu ....(1)...... hấp thụ tất cả các ánh sáng màu và không có ánh sáng .....(2)......
+A. đen – phản xạ			B. trắng – phản xạ
+C. đen – hấp thụ			D. trắng – hấp thụ
+Câu 9: Chiếu ánh sáng màu đỏ qua tấm lọc màu vàng, ánh sáng thu được có màu gì?
+A. Màu da cam				B. Màu vàng
+C. Màu đỏ				D. Thấy tối, không có màu đỏ hoặc vàng.
+Câu 10: Thấu kính hội tụ có đặc điểm biến đổi chùm tia tới song song thành
+A. chùm tia phản xạ.					B. chùm tia ló hội tụ.
+C. chùm tia ló phân kỳ.				D. chùm tia ló song song khác.
+Câu 11: Thấu kính hội tụ là loại thấu kính có
+A. phần rìa dày hơn phần giữa.			B. phần rìa mỏng hơn phần giữa.
+C. phần rìa và phần giữa bằng nhau.		D. hình dạng bất kì.
+Câu 12: Tia tới đi qua quang tâm của thấu kính hội tụ cho tia ló
+A. đi qua tiêu điểm					B. song song với trục chính
+C. truyền thẳng theo phương của tia tới		D. có đường kéo dài đi qua tiêu điểm
+Câu 13: Thấu kính phân kì là loại thấu kính:
+A. có phần rìa dày hơn phần giữa.
+B. có phần rìa mỏng hơn phần giữa.
+C. biến chùm tia tới song song thành chùm tia ló hộ tụ.
+D. có thể làm bằng chất rắn trong suốt.
+Câu 14: Tia tới song song với trục chính của thấu kính phân kì cho tia ló:
+A. đi qua tiêu điểm của thấu kính.
+B. song song với trục chính của thấu kính.
+C. cắt trục chính của thấu kính tại một điểm bất kì.
+D. có đường kéo dài đi qua tiêu điểm.
+Câu 15: Khoảng cách giữa hai tiêu điểm của thấu kính phân kì bằng
+A. tiêu cự của thấu kính.					B. hai lần tiêu cự của thấu kính.
+C. bốn lần tiêu cự của thấu kính.				D. một nửa tiêu cự của thấu kính.
+Câu 16: Chiếu chùm tia tới song song với trục chính của một thấu kính phân kì thì:
+A. Chùm tia ló là chùm sáng song song.
+B. Chùm tia ló là chùm sáng phân kì.
+C. Chùm tia ló là chùm sáng hội tụ.
+D. Không có chùm tia ló vì ánh sáng bị phản xạ toàn phần.
+Câu 17: Khi 0 < d < f, ảnh của vật qua thấu kính hội tụ là:
+A. Ảnh thật, cùng chiều và lớn hơn vật		B. Ảnh ảo, cùng chiều và nhỏ hơn vật
+C. Ảnh ảo, cùng chiều và lớn hơn vật		D. Ảnh thật, ngược chiều và nhỏ hơn vật
+Câu 18: Khi d > f, ảnh của vật qua thấu kính hội tụ là
+A. Ảnh thật, cùng chiều 				B. Ảnh ảo, cùng chiều
+C. Ảnh ảo, ngược chiều 				D. Ảnh thật, ngược chiều
+Câu 19: Vật sáng AB đặt trước thấu kính hội tụ có tiêu cự f = 18cm cho ảnh ảo A’B’ cách AB một đoạn 24cm. Khi đó khoảng cách d từ vật đến thấu kính là
+A. 12cm 			B. 15cm		C. 16cm		D. 8cm
+Câu 20: Vật sáng AB vuông góc với trục chính của một thấu kính cho ảnh ngược chiều lớn gấp 4 lần AB và cách AB một đoạn 100cm. Tiêu cự của thấu kính đó là
+A. 16cm 			B. 25cm 			C. 20cm 		D. 40cm
+II. TRẮC NGHIỆM ĐÚNG – SAI
+Câu 1. Một chùm sáng trắng hẹp truyền qua lăng kính thủy tinh có chiết suất n  1, 41 được đặt trong không khí
+a) Chùm sáng trắng bị tán sắc thành dải màu từ đỏ đến tím.
+b) Chùm sáng đỏ bị lệch nhiều nhất, chùm sáng tím bị lệch ít nhất về phía đáy của lăng kính.
+c) Dải màu tán sắc gồm các màu đơn sắc: đỏ, da cam, vàng, lục, chàm, tím.
+d) Khi chiếu qua lăng kính, chỉ có chùm sáng trắng bị tán sắc, chùm sáng đơn sắc không bị tán sắc.
+Câu 2. Cho thấu kính hội tụ có tiêu cự OF OF'  f 12cm và vật AB dạng mũi tên được đặt vuông góc với trục chính của thấu kính A
+a)Vật AB đặt ở vị trí bất kì trước thấu kính hội tụ đều cho ảnh ảo.
+b) Vật AB đặt cách thấu kính một khoảng 10 cm thì cho ảnh ảo.
+c) Vật AB đặt cách thấu kính một khoảng 15cm thì cho ảnh thật.
+d) Ảnh ảo tạo bởi thấu kính hội tụ luôn luôn cùng chiều và lớn hơn vật.
+Câu 3. Xét tính đúng – sai của các phát biểu sau
+a) Chùm tia tới song song qua thấu kính phân kì cho chùm tia ló song song.
+b) Thấu kính phân kì có phần rìa dày hơn phần giữa.
+c) Tia sáng qua thấu kính phân kì mà không bị khúc xạ là tia sáng đi qua quang
+d) Thấu kính phân kì luôn cho ảnh ảo với bất kì vị trí nào của vật trước thấu kính.
+III. TỰ LUẬN
+Câu 1: Cho tia sáng truyền tới lăng kính như hình vẽ. Tia ló truyền đi đi sát mặt BC. Tính góc lệch tạo bởi tia tới và tia ló?
+Câu 2: Bằng cách vẽ hình, hãy xác định vị trí ảnh của vật sáng AB trong những trường hợp dưới đây.
+Câu 3: Một vật sáng AB cao 2 cm đặt vuông góc với trục chính của một thấu kính hội tụ có tiêu cự bằng 12 cm, A nằm trên trục chính và cách quang tâm của thấu kính 15 cm.
+a. Vẽ ảnh  của AB qua thấu kính. Ảnh  là ảnh thật hay ảnh ảo?
+b. Xác định khoảng cách từ ảnh  đến thấu kính?
+c. Xác định chiều cao ảnh?
+Câu 4: Một vật sáng AB đặt vuông góc với trục chính của một thấu kính hội tụ có tiêu cự 30 cm cho ảnh thật  cách thấu kính 120 cm.
+a. Vẽ hình minh họa sự tạo ảnh qua thấu kính?
+b. Xác định khoảng cách từ vật đến thấu kính?
+Câu 5.  Đặt vật sáng AB có chiều cao 6mm trước một thấu kính phân kì có tiêu cự
+f = 12cm, và cách thấu kính một khoảng d = 8 cm nằm trên trục chính .
+a) Hãy trình bày cách dựng ảnh A’B’ của AB qua thấu kính.và dựng ảnh của AB.
+b) Tính độ cao của ảnh ?
+c) Tính khoảng cách từ ảnh đến thấu kính ?
+B. PHÂN MÔN HÓA HỌC
+I. TRẮC NGHIỆM NHIỀU ĐÁP ÁN
+Câu 1. Cho các thí nghiệm sau:
+(a) Cho Fe vào nước ở nhiệt độ thường.       (b) Cho Mg vào dung dịch HCl.
+(c) Cho Cu vào dung dịch H2SO4 loãng.       (d) Cho Fe vào dung dịch MgCl2.
+(e) Đốt Fe trong không khí.
+Số thí nghiệm xảy ra phản ứng hóa học là
+A. 1.  	 	B. 2.  	 	                C. 3.  	 	      D. 4.
+Câu 2. Cho dãy các kim loại: Al, Cu, Fe, Ag. Số kim loại trong dãy phản ứng được với dung dịch H2SO4 loãng là
+A. 3.  	                      B. 4.  	 	                 C. 1.  	                     D. 2.
+Câu 3. Cho các kim loại: K, Na, Mg, Zn, Fe, Cu, Ag. Có bao nhiêu kim loại tác dụng được với nước ở nhiệt độ thường
+A. 1.  	                      B. 2.   	 	                 C. 3.   	                      D. 4.
+Câu 4. Dãy kim loại được sắp xếp theo chiều hoạt động hóa học giảm dần:
+A. Na, Mg, Zn          B. Al, Zn, Na                  C. Mg, Al, Na              D. Pb, Al, Mg
+Câu 5. Dãy kim loại được sắp xếp theo chiều hoạt động hóa học tăng dần:
+Câu 6. Hợp kim là gì?
+Một chất được tạo thành từ một nguyên tố hóa học.
+Một chất được tạo thành từ ít nhất một kim loại cơ bản và các nguyên tố khác.
+Một chất được tạo thành từ phi kim.
+Một chất có thành phần hoàn toàn là kim loại nguyên chất.
+Câu 7. Thành phần chính của thép là gì?
+A. Sắt và carbon        B. Nhôm và đồng          C. Sắt và đồng              D. Nhôm và carbon.
+Câu 8. Kim loại cở bản của hợp kim duralumin là
+A. Sắt                        B. Nhôm                       C. Kẽm                           D. Chì
+Câu 9. Hợp kim nào sau đây không chứa sắt?
+A. Thép                     B. Gang                         C. Inox                            D. Duralumin
+Câu 10. Chất nào sau đây không phải là nguyên liệu sản xuất gang?
+A. Quặng sắt.            B. Than cốc.  	          C. Đá vôi. 	 	  D. Đất sét.
+Câu 11. Thành phần chính của quặng bauxite là
+A. Fe3O4. 	 	B. Al2O3. 	 	          C. AlCl3. 	 	                       D. Al2(SO4)3.
+Câu 12. Phương pháp nhiệt luyện với chất phản ứng là CO có thể tách được kim loại nào sau đây ra khỏi oxide của nó?
+A. Fe.  	 	B. K.  	 	           C. Ca.  	 	                       D. Al.
+Câu 13. Phát biểu nào sau đây đúng?
+A. Các phi kim thường dẫn điện, dẫn nhiệt tốt.
+B. Các phi kim chỉ tồn tại ở trạng thái rắn và trạng thái khí.
+C. Các phi kim thường có nhiệt độ nóng chảy thấp.
+D. Các phi kim đều ít tan trong nước, rất độc.
+Câu 14. Tính chất nào sau đây là của than hoạt tính?
+A. Oxi hóa.  	    B. Tính acid.              C. Tính hấp phụ. 	               D. Tính base.
+Câu 15. Loại than nào sau đây có tính hấp phụ cao dùng để khử mùi?
+A. Than hoạt tính. 	  B. Than cốc              C. Than chì.  	 	          D. Than đá.
+Câu 16.  Dạng đơn chất nào của carbon có thể dẫn được điện?
+A. Kim cương. 	       B. Than chì.  	           C. Carbon vô định hình.       D. Than hoạt tính.
+Câu 17. Phát biểu nào sau đây sai?
+A. Trong hợp kim, có một kim loại đóng vai trò là thành phần chính, được gọi là kim loại cơ bản.  B. Trong thành phần của hợp kim có thể có phi kim.
+C. Hợp kim được sử dụng phổ biến hơn kim loại do có nhiều tính chất vật lí vượt trội hơn.
+D. Trộn bột Al và Cu ta được hợp kim Al-Cu.
+Câu 18. Ghép tên hợp kim ở cột A phù hợp với đặc tính của nó ở cột B.
+Câu 19. Nhận định nào sau đây nêu đúng sự khác nhau cơ bản giữa phi kim và kim loại?
+A. Tất cả phi kim đều là chất khí ở điều kiện thường.
+B. Kim loại dẫn điện tốt hơn hầu hết các phi kim.
+C. Phi kim luôn có ánh kim và tính dẻo.
+D. Kim loại không phản ứng được với phi kim.
+II. TRẮC NGHIỆM ĐÚNG , SAI
+Câu 20. Các nhận định về kết quả phản ứng sau đây đúng hay sai? (Đánh dấu “X” vào lựa chọn). Giải thích đối với những nhận định sai.
+III. TỰ LUẬN
+Bài 1. Nêu phương pháp thích hợp để điều chế sắt từ quặng hematite (Fe₂O₃). Viết phương trình hóa học minh họa.
+Bài 2. Từ quặng zinc blende (ZnS), người ta điều chế kẽm theo hai giai đoạn:
+Giai đoạn 1: Nung ZnS trong oxygen để chuyển thành ZnO.
+Giai đoạn 2: Dùng CO khử ZnO ở nhiệt độ cao.
+Viết các phương trình hóa học xảy ra.
+Bài 3. Quặng hematite chứa 75% Fe₂O₃, còn lại là tạp chất không chứa sắt. Dùng CO khử hoàn toàn Fe₂O₃ trong 240 tấn quặng. Tính khối lượng Fe lý thuyết và thực tế nếu hiệu suất đạt 90%.
+Bài 4. Nhà máy cần sản xuất 54 tấn Al bằng điện phân nóng chảy Al₂O₃, hiệu suất 90%. Tính khối lượng Al₂O₃ cần dùng và khối lượng quặng bauxite chứa 60% Al₂O₃.
+Bài 5.  Điện phân nóng chảy 1,53 tấn Al2O3, biết hiệu suất phản ứng là 96%. Tính khối lượng Al thu được.
+Bài 6. Cần ít nhất bao nhiêu tấn Fe2O3 để thu được 1 tấn gang có hàm lượng sắt là 96,6%.
+Bài 7. Từ 2 tấn gang có hàm lượng sắt là 96% có thể thu được tối đa bao nhiêu kg thép có hàm lượng sắt 99%.
+Bài 8. Nung nóng 16 gam Fe2O3 với khí CO dư ở nhiệt độ cao (giả sử chỉ xảy ra phản ứng khử Fe2O3 thành Fe), sau phản ứng thu được 8,96 gam Fe.
+a) Viết phương trình hóa học xảy ra.
+b) Tính hiệu suất của phản ứng khử Fe2O3.
+Bài 9. Một nhà máy luyện kim sử dụng 20 tấn quặng hematite chứa 80% Fe2O3 về khối lượng (phần còn lại là tạp chất không chứa sắt) để sản xuất gang trong lò cao. Biết hiệu suất của toàn bộ quá trình chuyển hóa sắt từ quặng thành sắt trong gang đạt 84%, và loại gang thành phẩm chứa 96% Fe về khối lượng (còn lại là carbon và các nguyên tố khác).
+a) Viết phương trình hóa học chính của phản ứng khử Fe2O3 thành Fe bằng khí CO trong lò cao.
+b) Tính khối lượng sắt nguyên chất có trong gang thu được.
+c) Tính khối lượng gang thành phẩm thu được sau quá trình luyện kim trên.
+Bài 10. Một mẫu quặng ZnS có khối lượng 194 kg, chứa 80% ZnS. Sau khi nung quặng trong oxygen và khử hoàn toàn ZnO bằng CO, thu được kẽm. Biết hiệu suất chung của cả quá trình là 85%. Tính khối lượng kẽm thu được?
+C. PHÂN MÔN SINH HỌC
+I. TRẮC NGHIỆM NHIỀU ĐÁP ÁN
+Câu 1. Kết quả của một phép lai có tỷ lệ kiểu hình là 9: 3: 3: 1. Hãy xác định kiểu gene của phép lai trên?
+A. AaBb x AaBb. 	B. AABB x aabb. 	C. Aabb x aaBb. 	D. AAbb x aabb.
+Câu 2. Ở một loài thực vật, allele A quy định thân cao trội hoàn toàn so với allele a quy định thân thấp; allele B quy định quả đỏ trội hoàn toàn so với allele b quy định quả vàng. Theo lý thuyết, phép lai: AaBb × aaBb cho đời con có kiểu hình thân cao, quả đỏ chiếm tỷ lệ
+A. 37,5%.     	B. 12,5%.      	C. 18,75%.     	D. 56,25%.
+Câu 3. Lai cặp bố mẹ thuần chủng, bố có kiểu hình hạt vàng trơn, mẹ có kiểu hình hạt lục nhăn, ở F1 được toàn kiểu hình hạt vàng trơn, sau đó cho F1 tự thụ. Giả sử mỗi tính trạng chỉ do một cặp gene quy định, các gene trội là gene trội hoàn toàn. Hãy cho biết, ở F2 kiểu gene AaBb chiếm tỉ lệ
+A. 1/2. 	B. 1/4. 	C. 1/8. 	D. 1/16.
+Câu 4. Cho A: cây cao, a: cây thấp, B: quả tròn, b: quả bầu. Nếu thế hệ F1 xuất hiện tỉ lệ kiểu hình 1 : 1 : 1 : 1 thì P có kiểu gene nào sau đây?
+AaBb × aabb.
+Aabb × aaBb.
+aaBb × AaBb.
+AaBb × aabb.
+A. 1, 2 và 4. 	B. 1, 3 và 4. 		C. 1 và 4. 		D. 1, 2, 3 và 4.
+Câu 5. Phép lai P : AaBb × aabb cho F1 có tỉ lệ kiểu gene
+A. 9 : 3 : 3 : 1 	B. 1 : 1 : 1 : 1 	C. 1 : 2 : 1 : 2 : 1 	D. 3 : 3 : 1 : 1
+Câu 6. Trình tự các đơn phân trên mạch 1 của một đoạn DNA xoắn kép là – GATGGCAA –. Trình tự các đơn phân ở đoạn mạch kia sẽ là
+A. – TAACCGTT –		B. – CTACCGTT –	      C. – UAACGGTT –	D. – UAACCGTT –
+Câu 7. Cấu trúc không gian của phân tử DNA có đường kính không đổi do
+A. Một nitrogenous base có kích thước lớn (A hoặc G) liên kết bổ sung với một nitrogenous base có kích thước nhỏ (T hoặc C).
+B. Các nucleotide trên một mạch đơn liên kết theo nguyên tắc đa phân.
+C. Các nitrogenous base giữa hai mạch đơn liên kết với nhau bằng liên kết hydrogen.
+D. Hai nitrogenous base có kích thước bé liên kết với nhau, hai nitrogenous base có kích thước lớn liên kết với nhau.
+Câu 8. Trong cấu trúc không gian của phân tử DNA, các nucleotide giữa 2 mạch liên kết với nhau bằng các
+Câu 9. Một gene có 480 adenine và 3120 liên kết hydrogen. Gene đó có số lượng nucleotide là
+Câu 10. Một gene có chiều dài 4080Å và trên mạch thứ hai của gene có tỉ lệ A : T : G : C = 3 : 1 : 2 : 4. Số nucleotide loại A của gene là
+A. 720.                  	B. 960.                      	C. 480.                    	D. 1440.
+Câu 11. Quá trình tổng hợp RNA được thực hiện từ khuôn mẫu của
+A. Phân tử protein.	B. Ribosome.		C. Phân tử DNA.	D. Phân tử RNA mẹ.
+Câu 12. Quá trình truyền đạt thông tin di truyền từ DNA sang RNA được gọi là
+A. Quá trình tái bản DNA.                               	B. Quá trình đột biến DNA.
+C. Quá trình dịch mã.                                       	D. Quá trình phiên mã.
+Câu 13. Có 1 phân tử DNA tự nhân đôi 3 lần thì số phân tử DNA được tạo ra sau quá trình nhân đôi bằng:         A. 5.			B. 6.			C. 7.			D. 8.
+Câu 14. Trình tự phù hợp với trình tự các nucleotide được phiên mã từ một gene có đoạn mạch bổ sung 5’ AGCTTAGCA 3’ là
+A. 3’AGCUUAGCA5’.		B. 3’UCGAAUCGU5’.
+C. 5’AGCUUAGCA3’.		D. 5’UCGAAUCGU3’.
+Câu 15. Có một số phân tử DNA thực hiện tái bản 5 lần. Nếu môi trường nội bào cung cấp nguyên liệu để tổng hợp 62 mạch polynucleotide mới thì số phân tử DNA đã tham gia quá trình tái bản nói trên là
+A. 2.			B. 1.			C. 3.			D. 4.
+Câu 16. Kết quả của quá trình dịch mã là
+A. tạo ra phân tử mRNA mới.		B. tạo ra phân tử tRNA mới.
+C. tạo ra phân tử rRNA mới.		D. tạo ra chuỗi polypeptide mới.
+Câu 17. Trong 64 bộ ba có bao nhiêu bộ ba mã hóa cho 20 loại amino acid?
+A. 61.			B. 62.			C. 63.			D. 64.
+Câu 18. Bộ ba mã mở đầu trên mạch khuôn của gene có trình tự nucleotide là
+A. 5'–ATG–3'.	B. 3'–TAC–5'.	C. 3'–ATG–5'.	D. 5'–AUG–3'.
+Câu 19. Sơ đồ mối quan hệ giữa gene và protein trong việc biểu hiện các tính trạng ở sinh vật là
+A. gene (DNA) – mRNA – protein – tính trạng.
+B. gene DNA – protein – mRNA – tính trạng.
+C. mRNA – gene (DNA) – protein – tính trạng.
+D. protein – gene (DNA) – mRNA – tính trạng.
+Câu 20. Cho đoạn mạch gốc của phân tử DNA có trình tự nucleotide như sau:
+3’ TAC TAT TAT TAT TAT TAT TAT TAT ATT 5’
+Phân tử DNA này thực hiện phiên mã và dịch mã thì số amino acid trong chuỗi polypeptide tương ứng sẽ là:    A. 7.        		B. 5.			C. 3.        		D. 8.
+II. TRẮC NGHIỆM ĐÚNG – SAI
+Các nhận định về kết quả phản ứng sau đây đúng hay sai?
+1. Phép lai phân tích giúp xác định kiểu gene của cá thể mang tính trạng trội.
+2. Mendel đã phát hiện ra rằng các tính trạng lặn không bao giờ xuất hiện trong thế hệ F2.
+3. Nucleic acid được cấu tạo từ các nguyên tố C, H, O, N, P.
+4. mRNA mang thông tin di truyền từ DNA đến ribosome để tổng hợp protein.
+5. Nguyên tắc bổ sung không áp dụng cho quá trình phiên mã vì RNA là mạch đơn.
+6. Tái bản DNA là quá trình tạo ra hai phân tử DNA giống nhau từ một phân tử DNA ban đầu.
+7. Quá trình tái bản DNA xảy ra sau mỗi lần phân chia tế bào để đảm bảo thông tin di truyền được phân chia đều.
+8. Bộ ba UAA, UAG và UGA đóng vai trò là mã mở đầu cho quá trình dịch mã.
+9. mRNA tham gia vào quá trình dịch mã bằng cách cung cấp khuôn mẫu cho trình tự amino acid.
+III. TỰ LUẬN
+Câu 1. Một đoạn mRNA có trình tự sắp xếp của các nucleotide như sau: –A–G–U–A–U–C–G–U–
+Xác định trình tự các nucleotide trong đoạn gene đã tổng hợp ra đoạn mạch mRNA trên?
+Câu 2. So sánh cấu tạo, chức năng của phân tử DNA và mRNA?
+Câu 3. Một đoạn DNA có tổng số 1200 cặp nucleotide và số nucleotide loại G chiếm 30% tổng số nucleotide của đoạn DNA. Hãy xác định:
+a) Chiều dài của đoạn DNA.
+b) Số nucleotide mỗi loại của đoạn DNA.
+c) Số liên kết hydrogen của đoạn DNA.
+Câu 4. Một gene có 2346 liên kết hydrogen. Hiệu số giữa Adenine của gene với một loại nucleotide khác bằng 20% tổng số nucleotide của gene đó. Tính chiều dài của gene.
+Câu 5. Một đoạn DNA có chiều dài 204 nm. Trên mạch 1 của đoạn DNA này có 15%A, 18%G. Trên mạch 2 có 20%G. Hãy xác định:
+a) Số lượng mỗi loại nucleotide của mạch 1.
+b) Số lượng mỗi loại nucleotide của đoạn DNA.
+Chúc các con ôn tập tốt !
+[BẢNG 1]
+Hình 1 | Hình 2 | Hình 3
+Hình 4 | Hình 5 | Hình 6
+[BẢNG 2]
+A. K, Al, Mg, Cu, Fe |  | B. Cu, Fe, Mg, Al, K
+C. Cu, Fe, Al, Mg, K |  | D. K, Cu, Al, Mg, Fe
+[BẢNG 3]
+Hợp kim (A) | Đặc tính (B)
+duralumin  / Inox  / Gang  / Thép | Cứng, đàn hồi, khả năng chịu lực tốt hơn sắt.   / mềm hơn sắt nhưng khó bị gỉ hơn.  / nhẹ tương đương nhôm nhưng bền và cứng hơn nhôm.   / cứng và khó bị gỉ hơn sắt.   / cứng và giòn hơn sắt.  /      (g) nặng hơn nhôm nhưng mềm hơn.
+[BẢNG 4]
+Nhận định | Đúng | Sai
+1) Kim loại dẻo nhất là vàng, kim loại dẫn điện tốt nhất là bạc. |  | 
+2) Iron là kim loại có màu trắng hơi xám, độ cứng cao, có tính nhiễm từ. |  | 
+3) Cho Fe tác dụng với dung dịch HCl có khí không màu thoát ra. |  | 
+4) Cho K vào nước thu được dung dịch làm đổi màu quỳ tím thành đỏ. |  | 
+5) Kim loại Na, K được điều chế bằng phương pháp nhiệt luyện. |  | 
+6) CO có thể tách được Fe, Zn, Cu ra khỏi oxide của nó. |  | 
+7) Thành phần chính của quặng hematit là Al2O3. |  | 
+8) Nguyên liệu để sản xuất thép là gang và khí oxygen. |  | 
+9) Các chất dùng để tách Zn ra khỏi zinc sulfide là O2 và C. |  | 
+10) Phi kim có tính dẫn điện là lưu huỳnh. |  | 
+11) Quá trình sản xuất gang sinh ra khí CO2. |  | 
+12) Quá trình sản xuất thép không sinh ra khí CO2. |  | 
+13) Khí oxygen là nguyên liệu cần thiết trong cả quá trình sản xuất gang và thép. |  | 
+14) Trong quá trình sản xuất thép từ gang, các tạp chất trong gang bị đốt |  | 
+15) Tất cả các kim loại đều có thể điều chế bằng phương pháp nhiệt luyện. |  | 
+16) Kim loại hoạt động hóa học mạnh như Al, Na, K thường được điều chế bằng phương pháp điện phân nóng chảy hợp chất của chúng. |  | 
+17) Có thể dùng CO để khử Fe₂O₃ thành Fe ở nhiệt độ cao. |  | 
+18) Có thể dùng CO để khử Al₂O₃ thành Al bằng phương pháp nhiệt luyện thông thường. |  | 
+19) Trong phương pháp thủy luyện, người ta có thể dùng kim loại có tính khử mạnh hơn để đẩy kim loại yếu hơn ra khỏi dung dịch muối. |  | 
+20) Khi điều chế kẽm từ ZnS, cần chuyển ZnS thành ZnO trước khi dùng CO khử. |  | 
+[BẢNG 5]
+A. liên kết glycoside. | C. liên kết phosphodiester.
+B. liên kết hydrogen. | D. liên kết peptide.
+[BẢNG 6]
+A. 1200 nucleotide. | B. 2400 nucleotide. | C. 3600 nucleotide. | D. 3120 nucleotide.

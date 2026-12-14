@@ -1,0 +1,1167 @@
+{
+  "gradeId": "lop-7",
+  "subjectId": "gdcd",
+  "subjectName": "Giáo dục công dân",
+  "shortDescription": "Kỹ năng sống, giá trị đạo đức, pháp luật và trách nhiệm công dân.",
+  "accentColor": "violet",
+  "subjectOrder": 5,
+  "units": [
+    {
+      "id": "lop-7-gdcd-cuoi-hk1",
+      "gradeId": "lop-7",
+      "subjectId": "gdcd",
+      "termId": "cuoi-hk1",
+      "termName": "Ôn tập cuối học kỳ I (2026–2027)",
+      "order": 2,
+      "title": "Ôn tập cuối học kỳ I (2026–2027) — Giáo dục công dân 7",
+      "description": "Đề cương ôn tập cuối học kì I môn Giáo dục công dân 7 gồm 30 câu trắc nghiệm nhiều lựa chọn (Câu 7 là câu chọn nhiều đáp án A, B, C), 4 câu đúng – sai (16 ý) và 4 câu tự luận có đáp án và giải thích tham khảo đầy đủ.",
+      "isSamplePack": false,
+      "questions": [
+        {
+          "id": "l7-gdcd-chk1-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 1. Việc làm nào dưới đây thể hiện cá nhân biết giữ gìn và phát huy truyền thống quê hương?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Tự ti về văn hóa của quê hương."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Tìm hiểu phong trào của quê hương."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Bài trừ mọi nét văn hóa của quê hương."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Xúc phạm truyền thống văn hóa quê hương."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Tự hào về văn hóa quê hương là biểu hiện trân trọng và phát huy truyền thống quê hương."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 2. Việc làm nào dưới đây không góp phần giữ gìn và phát huy truyền thống quê hương?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Tìm hiểu lễ hội quê hương."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Giúp đỡ người khó khăn."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Tuyên truyền mê tín dị đoan."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Khôi phục lễ hội truyền thống."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Tuyên truyền mê tín dị đoan là hành vi tiêu cực, không góp phần gìn giữ và phát huy truyền thống tốt đẹp của quê hương."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 3. Câu ca dao sau thể hiện truyền thống nào của quê hương Hà Nội?\n“Chẳng thơm cũng thể hoa nhài\nDẫu không thanh lịch cũng người Tràng An”",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Yêu nước."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Hiếu học."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Văn hóa."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Ẩm thực."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Câu ca dao nhắc đến nét thanh lịch, văn hóa ứng xử của người Tràng An (Hà Nội)."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 4. Truyền thống nào dưới đây của các địa phương hiện nay không còn phù hợp?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Tổ chức lễ hội xuống đồng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Tổ chức lễ hội mừng lúa mới."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Duy trì việc thách cưới thật to."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Tổ chức lễ cưới văn minh."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Thách cưới quá lớn gây tốn kém, phô trương, không còn phù hợp với nếp sống văn minh hiện nay."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 5. Công dân biết giữ gìn phát huy truyền thống quê hương mình khi:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Tham gia học nghề truyền thống quê hương."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Tự ti về nghề truyền thống quê hương."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Từ chối giới thiệu về nghề quê hương."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Từ chối tham gia lễ hội của quê hương."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Học nghề truyền thống góp phần kế thừa, duy trì và phát triển nghề truyền thống của quê hương."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 6. Việc làm nào dưới đây góp phần quảng bá các giá trị truyền thống của quê hương?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Phát triển du lịch văn hóa cộng đồng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Giới thiệu xuyên tạc lễ hội quê hương."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Sử dụng lễ hội để chơi cờ bạc."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Giới thiệu sai lệch về lễ hội quê hương."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Du lịch văn hóa cộng đồng giúp giới thiệu, lan tỏa và quảng bá các giá trị truyền thống của địa phương."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 7. Những biểu hiện nào sau đây không thể hiện tính tự giác trong học tập?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Nói chuyện riêng trong giờ học."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Ngủ trong lớp khi cô giáo đang giảng bài."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Không làm bài tập về nhà."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Chủ động đọc và chuẩn bị bài trước ở nhà."
+            }
+          ],
+          "correctOptionId": null,
+          "explanation": "Cả A (nói chuyện riêng), B (ngủ trong giờ) và C (không làm bài tập về nhà) đều không thể hiện tính tự giác trong học tập. D (chủ động đọc và chuẩn bị bài trước) mới là biểu hiện tự giác.",
+          "correctOptionIds": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "l7-gdcd-chk1-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 8. Đâu không phải là biểu hiện của học tập tự giác, tích cực?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Chỉ học những môn mình yêu thích."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Có phương pháp học tập chủ động."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Biết vận dụng điều đã học vào cuộc sống."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Luôn cố gắng, vượt khó, kiên trì học tập."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Chỉ học môn mình yêu thích mà bỏ bê các môn khác không thể hiện thái độ học tập tự giác, tích cực toàn diện."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 9. Đâu không phải là biểu hiện của học tập tự giác, tích cực?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Hoàn thành nhiệm vụ học tập mà không cần ai nhắc nhở."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Có mục tiêu học tập rõ ràng để đạt kết quả cao."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Chủ động lập kế hoạch học tập để đạt mục tiêu đã đặt ra."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Hoàn thành những nhiệm vụ học tập dễ, còn những nhiệm vụ khó bỏ qua."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Bỏ qua nhiệm vụ khó là biểu hiện thiếu kiên trì và thiếu tự giác trong học tập."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 10. Đối lập với học tập tự giác tích cực là biểu hiện nào?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Chủ động và tích cực."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Ỷ lại và dựa dẫm."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Thờ ơ và quyết tâm."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Kiên trì và tự tin."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Ỷ lại, dựa dẫm vào người khác là thái độ đối lập với học tập tự giác, tích cực."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 11. Việc làm nào dưới đây là biểu hiện của học tập tự giác và tích cực?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Luôn làm đầy đủ bài tập được giao."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Thường xuyên chép bài của bạn."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Lập nhóm để chép bài của nhau."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Chép bài tập từ các sách giải."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Tự giác hoàn thành đầy đủ bài tập được giao thể hiện trách nhiệm và tinh thần học tập tự giác, tích cực."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 12. Việc làm nào dưới đây là biểu hiện của học tập tự giác và tích cực?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Từ chối chép bài của bạn mà tự làm."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Chủ động chép bài của mọi người."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Chép bài giải trên mạng xã hội."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Chép bài tập từ các sách giải."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Tự làm bài, không chép bài của bạn là biểu hiện học tập trung thực, tự giác và tích cực."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 13. Di sản văn hóa là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Sản phẩm tinh thần, vật chất có giá trị khoa học, được lưu truyền từ thế hệ này qua thế hệ khác."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Sản phẩm tinh thần, vật chất có giá trị lịch sử, văn hóa, khoa học, được lưu truyền từ thế hệ này qua thế hệ khác."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Sản phẩm tinh thần có giá trị lịch sử, được lưu truyền từ thế hệ này qua thế hệ khác."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Sản phẩm có giá trị lịch sử, văn hóa, khoa học, được lưu truyền từ thế hệ này qua thế hệ khác ở nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Di sản văn hóa bao gồm sản phẩm tinh thần và vật chất có giá trị lịch sử, văn hóa, khoa học, được lưu truyền từ thế hệ này qua thế hệ khác."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 14. Di sản văn hóa bao gồm:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Di sản văn hóa tinh thần và di sản văn hóa vật thể."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Di sản văn hóa phi vật thể và di sản văn hóa vật thể."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Di sản văn hóa vật chất và di sản văn hóa tinh thần."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Di sản văn hóa thể chất và di sản văn hóa tinh thần."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Theo Luật Di sản văn hóa và bài học GDCD 7, di sản văn hóa gồm hai loại: di sản văn hóa phi vật thể và di sản văn hóa vật thể."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 15. Di sản văn hóa vật thể là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Sản phẩm tinh thần có giá trị lịch sử, văn hóa, khoa học."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Sản phẩm phi vật thể có giá trị lịch sử, văn hóa, khoa học."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Sản phẩm vật thể, phi vật thể có giá trị lịch sử, văn hóa, khoa học."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Di sản văn hóa vật thể là sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 16. Di sản văn hóa vật thể bao gồm:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Sản phẩm vật thể, di tích lịch sử-văn hóa, danh lam thắng cảnh quốc gia."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Sản phẩm phi vật thể, danh lam thắng cảnh, di vật, cổ vật, bảo vật quốc gia."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Di tích lịch sử-văn hóa, danh lam thắng cảnh, di vật, cổ vật, bảo vật quốc gia."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Di tích lịch sử-văn hóa, danh lam thắng cảnh và sản phẩm vật chất quốc gia."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Di sản văn hóa vật thể bao gồm di tích lịch sử-văn hóa, danh lam thắng cảnh, di vật, cổ vật và bảo vật quốc gia."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 17. Di sản văn hóa phi vật thể là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Sản phẩm tinh thần có giá trị lịch sử, văn hóa, khoa học, thể hiện bản sắc của cộng đồng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học, thể hiện bản sắc của cộng đồng."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Sản phẩm tinh thần có giá trị lịch sử thể hiện bản sắc của cộng đồng."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Sản phẩm vật chất có giá trị văn hóa, khoa học, thể hiện bản sắc của cộng đồng."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Di sản văn hóa phi vật thể là sản phẩm tinh thần có giá trị lịch sử, văn hóa, khoa học, thể hiện bản sắc của cộng đồng."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 18. Hành vi nào dưới đây không phải là biểu hiện của sự quan tâm, cảm thông và chia sẻ với người khác?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Thường xuyên hỏi thăm sức khỏe người thân."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Giúp đỡ bố mẹ một số công việc trong gia đình."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Thương cảm trước nỗi đau của người khác."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Bao che cho bạn khi mắc lỗi."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Bao che lỗi sai không phải là quan tâm, cảm thông đúng đắn; cần góp ý chân thành và giúp bạn nhận ra, sửa chữa lỗi."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 19. Câu tục ngữ, thành ngữ nào dưới đây không phải là biểu hiện của sự quan tâm, cảm thông và chia sẻ với người khác?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Chị ngã em nâng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Một con ngựa đau, cả tàu bỏ cỏ."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Nhường cơm, sẻ áo."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Yêu nhau lắm, cắn nhau đau."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Câu “Yêu nhau lắm, cắn nhau đau” không thể hiện tinh thần quan tâm, cảm thông và chia sẻ như ba câu A, B, C."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 20. Việc làm nào dưới đây thể hiện là người biết quan tâm tới người khác?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Thường xuyên nói xấu bạn trên mạng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Động viên bạn khi gặp khó khăn."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Xả lánh khi thấy bạn gặp khó khăn."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Hỏi han bạn bè theo kiểu xã giao."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Động viên, giúp đỡ bạn khi gặp khó khăn là biểu hiện chân thành của sự quan tâm và hỗ trợ."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc21",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 21. Việc cá nhân có sự đồng cảm, san sẻ với người khác khi gặp khó khăn, hoạn nạn là biểu hiện của người biết:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "hòa nhập."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "hướng ngoại."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "chia sẻ."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "quan tâm."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Đồng cảm và san sẻ khi người khác gặp khó khăn, hoạn nạn là biểu hiện của sự chia sẻ."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc22",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 22. Khi mỗi cá nhân biết quan tâm, cảm thông và chia sẻ giúp cho mỗi người có thể:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "hỗ trợ nhau."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "lợi dụng nhau."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "đấu đá nhau."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "tiêu diệt nhau."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Quan tâm, cảm thông và chia sẻ giúp mọi người thấu hiểu, gắn kết và hỗ trợ nhau vượt qua khó khăn."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc23",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 23. Trong cuộc sống, nhờ có sự quan tâm, cảm thông và chia sẻ chúng ta có thể:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "giúp đỡ nhau."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "chia lìa nhau."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "xa cách nhau."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "độc lập nhau."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Sự quan tâm, cảm thông và chia sẻ giúp con người gần gũi và giúp đỡ nhau trong cuộc sống."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc24",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 24. Việc làm nào dưới đây thể hiện cá nhân biết quan tâm, cảm thông và chia sẻ với người khác?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Giúp đỡ bố mẹ làm việc nhà."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Không làm việc nhà vì còn nhỏ."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Ỷ nại công việc nhà cho anh chị."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Sử dụng thời gian rảnh để chơi điện tử."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Giúp bố mẹ làm việc nhà phù hợp với lứa tuổi là hành động quan tâm và chia sẻ trong gia đình."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc25",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 25. Theo em, điều nào dưới đây không phải là ý nghĩa của việc giữ chữ tín?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Giữ chữ tín là coi trọng niềm tin của mọi người đối với mình."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Làm tốt công việc như đã cam kết chính là giữ chữ tín."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Chỉ người lớn mới cần giữ chữ tín, trẻ con chưa cần giữ chữ tín."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Người thất tín có thể lợi trước mắt nhưng chịu thiệt hại lâu dài."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Giữ chữ tín là phẩm chất đạo đức và trách nhiệm của tất cả mọi người ở mọi lứa tuổi, không chỉ riêng người lớn."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc26",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 26. Chữ tín là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Sự tự tin vào bản thân mình."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Sự kì vọng vào người khác."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Sự tin tưởng đặc biệt giữa những người bạn thân."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Sự tin tưởng giữa người với người."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Chữ tín là sự tin tưởng, tín nhiệm giữa người với người trong các mối quan hệ và giao tiếp xã hội."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc27",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 27. Biểu hiện của giữ chữ tín là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Giữ đúng lời hứa đối với người khác."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Làm mọi việc phi pháp để giữ lời hứa."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Giữ đúng lời hứa trong mọi hoàn cảnh."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Luôn giữ lời hứa nếu có lợi cho mình."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Giữ đúng lời hứa, thực hiện đúng cam kết với người khác là biểu hiện trực tiếp của việc giữ chữ tín."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc28",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 28. Một người không giữ chữ tín:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Sẽ giải quyết công việc một cách nhanh chóng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Làm việc gì cũng khó."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Chịu nhiều thiệt thòi."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Không nhận được sự tin tưởng của người khác."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Người không giữ chữ tín sẽ làm mất lòng tin và không nhận được sự tin tưởng của người khác."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc29",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 29. Muốn trở thành một người biết giữ chữ tín, học sinh phải:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Chỉ hứa mà không làm."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Nói một đằng làm một nẻo."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Nói nhiều làm ít."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Nói đi đôi với làm."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Nói đi đôi với làm, thực hiện đúng lời hứa và trách nhiệm là biểu hiện quan trọng của giữ chữ tín."
+        },
+        {
+          "id": "l7-gdcd-chk1-mc30",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Trắc nghiệm",
+          "prompt": "Câu 30. Di sản văn hóa ở Việt Nam được sử dụng nhằm những mục đích nào dưới đây?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Phát huy truyền thống tốt đẹp của dân tộc Việt Nam."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Góp phần làm giàu cho đất nước Việt Nam."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Chỉ làm giàu cho các cá nhân là chủ sở hữu."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Vì lợi ích của một vài cá nhân sở hữu di sản."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Di sản văn hóa được bảo tồn và sử dụng nhằm gìn giữ, phát huy truyền thống tốt đẹp của dân tộc Việt Nam."
+        },
+        {
+          "id": "l7-gdcd-chk1-tf1",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Đúng – Sai theo tình huống",
+          "prompt": "Câu 31. Bạn T sinh ra trên mảnh đất có truyền thống hát đờn ca tài tử Nam Bộ. T rất yêu thích bộ môn nghệ thuật này. Hằng ngày sau khi hoàn thành bài tập trên lớp, T giúp bố mẹ việc nhà, tham gia các buổi biểu diễn và giới thiệu cho du khách về nét văn hóa đặc sắc của quê hương. Xác định đúng/sai:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Đờn ca tài tử Nam Bộ là loại hình văn hóa phi vật thể.",
+              "isTrue": true,
+              "explanation": "Đúng. Đờn ca tài tử Nam Bộ là loại hình di sản văn hóa phi vật thể."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "T tham gia biểu diễn nghệ thuật tại câu lạc bộ sau khi hoàn thành bài tập trên lớp là thể hiện tính tự giác trong học tập.",
+              "isTrue": false,
+              "explanation": "Sai. Việc tham gia biểu diễn đờn ca tài tử thể hiện yêu thích và phát huy truyền thống văn hóa quê hương; bản thân tình huống không đủ căn cứ để kết luận đó là biểu hiện tính tự giác trong học tập."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "T thường xuyên tham gia biểu diễn đờn ca tài tử tại câu lạc bộ không góp phần phát huy truyền thống của quê hương.",
+              "isTrue": false,
+              "explanation": "Sai. Tham gia biểu diễn thường xuyên góp phần gìn giữ và phát huy truyền thống quê hương."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "T giới thiệu cho du khách về đờn ca tài tử là làm mất đi bản sắc văn hóa dân tộc.",
+              "isTrue": false,
+              "explanation": "Sai. Giới thiệu đờn ca tài tử cho du khách góp phần quảng bá bản sắc văn hóa."
+            }
+          ],
+          "explanation": "Tổng hợp Câu 31: a–Đúng, b–Sai, c–Sai, d–Sai."
+        },
+        {
+          "id": "l7-gdcd-chk1-tf2",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Đúng – Sai theo tình huống",
+          "prompt": "Câu 32. Đọc tình huống: Hôm nay H bị ốm không đi học được. D hứa buổi chiều sẽ mang vở đến cho H mượn để ghi lại bài và ôn tập. Nhưng đến chiều D mải mê xem phim, sau đó đi đá bóng. H lo lắng vì không kịp ghi chép bài. Bạn M ở lớp đã mang sách cho H mượn và cùng H ôn lại những phần kiến thức H không được học do nghỉ ốm. Xác định đúng/sai:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Bạn M giúp H chép bài và ôn các phần kiến thức trong thời gian H ốm là thể hiện sự cảm thông, chia sẻ.",
+              "isTrue": true,
+              "explanation": "Đúng. M chủ động mang sách và cùng H ôn bài khi bạn bị ốm, thể hiện sự quan tâm, cảm thông và chia sẻ."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Bạn D chưa thể hiện sự cảm thông, chia sẻ với bạn H.",
+              "isTrue": true,
+              "explanation": "Đúng. D đã không thực hiện việc giúp đỡ bạn H kịp thời như đã hẹn vì mải xem phim và đi đá bóng."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Bạn D vẫn giữ chữ tín với bạn H.",
+              "isTrue": false,
+              "explanation": "Sai. D đã hứa mang vở cho H mượn nhưng không thực hiện lời hứa nên chưa giữ chữ tín."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Dù ốm nhưng H vẫn chủ động mượn vở và bổ sung kiến thức là thể hiện thái độ học tập tự giác.",
+              "isTrue": true,
+              "explanation": "Đúng. H lo lắng cho việc học và chủ động mượn vở, cùng bạn bổ sung kiến thức bị bỏ lỡ."
+            }
+          ],
+          "explanation": "Tổng hợp Câu 32: a–Đúng, b–Đúng, c–Sai, d–Đúng."
+        },
+        {
+          "id": "l7-gdcd-chk1-tf3",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Đúng – Sai theo tình huống",
+          "prompt": "Câu 33. Đọc tình huống: Lan rất hãnh diện và thường xuyên kể cho các bạn trong lớp về chuỗi cửa hàng bán đồ lưu niệm cho khách du lịch ở quê hương. Những sản phẩm bày bán tại các cửa hàng đều do những nghệ nhân và người dân nơi đây chế tác; khách du lịch đến mua hàng ai cũng hài lòng về sự phong phú, tinh xảo của hàng hóa, sự tiếp đón niềm nở, tận tình, chu đáo của người bán hàng, đặc biệt là được nghe những câu chuyện thú vị gắn với sự ra đời và giá trị văn hóa của những món đồ lưu niệm xinh xắn mà họ mua được. Xác định đúng/sai:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Bán đồ lưu niệm là truyền thống tốt đẹp của quê hương.",
+              "isTrue": false,
+              "explanation": "Sai. Bán đồ lưu niệm là hoạt động kinh doanh, không mặc nhiên là một truyền thống tốt đẹp. Giá trị truyền thống nằm ở nghề thủ công, sản phẩm văn hóa và tri thức được lưu truyền."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Đồ lưu niệm truyền thống là giá trị văn hóa vật thể.",
+              "isTrue": true,
+              "explanation": "Đúng. Các món đồ lưu niệm là sản phẩm hữu hình do nghệ nhân chế tác; nếu mang giá trị lịch sử, văn hóa thì thuộc nhóm sản phẩm văn hóa vật thể."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Người dân quê bạn Lan bán các đồ lưu niệm cho khách du lịch là đi ngược lại các giá trị văn hóa truyền thống của quê hương.",
+              "isTrue": false,
+              "explanation": "Sai. Sản xuất và giới thiệu sản phẩm thủ công truyền thống có thể góp phần bảo tồn, quảng bá văn hóa quê hương."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Bạn Lan đã thể hiện trách nhiệm của công dân trong bảo vệ di sản văn hóa.",
+              "isTrue": true,
+              "explanation": "Đúng. Lan tự hào, giới thiệu sản phẩm và câu chuyện văn hóa địa phương, góp phần quảng bá di sản."
+            }
+          ],
+          "explanation": "Tổng hợp Câu 33: a–Sai, b–Đúng, c–Sai, d–Đúng."
+        },
+        {
+          "id": "l7-gdcd-chk1-tf4",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Đúng – Sai theo tình huống",
+          "prompt": "Câu 34. Đọc tình huống: Chào mừng ngày Quốc tế Phụ nữ 8-3, trường T tổ chức cuộc thi nấu ăn giữa các chi đội. Với sự phối hợp của lớp trưởng, lớp T đã phân công mỗi tổ chuẩn bị và thuyết trình về một món ăn truyền thống như bún bò, bánh bèo, nem lụi, bánh tráng để thuyết trình ý tưởng; sau đó lớp sẽ thống nhất chọn một món tham gia thi. Sau khi phân công, các bạn đã rất nhiệt tình hưởng ứng và tham gia chuẩn bị, tuy nhiên khi buổi thuyết trình tại lớp diễn ra thì bạn M lấy lý do đang bận ôn thi nên chưa tìm hiểu được khiến các bạn rất không hài lòng. Với sự chuẩn bị công phu và kỹ lưỡng, phần thi của lớp T đã đạt giải nhất toàn trường. Xác định đúng/sai:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Các món ăn truyền thống như bún bò, bánh bèo, nem lụi, bánh tráng là các giá trị văn hóa vật thể.",
+              "isTrue": false,
+              "explanation": "Sai. Món ăn là sản phẩm hữu hình, nhưng tri thức, kỹ năng và tập quán chế biến, thưởng thức món ăn truyền thống thường được xem là di sản văn hóa phi vật thể. Vì vậy không thể khẳng định các món ăn trong tình huống là giá trị văn hóa vật thể theo cách phân loại của đề."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Bạn M bận ôn thi nên không hoàn thành nhiệm vụ là thể hiện việc giữ chữ tín.",
+              "isTrue": false,
+              "explanation": "Sai. Đã nhận nhiệm vụ được phân công nhưng không hoàn thành là thiếu trách nhiệm và không giữ chữ tín với tập thể."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Các bạn trong lớp T tích cực tham gia hội thi là thể hiện trách nhiệm của công dân trong bảo vệ di sản văn hóa.",
+              "isTrue": true,
+              "explanation": "Đúng. Tìm hiểu, thực hành và giới thiệu các món ăn truyền thống góp phần giữ gìn và phát huy di sản văn hóa."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Nhờ sự tích cực của các bạn trong lớp nên lớp T đã đạt giải nhất toàn trường.",
+              "isTrue": true,
+              "explanation": "Đúng. Tình huống nêu rõ nhờ sự chuẩn bị công phu và kỹ lưỡng của các bạn nên phần thi của lớp T đã đạt giải nhất toàn trường."
+            }
+          ],
+          "explanation": "Tổng hợp Câu 34: a–Sai, b–Sai, c–Đúng, d–Đúng."
+        },
+        {
+          "id": "l7-gdcd-chk1-es1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 1. Cuối tuần, lớp 7A được tham quan và học tập ở khu di tích lịch sử. Cả lớp rất hào hứng vì được cô hướng dẫn viên giới thiệu rất tỉ mỉ về từng khu di tích, giúp các em hiểu thêm về lịch sử đáng ghi nhớ của ông cha ta. Tuy nhiên, một số bạn không tập trung nghe cô nói mà tự ý sờ lên các hiện vật, làm các vết tên mình lên khu di tích.\na) Em có nhận xét gì về việc làm của một số bạn trong tình huống trên?\nb) Nếu là học sinh lớp 7A, em sẽ làm gì?\nc) Giữ chữ tín là gì? Tại sao trong cuộc sống mỗi người cần biết giữ chữ tín? (Phần c xuất hiện tiếp nối trong bản scan.)",
+          "sampleAnswer": "a) Nhận xét: Việc một số bạn không tập trung nghe hướng dẫn, tự ý chạm vào hiện vật và viết/vẽ tên lên khu di tích là hành vi thiếu ý thức, thiếu tôn trọng di sản văn hóa, có thể làm hư hại hiện vật và cảnh quan.\nb) Nếu là học sinh lớp 7A, em sẽ:\n- Dừng ngay hành vi (nếu mình có tham gia) và nhắc nhở, khuyên bạn không chạm, khắc hay vẽ lên hiện vật, di tích.\n- Báo cho giáo viên phụ trách hoặc người quản lí di tích nếu hành vi đã gây hư hại để kịp thời xử lí.\n- Tập trung nghe hướng dẫn, tuân thủ nội quy khu di tích và tuyên truyền bạn bè cùng bảo vệ di sản.\nc) Về giữ chữ tín:\n- Giữ chữ tín là coi trọng lòng tin của mọi người đối với mình, biết trọng lời hứa và thực hiện đúng những gì đã cam kết.\n- Trong cuộc sống mỗi người cần giữ chữ tín vì giúp tạo dựng niềm tin, sự tôn trọng và gắn kết các mối quan hệ.",
+          "keyPoints": [
+            "Ý a: Chỉ ra hành vi tự ý sờ hiện vật, viết/vẽ lên di tích là thiếu ý thức, thiếu tôn trọng di sản và có nguy cơ làm hư hại hiện vật, cảnh quan.",
+            "Ý b: Dừng hành vi, nhắc bạn, báo giáo viên/người quản lí nếu đã gây hư hại, tuân thủ nội quy và tuyên truyền bảo vệ di sản.",
+            "Ý c: Nêu khái niệm giữ chữ tín (trọng lời hứa, giữ niềm tin) và vai trò của giữ chữ tín trong cuộc sống."
+          ],
+          "explanation": "Đáp án tham khảo mang tính định hướng; học sinh không bắt buộc phải viết giống nguyên văn đáp án mẫu, chỉ cần trình bày đúng và đủ các ý chính."
+        },
+        {
+          "id": "l7-gdcd-chk1-es2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 2. Nhận xét các nhân vật trong tình huống sau và nêu bài học về giữ chữ tín:\n- Bố mẹ hứa sẽ mua đàn cho M nếu bạn đạt danh hiệu Học sinh Giỏi. M cố gắng học và đã đạt danh hiệu đó. Nhưng do ảnh hưởng của dịch bệnh, công việc khó khăn, thu nhập giảm nên bố mẹ chưa mua đàn cho M.\n- Ngày thứ Bảy, G giúp mẹ bán rau. Có khách đến mua rau, họ đã trả tiền và nhờ Y nhặt rau giúp. Nhưng đến cuối ngày mẹ không thấy khách quay lại.",
+          "sampleAnswer": "1. Tình huống thứ nhất (gia đình bạn M):\n- Bạn M đã cố gắng học tập và đạt danh hiệu Học sinh Giỏi như mục tiêu đã đặt ra.\n- Bố mẹ đã ghi nhận nỗ lực của M; hoàn cảnh dịch bệnh, công việc khó khăn và thu nhập giảm khiến bố mẹ chưa thể thực hiện ngay lời hứa. Nên giải thích chân thành, xin lỗi và thống nhất thời điểm hoặc giải pháp phù hợp; không nên xem đây là cố ý thất tín vì có lý do khách quan và thiện chí thực hiện.\n2. Tình huống thứ hai (mua bán rau):\n- Người khách nhờ nhặt rau rồi không quay lại, không thực hiện điều đã nói/không giữ thỏa thuận, làm người bán mất thời gian và niềm tin.\n- Cần có trách nhiệm với lời nói và giao dịch của mình.\n3. Bài học về giữ chữ tín:\n- Coi trọng lời hứa và thỏa thuận; chỉ hứa những điều trong khả năng thực hiện; khi gặp trở ngại khách quan cần chủ động thông báo để giữ niềm tin với người khác.",
+          "keyPoints": [
+            "Tình huống 1: Bố mẹ ghi nhận nỗ lực của M; do hoàn cảnh khách quan nên chưa mua ngay, cần giải thích chân thành và thống nhất thời điểm/giải pháp phù hợp (không phải cố ý thất tín).",
+            "Tình huống 2: Người khách nhờ nhặt rau nhưng không quay lại là chưa giữ thỏa thuận, làm mất thời gian và niềm tin của người bán; cần có trách nhiệm với lời nói và giao dịch.",
+            "Bài học: Coi trọng lời hứa và thỏa thuận; chủ động trao đổi rõ ràng khi có trở ngại khách quan để giữ niềm tin."
+          ],
+          "explanation": "Đáp án tham khảo mang tính định hướng; học sinh không bắt buộc phải viết giống nguyên văn đáp án mẫu, chỉ cần nêu đúng nhận xét từng tình huống và bài học giữ chữ tín."
+        },
+        {
+          "id": "l7-gdcd-chk1-es3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 3. Em hãy kể tên những việc bản thân có thể làm để thể hiện sự quan tâm, cảm thông và chia sẻ với thầy cô, bạn bè, người thân trong gia đình và những người xung quanh.",
+          "sampleAnswer": "Những việc bản thân có thể làm để thể hiện sự quan tâm, cảm thông và chia sẻ:\n- Với thầy cô: lễ phép, lắng nghe, hỏi thăm khi thầy cô ốm, hỗ trợ công việc phù hợp.\n- Với bạn bè: lắng nghe, động viên khi bạn buồn/khó khăn, giúp bạn học tập, không chế giễu hoặc bỏ mặc bạn.\n- Với gia đình: phụ giúp việc nhà, hỏi thăm ông bà cha mẹ, chăm sóc người thân khi ốm, chia sẻ công việc và cảm xúc.\n- Với người xung quanh: giúp người gặp khó khăn, nhường chỗ, quyên góp phù hợp, cư xử tôn trọng và tử tế.",
+          "keyPoints": [
+            "Với thầy cô: lễ phép, lắng nghe, hỏi thăm khi thầy cô ốm, hỗ trợ công việc phù hợp.",
+            "Với bạn bè: lắng nghe, động viên khi bạn buồn/khó khăn, giúp bạn học tập, không chế giễu hoặc bỏ mặc bạn.",
+            "Với gia đình: phụ giúp việc nhà, hỏi thăm ông bà cha mẹ, chăm sóc người thân khi ốm, chia sẻ công việc và cảm xúc.",
+            "Với người xung quanh: giúp người gặp khó khăn, nhường chỗ, quyên góp phù hợp, cư xử tôn trọng và tử tế."
+          ],
+          "explanation": "Đáp án tham khảo mang tính định hướng; học sinh không bắt buộc viết giống nguyên văn đáp án mẫu, chỉ cần nêu được việc làm cụ thể, phù hợp lứa tuổi cho cả 4 nhóm đối tượng."
+        },
+        {
+          "id": "l7-gdcd-chk1-es4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Tự luận",
+          "prompt": "Câu 4. Học tập tự giác tích cực là gì? Nêu những biểu hiện của học tập tự giác tích cực và học tập thiếu tự giác tích cực.",
+          "sampleAnswer": "1. Khái niệm:\nHọc tập tự giác, tích cực là chủ động thực hiện nhiệm vụ học tập, có mục tiêu và kế hoạch, cố gắng vượt khó để đạt kết quả tốt mà không cần người khác thường xuyên nhắc nhở.\n2. Biểu hiện tích cực:\n- Đi học đúng giờ; chú ý nghe giảng; chuẩn bị bài; làm bài đầy đủ.\n- Chủ động hỏi khi chưa hiểu; tự tìm tài liệu phù hợp; kiên trì và vận dụng kiến thức.\n3. Biểu hiện thiếu tự giác:\n- Nói chuyện riêng, ngủ trong giờ; không làm bài; chép bài.\n- Chỉ học môn yêu thích; bỏ qua nhiệm vụ khó; học đối phó và chờ người khác nhắc nhở.",
+          "keyPoints": [
+            "Khái niệm: Chủ động thực hiện nhiệm vụ học tập, có mục tiêu và kế hoạch, vượt khó để đạt kết quả tốt mà không cần nhắc nhở thường xuyên.",
+            "Biểu hiện tích cực: Đi học đúng giờ, nghe giảng, chuẩn bị bài, làm bài đầy đủ, chủ động hỏi, tìm tài liệu, kiên trì và vận dụng kiến thức.",
+            "Biểu hiện thiếu tự giác: Nói chuyện riêng, ngủ trong giờ, không làm bài, chép bài, chỉ học môn yêu thích, bỏ qua bài khó, học đối phó và chờ nhắc nhở."
+          ],
+          "explanation": "Đáp án tham khảo mang tính định hướng; học sinh không bắt buộc viết giống nguyên văn đáp án mẫu, chỉ cần trình bày đủ 3 phần: khái niệm, biểu hiện tích cực và biểu hiện thiếu tự giác."
+        }
+      ]
+    }
+  ]
+}

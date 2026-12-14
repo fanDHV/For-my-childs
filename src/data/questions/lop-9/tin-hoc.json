@@ -1,0 +1,1092 @@
+{
+  "gradeId": "lop-9",
+  "subjectId": "tin-hoc",
+  "subjectName": "Tin học",
+  "shortDescription": "Tư duy máy tính, xử lý thông tin, bảng tính và an toàn số.",
+  "accentColor": "cobalt",
+  "imageUrl": "/src/assets/images/subject_informatics_1796829846257.jpg",
+  "imageAlt": "Minh họa môn Tin học với máy tính xách tay, vi mạch và mạng kết nối",
+  "subjectOrder": 1,
+  "units": [
+    {
+      "id": "lop-9-tin-hoc-giua-hk1",
+      "gradeId": "lop-9",
+      "subjectId": "tin-hoc",
+      "termId": "giua-hk1",
+      "title": "Đề mẫu thử nghiệm — Tin học 9 (Giữa học kỳ I)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử các dạng bài môn Tin học Lớp 9 — Giữa học kỳ I.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-th-ghk1-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm 1] Chọn phương án B để kiểm thử câu hỏi trắc nghiệm môn Tin học 9 (Giữa HK I).",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B (đáp án đúng mẫu)." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Giải thích mẫu: Đáp án mẫu đúng là B."
+        },
+        {
+          "id": "l9-th-ghk1-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Học sinh chọn Đúng hoặc Sai cho từng phát biểu kiểm thử Lớp 9:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu môn Tin học 9.",
+              "isTrue": true,
+              "explanation": "Đúng. Phát biểu mẫu a là đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu môn Tin học 9.",
+              "isTrue": false,
+              "explanation": "Sai. Phát biểu mẫu b là sai."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Phát biểu mẫu c: Bộ câu hỏi Lớp 9 được lưu trong tệp JSON riêng biệt với Lớp 7.",
+              "isTrue": true,
+              "explanation": "Đúng. Cấu trúc phân tách giúp dễ cập nhật từng khối lớp."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Phát biểu mẫu d: Học sinh không thể chuyển sang chế độ Kiểm tra ở Lớp 9.",
+              "isTrue": false,
+              "explanation": "Sai. Cả Lớp 7 và Lớp 9 đều hỗ trợ đầy đủ chế độ Luyện tập và Kiểm tra."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử cấu trúc câu hỏi Đúng/Sai môn Tin học 9."
+        },
+        {
+          "id": "l9-th-ghk1-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời thử nghiệm cho môn Tin học 9 (Giữa học kỳ I).",
+          "sampleAnswer": "Đây là đáp án tham khảo mẫu cho môn Tin học 9 — Giữa học kỳ I.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Đúng kiến thức trọng tâm Lớp 9.",
+            "Ý chính mẫu 2: Trình bày rõ ràng từng bước."
+          ],
+          "explanation": "Giải thích mẫu: Học sinh đối chiếu bài làm với gợi ý để tự đánh giá."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-tin-hoc-cuoi-hk1",
+      "gradeId": "lop-9",
+      "subjectId": "tin-hoc",
+      "termId": "cuoi-hk1",
+      "termName": "Ôn tập học kỳ I (2026–2027)",
+      "order": 2,
+      "title": "Ôn tập học kỳ I (2026–2027) — Tin học 9",
+      "description": "Đề cương ôn tập học kỳ I môn Tin học 9 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 41 câu trắc nghiệm nhiều lựa chọn và 8 câu đúng/sai (31 nhận định) thuộc các bài 4, 5, 6, 7, 8. Các câu được đánh dấu cần giáo viên xác nhận không chấm tự động.",
+      "isSamplePack": false,
+      "questions": [
+        {
+          "id": "l9-th-chk1-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 1. Hành vi nào sau đây bị pháp luật nghiêm cấm khi sử dụng Internet?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chúc mừng sinh nhật bạn bè trên mạng xã hội." },
+            { "id": "b", "label": "B", "text": "Chia sẻ thông tin về lớp học lập trình trực tuyến." },
+            { "id": "c", "label": "C", "text": "Phát tán phần mềm độc hại và virus máy tính." },
+            { "id": "d", "label": "D", "text": "Trao đổi thông tin học tập cùng các bạn qua mạng." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Phát tán phần mềm độc hại và virus máy tính gây mất an toàn thông tin, hư hại hệ thống và dữ liệu nên là hành vi bị pháp luật nghiêm cấm. Các phương án A, B, D đều là hoạt động giao tiếp, học tập lành mạnh trên mạng."
+        },
+        {
+          "id": "l9-th-chk1-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 2. Việc học sinh quá lệ thuộc vào các công cụ Trí tuệ nhân tạo (AI) để làm bài tập gây ra tác động tiêu cực nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Giảm khả năng tư duy và tự học của bản thân." },
+            { "id": "b", "label": "B", "text": "Làm hư hỏng toàn bộ phần cứng của máy tính." },
+            { "id": "c", "label": "C", "text": "Làm mất hoàn toàn kết nối Internet của gia đình." },
+            { "id": "d", "label": "D", "text": "Tăng nguy cơ bị lây nhiễm virus vào thiết bị số." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Lạm dụng AI để làm thay bài tập khiến học sinh mất cơ hội rèn luyện tư duy phản biện, tự học và kỹ năng giải quyết vấn đề. Các phương án B, C, D không phải hệ quả trực tiếp của việc lệ thuộc AI làm bài."
+        },
+        {
+          "id": "l9-th-chk1-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 3. Phần mềm Trycolors giúp người học hạn chế hỏng màu thực tế nhờ chức năng nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Biến đổi màu xỉn đục thành màu sắc ban đầu." },
+            { "id": "b", "label": "B", "text": "Thay đổi tỉ lệ màu và xem trước màu kết quả." },
+            { "id": "c", "label": "C", "text": "Tự động trộn màu nước thực tế bằng máy móc." },
+            { "id": "d", "label": "D", "text": "Cung cấp bộ màu vẽ thật miễn phí cho người dùng." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Trycolors là phần mềm mô phỏng pha màu trực tuyến, cho phép người học điều chỉnh tỉ lệ các màu thành phần và quan sát ngay màu kết quả trên màn hình trước khi pha màu thật, nhờ đó tránh lãng phí và hỏng màu."
+        },
+        {
+          "id": "l9-th-chk1-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 4. Trong phần mềm MindMaple Lite, tệp sơ đồ tư duy mặc định được lưu với phần mở rộng nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": ".docx" },
+            { "id": "b", "label": "B", "text": ".xlsx" },
+            { "id": "c", "label": "C", "text": ".pptx" },
+            { "id": "d", "label": "D", "text": ".emm" }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Tệp sơ đồ tư duy của MindMaple Lite mặc định có phần mở rộng là .emm. Các phần mở rộng .docx, .xlsx, .pptx lần lượt của văn bản Word, bảng tính Excel và bài trình chiếu PowerPoint."
+        },
+        {
+          "id": "l9-th-chk1-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 5. Trong mô phỏng chuyển hoá năng lượng PhET, thiết bị nào chuyển hoá năng lượng thành điện năng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Pin mặt trời và máy phát điện." },
+            { "id": "b", "label": "B", "text": "Bóng đèn sợi đốt và quạt điện." },
+            { "id": "c", "label": "C", "text": "Vòi nước chảy và ấm nước sôi." },
+            { "id": "d", "label": "D", "text": "Bếp điện và bóng đèn compact." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Pin mặt trời chuyển hóa quang năng thành điện năng, còn máy phát điện (tua-bin) chuyển hóa cơ năng thành điện năng. Bóng đèn, quạt điện và bếp điện là thiết bị tiêu thụ điện năng."
+        },
+        {
+          "id": "l9-th-chk1-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 6. Phần mềm nào sau đây hỗ trợ chạy thử thuật toán dưới dạng sơ đồ khối trên máy tính?",
+          "options": [
+            { "id": "a", "label": "A", "text": "PhET Interactive Simulations." },
+            { "id": "b", "label": "B", "text": "Flowgorithm." },
+            { "id": "c", "label": "C", "text": "Trycolors Simulator." },
+            { "id": "d", "label": "D", "text": "Geometer’s Sketchpad." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Flowgorithm là phần mềm mô phỏng thuật toán bằng sơ đồ khối, cho phép vẽ sơ đồ khối và chạy từng bước để kiểm tra kết quả. PhET mô phỏng khoa học, Trycolors mô phỏng pha màu, Geometer’s Sketchpad vẽ hình học động."
+        },
+        {
+          "id": "l9-th-chk1-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 7. Nghị định nào sau đây hiện hành quy định về quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Luật Công nghệ thông tin 2006." },
+            { "id": "b", "label": "B", "text": "Nghị định số 72/2013/NĐ-CP." },
+            { "id": "c", "label": "C", "text": "Nghị định số 147/2024/NĐ-CP." },
+            { "id": "d", "label": "D", "text": "Nghị định số 67/2006/NĐ-CP." }
+          ],
+          "correctOptionId": "c",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Đáp án tham khảo theo đề là C (Nghị định 147/2024/NĐ-CP). Đây là câu hỏi về văn bản pháp luật hiện hành; nhà trường cần đối chiếu theo thời điểm áp dụng đề nếu có sửa đổi hoặc thay thế. Hệ thống không chấm tự động câu này.",
+          "explanation": "Đáp án tham khảo chọn C (Nghị định số 147/2024/NĐ-CP — văn bản thay thế Nghị định 72/2013/NĐ-CP về quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng)."
+        },
+        {
+          "id": "l9-th-chk1-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 8. Trong phần mềm Geometer’s Sketchpad, tổ hợp phím tắt nào dùng để mở công cụ tính toán?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Ctrl + C." },
+            { "id": "b", "label": "B", "text": "Ctrl + V." },
+            { "id": "c", "label": "C", "text": "Alt + =." },
+            { "id": "d", "label": "D", "text": "Shift + +." }
+          ],
+          "correctOptionId": "c",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Phím tắt Alt + = (lệnh Number/Calculate) cần được giáo viên xác nhận theo phiên bản Geometer’s Sketchpad cài đặt tại phòng máy của trường. Hệ thống không chấm tự động câu này.",
+          "explanation": "Đáp án tham khảo chọn C (Alt + =), là phím tắt tương ứng với lệnh Calculate trong bảng chọn Number/Measure của một số phiên bản Geometer’s Sketchpad (cần đối chiếu phiên bản thực tế ở trường)."
+        },
+        {
+          "id": "l9-th-chk1-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 9. Hình thức nào cho phép mọi thành viên cùng chỉnh sửa đồng thời trên mạng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Trình bày trực tiếp trước nhóm." },
+            { "id": "b", "label": "B", "text": "Chia sẻ xem độc lập." },
+            { "id": "c", "label": "C", "text": "Chia sẻ cập nhật độc lập." },
+            { "id": "d", "label": "D", "text": "Chia sẻ cộng tác theo thời gian thực." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Chia sẻ cộng tác theo thời gian thực (real-time collaboration) trên nền tảng trực tuyến cho phép nhiều thành viên cùng mở, chỉnh sửa nội dung đồng thời và thấy ngay thay đổi của nhau."
+        },
+        {
+          "id": "l9-th-chk1-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 10. Ba màu cơ bản của hệ màu in ấn CMYK gồm những màu nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đỏ (Red), Lục (Green), Lam (Blue)." },
+            { "id": "b", "label": "B", "text": "Xanh lơ (Cyan), Hồng sẫm (Magenta), Vàng (Yellow)." },
+            { "id": "c", "label": "C", "text": "Đỏ (Red), Vàng (Yellow), Lam (Blue)." },
+            { "id": "d", "label": "D", "text": "Trắng (White), Đen (Black), Xám (Gray)." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Hệ màu CMYK viết tắt từ Cyan (Xanh lơ), Magenta (Hồng sẫm), Yellow (Vàng) và Key/Black (Đen). Trong đó ba màu cơ bản dùng để phối tạo màu in ấn là Cyan, Magenta và Yellow."
+        },
+        {
+          "id": "l9-th-chk1-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 11. Khi chọn người đạp xe, máy phát điện và bếp điện trên PhET, chuỗi chuyển hoá nào diễn ra?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Nhiệt năng → Điện năng → Cơ năng." },
+            { "id": "b", "label": "B", "text": "Cơ năng → Điện năng → Nhiệt năng." },
+            { "id": "c", "label": "C", "text": "Quang năng → Điện năng → Nhiệt năng." },
+            { "id": "d", "label": "D", "text": "Cơ năng → Nhiệt năng → Điện năng." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Người đạp xe tạo ra cơ năng làm quay máy phát điện; máy phát điện biến đổi cơ năng thành điện năng; bếp điện nhận điện năng để đun nóng nước, chuyển hóa thành nhiệt năng."
+        },
+        {
+          "id": "l9-th-chk1-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 12. Việc tự ý sử dụng hình ảnh hoặc giọng nói của người khác để tạo sản phẩm số giả mạo bằng AI vi phạm điều gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Quyền sở hữu công nghiệp." },
+            { "id": "b", "label": "B", "text": "Quyền nhân thân và an toàn thông tin mạng." },
+            { "id": "c", "label": "C", "text": "Quy định về bản quyền phần mềm máy tính." },
+            { "id": "d", "label": "D", "text": "Quy định về quản lí tài chính điện tử." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Hình ảnh và giọng nói gắn liền với nhân thân của mỗi cá nhân. Tự ý sử dụng để tạo sản phẩm giả mạo (deepfake) xâm phạm quyền nhân thân (quyền hình ảnh, danh dự, uy tín) và gây mất an toàn thông tin mạng."
+        },
+        {
+          "id": "l9-th-chk1-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 13. Yêu cầu nào sau đây giúp đảm bảo chất lượng dữ liệu của công cụ trực quan?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Sơ đồ tư duy chia tách thành nhiều trang." },
+            { "id": "b", "label": "B", "text": "Nội dung văn bản dài và cỡ chữ nhỏ." },
+            { "id": "c", "label": "C", "text": "Hình ảnh sắc nét và xem được từ xa." },
+            { "id": "d", "label": "D", "text": "Màu chữ và màu nền hoàn toàn giống nhau." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Công cụ trực quan hiệu quả phải bảo đảm hình ảnh rõ nét, độ tương phản tốt và cỡ chữ/chi tiết đủ lớn để người xem có thể quan sát dễ dàng từ xa. Chữ dài, nhỏ hoặc trùng màu nền đều làm giảm khả năng tiếp nhận."
+        },
+        {
+          "id": "l9-th-chk1-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 14. Để thể hiện tiến trình lịch sử máy tính trên bài trình chiếu, công cụ trực quan nào sau đây mang lại hiệu quả cao nhất?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bảng số liệu chi tiết nhiều cột." },
+            { "id": "b", "label": "B", "text": "Sơ đồ dòng thời gian (Timeline)." },
+            { "id": "c", "label": "C", "text": "Biểu đồ hình tròn phân đoạn." },
+            { "id": "d", "label": "D", "text": "Đoạn văn bản tường thuật đầy đủ." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Sơ đồ dòng thời gian (Timeline) sắp xếp các sự kiện và cột mốc theo thứ tự thời gian, giúp người xem nắm bắt nhanh tiến trình phát triển lịch sử máy tính hơn bảng số liệu hay đoạn văn dài."
+        },
+        {
+          "id": "l9-th-chk1-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 15. Trong phần mềm sơ đồ tư duy, thao tác nào bổ sung thông tin chi tiết cho một nhánh?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đính kèm tệp văn bản, hình ảnh, video, trang tính." },
+            { "id": "b", "label": "B", "text": "Đổi màu nền và đường viền cho trang trình bày." },
+            { "id": "c", "label": "C", "text": "Thay đổi kiểu dáng đường nối giữa các khối chữ." },
+            { "id": "d", "label": "D", "text": "Thu nhỏ kích thước chữ của chủ đề trung tâm." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đính kèm tệp văn bản, hình ảnh, video hoặc trang tính vào nhánh giúp sơ đồ giữ được sự cô đọng ở bề mặt nhưng vẫn cung cấp đầy đủ thông tin, số liệu chi tiết khi cần mở rộng."
+        },
+        {
+          "id": "l9-th-chk1-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 16. Hành vi nào sau đây vi phạm quyền sở hữu trí tuệ khi tham gia môi trường số?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chia sẻ bài giảng trực tuyến do nhà trường đăng tải công khai." },
+            { "id": "b", "label": "B", "text": "Tải phần mềm không có bản quyền về cài đặt và sử dụng." },
+            { "id": "c", "label": "C", "text": "Tìm kiếm tài liệu học tập qua các trang web tìm kiếm tin cậy." },
+            { "id": "d", "label": "D", "text": "Trích dẫn nguồn tài liệu tham khảo trong bài thuyết trình." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Phần mềm máy tính được bảo hộ quyền tác giả theo Luật Sở hữu trí tuệ. Tải, bẻ khóa và sử dụng phần mềm không bản quyền là hành vi xâm phạm quyền sở hữu trí tuệ."
+        },
+        {
+          "id": "l9-th-chk1-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 17. Trong MindMaple Lite, lệnh nào dùng để đính kèm tệp vào nhánh sơ đồ tư duy?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Insert/Hyperlink." },
+            { "id": "b", "label": "B", "text": "Insert/Picture." },
+            { "id": "c", "label": "C", "text": "Insert/Attachment." },
+            { "id": "d", "label": "D", "text": "Insert/Bookmark." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Trong MindMaple Lite, lệnh Insert/Attachment dùng để đính kèm tệp tài liệu từ máy tính vào nhánh sơ đồ; còn Insert/Hyperlink dùng để gắn liên kết trang web hoặc tài nguyên trực tuyến."
+        },
+        {
+          "id": "l9-th-chk1-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 18. Phát biểu nào sau đây nêu đúng một tác động tiêu cực của công nghệ kĩ thuật số đối với đời sống con người và xã hội?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Rác thải từ các thiết bị công nghệ lỗi thời gây ô nhiễm môi trường." },
+            { "id": "b", "label": "B", "text": "Giao dịch thương mại tăng nhanh nhờ các ứng dụng ngân hàng số." },
+            { "id": "c", "label": "C", "text": "Mở ra nhiều cơ hội học tập trực tuyến cho mọi đối tượng người học." },
+            { "id": "d", "label": "D", "text": "Giúp mọi việc trong lao động, giải trí diễn ra nhanh chóng, thuận tiện." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Rác thải điện tử từ thiết bị công nghệ cũ chứa nhiều kim loại nặng và hóa chất độc hại gây ô nhiễm đất, nước, không khí — đây là tác động tiêu cực rõ nét. Các phương án B, C, D đều là tác động tích cực."
+        },
+        {
+          "id": "l9-th-chk1-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 19. Trong mô phỏng mạch điện PhET, ampe kế được mắc như thế nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Mắc song song với hai đầu bóng đèn." },
+            { "id": "b", "label": "B", "text": "Mắc trực tiếp vào hai cực nguồn điện." },
+            { "id": "c", "label": "C", "text": "Mắc nối tiếp với đoạn mạch cần đo." },
+            { "id": "d", "label": "D", "text": "Mắc song song với công tắc và pin." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Ampe kế dùng để đo cường độ dòng điện chạy qua mạch nên luôn phải mắc nối tiếp với đoạn mạch cần đo (chú ý không mắc trực tiếp vào hai cực nguồn điện vì sẽ gây đoản mạch)."
+        },
+        {
+          "id": "l9-th-chk1-mc20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 20. Trong Geometer’s Sketchpad, lệnh nào đo độ dài đoạn thẳng đã chọn?",
+          "options": [
+            { "id": "a", "label": "A", "text": "File/Open." },
+            { "id": "b", "label": "B", "text": "Number/Calculate." },
+            { "id": "c", "label": "C", "text": "Measure/Calculate." },
+            { "id": "d", "label": "D", "text": "Measure/Length." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Sau khi chọn một đoạn thẳng trên màn hình làm việc của Geometer’s Sketchpad, người dùng vào bảng chọn Measure rồi chọn Length (Measure/Length) để hiển thị độ dài của đoạn thẳng đó."
+        },
+        {
+          "id": "l9-th-chk1-mc21",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 21. Đăng địa chỉ nhà, biển số xe của người khác lên mạng khi chưa được đồng ý là hành vi nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Vi phạm an ninh quốc gia." },
+            { "id": "b", "label": "B", "text": "Vi phạm quyền sở hữu trí tuệ." },
+            { "id": "c", "label": "C", "text": "Vi phạm an toàn thông tin mạng." },
+            { "id": "d", "label": "D", "text": "Vi phạm quyền nhân thân, uy tín." }
+          ],
+          "correctOptionId": "c",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Tự ý công khai địa chỉ nhà và biển số xe có thể được phân loại vào vi phạm an toàn thông tin mạng (đáp án tham khảo chọn C) hoặc quyền riêng tư/quyền nhân thân tùy ngữ cảnh bài học trong SGK. Hệ thống không chấm tự động câu này.",
+          "explanation": "Địa chỉ nhà và biển số xe là thông tin cá nhân cần được bảo vệ. Tự ý đăng tải công khai khi chưa có sự đồng ý xâm phạm dữ liệu cá nhân và an toàn thông tin trên mạng."
+        },
+        {
+          "id": "l9-th-chk1-mc22",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 22. Trong MindMaple Lite, lệnh nào chèn đường liên kết đến video trên Internet?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Insert/Boundary." },
+            { "id": "b", "label": "B", "text": "Insert/Hyperlink." },
+            { "id": "c", "label": "C", "text": "Insert/Clip Art." },
+            { "id": "d", "label": "D", "text": "Insert/Label." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Lệnh Insert/Hyperlink trong MindMaple Lite dùng để chèn siêu liên kết (URL) trỏ tới trang web hoặc video trực tuyến trên Internet vào một nhánh của sơ đồ tư duy."
+        },
+        {
+          "id": "l9-th-chk1-mc23",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 23. Để chèn tệp video đã chuẩn bị vào trang chiếu, thao tác nào sau đây đúng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chọn Home, chọn Video/Insert Video from This Device." },
+            { "id": "b", "label": "B", "text": "Chọn View, chọn Video/Insert Video from This Device." },
+            { "id": "c", "label": "C", "text": "Chọn Design, chọn Video/Insert Video from This Device." },
+            { "id": "d", "label": "D", "text": "Chọn Insert, chọn Video/Insert Video from This Device." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Trong phần mềm trình chiếu, mọi thao tác chèn đối tượng (hình ảnh, âm thanh, video...) đều nằm trong thẻ Insert. Do đó chọn Insert → Video → Insert Video from This Device (hoặc This Device)."
+        },
+        {
+          "id": "l9-th-chk1-mc24",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 24. Khi gửi sản phẩm số sang máy tính khác, biện pháp nào giúp phòng ngừa lỗi gãy liên kết tệp đính kèm?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đổi tên toàn bộ các tệp nguồn trước khi sao chép." },
+            { "id": "b", "label": "B", "text": "Chỉ sao chép duy nhất tệp sơ đồ tư duy chính." },
+            { "id": "c", "label": "C", "text": "Lưu chung tệp sơ đồ và các tệp đính kèm vào cùng một thư mục." },
+            { "id": "d", "label": "D", "text": "Chuyển đổi toàn bộ sơ đồ tư duy thành tệp văn bản thuần tuý." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Khi lưu chung tệp sơ đồ và các tệp tài liệu đính kèm trong cùng một thư mục rồi sao chép nguyên thư mục đó sang máy khác, cấu trúc đường dẫn tương đối được giữ nguyên nên tránh được lỗi gãy liên kết."
+        },
+        {
+          "id": "l9-th-chk1-mc25",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 25. Để gắn tệp bảng tính KinhPhi.xlsx từ máy tính và địa chỉ trang web vào hai nhánh sơ đồ MindMaple Lite, em lần lượt dùng lệnh nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Insert/Attachment và Insert/Hyperlink." },
+            { "id": "b", "label": "B", "text": "Insert/Hyperlink và Insert/Attachment." },
+            { "id": "c", "label": "C", "text": "Insert/Picture và Insert/Bookmark." },
+            { "id": "d", "label": "D", "text": "Insert/Attachment và Insert/Label." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Theo đúng thứ tự yêu cầu: gắn tệp bảng tính KinhPhi.xlsx có sẵn trên máy tính dùng lệnh Insert/Attachment, còn gắn địa chỉ trang web dùng lệnh Insert/Hyperlink."
+        },
+        {
+          "id": "l9-th-chk1-mc26",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Để trêu chọc Mai, một bạn cùng lớp, Tuấn lấy ảnh chân dung từ trang cá nhân của Mai và dùng công cụ trí tuệ nhân tạo (AI) để ghép khuôn mặt của Mai vào một video chế giễu. Tuấn đăng video lên mạng xã hội kèm lời rủ người khác vào trêu chọc Mai. Nhiều người đã để lại bình luận xúc phạm Mai. Tuấn thực hiện các việc trên khi chưa được Mai đồng ý.\n\nCâu 26. Hành vi Tuấn tự ý lấy ảnh chân dung của Mai để tạo video bằng AI khi chưa được đồng ý vi phạm quy định nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Quyền bảo vệ dữ liệu cá nhân." },
+            { "id": "b", "label": "B", "text": "Quyền sở hữu công nghiệp." },
+            { "id": "c", "label": "C", "text": "Quy định về giao dịch thương mại." },
+            { "id": "d", "label": "D", "text": "Quy định về bản quyền phần mềm." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Ảnh chân dung gắn với khuôn mặt của cá nhân là dữ liệu cá nhân. Việc Tuấn tự ý thu thập và sử dụng ảnh chân dung của Mai để tạo video AI khi chưa được phép vi phạm quyền bảo vệ dữ liệu cá nhân và quyền đối với hình ảnh."
+        },
+        {
+          "id": "l9-th-chk1-mc27",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Để trêu chọc Mai, một bạn cùng lớp, Tuấn lấy ảnh chân dung từ trang cá nhân của Mai và dùng công cụ trí tuệ nhân tạo (AI) để ghép khuôn mặt của Mai vào một video chế giễu. Tuấn đăng video lên mạng xã hội kèm lời rủ người khác vào trêu chọc Mai. Nhiều người đã để lại bình luận xúc phạm Mai. Tuấn thực hiện các việc trên khi chưa được Mai đồng ý.\n\nCâu 27. Việc Tuấn đăng video giả mạo kèm lời rủ người khác bình luận xúc phạm Mai trên mạng xã hội thuộc hành vi nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tấn công từ chối dịch vụ mạng." },
+            { "id": "b", "label": "B", "text": "Bắt nạt và xâm phạm danh dự." },
+            { "id": "c", "label": "C", "text": "Phát tán phần mềm độc hại." },
+            { "id": "d", "label": "D", "text": "Quảng cáo hàng hoá trái phép." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đăng tải video chế giễu, bôi nhọ và lôi kéo người khác bình luận xúc phạm bạn là hành vi bắt nạt trực tuyến (cyberbullying), xâm phạm nghiêm trọng danh dự và nhân phẩm của người khác."
+        },
+        {
+          "id": "l9-th-chk1-mc28",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Để trêu chọc Mai, một bạn cùng lớp, Tuấn lấy ảnh chân dung từ trang cá nhân của Mai và dùng công cụ trí tuệ nhân tạo (AI) để ghép khuôn mặt của Mai vào một video chế giễu. Tuấn đăng video lên mạng xã hội kèm lời rủ người khác vào trêu chọc Mai. Nhiều người đã để lại bình luận xúc phạm Mai. Tuấn thực hiện các việc trên khi chưa được Mai đồng ý.\n\nCâu 28. Khi chứng kiến sự việc trên, bạn cùng lớp nên thực hiện việc làm nào sau đây để hỗ trợ Mai?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chia sẻ video để cảnh báo cả lớp." },
+            { "id": "b", "label": "B", "text": "Bình luận tranh cãi gay gắt với Tuấn." },
+            { "id": "c", "label": "C", "text": "Tạo video khác chế giễu lại Tuấn." },
+            { "id": "d", "label": "D", "text": "Báo giáo viên và không chia sẻ video." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Không phát tán tiếp video (tránh làm tổn thương thêm nạn nhân) và kịp thời báo cho giáo viên, gia đình hoặc người có trách nhiệm can thiệp là cách ứng xử văn minh, an toàn và hiệu quả nhất."
+        },
+        {
+          "id": "l9-th-chk1-mc29",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Để trêu chọc Mai, một bạn cùng lớp, Tuấn lấy ảnh chân dung từ trang cá nhân của Mai và dùng công cụ trí tuệ nhân tạo (AI) để ghép khuôn mặt của Mai vào một video chế giễu. Tuấn đăng video lên mạng xã hội kèm lời rủ người khác vào trêu chọc Mai. Nhiều người đã để lại bình luận xúc phạm Mai. Tuấn thực hiện các việc trên khi chưa được Mai đồng ý.\n\nCâu 29. Nguyên tắc đạo đức quan trọng nhất cần tuân thủ khi sử dụng AI với hình ảnh của người khác là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chỉ chỉnh sửa ảnh ở độ phân giải thấp." },
+            { "id": "b", "label": "B", "text": "Chỉ gửi video trong nhóm bạn thân." },
+            { "id": "c", "label": "C", "text": "Xin phép chủ sở hữu trước khi dùng." },
+            { "id": "d", "label": "D", "text": "Không gắn thẻ tên người đó vào bài." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Tôn trọng quyền riêng tư và sự đồng thuận là nguyên tắc đạo đức cốt lõi: luôn phải xin phép và được sự đồng ý của chủ thể trước khi dùng hình ảnh của họ để chỉnh sửa hay tạo nội dung bằng AI."
+        },
+        {
+          "id": "l9-th-chk1-mc30",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Một học sinh dùng phần mềm mô phỏng để tìm hiểu sự thay đổi độ pH khi pha loãng một dung dịch axit. Phần mềm hiển thị ngay giá trị pH và cho thấy nhiệt độ dung dịch không đổi. Khi quan sát giáo viên thực hiện thí nghiệm tương ứng trong phòng thực hành, học sinh thấy nhiệt độ dung dịch tăng và giá trị pH đo được hơi khác so với kết quả mô phỏng. Biết rằng số đo của máy đo pH có thể chịu ảnh hưởng của nhiệt độ dung dịch.\n\nCâu 30. Nguyên nhân nào khiến nhiệt độ trong mô phỏng không đổi trong khi nhiệt độ thực tế lại tăng lên?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phần mềm bỏ qua hiện tượng tỏa nhiệt." },
+            { "id": "b", "label": "B", "text": "Phần mềm tính sai công thức hóa học." },
+            { "id": "c", "label": "C", "text": "Axit ngoài đời tự động đóng băng nhanh." },
+            { "id": "d", "label": "D", "text": "Máy tính làm lạnh dung dịch mô phỏng." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Phần mềm mô phỏng thường đơn giản hóa mô hình để tập trung vào đại lượng chính (ở đây là mối liên hệ giữa độ pha loãng và pH) nên đã lược bỏ một số yếu tố thực tế như hiện tượng tỏa nhiệt khi pha loãng axit."
+        },
+        {
+          "id": "l9-th-chk1-mc31",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Một học sinh dùng phần mềm mô phỏng để tìm hiểu sự thay đổi độ pH khi pha loãng một dung dịch axit. Phần mềm hiển thị ngay giá trị pH và cho thấy nhiệt độ dung dịch không đổi. Khi quan sát giáo viên thực hiện thí nghiệm tương ứng trong phòng thực hành, học sinh thấy nhiệt độ dung dịch tăng và giá trị pH đo được hơi khác so với kết quả mô phỏng. Biết rằng số đo của máy đo pH có thể chịu ảnh hưởng của nhiệt độ dung dịch.\n\nCâu 31. Yếu tố nào dẫn đến sự chênh lệch giữa giá trị pH đo thực tế và kết quả hiển thị trên phần mềm?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phần mềm không đo được độ pH axit." },
+            { "id": "b", "label": "B", "text": "Nhiệt độ thực tế ảnh hưởng đến máy đo." },
+            { "id": "c", "label": "C", "text": "Dung dịch thực tế không có tính axit." },
+            { "id": "d", "label": "D", "text": "Màn hình máy tính làm đổi màu dung dịch." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Theo ngữ liệu đã nêu, nhiệt độ dung dịch thực tế tăng khi pha loãng và số đo của máy đo pH chịu ảnh hưởng bởi nhiệt độ dung dịch, dẫn đến giá trị đo thực tế hơi lệch so với mô phỏng lý tưởng."
+        },
+        {
+          "id": "l9-th-chk1-mc32",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Một học sinh dùng phần mềm mô phỏng để tìm hiểu sự thay đổi độ pH khi pha loãng một dung dịch axit. Phần mềm hiển thị ngay giá trị pH và cho thấy nhiệt độ dung dịch không đổi. Khi quan sát giáo viên thực hiện thí nghiệm tương ứng trong phòng thực hành, học sinh thấy nhiệt độ dung dịch tăng và giá trị pH đo được hơi khác so với kết quả mô phỏng. Biết rằng số đo của máy đo pH có thể chịu ảnh hưởng của nhiệt độ dung dịch.\n\nCâu 32. Trước ý kiến cho rằng có thể tự làm thí nghiệm pha loãng axit không cần giáo viên hướng dẫn, nhận định nào đúng?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đồng ý vì phần mềm đã chứng minh an toàn." },
+            { "id": "b", "label": "B", "text": "Đồng ý vì nhiệt độ dung dịch luôn ổn định." },
+            { "id": "c", "label": "C", "text": "Không đồng ý vì axit không gây nguy hiểm." },
+            { "id": "d", "label": "D", "text": "Không đồng ý vì thực tế tiềm ẩn rủi ro." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Phần mềm mô phỏng loại bỏ rủi ro thực hành, nhưng ngoài đời việc pha loãng axit tỏa nhiệt mạnh (có thể gây bắn axit, bỏng hóa chất nếu thao tác sai). Vì vậy không được tự ý thực hiện khi thiếu hướng dẫn."
+        },
+        {
+          "id": "l9-th-chk1-mc33",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Một học sinh dùng phần mềm mô phỏng để tìm hiểu sự thay đổi độ pH khi pha loãng một dung dịch axit. Phần mềm hiển thị ngay giá trị pH và cho thấy nhiệt độ dung dịch không đổi. Khi quan sát giáo viên thực hiện thí nghiệm tương ứng trong phòng thực hành, học sinh thấy nhiệt độ dung dịch tăng và giá trị pH đo được hơi khác so với kết quả mô phỏng. Biết rằng số đo của máy đo pH có thể chịu ảnh hưởng của nhiệt độ dung dịch.\n\nCâu 33. Học sinh cần tuân thủ điều gì khi tiến hành thí nghiệm hóa học thật ngoài phòng thực hành?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tự ý pha chế theo tỉ lệ tùy thích." },
+            { "id": "b", "label": "B", "text": "Thực hiện dưới sự giám sát của giáo viên." },
+            { "id": "c", "label": "C", "text": "Bỏ qua mọi dụng cụ bảo hộ cá nhân." },
+            { "id": "d", "label": "D", "text": "Chỉ dựa vào kết quả nhiệt độ trên phần mềm." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Thí nghiệm hóa học thực tế với hóa chất như axit phải luôn tuân thủ quy tắc an toàn phòng thí nghiệm, có đồ bảo hộ và thực hiện dưới sự hướng dẫn, giám sát trực tiếp của giáo viên."
+        },
+        {
+          "id": "l9-th-chk1-mc34",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Để kịp nộp bài thuyết trình Lịch sử, bạn Khoa truy cập một trang web lạ tải phần mềm dựng video “bẻ khóa” (không bản quyền) về cài đặt trên máy tính cá nhân. Đồng thời, Khoa sao chép nguyên văn một bài viết nghiên cứu trên blog của một tác giả đưa vào nội dung thuyết trình mà không ghi nguồn. Ngay sau khi cài đặt phần mềm trên, máy tính của Khoa xuất hiện nhiều cửa sổ quảng cáo lạ, chạy chậm bất thường và tài khoản mạng xã hội bị chiếm quyền đăng nhập.\n\nCâu 34. Hành vi sao chép nguyên văn bài viết của tác giả khác mà không ghi nguồn của Khoa vi phạm điều gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Quyền tác giả và sở hữu trí tuệ." },
+            { "id": "b", "label": "B", "text": "Quy định về bảo mật hạ tầng mạng." },
+            { "id": "c", "label": "C", "text": "Quyền tự do ngôn luận cá nhân." },
+            { "id": "d", "label": "D", "text": "Quy định về giao dịch ngân hàng số." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Sao chép nguyên văn tác phẩm viết của người khác mà không xin phép và không trích dẫn nguồn (đạo văn) là hành vi vi phạm quyền tác giả theo Luật Sở hữu trí tuệ."
+        },
+        {
+          "id": "l9-th-chk1-mc35",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Để kịp nộp bài thuyết trình Lịch sử, bạn Khoa truy cập một trang web lạ tải phần mềm dựng video “bẻ khóa” (không bản quyền) về cài đặt trên máy tính cá nhân. Đồng thời, Khoa sao chép nguyên văn một bài viết nghiên cứu trên blog của một tác giả đưa vào nội dung thuyết trình mà không ghi nguồn. Ngay sau khi cài đặt phần mềm trên, máy tính của Khoa xuất hiện nhiều cửa sổ quảng cáo lạ, chạy chậm bất thường và tài khoản mạng xã hội bị chiếm quyền đăng nhập.\n\nCâu 35. Nguyên nhân chính khiến máy tính của Khoa chạy chậm và bị chiếm quyền tài khoản mạng xã hội là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bài thuyết trình Lịch sử quá dài." },
+            { "id": "b", "label": "B", "text": "Phần mềm bẻ khóa chứa mã độc ẩn." },
+            { "id": "c", "label": "C", "text": "Blog của tác giả làm hỏng phần cứng." },
+            { "id": "d", "label": "D", "text": "Tốc độ mạng Internet tăng quá cao." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Các tệp phần mềm bẻ khóa tải từ trang web không chính thống thường bị kẻ xấu chèn sẵn phần mềm quảng cáo (adware) và mã độc đánh cắp thông tin đăng nhập, làm máy chậm và mất tài khoản."
+        },
+        {
+          "id": "l9-th-chk1-mc36",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Để kịp nộp bài thuyết trình Lịch sử, bạn Khoa truy cập một trang web lạ tải phần mềm dựng video “bẻ khóa” (không bản quyền) về cài đặt trên máy tính cá nhân. Đồng thời, Khoa sao chép nguyên văn một bài viết nghiên cứu trên blog của một tác giả đưa vào nội dung thuyết trình mà không ghi nguồn. Ngay sau khi cài đặt phần mềm trên, máy tính của Khoa xuất hiện nhiều cửa sổ quảng cáo lạ, chạy chậm bất thường và tài khoản mạng xã hội bị chiếm quyền đăng nhập.\n\nCâu 36. Khi phát hiện tài khoản mạng xã hội bị chiếm quyền và máy có dấu hiệu nhiễm mã độc, Khoa cần làm gì ngay?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tiếp tục cài thêm phần mềm bẻ khóa khác." },
+            { "id": "b", "label": "B", "text": "Gửi tệp cài đặt vừa tải cho bạn dùng thử." },
+            { "id": "c", "label": "C", "text": "Ngắt mạng, quét virus và đổi mật khẩu." },
+            { "id": "d", "label": "D", "text": "Khởi động lại máy và giữ nguyên mật khẩu cũ." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Khi nghi máy nhiễm mã độc và mất tài khoản, cần ngắt kết nối Internet để ngăn mã độc tiếp tục gửi dữ liệu ra ngoài, gỡ/quét diệt virus và tiến hành khôi phục, đổi mật khẩu (từ thiết bị sạch)."
+        },
+        {
+          "id": "l9-th-chk1-mc37",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Để kịp nộp bài thuyết trình Lịch sử, bạn Khoa truy cập một trang web lạ tải phần mềm dựng video “bẻ khóa” (không bản quyền) về cài đặt trên máy tính cá nhân. Đồng thời, Khoa sao chép nguyên văn một bài viết nghiên cứu trên blog của một tác giả đưa vào nội dung thuyết trình mà không ghi nguồn. Ngay sau khi cài đặt phần mềm trên, máy tính của Khoa xuất hiện nhiều cửa sổ quảng cáo lạ, chạy chậm bất thường và tài khoản mạng xã hội bị chiếm quyền đăng nhập.\n\nCâu 37. Giải pháp nào sau đây giúp học sinh thực hiện bài thuyết trình hợp pháp và an toàn nhất?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Dùng phần mềm miễn phí uy tín và trích nguồn." },
+            { "id": "b", "label": "B", "text": "Tắt phần mềm diệt virus trước khi cài phần mềm lậu." },
+            { "id": "c", "label": "C", "text": "Dùng công cụ AI viết lại toàn bộ để giấu nguồn." },
+            { "id": "d", "label": "D", "text": "Chia sẻ mật khẩu tài khoản cho người bán phần mềm." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Sử dụng phần mềm miễn phí/mã nguồn mở từ trang chủ đáng tin cậy giúp bảo vệ thiết bị khỏi mã độc, đồng thời tóm tắt và trích dẫn nguồn tài liệu đúng quy định giúp tôn trọng quyền sở hữu trí tuệ."
+        },
+        {
+          "id": "l9-th-chk1-mc38",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Nhóm của Hà gồm 4 bạn cùng thực hiện bài trình chiếu báo cáo dự án “Triển lãm Tin học”. Ban đầu, nhóm gửi tệp bài trình chiếu qua email cá nhân lần lượt cho từng bạn tải về sửa rồi gửi tiếp, khiến nội dung bị thất lạc và nhầm lẫn các phiên bản. Khi thiết kế trang chiếu dòng thời gian lịch sử máy tính, Hà chọn nền xanh dương đậm, dùng chữ xanh tím than cỡ 14 và chèn liên kết video YouTube dài 12 phút để phát trong buổi thuyết trình chỉ có tổng thời gian 7 phút.\n\nCâu 38. Hạn chế lớn nhất của việc nhóm Hà gửi tệp qua lại bằng email cá nhân để từng bạn sửa là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Không thể đính kèm tệp trình chiếu vào email." },
+            { "id": "b", "label": "B", "text": "Gây xung đột phiên bản và dễ thất lạc dữ liệu." },
+            { "id": "c", "label": "C", "text": "Email tự động xóa toàn bộ hình ảnh trong slide." },
+            { "id": "d", "label": "D", "text": "Chỉ có trưởng nhóm mới mở được tệp trình chiếu." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Gửi tệp qua lại thủ công tạo ra nhiều bản sao rời rạc; nếu hai bạn sửa song song hoặc gửi nhầm bản cũ, nội dung dễ bị ghi đè, xung đột phiên bản và thất lạc phần việc đã làm."
+        },
+        {
+          "id": "l9-th-chk1-mc39",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Nhóm của Hà gồm 4 bạn cùng thực hiện bài trình chiếu báo cáo dự án “Triển lãm Tin học”. Ban đầu, nhóm gửi tệp bài trình chiếu qua email cá nhân lần lượt cho từng bạn tải về sửa rồi gửi tiếp, khiến nội dung bị thất lạc và nhầm lẫn các phiên bản. Khi thiết kế trang chiếu dòng thời gian lịch sử máy tính, Hà chọn nền xanh dương đậm, dùng chữ xanh tím than cỡ 14 và chèn liên kết video YouTube dài 12 phút để phát trong buổi thuyết trình chỉ có tổng thời gian 7 phút.\n\nCâu 39. Để cả 4 thành viên cùng bổ sung nội dung đồng thời và tự động đồng bộ, nhóm Hà nên chọn giải pháp nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Chép tệp vào USB rồi truyền tay nhau sửa." },
+            { "id": "b", "label": "B", "text": "Chia sẻ xem độc lập trên mạng xã hội." },
+            { "id": "c", "label": "C", "text": "Chia sẻ cộng tác theo thời gian thực trên đám mây." },
+            { "id": "d", "label": "D", "text": "In bài trình chiếu ra giấy để từng bạn viết tay." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Làm việc trên một tệp duy nhất đặt trên nền tảng lưu trữ đám mây và bật chế độ chia sẻ cộng tác theo thời gian thực giúp cả 4 thành viên sửa cùng lúc, mọi thay đổi tự động lưu và đồng bộ."
+        },
+        {
+          "id": "l9-th-chk1-mc40",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Nhóm của Hà gồm 4 bạn cùng thực hiện bài trình chiếu báo cáo dự án “Triển lãm Tin học”. Ban đầu, nhóm gửi tệp bài trình chiếu qua email cá nhân lần lượt cho từng bạn tải về sửa rồi gửi tiếp, khiến nội dung bị thất lạc và nhầm lẫn các phiên bản. Khi thiết kế trang chiếu dòng thời gian lịch sử máy tính, Hà chọn nền xanh dương đậm, dùng chữ xanh tím than cỡ 14 và chèn liên kết video YouTube dài 12 phút để phát trong buổi thuyết trình chỉ có tổng thời gian 7 phút.\n\nCâu 40. Trang chiếu dòng thời gian do Hà thiết kế mắc lỗi trực quan cơ bản nào về màu sắc và văn bản?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thiếu độ tương phản và cỡ chữ quá nhỏ." },
+            { "id": "b", "label": "B", "text": "Dùng quá nhiều hiệu ứng chuyển động âm thanh." },
+            { "id": "c", "label": "C", "text": "Độ phân giải nền quá cao gây chậm máy." },
+            { "id": "d", "label": "D", "text": "Dòng thời gian không chứa mốc năm lịch sử." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Chữ xanh tím than trên nền xanh dương đậm có màu sắc gần nhau nên thiếu độ tương phản, đồng thời cỡ chữ 14 là quá nhỏ đối với bài trình chiếu — khiến người ngồi xa không đọc được nội dung."
+        },
+        {
+          "id": "l9-th-chk1-mc41",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Ngữ liệu tình huống: Nhóm của Hà gồm 4 bạn cùng thực hiện bài trình chiếu báo cáo dự án “Triển lãm Tin học”. Ban đầu, nhóm gửi tệp bài trình chiếu qua email cá nhân lần lượt cho từng bạn tải về sửa rồi gửi tiếp, khiến nội dung bị thất lạc và nhầm lẫn các phiên bản. Khi thiết kế trang chiếu dòng thời gian lịch sử máy tính, Hà chọn nền xanh dương đậm, dùng chữ xanh tím than cỡ 14 và chèn liên kết video YouTube dài 12 phút để phát trong buổi thuyết trình chỉ có tổng thời gian 7 phút.\n\nCâu 41. Phương án điều chỉnh nào phù hợp nhất cho video 12 phút trên trang chiếu để đảm bảo buổi báo cáo 7 phút?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Tăng tốc độ phát video lên gấp đôi trên YouTube." },
+            { "id": "b", "label": "B", "text": "Cắt trích đoạn ngắn cốt lõi và nhúng sẵn vào slide." },
+            { "id": "c", "label": "C", "text": "Chiếu hết 7 phút video rồi kết thúc báo cáo." },
+            { "id": "d", "label": "D", "text": "Giữ nguyên liên kết web và bỏ phần thuyết trình." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Buổi báo cáo chỉ có 7 phút nên cần cắt chọn trích đoạn ngắn chứa thông tin trọng tâm nhất và nhúng trực tiếp vào trang chiếu để vừa bảo đảm thời lượng trình bày vừa tránh phụ thuộc mạng Internet."
+        },
+        {
+          "id": "l9-th-chk1-tf1",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 1. Khi tham gia môi trường số, Nam tải phần mềm không bản quyền về máy tính và tự ý đăng địa chỉ nhà của bạn lên mạng xã hội. Nam cũng chia sẻ một bài viết chưa kiểm chứng và gửi bình luận đả kích người khác.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a) Việc Nam sử dụng phần mềm không bản quyền vi phạm quyền sở hữu trí tuệ.",
+              "isTrue": true,
+              "explanation": "Đúng. Phần mềm là sản phẩm trí tuệ được pháp luật bảo hộ bản quyền; cài đặt và sử dụng phần mềm không bản quyền là vi phạm quyền sở hữu trí tuệ."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Hành vi tự ý đăng địa chỉ nhà của bạn lên mạng xã hội vi phạm quyền nhân thân.",
+              "isTrue": true,
+              "explanation": "Đúng. Tự ý công khai thông tin đời tư, địa chỉ nhà của người khác khi chưa được đồng ý xâm phạm quyền riêng tư và quyền nhân thân trên không gian mạng."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Nam nên chia sẻ ngay bài viết lên mạng xã hội dù chưa kiểm tra độ tin cậy của thông tin.",
+              "isTrue": false,
+              "explanation": "Sai. Trước khi chia sẻ bất kỳ bài viết nào lên mạng xã hội, người dùng cần kiểm chứng nguồn tin và độ tin cậy để tránh tiếp tay lan truyền tin giả, thông tin sai sự thật."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "d) Hành vi gửi bình luận đả kích người khác trên mạng xã hội là ứng xử có văn hoá.",
+              "isTrue": false,
+              "explanation": "Sai. Bình luận đả kích, xúc phạm người khác là hành vi thiếu văn hóa, vi phạm chuẩn mực ứng xử và có thể cấu thành hành vi bắt nạt trên môi trường mạng."
+            }
+          ],
+          "explanation": "Khi tham gia Internet, học sinh cần tôn trọng bản quyền phần mềm, bảo vệ thông tin cá nhân của người khác, kiểm chứng thông tin trước khi chia sẻ và giao tiếp lịch sự, có văn hóa."
+        },
+        {
+          "id": "l9-th-chk1-tf2",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 2. Bạn Lan sử dụng phần mềm trực tuyến Trycolors để tìm hiểu quy luật phối màu theo hệ màu in ấn CMYK.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a) Phần mềm Trycolors hỗ trợ người dùng xem trước màu kết quả trên màn hình máy tính.",
+              "isTrue": true,
+              "explanation": "Đúng. Trycolors hiển thị trực quan màu sắc thu được sau khi pha trộn các màu thành phần ngay trên màn hình."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Việc pha trộn hai màu Cyan và Magenta trên phần mềm tạo ra màu Lục (Green).",
+              "isTrue": false,
+              "explanation": "Sai. Theo quy tắc phối màu trừ của hệ CMYK, Cyan (Xanh lơ) trộn với Magenta (Hồng sẫm) tạo ra màu xanh lam/tím xanh (Blue), không phải màu lục (Green được tạo từ Cyan và Yellow)."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Phần mềm Trycolors cho phép người dùng thay đổi tỉ lệ phần trăm của từng màu thành phần.",
+              "isTrue": true,
+              "explanation": "Đúng. Người dùng có thể tăng giảm tỉ lệ hoặc số giọt của từng màu thành phần để thử nghiệm nhiều sắc độ khác nhau."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "d) Thao tác pha thử màu trên phần mềm gây lãng phí lượng lớn màu vẽ thật ngoài đời.",
+              "isTrue": false,
+              "explanation": "Sai. Ngược lại, pha thử trên phần mềm mô phỏng giúp tìm ra tỉ lệ chuẩn trước khi pha thật, qua đó tiết kiệm đáng kể màu vẽ và vật liệu."
+            }
+          ],
+          "explanation": "Phần mềm mô phỏng Trycolors giúp thử nghiệm tỉ lệ phối màu trong hệ CMYK (Cyan + Yellow = Green; Cyan + Magenta = Blue; Magenta + Yellow = Red) mà không làm lãng phí màu thực tế."
+        },
+        {
+          "id": "l9-th-chk1-tf3",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 3. Trong giờ học thực hành, nhóm của Bình sử dụng phần mềm PhET để mô phỏng thí nghiệm lắp ráp mạch điện một chiều gồm nguồn pin, công tắc, bóng đèn và ampe kế.",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Ý 3a về quan sát chiều chuyển động của hạt điện tích phụ thuộc vào mô phỏng PhET cụ thể và tùy chọn hiển thị của người dùng; cần giáo viên xác nhận. Hệ thống ghi nhận lựa chọn và không chấm tự động câu này.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a) Thí nghiệm mô phỏng cho phép quan sát chiều chuyển động của các hạt điện tích trong dây dẫn.",
+              "isTrue": true,
+              "explanation": "Đúng (tham khảo). Mô phỏng mạch điện một chiều của PhET có thể hiển thị chiều chuyển động của electron hoặc chiều quy ước dòng điện tùy theo thiết lập hiển thị của mô phỏng; cần đối chiếu phiên bản thực hành tại lớp."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Việc chỉnh tăng hiệu điện thế của nguồn pin trên phần mềm làm giảm độ sáng bóng đèn.",
+              "isTrue": false,
+              "explanation": "Sai. Khi giữ nguyên điện trở bóng đèn và tăng hiệu điện thế nguồn pin, cường độ dòng điện tăng lên làm bóng đèn sáng mạnh hơn (trừ trường hợp vượt ngưỡng gây cháy mô phỏng)."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Người dùng có thể thay đổi điện trở của bóng đèn để khảo sát quy luật dòng điện.",
+              "isTrue": true,
+              "explanation": "Đúng. Trong mô phỏng PhET, người dùng có thể nhấn vào bóng đèn để điều chỉnh giá trị điện trở (Ohm) nhằm quan sát sự thay đổi của số chỉ ampe kế và độ sáng đèn."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "d) Thao tác đo thử nghiệm trên phần mềm gây cháy nổ linh kiện thật trong phòng thực hành.",
+              "isTrue": false,
+              "explanation": "Sai. Mô phỏng diễn ra hoàn toàn trong môi trường ảo trên máy tính nên tuyệt đối an toàn, không thể làm cháy nổ hay hư hỏng linh kiện vật lí thật."
+            }
+          ],
+          "explanation": "Mô phỏng mạch điện PhET cho phép thay đổi thông số như hiệu điện thế, điện trở và khảo sát an toàn các hiện tượng điện học; riêng ý 3a chờ giáo viên xác nhận theo phiên bản PhET sử dụng."
+        },
+        {
+          "id": "l9-th-chk1-tf4",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 4. Trong giờ thực hành, bạn Hùng chọn nguồn năng lượng ánh sáng mặt trời, tấm pin mặt trời và quạt điện trên phần mềm PhET.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a) Nguồn ánh sáng mặt trời cung cấp quang năng cho hệ thống mô phỏng.",
+              "isTrue": true,
+              "explanation": "Đúng. Ánh sáng mặt trời phát ra các hạt năng lượng ánh sáng (quang năng) chiếu tới bề mặt tấm pin mặt trời."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Tấm pin mặt trời biến đổi trực tiếp cơ năng thành điện năng.",
+              "isTrue": false,
+              "explanation": "Sai. Tấm pin mặt trời chuyển hóa trực tiếp quang năng (năng lượng ánh sáng) thành điện năng, không phải từ cơ năng."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Quạt điện quay biến đổi điện năng thành cơ năng và nhiệt năng.",
+              "isTrue": true,
+              "explanation": "Đúng. Khi có dòng điện chạy qua, động cơ quạt điện chuyển hóa phần lớn điện năng thành cơ năng làm quay cánh quạt và một phần thành nhiệt năng tỏa ra môi trường."
+            }
+          ],
+          "explanation": "Chuỗi chuyển hóa năng lượng trong hệ thống là: Quang năng (mặt trời) → Điện năng (tấm pin mặt trời) → Cơ năng và Nhiệt năng (quạt điện)."
+        },
+        {
+          "id": "l9-th-chk1-tf5",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 5. Nhóm của Mai thiết kế sơ đồ tư duy trực tuyến và bài trình chiếu để báo cáo dự án trước lớp, sau đó chia sẻ sản phẩm số lên không gian lưu trữ chung cho các bạn cùng theo dõi.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a) Hình thức chia sẻ cập nhật độc lập cho phép các thành viên cùng chỉnh sửa đồng thời nội dung.",
+              "isTrue": false,
+              "explanation": "Sai. Chia sẻ cập nhật độc lập là việc mỗi người tải về hoặc chỉnh sửa bản riêng rồi cập nhật lên sau, không phải cùng chỉnh sửa đồng thời như chia sẻ cộng tác theo thời gian thực."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Việc chèn tệp hình ảnh có dung lượng lớn bảo đảm chất lượng dữ liệu xem được rõ từ khoảng cách xa.",
+              "isTrue": false,
+              "explanation": "Sai. Dung lượng tệp (MB/KB) lớn không đồng nghĩa ảnh rõ khi trình chiếu từ xa; khả năng nhìn rõ phụ thuộc vào độ phân giải, bố cục chi tiết, kích thước hiển thị và độ tương phản trên slide."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Việc sử dụng đồng thời nhiều màu sắc tương phản mạnh trên một trang chiếu giúp tăng sự tập trung của người xem.",
+              "isTrue": false,
+              "explanation": "Sai. Lạm dụng quá nhiều màu sắc sặc sỡ tương phản mạnh trong cùng một trang chiếu gây rối mắt, phân tán sự chú ý và làm giảm tính chuyên nghiệp."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "d) Hình thức chia sẻ cộng tác theo thời gian thực tự động đồng bộ mọi thay đổi của các thành viên.",
+              "isTrue": true,
+              "explanation": "Đúng. Khi chia sẻ cộng tác theo thời gian thực trên nền tảng trực tuyến, mọi chỉnh sửa của từng thành viên đều được hệ thống lưu và đồng bộ tức thời."
+            }
+          ],
+          "explanation": "Khi trình bày và hợp tác trực tuyến, cần phân biệt đúng các chế độ chia sẻ đồng bộ theo thời gian thực và bảo đảm trang chiếu hài hòa màu sắc, bố cục rõ ràng."
+        },
+        {
+          "id": "l9-th-chk1-tf6",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 6. Để tìm hiểu tỉ lệ vàng, bạn Tuấn mở tệp TyLeVang.gsp trên phần mềm Geometer’s Sketchpad và thực hiện đo đạc các đoạn thẳng trong ngôi sao năm cánh.",
+          "requiresTeacherConfirmation": true,
+          "reviewNote": "Ý 6c (tỉ số có luôn xấp xỉ 1,618 khi kéo thả đỉnh hay không) phụ thuộc vào cách dựng ràng buộc hình học bên trong tệp thực hành TyLeVang.gsp và đối tượng được kéo; cần giáo viên kiểm tra trực tiếp tệp thực hành để xác nhận. Hệ thống không chấm tự động câu này.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a) Lệnh Measure/Length trong Geometer’s Sketchpad dùng để đo độ dài đoạn thẳng đã chọn.",
+              "isTrue": true,
+              "explanation": "Đúng. Chọn đoạn thẳng rồi vào bảng chọn Measure → Length sẽ hiển thị giá trị độ dài của đoạn thẳng đó trên trang vẽ."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Tổ hợp phím Ctrl + C dùng để mở công cụ tính toán số học trên phần mềm.",
+              "isTrue": false,
+              "explanation": "Sai. Tổ hợp phím Ctrl + C dùng để sao chép (Copy) đối tượng đang chọn, không phải lệnh mở công cụ tính toán."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Khi kéo thả một đỉnh của ngôi sao, tỉ số giữa các đoạn thẳng tương ứng luôn xấp xỉ giá trị 1,618.",
+              "isTrue": true,
+              "explanation": "Đúng (dự kiến nếu tệp TyLeVang.gsp dựng ngôi sao năm cánh đều chuẩn). Khi hình được dựng theo quan hệ hình học đúng, thay đổi kích thước bằng cách kéo đỉnh vẫn bảo toàn tỉ lệ vàng xấp xỉ 1,618; cần kiểm tra trực tiếp tệp thực hành."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "d) Phần mềm Geometer’s Sketchpad chỉ vẽ được các hình học phẳng tĩnh và không cho phép kéo thả tương tác.",
+              "isTrue": false,
+              "explanation": "Sai. Geometer’s Sketchpad là phần mềm hình học động, nổi bật với khả năng kéo thả các điểm/đỉnh để hình biến đổi liên tục mà vẫn giữ nguyên các tính chất hình học đã dựng."
+            }
+          ],
+          "explanation": "Geometer’s Sketchpad hỗ trợ dựng hình học động, đo đạc (Measure/Length) và tính toán tỉ số tự động khi tương tác kéo thả; ý 6c cần giáo viên xác nhận theo cấu trúc tệp TyLeVang.gsp."
+        },
+        {
+          "id": "l9-th-chk1-tf7",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 7. Bạn Trang nhận được tin nhắn từ một tài khoản lạ xưng là người quen của gia đình, gửi liên kết yêu cầu bình chọn cuộc thi ảnh và hứa tặng thẻ nạp điện thoại.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a) Việc nhấp vào liên kết lạ từ người chưa xác thực tiềm ẩn nguy cơ bị chiếm đoạt tài khoản cá nhân.",
+              "isTrue": true,
+              "explanation": "Đúng. Các liên kết giả mạo bình chọn thường dẫn tới trang web lừa đảo (phishing) yêu cầu đăng nhập tài khoản để đánh cắp mật khẩu hoặc phát tán mã độc."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Bạn Trang nên chia sẻ ngay liên kết này vào nhóm lớp để nhận thẻ nạp điện thoại miễn phí.",
+              "isTrue": false,
+              "explanation": "Sai. Chia sẻ liên kết chưa xác minh vào nhóm lớp sẽ khiến nhiều bạn khác có nguy cơ bị lừa đảo hoặc mất tài khoản theo."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Tin nhắn hứa hẹn phần thưởng bất thường là dấu hiệu nhận biết thủ đoạn lừa đảo trên mạng.",
+              "isTrue": true,
+              "explanation": "Đúng. Kẻ xấu thường lợi dụng tâm lý ham phần thưởng miễn phí (thẻ cào, quà tặng...) kết hợp mạo danh người quen để dụ nạn nhân bấm vào liên kết độc hại."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "d) Mọi thông tin gửi qua tin nhắn trên mạng xã hội đều bảo đảm độ chính xác tuyệt đối.",
+              "isTrue": false,
+              "explanation": "Sai. Tài khoản mạng xã hội có thể bị giả mạo hoặc bị chiếm quyền điều khiển, do đó không phải thông tin nào gửi qua tin nhắn cũng chính xác và đáng tin cậy."
+            }
+          ],
+          "explanation": "Cần cảnh giác trước tin nhắn từ tài khoản lạ mạo danh người quen kèm liên kết bình chọn và lời hứa tặng thưởng để phòng tránh lừa đảo chiếm đoạt tài khoản."
+        },
+        {
+          "id": "l9-th-chk1-tf8",
+          "type": "true_false",
+          "isSample": false,
+          "prompt": "Câu 8. Để chuẩn bị báo cáo dự án, nhóm của Huy dùng phần mềm MindMaple Lite đính kèm tệp bảng tính ChiPhi.xlsx vào sơ đồ tư duy, chèn đường liên kết video trực tuyến vào trang trình chiếu, sau đó sao chép toàn bộ sản phẩm sang máy tính của phòng thực hành để thuyết trình.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "a) Nếu một nhánh của sơ đồ tư duy liên kết đến tệp ChiPhi.xlsx qua đường dẫn, việc đổi tên tệp mà không cập nhật đường dẫn sẽ khiến liên kết cũ không mở được tệp.",
+              "isTrue": true,
+              "explanation": "Đúng. Đường dẫn gắn với tên tệp và vị trí lưu cụ thể; nếu đổi tên tệp ChiPhi.xlsx mà không sửa lại đường dẫn trong nhánh sơ đồ, phần mềm sẽ không tìm thấy tệp và báo lỗi gãy liên kết."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "b) Việc xuất sơ đồ tư duy sang định dạng hình ảnh cho phép các bạn trong nhóm tiếp tục chỉnh sửa các nhánh nội dung trên máy tính khác.",
+              "isTrue": false,
+              "explanation": "Sai. Tệp hình ảnh chỉ là ảnh tĩnh, không còn cấu trúc các nhánh sơ đồ tư duy hay tệp đính kèm nên không thể chỉnh sửa trực tiếp các nhánh nội dung như tệp gốc .emm."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "c) Trang chiếu chứa đường liên kết video trực tuyến vẫn phát được nội dung bình thường khi phòng thực hành bị ngắt kết nối Internet.",
+              "isTrue": false,
+              "explanation": "Sai. Đường liên kết video trực tuyến trỏ tới nguồn video trên mạng; nếu phòng thực hành mất kết nối Internet thì trang chiếu không thể tải và phát được video đó."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "d) Nếu sơ đồ tư duy dùng đường dẫn tương đối để liên kết đến các tệp tài liệu, việc sao chép cả thư mục chứa sơ đồ và các tệp đó sang máy khác, đồng thời giữ nguyên cấu trúc thư mục, giúp hạn chế lỗi mất liên kết.",
+              "isTrue": true,
+              "explanation": "Đúng. Khi sao chép nguyên thư mục chứa tệp sơ đồ và các tệp tài liệu đi kèm (giữ nguyên vị trí tương đối giữa chúng), đường dẫn tương đối vẫn hợp lệ trên máy tính mới."
+            }
+          ],
+          "explanation": "Khi mang sản phẩm số sang máy khác trình chiếu, cần sao chép cả thư mục giữ nguyên cấu trúc/tên tệp để bảo toàn liên kết tương đối, lưu ý video liên kết trực tuyến cần có Internet và tệp xuất dạng ảnh không sửa nhánh được."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-tin-hoc-giua-hk2",
+      "gradeId": "lop-9",
+      "subjectId": "tin-hoc",
+      "termId": "giua-hk2",
+      "title": "Đề mẫu thử nghiệm — Tin học 9 (Giữa học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Giữa học kỳ II môn Tin học Lớp 9.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-th-ghk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án C để kiểm thử câu hỏi Giữa học kỳ II môn Tin học 9.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C (đáp án đúng mẫu)." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là C."
+        },
+        {
+          "id": "l9-th-ghk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Kiểm tra các nhận định mẫu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Dữ liệu kiểm thử Giữa HK II."
+        },
+        {
+          "id": "l9-th-ghk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Giữa HK II môn Tin học 9.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Tin học 9 — Giữa học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Giải quyết đúng yêu cầu.",
+            "Ý chính mẫu 2: Tự đánh giá."
+          ],
+          "explanation": "Giải thích mẫu: Phần tự luận mẫu."
+        }
+      ]
+    },
+    {
+      "id": "lop-9-tin-hoc-cuoi-hk2",
+      "gradeId": "lop-9",
+      "subjectId": "tin-hoc",
+      "termId": "cuoi-hk2",
+      "title": "Đề mẫu thử nghiệm — Tin học 9 (Cuối học kỳ II)",
+      "description": "Bộ câu hỏi mẫu kiểm thử học phần Cuối học kỳ II môn Tin học Lớp 9.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l9-th-chk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án D để kiểm thử câu hỏi Cuối học kỳ II môn Tin học 9.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D (đáp án đúng mẫu)." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là D."
+        },
+        {
+          "id": "l9-th-chk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Kiểm tra các phát biểu mẫu:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử Cuối HK II."
+        },
+        {
+          "id": "l9-th-chk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Cuối HK II môn Tin học 9.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Tin học 9 — Cuối học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Tổng kết kiến thức.",
+            "Ý chính mẫu 2: Trình bày rõ ràng."
+          ],
+          "explanation": "Giải thích mẫu: Dữ liệu kiểm thử."
+        }
+      ]
+    }
+  ]
+}

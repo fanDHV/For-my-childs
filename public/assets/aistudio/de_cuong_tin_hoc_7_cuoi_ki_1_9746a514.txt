@@ -1,0 +1,242 @@
+ĐỀ CƯƠNG ÔN TẬP CUỐI HỌC KÌ I
+MÔN: TIN HỌC 7
+NĂM HỌC: 2026–2027
+Trường THCS Lê Quý Đôn – UBND phường Dương Nội
+
+A. TRẮC NGHIỆM
+
+Câu 1. Thiết bị nào là thiết bị ra?
+A. Máy chiếu.  B. Máy quét.  C. Bàn phím.  D. Chuột.
+
+Câu 2. Thiết bị phổ biến nhất được dùng để nhập dữ liệu số và văn bản vào máy tính là:
+A. Máy vẽ đồ thị.  B. Bàn phím.  C. Máy in.  D. Máy quét.
+
+Câu 3. Phương án nào sau đây chỉ gồm thiết bị vào?
+A. Micro, máy in.  B. Máy quét, màn hình.
+C. Máy ảnh kĩ thuật số, loa.  D. Bàn phím, chuột.
+
+Câu 4. Loa thông minh là thiết bị ra. Tuy nhiên, nó còn có tính năng nào trong các tính năng sau đây?
+A. Trao đổi dữ liệu.  B. Xử lí hình ảnh.  C. Chia sẻ dữ liệu.  D. Xử lí văn bản.
+
+Câu 5. Màn hình cảm ứng là thiết bị gì?
+A. Thiết bị vào.  B. Thiết bị ra.  C. Thiết bị vào – ra.  D. Thiết bị đầu cuối.
+
+Câu 6. Em hãy chỉ ra phần mềm ứng dụng trong các phần mềm sau:
+A. Windows 11.  B. MacOS.  C. Android.  D. Paint.
+
+Câu 7. Tệp có phần mở rộng .exe thuộc loại tệp gì?
+A. Không có loại tệp này.  B. Tệp chương trình máy tính.
+C. Tệp dữ liệu phần mềm Word.  D. Tệp dữ liệu Video.
+
+Câu 8. Phần mở rộng nào là phần mở rộng của tệp dữ liệu âm thanh?
+A. .sb3  B. .mp3  C. .avi  D. .com.
+
+Câu 9. Em hãy cho biết máy ảnh nhập dữ liệu dạng nào vào máy tính?
+A. Con số.  B. Văn bản.  C. Hình ảnh.  D. Âm thanh.
+
+Câu 10. Phần mềm nào sau đây không phải là một hệ điều hành?
+A. Windows 7.  B. Windows 10.  C. Windows Explorer.  D. Windows Phone.
+
+Câu 11. Chức năng nào sau đây không phải của hệ điều hành?
+A. Điều khiển thiết bị vào.  B. Tạo và chỉnh sửa một tệp hình ảnh.
+C. Quản lí giao diện giữa người sử dụng và máy tính.  D. Quản lí các tệp dữ liệu trên USB.
+
+Câu 12. Em hãy cho biết máy quét nhập dữ liệu dạng nào vào máy tính?
+A. Con số.  B. Văn bản.  C. Hình ảnh.  D. Con số, văn bản, hình ảnh.
+
+Câu 13. Em nghe nhạc bằng phần mềm nào sau đây?
+A. Windows Media Player.  B. Microsoft Word.  C. Microsoft Excel.  D. Microsoft PowerPoint.
+
+Câu 14. Trong các mật khẩu sau đây, mật khẩu nào là mạnh nhất khi đặt mật khẩu cho tài khoản?
+A. 123456  B. Abc123.  C. matkha u (theo bản scan: matkhau).  D. MTDT2022a@
+
+Câu 15. Việc nào sau đây là chức năng của phần mềm ứng dụng?
+A. Sao chép tệp văn bản CaDao.docx từ ổ cứng sang USB.
+B. Tìm kiếm từ “quê hương” trong tệp văn bản CaDao.docx.
+C. Đổi tên tệp CaDao.docx trên USB thành CaDao-DanCa.docx.
+D. Xóa tệp dữ liệu CaDao.docx khỏi ổ đĩa cứng.
+
+Câu 16. Máy tính của em đang làm việc với một tệp trên thẻ nhớ. Em hãy sắp xếp lại thứ tự các thao tác sau để tắt máy tính an toàn, không làm mất dữ liệu:
+1. Chọn nút lệnh Shutdown (turn off) để tắt máy tính.
+2. Đóng tệp đang mở trên thẻ nhớ.
+3. Chọn “Safe To Remove Hardware” để ngắt kết nối với thẻ nhớ.
+4. Lưu lại nội dung của tệp.
+Các phương án thứ tự trong bản scan cần đối chiếu lại do ảnh chụp bị khuất một phần.
+
+Câu 17. Trong hệ điều hành Windows, tên tệp nào trong các tên tệp sau đây là không hợp lệ?
+A. onthitotnghiep.doc  B. bai8.pas  C. lop?cao.a  D. bangdiem.xlsx.
+
+Câu 18. Giả sử tại ô E4 có công thức =C4+D4/2. Nếu sao chép công thức này đến ô E10 thì công thức thu được là:
+A. =(C10+D10)/2  B. =(C10+D10/2)  C. =C10+D10/2  D. =(C10+D10):2.
+(Lưu ý: biểu thức gốc được in là =C4 + D4/2; cần giữ đúng cách viết khi làm bài.)
+
+Câu 19. Để việc tìm kiếm dữ liệu trong máy tính được dễ dàng và nhanh chóng, khi đặt tên cho tệp và thư mục em nên:
+A. Đặt tên theo ý thích như tên người thân hay thú cưng.
+B. Đặt tên sao cho dễ nhớ và dễ biết trong đó chứa gì.
+C. Đặt tên giống như trong ví dụ sách giáo khoa.
+D. Đặt tên tùy ý, không cần theo qui tắc gì.
+
+Câu 20. Em không nên làm gì để tránh gặp thông tin xấu trên mạng?
+A. Chỉ truy cập các trang thông tin có nội dung phù hợp với lứa tuổi.
+B. Nháy chuột vào các thông tin quảng cáo gây tò mò, giật gân, dụ dỗ kiếm tiền.
+C. Xác định rõ mục tiêu mỗi lần vào mạng để không sa đà vào các thông tin không liên quan.
+D. Bảo mật thông tin cá nhân.
+
+Câu 21. Theo em dữ liệu cần bao lâu thì sao lưu lên thiết bị lưu trữ để tránh bị mất hoặc bị hỏng dữ liệu?
+A. 1 tháng  B. 3 tháng  C. 6 tháng  D. Thường xuyên.
+
+Câu 22. Đâu là chương trình máy tính giúp em soạn thảo văn bản?
+A. Microsoft Windows.  B. Windows Defender.  C. Microsoft Paint.  D. Microsoft Word.
+
+Câu 23. Mạng xã hội là gì?
+A. Một cộng đồng cùng chung sở thích.
+B. Một cộng đồng trực tuyến.
+C. Một cộng đồng cùng chung mục đích.
+D. Một cộng đồng máy tính.
+
+Câu 24. Phương án nào sau đây là lợi ích của việc sử dụng Internet?
+A. Sức khỏe thể chất và sức khỏe tâm thần giảm sút. Khó tập trung vào công việc, học tập.
+B. Thiếu kết nối với thế giới thực, mất dần các mối quan hệ bạn bè, người thân.
+C. Dễ bị lôi kéo vào các việc xấu trên mạng. Lãng phí thời gian của bản thân.
+D. Tiếp thu nhiều kiến thức thuộc tập tin bổ, có nhiều bạn mới.
+
+Câu 25. Tệp văn bản Word có phần mở rộng là gì?
+A. .jpg  B. .exe  C. .mp3  D. .docx.
+
+Câu 26. Website nào sau đây là mạng xã hội?
+A. https://youtube.com  B. https://mail.yahoo.com
+C. https://thethao247.vn  D. https://vietjack.com.
+
+Câu 27. Không nên dùng mạng xã hội cho mục đích nào sau đây?
+A. Giao lưu với bạn bè.  B. Chia sẻ các hình ảnh phù hợp của mình.
+C. Học hỏi kiến thức.  D. Bình luận xấu về người khác.
+
+Câu 28. Vị trí giao của một hàng và một cột trong phần mềm bảng tính được gọi là:
+A. Ô tính.  B. Trang tính.  C. Hộp địa chỉ.  D. Bảng tính.
+
+Câu 29. Các hàng của trang tính được đặt tên theo:
+A. Các kí tự đặc biệt.  B. Các số: 1, 2, 3, … theo thứ tự từ trên xuống dưới.
+C. Không có tên.  D. Các chữ cái in hoa: A, B, C, …
+
+Câu 30. Để chọn (đánh dấu) một ô, ta cần:
+A. Nháy chuột vào tên hàng cần chọn.  B. Nháy chuột vào tên cột cần chọn.
+C. Kéo thả chuột.  D. Nháy chuột vào ô cần chọn.
+
+Câu 31. Có mấy bước để nhập dữ liệu trong trang tính?
+A. 1  B. 2  C. 3  D. 4.
+
+Câu 32. Để định dạng kiểu chữ in đậm, ta sử dụng tổ hợp phím nào?
+A. Ctrl+A  B. Ctrl+I  C. Ctrl+B  D. Ctrl+E.
+
+Câu 33. Đâu không là chức năng của phần mềm bảng tính?
+A. Lưu lại và trình bày thông tin dưới dạng bảng.
+B. Thực hiện các tính toán.
+C. Xây dựng các biểu đồ biểu diễn một cách trực quan các số liệu trong bảng.
+D. Chỉnh sửa ảnh.
+
+Câu 34. Kí hiệu phép nhân và phép chia trong phần mềm bảng tính kí hiệu là:
+A. Dấu “*” và “:”.  B. Dấu “:” và “/”.  C. Dấu “*” và “:”.  D. Dấu “*” và “/”.
+(Bản scan có phương án A/C in khá giống nhau; cần giáo viên kiểm tra lại nguyên bản.)
+
+Câu 35. Trên trang tính, muốn nhập dữ liệu vào ô tính, đầu tiên ta thực hiện thao tác:
+A. Nháy chuột chọn hàng cần nhập.  B. Nháy chuột chọn cột cần nhập.
+C. Nháy chuột chọn khối ô cần nhập.  D. Nháy chuột chọn ô cần nhập.
+
+Câu 36. Trong màn hình Excel, ngoài bảng chọn File và các dải lệnh giống Word thì màn hình Excel còn có:
+A. Trang tính, thanh công thức.
+B. Thanh công thức, các dải lệnh Formulas.
+C. Các dải lệnh Formulas và bảng chọn Data.
+D. Trang tính, thanh công thức, các dải lệnh Formulas và bảng chọn Data.
+
+Câu 37. Trong các công thức dưới đây công thức viết đúng trong Excel là?
+A. =(5^2+10)*5
+B. =(25-10):3*7
+C. =22+16:3
+D. =(13+23)^3*5.
+
+Câu 38. Hình dạng của vùng được chọn trong phần mềm bảng tính là:
+A. Hình chữ nhật.  B. Hình tam giác.  C. Hình tròn.  D. Hình ô van.
+
+Câu 39. Có mấy kiểu dữ liệu trong bảng tính?
+A. 1  B. 2  C. 3  D. 4.
+
+Câu 40. Trong phần mềm bảng tính, công thức tính nào dưới đây sai?
+A. =5*2+3*3  B. =2(3+5)  C. =1^2+2^2  D. =10/5+2+1*3.
+
+Câu 41. Ô A1, B1, C1 lần lượt được gán giá trị 7, 9, 2. Muốn kết quả của ô D1 tự động cập nhật khi thay đổi dữ liệu của các ô A1, B1, C1 thì công thức ô D1 phải là:
+A. =(A1+B1)/C1  B. =A1-B1/C1  C. =(A1-B1)/C1  D. =(7-9)/C1.
+
+Câu 42. Để tính tổng, em dùng hàm nào sau đây?
+A. MIN  B. COUNT  C. SUM  D. AVERAGE.
+
+Câu 43. Một nhóm ô liền kề nhau tạo thành hình chữ nhật gọi là:
+A. Cột  B. Hàng  C. Ô  D. Vùng dữ liệu.
+
+Câu 44. Cách tốt nhất em nên làm khi bị bắt nạt trên mạng là:
+A. Nhờ bố mẹ, thầy cô giúp đỡ, tư vấn.
+B. Cố quên đi và tiếp tục chịu đựng.
+C. Đe dọa người bắt nạt mình.
+D. Nói lời xúc phạm trên mạng.
+
+Câu 45. Theo em hoạt động nào trên mạng sau đây dễ gây nghiện Internet nhất?
+A. Học tập trực tuyến.  B. Chơi trò chơi trực tuyến.
+C. Trao đổi thông tin qua hộp thư điện tử.  D. Đọc tin tức.
+
+Câu 46. Khi nhập số vào ô tính thì dữ liệu được tự động căn lề như thế nào?
+A. Căn đều hai bên.  B. Căn giữa.  C. Căn trái.  D. Căn phải.
+
+Câu 47. Đâu là hậu quả của những người nghiện trò chơi trực tuyến?
+A. Thường xuyên nhắn tin, gọi điện cho bạn bè.
+B. Học hỏi được nhiều kiến thức về nhiều lĩnh vực trên mạng.
+C. Tàn phá sức khỏe thể chất và tinh thần.
+D. Thường xuyên nói xấu người khác trên mạng.
+
+Câu 48. Trong phần mềm bảng tính, thao tác nào dùng để gộp nhiều ô thành một ô và căn giữa nội dung?
+A. Wrap Text.  B. Merge & Center.  C. Conditional Formatting.  D. Sort & Filter.
+
+Câu 49. Hộp địa chỉ dùng làm gì?
+A. Nhập dữ liệu.  B. Chỉnh sửa dữ liệu.  C. Thực hiện phép tính.  D. Xem địa chỉ ô tính.
+
+Câu 50. Các tham số của hàm ngăn cách nhau bằng dấu gì?
+A. Dấu chấm, dấu phẩy.  B. Dấu chấm phẩy, dấu phẩy.
+C. Dấu chấm, dấu chấm phẩy.  D. Dấu chấm, dấu ngoặc đơn.
+(Cần kiểm tra theo thiết lập vùng của phần mềm và cách trình bày trong SGK; bản scan không đủ rõ để khẳng định lựa chọn.)
+
+B. TỰ LUẬN
+
+Câu 1. Em hãy nêu các chức năng của phần mềm bảng tính?
+
+Câu 2. Phần mềm bảng tính mặc định căn phải các giá trị số và ngày tháng, căn trái dữ liệu văn bản. Em có thể thay đổi lại cách căn lề cho dữ liệu số, ngày tháng và văn bản được không? Nếu có thì bằng lệnh nào?
+
+Câu 3. Nếu em nhận được một đường link lạ từ một người bạn trên mạng xã hội, gửi kèm lời nhắn “Nhấn vào đây để nhận quà”, em sẽ xử lí như thế nào? Vì sao?
+
+Câu 4. Nếu một trong những người bạn của em có biểu hiện nghiện trò chơi trực tuyến, em sẽ làm gì để giúp bạn?
+
+Câu 5. Để tính tổng số sản phẩm làm được trong 5 ngày tại ô C8 ở bảng dữ liệu:
+Ngày 1: 20; Ngày 2: 17; Ngày 3: 13; Ngày 4: 9; Ngày 5: 18.
+Các công thức được đề xuất:
+- Bạn Minh: =C3+C4+C5+C6+C7
+- Bạn Hoa: =SUM(C3;C4;C5;C6;C7)
+- Bạn Quân: =SUM(20;17;13;9;18)
+Hãy cho biết các công thức trên có cho kết quả đúng không? Nhược điểm khi dùng công thức trên là gì? Em sử dụng công thức nào cho dễ dàng và nhanh chóng?
+
+Câu 6. Em hãy sử dụng các thao tác để tạo bảng tính như bảng mẫu gồm TT, Họ và tên, Điểm; sau đó:
+a) Tính tổng điểm của các môn học.
+b) Tìm điểm cao nhất, điểm thấp nhất trong các điểm môn học.
+Dữ liệu mẫu:
+1 Nguyễn Châu Anh 7,5
+2 Nguyễn Phương Chi 9,0
+3 Hà Minh Đức 8,0
+4 Nguyễn Thị Hằng 8,5
+5 Nguyễn Phương Thảo 9,5
+6 Nguyễn Thanh Mai 10
+
+Câu 7. Mỗi hàm sau cho kết quả như thế nào?
+a) =SUM(1,3,"Hà Nội","Hưng Yên",5)
+b) =MIN(2025,2026,"One",1)
+c) =COUNT(1,2,5,7,9)
+
+Câu 8. Các công thức sau đây có kết quả bằng nhau hay không?
+a) =SUM(C3:K3)
+b) =C3+SUM(D3:J3)+K3
+c) =SUM(C3:G3)+SUM(H3:K3)

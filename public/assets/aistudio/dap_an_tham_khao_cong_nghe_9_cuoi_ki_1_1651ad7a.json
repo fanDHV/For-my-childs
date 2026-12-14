@@ -1,0 +1,188 @@
+{
+  "title": "Đề cương ôn tập cuối học kì I - Công nghệ 9",
+  "school_year": "2026-2027",
+  "source_file": "ĐỀ CƯƠNG ÔN TẬP CHKI- CN9(26-27).docx",
+  "counts": {
+    "multiple_choice": 51,
+    "true_false_questions": 3,
+    "true_false_statements": 13,
+    "essay": 4
+  },
+  "answer_key": {
+    "multiple_choice": {
+      "1": "D",
+      "2": "C",
+      "3": "C",
+      "4": "D",
+      "5": "A",
+      "6": "C",
+      "7": "A",
+      "8": "B",
+      "9": "C",
+      "10": "A",
+      "11": "A",
+      "12": "B",
+      "13": "D",
+      "14": "A",
+      "15": "C",
+      "16": "A",
+      "17": "D",
+      "18": "D",
+      "19": "A",
+      "20": "A",
+      "21": "D",
+      "22": "C",
+      "23": "A",
+      "24": "C",
+      "25": "C",
+      "26": "C",
+      "27": "C",
+      "28": "C",
+      "29": "A",
+      "30": "D",
+      "31": "B",
+      "32": "B",
+      "33": "B",
+      "34": "C",
+      "35": "C",
+      "36": "C",
+      "37": "B",
+      "38": "D",
+      "39": "A",
+      "40": "B",
+      "41": "B",
+      "42": "A",
+      "43": "C",
+      "44": "D",
+      "45": "C",
+      "46": "A",
+      "47": "B",
+      "48": "C",
+      "49": "C",
+      "50": "A",
+      "51": "A"
+    },
+    "true_false": {
+      "52": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "53": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "54": [
+        true,
+        false,
+        false,
+        true
+      ]
+    }
+  },
+  "essay_reference_answers": [
+    {
+      "id": 1,
+      "question": "Hãy vẽ sơ đồ nguyên lí và sơ đồ lắp đặt mạch đèn cầu thang.",
+      "answer_outline": [
+        "Sơ đồ nguyên lí cần thể hiện mạch điều khiển một đèn từ hai vị trí bằng hai công tắc ba cực; dây pha đi qua thiết bị bảo vệ rồi vào cực chung công tắc thứ nhất, hai dây liên lạc nối giữa hai cực chuyển mạch của hai công tắc, cực chung công tắc thứ hai nối tới đèn; dây trung tính nối trực tiếp tới đèn.",
+        "Sơ đồ lắp đặt cần thể hiện vị trí bảng điện, hai công tắc ba cực, đèn và đường đi dây thực tế. Bản vẽ phải đúng ký hiệu và nguyên tắc an toàn."
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Cho sơ đồ nguyên lí mạch điện bảng điện. Hãy vẽ sơ đồ lắp đặt mạch điện này.",
+      "answer_outline": [
+        "Dựa vào sơ đồ nguyên lí ở trang 8: mạch gồm nguồn một pha, cầu chì/thiết bị bảo vệ trên dây pha, một ổ lấy điện và một công tắc điều khiển bóng đèn.",
+        "Sơ đồ lắp đặt cần bố trí các thiết bị trên bảng điện, thể hiện vị trí bóng đèn và đường dây nối đúng theo sơ đồ nguyên lí."
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Mạng điện trong nhà dùng bật tắt bóng đèn chiếu sáng và ổ cắm lấy điện có sơ đồ lắp đặt như trong hình bên. Biết các chiều dài, tiết diện dây, thiết bị và đơn giá đã cho. Yêu cầu lập bảng tính toán chi phí lắp đặt mạng điện trên.",
+      "answer_outline": [
+        "Lập bảng kê số lượng vật liệu và thiết bị, tính thành tiền từng dòng rồi cộng tổng.",
+        "Theo dữ liệu: dây 2 x 2,5 mm² dài 8 m; dây 2 x 1,5 mm² dài 15 m; ống PVC 20 mm cho đoạn nguồn đến bảng điện 8 m; ống PVC 16 mm cho đoạn bảng điện đến đèn 15 m; 1 aptomat hai pha 20 A; 1 ổ cắm đơn 20 A; 1 công tắc 5 A.",
+        "Dùng đơn giá trong bảng ở trang 9. Cần kiểm tra cách tính chiều dài ống luồn dây theo đúng quy ước bài học; đề không nêu rõ hao hụt hoặc phụ kiện."
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Mạng điện trong bếp dùng bật tắt bóng đèn chiếu sáng và ổ cắm lấy điện có sơ đồ lắp đặt như trong hình bên. Biết các chiều dài, tiết diện dây, thiết bị và đơn giá đã cho. Yêu cầu lập bảng tính toán chi phí lắp đặt mạng điện trên.",
+      "answer_outline": [
+        "Lập bảng kê số lượng vật liệu và thiết bị, tính thành tiền từng dòng rồi cộng tổng.",
+        "Theo dữ liệu: dây 2 x 4,0 mm² dài 10 m; dây 2 x 1,5 mm² dài 12 m; ống PVC 20 mm cho đoạn nguồn đến bảng điện 10 m; ống PVC 16 mm cho đoạn bảng điện đến đèn 12 m; 1 aptomat một pha 25 A; 1 aptomat một pha 10 A; 1 ổ cắm đơn 20 A; 2 công tắc 6 A.",
+        "Dùng đơn giá trong bảng ở trang 9. Cần xác nhận có tính thêm dây/ống cho các nhánh tới hai đèn hay không vì đề chỉ nêu một chiều dài đoạn bảng điện đến bóng đèn."
+      ]
+    }
+  ],
+  "review_required": [
+    {
+      "question": "Trắc nghiệm câu 3",
+      "issue": "Câu hỏi phụ thuộc hình ảnh thiết bị ở trang 1; hình trông giống công tắc điện, đáp án tạm chọn C. Cần giáo viên xác nhận theo hình gốc rõ nét.",
+      "provisional_answer": "C"
+    },
+    {
+      "question": "Trắc nghiệm câu 8",
+      "issue": "Mệnh đề (3) ghi khi chưa biết giá trị đại lượng thì chọn thang đo thấp nhất; đây là hướng dẫn không an toàn/sai với đồng hồ vạn năng thông thường, nên chỉ (1) và (2) đúng. Đáp án tạm chọn B.",
+      "provisional_answer": "B"
+    },
+    {
+      "question": "Trắc nghiệm câu 11, 17, 31, 34",
+      "issue": "Các câu nhận diện ký hiệu điện; đáp án dựa trên hình minh họa trong tài liệu. Cần kiểm tra lại với bản in rõ nét trước khi công bố.",
+      "provisional_answer": {
+        "11": "A",
+        "17": "D",
+        "31": "B",
+        "34": "C"
+      }
+    },
+    {
+      "question": "Trắc nghiệm câu 24 và 42",
+      "issue": "Tính dòng điện theo P/U cho tải nêu trong đề cho kết quả nhỏ; lựa chọn aptomat là cấp định mức phù hợp trong các phương án. Cần đối chiếu quy tắc chọn dòng định mức được dạy trong sách/giáo viên.",
+      "provisional_answer": {
+        "24": "C",
+        "42": "A"
+      }
+    },
+    {
+      "question": "Trắc nghiệm câu 40",
+      "issue": "Các phương án A và D đều ghi 'Ổ cắm điện'; hình ở trang 6 có vẻ là aptomat. Tạm chọn B nhưng cần sửa phương án D bị lặp.",
+      "provisional_answer": "B"
+    },
+    {
+      "question": "Trắc nghiệm câu 46",
+      "issue": "Định nghĩa công tắc điện ở phương án A có vẻ phù hợp nhất; cần kiểm tra phân biệt với thiết bị đóng cắt toàn bộ mạng điện.",
+      "provisional_answer": "A"
+    },
+    {
+      "question": "Đúng/sai câu 53",
+      "issue": "Cần đọc sơ đồ lắp đặt ở trang 7: hình thể hiện hai đèn và hai quạt, các công tắc trên bảng điện có vẻ là công tắc riêng cho từng tải. Đáp án tạm: A Đúng, B Sai, C Sai, D Đúng.",
+      "provisional_answer": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "question": "Đúng/sai câu 54",
+      "issue": "Hình sơ đồ ở trang 8 cho thấy nguồn xoay chiều một pha, thiết bị bảo vệ/đóng cắt, ổ cắm và bóng đèn sợi đốt; không thấy công tắc ba cực hoặc bóng huỳnh quang. Đáp án tạm: A Đúng, B Sai, C Sai, D Đúng.",
+      "provisional_answer": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "question": "Tự luận câu 3 và câu 4",
+      "issue": "Đề nêu một số chiều dài dây/ống nhưng chưa mô tả rõ chiều dài của từng nhánh và cách tính hao hụt/phụ kiện. Cần xác nhận quy ước bóc tách khối lượng trước khi chốt tổng tiền."
+    }
+  ],
+  "important_instruction": "Đây là đáp án tham khảo do AI đề xuất từ đề cương, không phải đáp án chính thức của nhà trường. Cần giáo viên duyệt trước khi công bố. Giữ nguyên nội dung và thứ tự câu hỏi, không tự ý thêm/bỏ/sửa câu hỏi. Những câu được đánh dấu cần xác nhận không được chấm tự động."
+}

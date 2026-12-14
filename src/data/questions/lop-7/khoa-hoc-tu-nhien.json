@@ -1,0 +1,280 @@
+{
+  "gradeId": "lop-7",
+  "subjectId": "khoa-hoc-tu-nhien",
+  "subjectName": "Khoa học tự nhiên",
+  "shortDescription": "Tổng hợp kiến thức Vật lí, Hóa học và Sinh học trung học cơ sở.",
+  "accentColor": "emerald",
+  "imageUrl": "/src/assets/images/subject_science_1796829847078.jpg",
+  "imageAlt": "Minh họa môn Khoa học tự nhiên với kính hiển vi, ống nghiệm và cấu trúc tế bào",
+  "subjectOrder": 3,
+  "units": [
+    {
+      "id": "lop-7-khtn-giua-hk1",
+      "gradeId": "lop-7",
+      "subjectId": "khoa-hoc-tu-nhien",
+      "termId": "giua-hk1",
+      "title": "Đề mẫu thử nghiệm — Khoa học tự nhiên 7 (Giữa học kỳ I)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử các dạng bài môn Khoa học tự nhiên Lớp 7 — Giữa học kỳ I.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-khtn-ghk1-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm 1] Chọn phương án C để kiểm thử trắc nghiệm môn Khoa học tự nhiên 7 (Giữa HK I).",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C (đáp án đúng mẫu)." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Giải thích mẫu: Phương án C được đánh dấu là đáp án mẫu đúng trong ngân hàng câu hỏi thử nghiệm."
+        },
+        {
+          "id": "l7-khtn-ghk1-mc2",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm 2] Chọn phương án A để kiểm thử câu hỏi trắc nghiệm thứ hai.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A (đáp án đúng mẫu)." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Giải thích mẫu: Phương án A là đáp án đúng mẫu."
+        },
+        {
+          "id": "l7-khtn-ghk1-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Chọn Đúng hoặc Sai cho từng phát biểu kiểm thử môn Khoa học tự nhiên 7:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng dùng để kiểm thử hiển thị.",
+              "isTrue": true,
+              "explanation": "Đúng. Phát biểu mẫu a đúng theo cấu hình dữ liệu."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu đúng thứ hai dùng để kiểm thử.",
+              "isTrue": true,
+              "explanation": "Đúng. Phát biểu mẫu b đúng theo cấu hình dữ liệu."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Phát biểu mẫu c: Đây là phát biểu sai dùng để kiểm thử giải thích.",
+              "isTrue": false,
+              "explanation": "Sai. Phát biểu mẫu c được đặt là Sai."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Phát biểu mẫu d: Đây là phát biểu sai thứ hai dùng để kiểm thử.",
+              "isTrue": false,
+              "explanation": "Sai. Phát biểu mẫu d được đặt là Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Hoàn thành kiểm thử 4 phát biểu Đúng/Sai."
+        },
+        {
+          "id": "l7-khtn-ghk1-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời thử nghiệm cho môn Khoa học tự nhiên 7 (Giữa học kỳ I).",
+          "sampleAnswer": "Đây là đáp án tham khảo mẫu cho môn Khoa học tự nhiên 7 — Giữa học kỳ I. Khi có đề cương Word/PDF, phần này sẽ hiển thị lời giải mẫu đầy đủ.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Nêu đúng hiện tượng hoặc khái niệm khoa học.",
+            "Ý chính mẫu 2: Giải thích nguyên nhân ngắn gọn, logic."
+          ],
+          "explanation": "Giải thích mẫu: Hỗ trợ học sinh tự luyện viết câu trả lời ngắn."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-khtn-cuoi-hk1",
+      "gradeId": "lop-7",
+      "subjectId": "khoa-hoc-tu-nhien",
+      "termId": "cuoi-hk1",
+      "title": "Đề mẫu thử nghiệm — Khoa học tự nhiên 7 (Cuối học kỳ I)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử học phần Cuối học kỳ I môn Khoa học tự nhiên Lớp 7.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-khtn-chk1-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án B để kiểm thử câu hỏi Cuối học kỳ I môn Khoa học tự nhiên 7.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B (đáp án đúng mẫu)." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Giải thích mẫu: Phương án B là đáp án đúng mẫu."
+        },
+        {
+          "id": "l7-khtn-chk1-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Đánh giá tính đúng/sai của các phát biểu kiểm thử sau:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Kiểm thử chấm điểm Đúng/Sai."
+        },
+        {
+          "id": "l7-khtn-chk1-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời thử nghiệm cho Cuối học kỳ I môn Khoa học tự nhiên 7.",
+          "sampleAnswer": "Đây là đáp án tham khảo mẫu môn Khoa học tự nhiên 7 — Cuối học kỳ I.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Trình bày đúng công thức hoặc định nghĩa mẫu.",
+            "Ý chính mẫu 2: Tự kiểm tra các ý chính."
+          ],
+          "explanation": "Giải thích mẫu: Sẵn sàng cập nhật nội dung từ tài liệu thật."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-khtn-giua-hk2",
+      "gradeId": "lop-7",
+      "subjectId": "khoa-hoc-tu-nhien",
+      "termId": "giua-hk2",
+      "title": "Đề mẫu thử nghiệm — Khoa học tự nhiên 7 (Giữa học kỳ II)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử học phần Giữa học kỳ II môn Khoa học tự nhiên Lớp 7.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-khtn-ghk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án D để kiểm thử câu hỏi Giữa học kỳ II môn Khoa học tự nhiên 7.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D (đáp án đúng mẫu)." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là D."
+        },
+        {
+          "id": "l7-khtn-ghk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Chọn Đúng hoặc Sai cho mỗi ý:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Dữ liệu kiểm thử Giữa học kỳ II."
+        },
+        {
+          "id": "l7-khtn-ghk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Giữa học kỳ II môn Khoa học tự nhiên 7.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Khoa học tự nhiên 7 — Giữa học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Đúng nội dung trọng tâm.",
+            "Ý chính mẫu 2: Rõ ràng, mạch lạc."
+          ],
+          "explanation": "Giải thích mẫu: Học sinh đối chiếu với gợi ý sau khi trả lời."
+        }
+      ]
+    },
+    {
+      "id": "lop-7-khtn-cuoi-hk2",
+      "gradeId": "lop-7",
+      "subjectId": "khoa-hoc-tu-nhien",
+      "termId": "cuoi-hk2",
+      "title": "Đề mẫu thử nghiệm — Khoa học tự nhiên 7 (Cuối học kỳ II)",
+      "description": "Bộ câu hỏi mẫu dùng để kiểm thử học phần Cuối học kỳ II môn Khoa học tự nhiên Lớp 7.",
+      "isSamplePack": true,
+      "questions": [
+        {
+          "id": "l7-khtn-chk2-mc1",
+          "type": "multiple_choice",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án A để kiểm thử câu hỏi Cuối học kỳ II môn Khoa học tự nhiên 7.",
+          "options": [
+            { "id": "a", "label": "A", "text": "Phương án mẫu A (đáp án đúng mẫu)." },
+            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
+            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
+            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Giải thích mẫu: Đáp án đúng mẫu là A."
+        },
+        {
+          "id": "l7-khtn-chk2-tf1",
+          "type": "true_false",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Đúng / Sai] Kiểm tra hai phát biểu mẫu sau:",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Phát biểu mẫu a: Phát biểu đúng mẫu.",
+              "isTrue": true,
+              "explanation": "Đúng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phát biểu mẫu b: Phát biểu sai mẫu.",
+              "isTrue": false,
+              "explanation": "Sai."
+            }
+          ],
+          "explanation": "Giải thích mẫu: Dữ liệu kiểm thử Cuối học kỳ II."
+        },
+        {
+          "id": "l7-khtn-chk2-es1",
+          "type": "essay",
+          "isSample": true,
+          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời mẫu cho Cuối học kỳ II môn Khoa học tự nhiên 7.",
+          "sampleAnswer": "Đáp án tham khảo mẫu môn Khoa học tự nhiên 7 — Cuối học kỳ II.",
+          "keyPoints": [
+            "Ý chính mẫu 1: Nêu đúng bản chất khoa học.",
+            "Ý chính mẫu 2: Tự đánh giá kết quả ôn tập."
+          ],
+          "explanation": "Giải thích mẫu: Hoàn tất kiểm thử phần tự luận."
+        }
+      ]
+    }
+  ]
+}

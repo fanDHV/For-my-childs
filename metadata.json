@@ -1,0 +1,8 @@
+{
+  "name": "Vườn Tri Thức",
+  "description": "Cổng ôn tập nhiều môn dành cho học sinh trung học cơ sở Lớp 7 và Lớp 9.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
