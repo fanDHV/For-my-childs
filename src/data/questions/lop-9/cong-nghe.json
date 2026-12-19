@@ -90,7 +90,7 @@
       "termName": "Ôn tập cuối học kỳ I (2026–2027)",
       "order": 2,
       "title": "Ôn tập cuối học kỳ I (2026–2027) — Công nghệ 9",
-      "description": "Đề cương ôn tập cuối học kì I môn Công nghệ 9 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 51 câu trắc nghiệm, 3 câu đúng/sai (13 nhận định) và 4 câu tự luận (vẽ sơ đồ mạch điện và tính toán chi phí). Các câu được gắn cờ chờ giáo viên xác nhận không chấm điểm tự động.",
+      "description": "Đề cương ôn tập cuối học kì I môn Công nghệ 9 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 51 câu trắc nghiệm, 3 câu đúng/sai (13 nhận định) và 4 câu tự luận (vẽ sơ đồ mạch điện và tính toán chi phí), kèm đầy đủ hình ảnh, kí hiệu điện, sơ đồ mạch điện và bảng giá từ đề gốc.",
       "isSamplePack": false,
       "questions": [
         {
@@ -126,6 +126,8 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 3: Hình ảnh dưới đây nói về thiết bị nào?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc3.png",
+          "imageAlt": "Hình minh họa công tắc điện trong Câu 3 (Trang 1)",
           "options": [
             { "id": "a", "label": "A", "text": "Cầu dao." },
             { "id": "b", "label": "B", "text": "Aptomat." },
@@ -133,9 +135,7 @@
             { "id": "d", "label": "D", "text": "Ổ cắm điện." }
           ],
           "correctOptionId": "c",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Câu hỏi phụ thuộc hình ảnh thiết bị ở trang 1 tài liệu gốc; hình minh họa giống công tắc điện (đáp án dự kiến tham khảo: C). Cần giáo viên xác nhận theo hình gốc rõ nét trước khi chấm tự động.",
-          "explanation": "Theo đáp án tham khảo từ hình minh họa trong đề cương gốc, thiết bị là công tắc điện (dùng để đóng cắt điện cho từng đồ dùng điện). Vì câu hỏi phụ thuộc hình in gốc nên hệ thống không chấm tự động."
+          "explanation": "Hình minh họa trong đề cương gốc là công tắc điện (dùng để đóng cắt điện cho từng đồ dùng điện). Đáp án đúng là C."
         },
         {
           "id": "l9-cn-chk1-mc4",
@@ -170,6 +170,9 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 6: Dụng cụ đo điện ở Hình 3 là gì?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc6.png",
+          "imageAlt": "Hình 3 — Dụng cụ đo điện (Ampe kìm) trong Câu 6 (Trang 1)",
+          "imageCaption": "Hình 3 (Đề cương gốc — Trang 1)",
           "options": [
             { "id": "a", "label": "A", "text": "Đồng hồ vạn năng." },
             { "id": "b", "label": "B", "text": "Cầu dao 1 pha." },
@@ -177,7 +180,7 @@
             { "id": "d", "label": "D", "text": "Công tơ điện 1 pha." }
           ],
           "correctOptionId": "c",
-          "explanation": "Theo hình minh họa dụng cụ đo điện trong đề cương (Hình 3), đây là ampe kìm — dụng cụ có hàm kẹp giúp đo cường độ dòng điện xoay chiều mà không cần cắt mạch."
+          "explanation": "Theo hình minh họa dụng cụ đo điện trong đề cương gốc (Hình 3), đây là ampe kìm — dụng cụ có hàm kẹp giúp đo cường độ dòng điện xoay chiều mà không cần cắt mạch."
         },
         {
           "id": "l9-cn-chk1-mc7",
@@ -205,15 +208,17 @@
             { "id": "d", "label": "D", "text": "4." }
           ],
           "correctOptionId": "b",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Lưu ý (1) và (2) đúng; lưu ý (3) sai vì khi chưa biết giá trị đại lượng phải chọn thang đo cao nhất (không phải thấp nhất); lưu ý (4) sai vì que đen nối cổng COM, que đỏ nối cổng V/Ω/A. Đáp án dự kiến tham khảo: B (2 lưu ý đúng), chờ giáo viên xác nhận.",
-          "explanation": "Có 2 lưu ý đúng là (1) và (2). Lưu ý (3) nêu chọn thang đo thấp nhất khi chưa biết giá trị đo là không an toàn (đúng ra phải chọn thang đo cao nhất rồi giảm dần); lưu ý (4) bị đảo ngược màu que đo (que đen vào COM). Câu hỏi chờ giáo viên xác nhận trước khi chấm tự động."
+          "reviewNote": "Lưu ý (1) và (2) đúng; lưu ý (3) sai vì khi chưa biết giá trị đo phải chọn thang đo cao nhất; lưu ý (4) sai vì que đen nối cổng COM còn que đỏ nối cổng V/Ω/A.",
+          "explanation": "Đáp án đúng là B (2 lưu ý đúng gồm (1) và (2)). Lưu ý (3) nêu chọn thang đo thấp nhất khi chưa biết giá trị đo là không an toàn (đúng ra phải chọn thang đo cao nhất rồi giảm dần); lưu ý (4) bị đảo ngược màu que đo (que đen nối cổng COM)."
         },
         {
           "id": "l9-cn-chk1-mc9",
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 9: Dụng cụ đo điện ở Hình 1 là gì?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc9.png",
+          "imageAlt": "Hình 1 — Dụng cụ đo điện (Đồng hồ vạn năng) trong Câu 9 (Trang 2)",
+          "imageCaption": "Hình 1 (Đề cương gốc — Trang 2)",
           "options": [
             { "id": "a", "label": "A", "text": "Cầu dao 1 pha." },
             { "id": "b", "label": "B", "text": "Công tơ điện 1 pha." },
@@ -242,6 +247,8 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 11: Thiết bị nào có kí hiệu như hình bên?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc11.png",
+          "imageAlt": "Kí hiệu thiết bị điện (Ổ lấy điện) trong Câu 11 (Trang 2)",
           "options": [
             { "id": "a", "label": "A", "text": "Ổ lấy điện." },
             { "id": "b", "label": "B", "text": "Bóng đèn." },
@@ -249,9 +256,7 @@
             { "id": "d", "label": "D", "text": "Công tắc ba cực." }
           ],
           "correctOptionId": "a",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Câu hỏi nhận diện kí hiệu điện từ hình minh họa trong đề cương gốc (đáp án dự kiến tham khảo: A — Ổ lấy điện). Cần giáo viên kiểm tra lại bản in rõ nét trước khi chấm tự động.",
-          "explanation": "Theo bảng đáp án tham khảo từ hình minh họa trong đề cương gốc, kí hiệu được hỏi là Ổ lấy điện (phương án A). Do phụ thuộc hình in gốc nên câu hỏi chờ giáo viên xác nhận."
+          "explanation": "Theo kí hiệu quy ước trong đề cương gốc, hình tròn có hai lỗ tiếp điểm biểu thị Ổ lấy điện (phương án A)."
         },
         {
           "id": "l9-cn-chk1-mc12",
@@ -286,6 +291,9 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 14: Dụng cụ đo điện ở Hình 2 là gì?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc14.png",
+          "imageAlt": "Hình 2 — Dụng cụ đo điện (Công tơ điện 1 pha) trong Câu 14 (Trang 2)",
+          "imageCaption": "Hình 2 (Đề cương gốc — Trang 2)",
           "options": [
             { "id": "a", "label": "A", "text": "Công tơ điện 1 pha." },
             { "id": "b", "label": "B", "text": "Ampe kìm." },
@@ -328,6 +336,8 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 17: Thiết bị nào có kí hiệu như hình bên?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc17.png",
+          "imageAlt": "Kí hiệu thiết bị điện (Quạt trần) trong Câu 17 (Trang 3)",
           "options": [
             { "id": "a", "label": "A", "text": "Ổ lấy điện." },
             { "id": "b", "label": "B", "text": "Hai dây dẫn chéo nhau." },
@@ -335,9 +345,7 @@
             { "id": "d", "label": "D", "text": "Quạt trần." }
           ],
           "correctOptionId": "d",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Câu hỏi nhận diện kí hiệu điện từ hình minh họa trong đề cương gốc (đáp án dự kiến tham khảo: D — Quạt trần). Cần giáo viên đối chiếu bản in rõ nét trước khi chấm tự động.",
-          "explanation": "Theo đáp án tham khảo từ hình minh họa trong đề cương gốc, kí hiệu tương ứng với quạt trần (phương án D). Do câu hỏi phụ thuộc hình minh họa gốc nên tạm thời chờ giáo viên xác nhận."
+          "explanation": "Theo kí hiệu quy ước trong đề cương gốc, hình hai cánh đối xứng qua trục tròn ở giữa biểu thị Quạt trần (phương án D)."
         },
         {
           "id": "l9-cn-chk1-mc18",
@@ -372,6 +380,8 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 20: Dụng cụ trong hình bên là gì?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc20.png",
+          "imageAlt": "Hình minh họa kìm tuốt dây điện trong Câu 20 (Trang 3)",
           "options": [
             { "id": "a", "label": "A", "text": "Kìm tuốt dây điện." },
             { "id": "b", "label": "B", "text": "Tua vít." },
@@ -435,9 +445,8 @@
             { "id": "d", "label": "D", "text": "10 A." }
           ],
           "correctOptionId": "c",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Dòng điện định mức của nồi cơm điện: I = P / U = 800 / 220 ≈ 3,64 A. Nhân hệ số 130% (theo quy tắc chọn aptomat): 3,64 × 1,3 ≈ 4,73 A, nên cấp định mức phù hợp là 5 A (đáp án dự kiến tham khảo: C). Cần giáo viên xác nhận quy tắc chọn dòng định mức giảng dạy trên lớp.",
-          "explanation": "Ta tính được cường độ dòng điện chạy qua nồi cơm điện là I = P / U = 800 / 220 ≈ 3,64 A. Tính thêm 130% dòng điện khởi động/an toàn: 3,64 × 130% ≈ 4,73 A → chọn Aptomat có dòng định mức 5 A (phương án C). Câu hỏi chờ giáo viên xác nhận theo quy ước bài giảng."
+          "reviewNote": "Áp dụng quy tắc nhân hệ số an toàn 130% dòng điện định mức: I = 800 / 220 ≈ 3,64 A; 3,64 × 1,3 ≈ 4,73 A → chọn Aptomat 5 A.",
+          "explanation": "Đáp án đúng là C (5 A). Cường độ dòng điện chạy qua nồi cơm điện là I = P / U = 800 / 220 ≈ 3,64 A. Nhân thêm hệ số an toàn/khởi động 130%: 3,64 × 130% ≈ 4,73 A → chọn Aptomat có dòng định mức 5 A."
         },
         {
           "id": "l9-cn-chk1-mc25",
@@ -528,6 +537,8 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 31: Thiết bị nào có kí hiệu như hình bên?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc31.png",
+          "imageAlt": "Kí hiệu thiết bị điện (Công tắc ba cực) trong Câu 31 (Trang 5)",
           "options": [
             { "id": "a", "label": "A", "text": "Công tắc một cực." },
             { "id": "b", "label": "B", "text": "Công tắc ba cực." },
@@ -535,9 +546,7 @@
             { "id": "d", "label": "D", "text": "Ổ lấy điện." }
           ],
           "correctOptionId": "b",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Câu hỏi nhận diện kí hiệu điện từ hình minh họa trong đề cương gốc (đáp án dự kiến tham khảo: B — Công tắc ba cực). Cần giáo viên xác nhận theo hình in rõ nét trước khi chấm tự động.",
-          "explanation": "Theo đáp án tham khảo từ hình minh họa trong đề cương gốc, kí hiệu thể hiện công tắc ba cực (phương án B). Do phụ thuộc hình in gốc nên câu hỏi chờ giáo viên xác nhận."
+          "explanation": "Theo kí hiệu quy ước trong đề cương gốc, hình vẽ có 1 cực động và 2 cực tĩnh biểu thị Công tắc ba cực (phương án B)."
         },
         {
           "id": "l9-cn-chk1-mc32",
@@ -572,6 +581,8 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 34: Thiết bị nào có kí hiệu như hình bên?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc34.png",
+          "imageAlt": "Kí hiệu thiết bị điện (Bóng đèn) trong Câu 34 (Trang 5)",
           "options": [
             { "id": "a", "label": "A", "text": "Hai dây dẫn chéo nhau." },
             { "id": "b", "label": "B", "text": "Hai dây dẫn nối nhau." },
@@ -579,9 +590,7 @@
             { "id": "d", "label": "D", "text": "Ổ lấy điện." }
           ],
           "correctOptionId": "c",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Câu hỏi nhận diện kí hiệu điện từ hình minh họa trong đề cương gốc (đáp án dự kiến tham khảo: C — Bóng đèn). Cần giáo viên xác nhận theo bản in rõ nét trước khi chấm tự động.",
-          "explanation": "Theo đáp án tham khảo từ hình minh họa trong đề cương gốc, kí hiệu hình tròn gạch chéo chữ X biểu thị Bóng đèn (phương án C). Do phụ thuộc hình in gốc nên câu hỏi chờ giáo viên xác nhận."
+          "explanation": "Theo kí hiệu quy ước trong đề cương gốc, hình tròn gạch chéo chữ X biểu thị Bóng đèn (phương án C)."
         },
         {
           "id": "l9-cn-chk1-mc35",
@@ -630,6 +639,8 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 38: Dụng cụ trong hình dưới đây là gì?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc38.png",
+          "imageAlt": "Hình minh họa kìm cách điện trong Câu 38 (Trang 5)",
           "options": [
             { "id": "a", "label": "A", "text": "Kìm tuốt dây điện." },
             { "id": "b", "label": "B", "text": "Tua vít." },
@@ -658,6 +669,8 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 40: Hình ảnh dưới đây nói về thiết bị nào?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc40.png",
+          "imageAlt": "Hình minh họa Aptomat trong Câu 40 (Trang 6)",
           "options": [
             { "id": "a", "label": "A", "text": "Ổ cắm điện." },
             { "id": "b", "label": "B", "text": "Aptomat." },
@@ -665,15 +678,16 @@
             { "id": "d", "label": "D", "text": "Ổ cắm điện." }
           ],
           "correctOptionId": "b",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Phương án A và D trong đề cương gốc đều ghi trùng \"Ổ cắm điện\"; hình minh họa ở trang 6 giống Aptomat (đáp án dự kiến tham khảo: B). Cần giáo viên xác nhận và sửa phương án D bị lặp trước khi chấm tự động.",
-          "explanation": "Theo đáp án tham khảo từ hình minh họa trong đề cương gốc, thiết bị là Aptomat (phương án B). Do phương án A và D bị trùng lặp và câu phụ thuộc hình gốc nên hệ thống không chấm tự động."
+          "reviewNote": "Lỗi in đề gốc: Phương án A và D trong đề cương gốc đều ghi trùng \"Ổ cắm điện\". Hệ thống giữ nguyên nội dung đề gốc để giáo viên xem xét; hình minh họa ở trang 6 là Aptomat (đáp án B).",
+          "explanation": "Theo hình minh họa ở trang 6 đề cương gốc, thiết bị là Aptomat (phương án B). Ghi chú: trong đề gốc, phương án A và D đang bị in trùng nhau (\"Ổ cắm điện.\")."
         },
         {
           "id": "l9-cn-chk1-mc41",
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 41: Vật liệu cách điện trong hình dưới đây là",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc41.png",
+          "imageAlt": "Hình minh họa ống luồn dây điện trong Câu 41 (Trang 6)",
           "options": [
             { "id": "a", "label": "A", "text": "Băng dính cách điện." },
             { "id": "b", "label": "B", "text": "Ống luồn dây điện." },
@@ -695,9 +709,8 @@
             { "id": "d", "label": "D", "text": "10 A." }
           ],
           "correctOptionId": "a",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Dòng điện của tải: I = P / U = 200 / 220 ≈ 0,91 A; nhân 130% được ≈ 1,18 A nên cấp Aptomat gần và phù hợp nhất trong các lựa chọn là 2 A (đáp án dự kiến tham khảo: A). Cần giáo viên xác nhận quy tắc chọn dòng định mức.",
-          "explanation": "Dòng điện làm việc của đèn chiếu sáng là I = P / U = 200 / 220 ≈ 0,91 A. Tính hệ số an toàn 130%: 0,91 × 1,3 ≈ 1,18 A, do đó chọn Aptomat 2 A (phương án A) là phù hợp nhất. Câu hỏi chờ giáo viên xác nhận."
+          "reviewNote": "Áp dụng quy tắc nhân hệ số an toàn 130% dòng điện định mức: I = 200 / 220 ≈ 0,91 A; 0,91 × 1,3 ≈ 1,18 A → chọn Aptomat 2 A.",
+          "explanation": "Đáp án đúng là A (2 A). Dòng điện làm việc của đèn chiếu sáng là I = P / U = 200 / 220 ≈ 0,91 A. Tính hệ số an toàn 130%: 0,91 × 1,3 ≈ 1,18 A, do đó chọn Aptomat 2 A là phù hợp nhất."
         },
         {
           "id": "l9-cn-chk1-mc43",
@@ -718,6 +731,8 @@
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 44: Sơ đồ ở hình bên không chứa thiết bị nào dưới đây?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc44.png",
+          "imageAlt": "Sơ đồ lắp đặt mạch điện trong Câu 44 (Trang 6)",
           "options": [
             { "id": "a", "label": "A", "text": "Bóng đèn." },
             { "id": "b", "label": "B", "text": "Aptomat." },
@@ -725,7 +740,7 @@
             { "id": "d", "label": "D", "text": "Quạt trần." }
           ],
           "correctOptionId": "d",
-          "explanation": "Theo sơ đồ mạch điện minh họa trong đề cương (gồm aptomat, ổ cắm điện và bóng đèn chiếu sáng), sơ đồ không chứa thiết bị quạt trần."
+          "explanation": "Theo sơ đồ mạch điện minh họa trong đề cương (gồm aptomat, công tắc, ổ cắm điện và bóng đèn chiếu sáng), sơ đồ không chứa thiết bị quạt trần."
         },
         {
           "id": "l9-cn-chk1-mc45",
@@ -753,15 +768,16 @@
             { "id": "d", "label": "D", "text": "Thiết bị lấy điện cho các đồ dùng điện: quạt điện, nồi cơm điện, bàn là điện,…" }
           ],
           "correctOptionId": "a",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Định nghĩa công tắc điện ở phương án A (đóng cắt cho từng đồ dùng, thiết bị điện) là phù hợp nhất, phân biệt với cầu dao/aptomat ở B và C (đóng cắt toàn bộ hoặc một phần mạng điện). Cần giáo viên xác nhận trước khi chấm tự động.",
-          "explanation": "Công tắc điện là thiết bị đóng cắt trực tiếp cho từng đồ dùng hoặc thiết bị điện riêng lẻ (như bóng đèn, quạt trần), khác với cầu dao hoặc aptomat dùng để đóng cắt cho toàn bộ hoặc một phần mạng điện. Câu hỏi chờ giáo viên xác nhận."
+          "reviewNote": "Phương án B và C trong đề cương gốc có nội dung gần trùng nhau (mô tả cầu dao/aptomat đóng cắt toàn bộ hoặc một phần mạng điện), giúp phân biệt rõ với định nghĩa công tắc điện ở A.",
+          "explanation": "Đáp án đúng là A. Công tắc điện là thiết bị đóng cắt trực tiếp cho từng đồ dùng hoặc thiết bị điện riêng lẻ (như bóng đèn, quạt trần), khác với cầu dao hoặc aptomat dùng để đóng cắt cho toàn bộ hoặc một phần mạng điện."
         },
         {
           "id": "l9-cn-chk1-mc47",
           "type": "multiple_choice",
           "isSample": false,
           "prompt": "Câu 47: Hình ảnh dưới đây nói về thiết bị nào?",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc47.png",
+          "imageAlt": "Hình minh họa Cầu dao hoặc Aptomat trong Câu 47 (Trang 6–7)",
           "options": [
             { "id": "a", "label": "A", "text": "Cầu dao." },
             { "id": "b", "label": "B", "text": "Aptomat." },
@@ -769,7 +785,8 @@
             { "id": "d", "label": "D", "text": "Ổ cắm điện." }
           ],
           "correctOptionId": "b",
-          "explanation": "Hình minh họa trong đề cương gốc là Aptomat (CB) với cần gạt đóng/ngắt và các cực đấu dây trên, dưới."
+          "reviewNote": "Lưu ý đối chiếu hình ảnh trang 7: Thiết bị in ở đầu trang 7 là cầu dao có cầu chì nắp sứ (ghi 30 A – 600 V), trong khi đáp án hiện lưu trong JSON là B (Aptomat). Giữ nguyên đáp án hiện có để giáo viên xem xét.",
+          "explanation": "Theo hình minh họa ở đầu trang 7 đề cương gốc (đáp án lưu trong dữ liệu hiện tại là phương án B)."
         },
         {
           "id": "l9-cn-chk1-mc48",
@@ -876,78 +893,80 @@
           "type": "true_false",
           "isSample": false,
           "prompt": "Câu 53: Quan sát sơ đồ lắp đặt dưới đây và chọn phát biểu đúng, sai điền vào ô trống đứng",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Câu hỏi phụ thuộc hình sơ đồ lắp đặt ở trang 7 tài liệu gốc (thể hiện 2 đèn sợi đốt, 2 quạt trần và các công tắc riêng trên bảng điện). Đáp án dự kiến tham khảo: A Đúng, B Sai, C Sai, D Đúng — không chấm tự động trước khi giáo viên xác nhận hình gốc.",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-tf53.png",
+          "imageAlt": "Sơ đồ lắp đặt gồm 2 đèn sợi đốt, 2 quạt trần và các công tắc riêng trên bảng điện trong Câu 53 (Trang 7)",
+          "imageCaption": "Sơ đồ lắp đặt Câu 53 (Đề cương gốc — Trang 7)",
           "statements": [
             {
               "id": "s1",
               "label": "A",
               "text": "A. Đồ dùng điện bao gồm: 2 đèn sợi đốt, 2 quạt trần.",
               "isTrue": true,
-              "explanation": "Theo đáp án tham khảo từ hình sơ đồ trang 7 đề cương gốc: mạch có 2 bóng đèn sợi đốt và 2 quạt trần (dự kiến: Đúng)."
+              "explanation": "Đúng. Quan sát sơ đồ lắp đặt trang 7 cho thấy mạch có 2 bóng đèn sợi đốt (hình tròn gạch chéo X) và 2 quạt trần."
             },
             {
               "id": "s2",
               "label": "B",
               "text": "B. Đồ dùng điện bao gồm: 2 đèn led, 2 bóng đèn.",
               "isTrue": false,
-              "explanation": "Theo đáp án tham khảo từ hình sơ đồ trang 7 đề cương gốc: phụ tải là 2 đèn sợi đốt và 2 quạt trần, không phải 2 đèn led và 2 bóng đèn (dự kiến: Sai)."
+              "explanation": "Sai. Phụ tải trên sơ đồ là 2 đèn sợi đốt và 2 quạt trần, không phải 2 đèn led và 2 bóng đèn."
             },
             {
               "id": "s3",
               "label": "C",
               "text": "C. Bảng điện gồm công tắc chung cho các đèn, các quạt.",
               "isTrue": false,
-              "explanation": "Theo đáp án tham khảo từ hình sơ đồ trang 7 đề cương gốc: các công tắc trên bảng điện điều khiển độc lập từng thiết bị, không dùng công tắc chung (dự kiến: Sai)."
+              "explanation": "Sai. Trên bảng điện có các công tắc điều khiển riêng rẽ cho từng đèn và từng quạt."
             },
             {
               "id": "s4",
               "label": "D",
               "text": "D. Bảng điện gồm công tắc riêng cho các đèn, các quạt.",
               "isTrue": true,
-              "explanation": "Theo đáp án tham khảo từ hình sơ đồ trang 7 đề cương gốc: bảng điện bố trí các công tắc riêng rẽ cho từng đèn và từng quạt (dự kiến: Đúng)."
+              "explanation": "Đúng. Bảng điện bố trí các công tắc riêng cho từng đồ dùng điện (đèn và quạt)."
             }
           ],
-          "explanation": "Theo sơ đồ lắp đặt ở trang 7 tài liệu gốc, mạch gồm 2 đèn sợi đốt và 2 quạt trần được điều khiển bằng các công tắc riêng trên bảng điện. Cần giáo viên đối chiếu hình in gốc để xác nhận."
+          "explanation": "Theo sơ đồ lắp đặt ở trang 7 tài liệu gốc, mạch gồm 2 đèn sợi đốt và 2 quạt trần được điều khiển bằng các công tắc riêng trên bảng điện."
         },
         {
           "id": "l9-cn-chk1-tf54",
           "type": "true_false",
           "isSample": false,
           "prompt": "Câu 54: Các thiết bị có trong sơ đồ hình bên.",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Câu hỏi phụ thuộc sơ đồ mạch điện ở trang 8 tài liệu gốc (cho thấy nguồn xoay chiều 1 pha, thiết bị bảo vệ/đóng cắt, ổ cắm và bóng đèn sợi đốt). Đáp án dự kiến tham khảo: A Đúng, B Sai, C Sai, D Đúng — không chấm tự động trước khi giáo viên xác nhận hình gốc.",
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-tf54.png",
+          "imageAlt": "Sơ đồ lắp đặt gồm nguồn xoay chiều một pha, aptomat, công tắc thường, ổ cắm và bóng đèn sợi đốt trong Câu 54 (Trang 8)",
+          "imageCaption": "Sơ đồ mạch điện Câu 54 (Đề cương gốc — Trang 8)",
           "statements": [
             {
               "id": "s1",
               "label": "A",
               "text": "A. Nguồn điện xoay chiều một pha.",
               "isTrue": true,
-              "explanation": "Theo đáp án tham khảo từ sơ đồ trang 8 đề cương gốc: mạch cấp điện từ nguồn xoay chiều một pha gồm dây pha và dây trung tính (dự kiến: Đúng)."
+              "explanation": "Đúng. Sơ đồ trang 8 cấp điện từ nguồn xoay chiều một pha gồm dây pha (A) và dây trung tính (O)."
             },
             {
               "id": "s2",
               "label": "B",
               "text": "B. Công tắc ba cực.",
               "isTrue": false,
-              "explanation": "Theo đáp án tham khảo từ sơ đồ trang 8 đề cương gốc: mạch dùng công tắc hai cực thường, không có công tắc ba cực (dự kiến: Sai)."
+              "explanation": "Sai. Mạch dùng công tắc hai cực thường, không có công tắc ba cực."
             },
             {
               "id": "s3",
               "label": "C",
               "text": "C. Bóng đền huỳnh quang.",
               "isTrue": false,
-              "explanation": "Theo đáp án tham khảo từ sơ đồ trang 8 đề cương gốc: kí hiệu phụ tải chiếu sáng trong mạch là bóng đèn sợi đốt, không phải bóng đèn huỳnh quang (dự kiến: Sai)."
+              "explanation": "Sai. Kí hiệu phụ tải chiếu sáng trong mạch là bóng đèn sợi đốt, không phải bóng đèn huỳnh quang."
             },
             {
               "id": "s4",
               "label": "D",
               "text": "D. Bóng đèn sợi đốt.",
               "isTrue": true,
-              "explanation": "Theo đáp án tham khảo từ sơ đồ trang 8 đề cương gốc: mạch có kí hiệu bóng đèn sợi đốt (hình tròn gạch chéo chữ X) được điều khiển bởi công tắc (dự kiến: Đúng)."
+              "explanation": "Đúng. Mạch có kí hiệu bóng đèn sợi đốt (hình tròn gạch chéo chữ X) được điều khiển bởi công tắc."
             }
           ],
-          "explanation": "Theo sơ đồ ở trang 8 tài liệu gốc, mạch gồm nguồn xoay chiều một pha, cầu chì/thiết bị bảo vệ, ổ cắm, công tắc thường và bóng đèn sợi đốt (không có công tắc ba cực hay đèn huỳnh quang). Cần giáo viên đối chiếu hình in gốc để xác nhận."
+          "explanation": "Theo sơ đồ ở trang 8 tài liệu gốc, mạch gồm nguồn xoay chiều một pha, aptomat, ổ cắm, công tắc thường và bóng đèn sợi đốt (không có công tắc ba cực hay đèn huỳnh quang)."
         },
         {
           "id": "l9-cn-chk1-es1",
@@ -980,7 +999,9 @@
           "type": "essay",
           "isSample": false,
           "prompt": "Câu 3. Mạng điện trong nhà dùng bật tắt bóng đèn chiếu sáng và ổ cắm lấy điện có sơ đồ lắp đặt như trong hình bên.\nBiết:\n- Dây dẫn điện được chọn: đoạn từ nguồn đến bảng điện khoảng cách 8 m, loại 2 x 2,5 mm2, đoạn từ bảng điện đến bóng đèn khoảng cách 15 m, loại 2 x 1,5 mm2.\n- Thiết bị được chọn:\n+ 1 aptomat loại hai pha 20A,\n+ 1 ổ cắm điện loại đơn 20A,\n+ 1 công tắc loại 5A.\n- Ống luồn dây nhựa PVC được chọn: đoạn từ nguồn đến bảng điện loại 20 mm, đoạn từ bảng điện đến bóng đèn loại 16 mm.\nCho bảng giá tham khảo dưới đây:\nYêu cầu lập bảng tính toán chi phí lắp đặt mạng điện trên.",
-          "requiresTeacherConfirmation": true,
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-es3.png",
+          "imageAlt": "Sơ đồ lắp đặt mạng điện chiếu sáng và ổ cắm lấy điện trong Tự luận Câu 3 (Trang 8)",
+          "imageCaption": "Sơ đồ lắp đặt Câu 3 (Đề cương gốc — Trang 8)",
           "reviewNote": "Đề nêu các chiều dài dây và ống (8 m từ nguồn đến bảng điện, 15 m từ bảng điện đến đèn) nhưng không nêu rõ hao hụt hoặc phụ kiện đi kèm (cút nối, băng dính, bảng điện...). Bảng tính dưới đây bóc tách trực tiếp theo chiều dài đoạn dây đã cho; cần giáo viên xác nhận quy ước tính chiều dài ống luồn dây trước khi chốt tổng tiền.",
           "referenceTable": {
             "title": "Bảng giá tham khảo theo đề cương (Câu 3)",
@@ -1040,7 +1061,9 @@
           "type": "essay",
           "isSample": false,
           "prompt": "Câu 4. Mạng điện trong bếp dùng bật tắt bóng đèn chiếu sáng và ổ cắm lấy điện có sơ đồ lắp đặt như trong hình bên.\nBiết:\n- Dây dẫn điện được chọn: đoạn từ nguồn đến bảng điện khoảng cách 10 m loại 2 x 4,0 mm2, đoạn từ bảng điện đến bóng đèn khoảng cách 12 m loại 2 x 1,5 mm2.\n- Thiết bị được chọn:\n+ 1 aptomat loại một pha 25A,\n+ 1 aptomat loại một pha 10A\n+ 1 ổ cắm điện loại đơn 20A,\n+ 2 công tắc loại 6A.\n- Ống luồn dây nhựa PVC được chọn: đoạn từ nguồn đến bảng điện loại 20 mm, đoạn từ bảng điện đến bóng đèn loại 16 mm.\nCho bảng giá tham khảo dưới đây:\nYêu cầu lập bảng tính toán chi phí lắp đặt mạng điện trên",
-          "requiresTeacherConfirmation": true,
+          "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-es4.png",
+          "imageAlt": "Sơ đồ lắp đặt mạng điện trong bếp gồm 2 công tắc điều khiển 2 đèn Đ1, Đ2 và 1 ổ cắm OC trong Tự luận Câu 4 (Trang 9)",
+          "imageCaption": "Sơ đồ lắp đặt Câu 4 (Đề cương gốc — Trang 9)",
           "reviewNote": "Đề bài ghi nhận có 2 công tắc 6A nhưng chỉ nêu một khoảng cách đoạn bảng điện đến bóng đèn (12 m) và chưa nêu rõ hao hụt/phụ kiện. Bảng dưới đây tính trực tiếp theo đúng số đo đã cho trong đề; cần giáo viên xác nhận có nhân/tách thêm chiều dài dây, ống cho nhánh đèn thứ hai hay không.",
           "referenceTable": {
             "title": "Bảng giá tham khảo theo đề cương (Câu 4)",

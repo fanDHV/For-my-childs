@@ -236,6 +236,7 @@ export function QuizRunnerView({
 
       {currentQuestion.type === 'multiple_choice' ? (
         <MultipleChoiceQuestionCard
+          key={currentQuestion.id}
           question={currentQuestion}
           questionNumber={currentIndex + 1}
           selectedOptionId={answers.multipleChoice[currentQuestion.id]}
@@ -253,6 +254,7 @@ export function QuizRunnerView({
 
       {currentQuestion.type === 'true_false' ? (
         <TrueFalseQuestionCard
+          key={currentQuestion.id}
           question={currentQuestion}
           questionNumber={currentIndex + 1}
           selectedStatements={answers.trueFalse[currentQuestion.id] ?? {}}
@@ -264,6 +266,7 @@ export function QuizRunnerView({
 
       {currentQuestion.type === 'essay' ? (
         <EssayQuestionCard
+          key={currentQuestion.id}
           question={currentQuestion}
           questionNumber={currentIndex + 1}
           answerText={answers.essayText[currentQuestion.id] ?? ''}

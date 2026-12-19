@@ -324,16 +324,27 @@
           "type": "true_false",
           "isSample": false,
           "sectionLabel": "Trắc nghiệm đúng – sai",
-          "prompt": "Câu 1. Cho bảng số liệu: CƠ CẤU GRDP (GIÁ HIỆN HÀNH) CỦA VÙNG TRUNG DU VÀ MIỀN NÚI PHÍA BẮC GIAI ĐOẠN 2010 – 2024 (%) (Nguồn: Niên giám Thống kê các tỉnh năm 2011, 2016, 2024; Cục Thống kê năm 2025). • Năm: 2010 | 2015 | 2020 | 2024 • Nông nghiệp, lâm nghiệp và thủy sản: 22,0 | 19,3 | 18,1 | 15,6 • Công nghiệp và xây dựng: 27,8 | 34,4 | 37,6 | 40,0 • Dịch vụ: 37,3 | 35,9 | 35,1 | 36,3 • Thuế sản phẩm trừ trợ cấp sản phẩm: 12,9 | 10,4 | 9,2 | 8,1",
+          "prompt": "Câu 1. Cho bảng số liệu:",
+          "referenceTable": {
+            "title": "CƠ CẤU GRDP (GIÁ HIỆN HÀNH) CỦA VÙNG TRUNG DU VÀ MIỀN NÚI PHÍA BẮC GIAI ĐOẠN 2010 – 2024 (%)",
+            "headers": ["Năm", "2010", "2015", "2020", "2024"],
+            "rows": [
+              ["Nông nghiệp, lâm nghiệp và thủy sản", "22,0", "19,3", "18,1", "15,6"],
+              ["Công nghiệp và xây dựng", "27,8", "34,4", "37,6", "40,0"],
+              ["Dịch vụ", "37,3", "35,9", "35,1", "36,3"],
+              ["Thuế sản phẩm trừ trợ cấp sản phẩm", "12,9", "10,4", "9,2", "8,1"]
+            ],
+            "note": "(Nguồn: Niên giám Thống kê các tỉnh năm 2011, 2016,2024; Cục Thống kê năm 2025)."
+          },
           "requiresTeacherConfirmation": true,
-          "reviewNote": "Lưu ý kiểm tra từ tệp JSON: (1) Ý 1c phân biệt mức tăng tuyệt đối 12,2 điểm phần trăm với mức tăng 15% (đáp án JSON: Sai). (2) Ở ý 1a, JSON ghi đáp án tham khảo 'Đúng' kèm giải thích về sự thay đổi tỉ trọng, nhưng theo bảng số liệu thì ngành Dịch vụ giảm nhẹ từ 37,3% (2010) xuống 36,3% (2024). Cần giáo viên xác nhận trước khi chấm tự động.",
+          "reviewNote": "Đối chiếu đề cương gốc (trang 3): (1) Ý a phát biểu 'tăng tỉ trọng công nghiệp và xây dựng, dịch vụ' mâu thuẫn với bảng số liệu vì tỉ trọng ngành Dịch vụ thực tế giảm từ 37,3% (2010) xuống 36,3% (2024), tức giảm 1,0 điểm phần trăm (dù tăng lại so với 35,1% năm 2020); JSON hiện giữ nguyên isTrue: true theo tệp tham khảo cũ, đề xuất giáo viên kiểm tra để xác nhận là Sai. (2) Ý c: mức tăng tuyệt đối 40,0 - 27,8 = 12,2 điểm phần trăm (tăng tương đối ≈ 43,88%), không phải 15% (đáp án Sai). Giữ nguyên đáp án hiện tại cho đến khi giáo viên xác nhận.",
           "statements": [
             {
               "id": "s1",
               "label": "a",
               "text": "Sự chuyển dịch cơ cấu GRDP của vùng diễn ra theo hướng giảm tỉ trọng nông, lâm, thuỷ sản; tăng tỉ trọng công nghiệp và xây dựng, dịch vụ.",
               "isTrue": true,
-              "explanation": "Theo JSON tham khảo: Đúng — Tỉ trọng nông, lâm, thủy sản giảm từ 22,0% xuống 15,6%; công nghiệp và xây dựng tăng từ 27,8% lên 40,0%. Lưu ý số liệu Dịch vụ là 37,3% (2010) và 36,3% (2024), giảm 1,0 điểm phần trăm so với đầu kỳ dù tăng trở lại so với năm 2020."
+              "explanation": "Theo đáp án JSON hiện tại: Đúng — nhưng lưu ý đối chiếu bảng số liệu cho thấy Nông, lâm, thủy sản giảm từ 22,0% xuống 15,6% và Công nghiệp – xây dựng tăng từ 27,8% lên 40,0%, còn Dịch vụ giảm từ 37,3% (2010) xuống 36,3% (2024) (-1,0 điểm %). Đề xuất giáo viên xác nhận lại ý này là Sai."
             },
             {
               "id": "s2",
@@ -347,7 +358,7 @@
               "label": "c",
               "text": "Tỉ trọng ngành công nghiệp xây dựng năm 2024 so với năm 2010 tăng 15%.",
               "isTrue": false,
-              "explanation": "Sai. Tỉ trọng công nghiệp và xây dựng tăng 40,0 − 27,8 = 12,2 điểm phần trăm, không phải 15% (nếu tính tốc độ tăng tương đối thì khoảng 43,9%)."
+              "explanation": "Sai. Tỉ trọng công nghiệp và xây dựng tăng 40,0 − 27,8 = 12,2 điểm phần trăm, không phải 15% (nếu tính tốc độ tăng tương đối là (40,0 − 27,8) / 27,8 ≈ 43,88%)."
             },
             {
               "id": "s4",
@@ -357,23 +368,33 @@
               "explanation": "Đúng. Khi đề bài yêu cầu thể hiện sự chuyển dịch cơ cấu (%) của một tổng thể (100%) qua chuỗi thời gian nhiều năm (2010, 2015, 2020, 2024), biểu đồ miền là thích hợp nhất."
             }
           ],
-          "explanation": "Học sinh cần đối chiếu từng số liệu theo các mốc năm 2010, 2015, 2020, 2024 và phân biệt giữa điểm phần trăm với phần trăm tăng trưởng; lưu ý phần giải thích của ý 1a và 1c cần giáo viên đối chiếu thêm."
+          "explanation": "Học sinh cần đối chiếu từng số liệu theo các mốc năm 2010, 2015, 2020, 2024 và phân biệt giữa điểm phần trăm với phần trăm tăng trưởng; đặc biệt ý a cần giáo viên xác nhận lại do mâu thuẫn số liệu ngành Dịch vụ."
         },
         {
           "id": "l9-dl-chk1-tf2",
           "type": "true_false",
           "isSample": false,
           "sectionLabel": "Trắc nghiệm đúng – sai",
-          "prompt": "Câu 2. Cho bảng số liệu: MỘT SỐ CHỈ TIÊU VỀ CHẤT LƯỢNG CUỘC SỐNG Ở TRUNG DU MIỀN NÚI VÀ MIỀN NÚI BẮC BỘ NĂM 2010 VÀ NĂM 2024. • Năm: 2010 | 2021 | 2024 • Tỉ lệ hộ nghèo (%): 29,4 | 13,4 | 8,72 • Thu nhập bình quân đầu người/tháng theo giá hiện hành (triệu đồng): 0,9 | 2,8 | 3,7 • Tuổi thọ trung bình (năm): 70,0 | 71,2 | 72,0 • Tỉ lệ người lớn biết chữ (%): 88,3 | 90,6 | 90,8",
+          "prompt": "Câu 2. Cho bảng số liệu:",
+          "referenceTable": {
+            "title": "MỘT SỐ CHỈ TIÊU VỀ CHẤT LƯỢNG CUỘC SỐNG Ở TRUNG DU MIỀN NÚI VÀ MIỀN NÚI BẮC BỘ NĂM 2010 VÀ NĂM 2024.",
+            "headers": ["Năm", "2010", "2021", "2024"],
+            "rows": [
+              ["Tỉ lệ hộ nghèo (%)", "29,4", "13,4", "8,72"],
+              ["Thu nhập bình quân đầu người/tháng theo giá hiện hành (triệu đồng)", "0,9", "2,8", "3,7"],
+              ["Tuổi thọ trung bình (năm)", "70,0", "71,2", "72,0"],
+              ["Tỉ lệ người lớn biết chữ (%)", "88,3", "90,6", "90,8"]
+            ]
+          },
           "requiresTeacherConfirmation": true,
-          "reviewNote": "Lưu ý kiểm tra từ tệp JSON: Trong đề gốc, ý 2a và ý 2c ghi mốc năm là 2021 trong khi các giá trị 8,72% và 72,0 năm thuộc cột năm 2024 trong bảng; đồng thời mức giảm hộ nghèo từ 29,4% xuống 8,72% là 20,68 điểm phần trăm (không phải 21,7%). Cần giáo viên kiểm tra lại bản đề cương gốc trước khi chấm tự động.",
+          "reviewNote": "Đối chiếu đề cương gốc (trang 3–4): (1) Tiêu đề bảng trong đề gốc viết 'TRUNG DU MIỀN NÚI VÀ MIỀN NÚI BẮC BỘ NĂM 2010 VÀ NĂM 2024.' (lặp 'MIỀN NÚI' và thiếu năm 2021 dù có cột 2021). (2) Ý a ghi '8,72%/2021 giảm 21,7%' — thực tế 8,72% là số liệu năm 2024 (năm 2021 là 13,4%) và mức giảm 29,4 − 8,72 = 20,68 điểm phần trăm (hoặc tính đến năm 2021 giảm 16,0 điểm phần trăm). (3) Ý c ghi '72,0 năm (2021)' — thực tế 72,0 năm là số liệu năm 2024 (năm 2021 là 71,2 năm). Giữ nguyên nguyên văn đề và đáp án hiện tại (a: Sai, b: Đúng, c: Sai, d: Đúng) cho đến khi giáo viên xác nhận.",
           "statements": [
             {
               "id": "s1",
               "label": "a",
               "text": "Tỉ lệ hộ nghèo giảm nhanh từ 29,4%/2010 giảm còn 8,72%/2021 giảm 21,7%",
               "isTrue": false,
-              "explanation": "Sai. Trong bảng số liệu, giá trị 8,72% là của năm 2024 (năm 2021 là 13,4%), và mức giảm từ 29,4% xuống 8,72% là 20,68 điểm phần trăm, không phải 21,7%."
+              "explanation": "Sai. Trong bảng số liệu, giá trị 8,72% là của năm 2024 (năm 2021 là 13,4%), và mức giảm từ 29,4% xuống 8,72% là 20,68 điểm phần trăm (nếu tính đến 2021 là 16,0 điểm phần trăm), không phải 21,7%."
             },
             {
               "id": "s2",
@@ -397,7 +418,7 @@
               "explanation": "Đúng. Cả bốn chỉ tiêu trong bảng đều chuyển biến tích cực: hộ nghèo giảm mạnh, thu nhập, tuổi thọ trung bình và tỉ lệ người lớn biết chữ đều tăng."
             }
           ],
-          "explanation": "Khi đọc bảng số liệu, cần kiểm tra đúng cột năm tương ứng (2010, 2021, 2024) và phép trừ chính xác. Ý 2a và 2c được đánh dấu trong JSON để giáo viên kiểm tra đối chiếu lỗi ghi năm trong đề gốc."
+          "explanation": "Khi đọc bảng số liệu, cần kiểm tra đúng cột năm tương ứng (2010, 2021, 2024) và phép trừ chính xác. Ý a và c có sai lệch mốc năm/số liệu so với bảng nên đang chờ giáo viên xác nhận."
         },
         {
           "id": "l9-dl-chk1-es1",
@@ -422,15 +443,15 @@
           "sectionLabel": "Tự luận",
           "prompt": "Câu 2. Nêu tình hình phát triển và phân bố của ngành viễn thông.",
           "requiresTeacherConfirmation": true,
-          "reviewNote": "Tài liệu đề cương không cung cấp số liệu hoặc danh sách địa bàn cụ thể cho câu này; câu trả lời tham khảo ở mức khái quát. Cần giáo viên đối chiếu số liệu, doanh nghiệp và địa bàn theo SGK/bài giảng sử dụng trên lớp; hệ thống không chấm tự động.",
+          "reviewNote": "Đề cương gốc (trang 4) không kèm đáp án, số liệu hoặc tên doanh nghiệp/địa bàn cụ thể cho câu này. Câu trả lời tham khảo hiện tại được tổng hợp ở mức khái quát; cần giáo viên đối chiếu và xác nhận mức độ chi tiết theo SGK và bài giảng trên lớp trước khi chấm chính thức.",
           "sampleAnswer": "- Tình hình phát triển: Ngành viễn thông nước ta phát triển nhanh, đẩy mạnh hiện đại hóa hạ tầng và chuyển đổi số; mở rộng mạng thông tin di động, internet băng rộng, cáp quang và các dịch vụ số; tăng cường ứng dụng công nghệ mới như 4G/5G, Internet vạn vật (IoT), dữ liệu lớn (Big Data) và trí tuệ nhân tạo (AI).\n- Tình hình phân bố: Mạng lưới viễn thông được mở rộng trên phạm vi cả nước, phủ sóng tới hầu hết khu dân cư; các dịch vụ và hạ tầng hiện đại tập trung mật độ cao tại các đô thị lớn, trung tâm kinh tế và khu công nghiệp có nhu cầu lớn, đồng thời tiếp tục mở rộng đến vùng sâu, vùng xa, biên giới và hải đảo.",
           "keyPoints": [
             "Tốc độ phát triển nhanh, chú trọng hiện đại hóa hạ tầng (cáp quang, băng rộng, di động) và chuyển đổi số.",
             "Ứng dụng công nghệ mới: 4G/5G, IoT, Big Data, trí tuệ nhân tạo (AI).",
             "Phân bố rộng khắp toàn quốc, tập trung mật độ cao ở đô thị, trung tâm kinh tế, khu công nghiệp và mở rộng ra vùng sâu, vùng xa, biên giới, hải đảo.",
-            "Bổ sung số liệu/ví dụ doanh nghiệp hoặc địa bàn cụ thể theo SGK đang học trên lớp."
+            "Bổ sung số liệu hoặc ví dụ cụ thể theo SGK đang học trên lớp (nếu giáo viên yêu cầu)."
           ],
-          "explanation": "Trình bày rõ hai vế: (1) tình hình phát triển (hạ tầng, công nghệ số) và (2) tình hình phân bố (rộng khắp cả nước, tập trung ở đô thị/trung tâm kinh tế và mở rộng ra vùng khó khăn). Không tự động chấm cứng do chưa có thang điểm và số liệu cụ thể trong đề cương."
+          "explanation": "Trình bày rõ hai vế: (1) tình hình phát triển (hạ tầng, công nghệ số) và (2) tình hình phân bố (rộng khắp cả nước, tập trung ở đô thị/trung tâm kinh tế và mở rộng ra vùng khó khăn). Đang chờ giáo viên xác nhận chuẩn đáp án và thang điểm."
         },
         {
           "id": "l9-dl-chk1-es3",
@@ -439,15 +460,15 @@
           "sectionLabel": "Tự luận",
           "prompt": "Câu 3. Kể tên các tỉnh của Trung du miền núi phía Bắc tính đến năm 2026. Nêu ý nghĩa của vị trí địa lí tới sự phát triển kinh tế của vùng.",
           "requiresTeacherConfirmation": true,
-          "reviewNote": "Danh sách 9 tỉnh (Lạng Sơn, Cao Bằng, Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Sơn La, Lai Châu, Điện Biên) được cập nhật theo phân vùng sau sắp xếp đơn vị hành chính năm 2025–2026 (Nghị quyết 252/2025/QH15). Cần giáo viên xác nhận cách dùng trong đề cương/SGK của trường vì tài liệu gốc không nêu danh sách tỉnh; hệ thống không chấm tự động.",
-          "sampleAnswer": "1. Các tỉnh của vùng Trung du và miền núi phía Bắc (cập nhật theo phân vùng sau sắp xếp đơn vị hành chính năm 2025–2026, Nghị quyết 252/2025/QH15) gồm 9 tỉnh: Lạng Sơn, Cao Bằng, Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Sơn La, Lai Châu và Điện Biên.\n2. Ý nghĩa của vị trí địa lí đối với sự phát triển kinh tế của vùng:\n- Vùng nằm ở phía bắc và tây bắc nước ta, tiếp giáp với Trung Quốc và Lào, đồng thời giáp Đồng bằng sông Hồng và Bắc Trung Bộ.\n- Tạo điều kiện thuận lợi cho giao lưu kinh tế trong nước và quốc tế, phát triển kinh tế cửa khẩu và các hành lang giao thông.\n- Đóng vai trò cầu nối giữa khu vực miền núi phía Bắc với các trung tâm kinh tế lớn (đặc biệt là Đồng bằng sông Hồng và vùng Thủ đô), đồng thời có ý nghĩa chiến lược quan trọng về quốc phòng, an ninh và bảo vệ biên giới.",
+          "reviewNote": "Đề cương gốc (trang 4) hỏi danh sách các tỉnh 'tính đến năm 2026' nhưng không có đáp án kèm theo. Cần giáo viên xác nhận rõ quy ước chấm theo một trong hai phạm vi: (A) Theo ranh giới hành chính cập nhật sau sắp xếp năm 2025–2026 (tạm tham chiếu danh sách 9 tỉnh gồm Lạng Sơn, Cao Bằng, Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Sơn La, Lai Châu, Điện Biên — cần đối chiếu tài liệu của trường), hoặc (B) Theo danh sách 14 tỉnh trong SGK GDPT 2018 trước sáp nhập (Hà Giang, Cao Bằng, Bắc Kạn, Tuyên Quang, Lào Cai, Yên Bái, Thái Nguyên, Lạng Sơn, Bắc Giang, Phú Thọ, Điện Biên, Lai Châu, Sơn La, Hòa Bình). Chưa khóa một phương án làm đáp án duy nhất khi giáo viên chưa xác nhận.",
+          "sampleAnswer": "1. Kể tên các tỉnh của vùng Trung du và miền núi phía Bắc (chờ giáo viên xác nhận phạm vi áp dụng):\n- Phương án A (Cập nhật ranh giới hành chính tính đến năm 2026 — tạm tham chiếu theo phương án sắp xếp mới, chờ GV xác nhận theo tài liệu của trường): Lạng Sơn, Cao Bằng, Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Sơn La, Lai Châu và Điện Biên (9 tỉnh).\n- Phương án B (Theo SGK Địa lí 9 GDPT 2018 trước sáp nhập — 14 tỉnh): Hà Giang, Cao Bằng, Bắc Kạn, Tuyên Quang, Lào Cai, Yên Bái, Thái Nguyên, Lạng Sơn, Bắc Giang, Phú Thọ, Điện Biên, Lai Châu, Sơn La và Hòa Bình.\n2. Ý nghĩa của vị trí địa lí đối với sự phát triển kinh tế của vùng:\n- Vùng nằm ở phía bắc và tây bắc nước ta, tiếp giáp với Trung Quốc và Lào, đồng thời giáp Đồng bằng sông Hồng và Bắc Trung Bộ.\n- Tạo điều kiện thuận lợi cho giao lưu kinh tế trong nước và quốc tế, phát triển kinh tế cửa khẩu và các hành lang giao thông – kinh tế.\n- Đóng vai trò cầu nối giữa khu vực miền núi phía Bắc với các trung tâm kinh tế lớn (đặc biệt là Đồng bằng sông Hồng và vùng Thủ đô), đồng thời có ý nghĩa chiến lược quan trọng về quốc phòng, an ninh và bảo vệ chủ quyền biên giới.",
           "keyPoints": [
-            "Kể tên các tỉnh thuộc vùng Trung du và miền núi phía Bắc (9 tỉnh cập nhật đến năm 2026: Lạng Sơn, Cao Bằng, Thái Nguyên, Tuyên Quang, Phú Thọ, Lào Cai, Sơn La, Lai Châu, Điện Biên — xác nhận theo quy ước SGK/trường).",
+            "Liệt kê đầy đủ các tỉnh thuộc vùng Trung du và miền núi phía Bắc theo đúng phạm vi giáo viên quy ước (Phương án A: cập nhật 2026 theo tài liệu trường/địa phương; hoặc Phương án B: 14 tỉnh theo SGK trước sáp nhập).",
             "Nêu đúng vị trí tiếp giáp: giáp Trung Quốc, Lào, Đồng bằng sông Hồng và Bắc Trung Bộ.",
-            "Phân tích ý nghĩa kinh tế: giao lưu kinh tế trong và ngoài nước, phát triển kinh tế cửa khẩu, hành lang kinh tế.",
+            "Phân tích ý nghĩa kinh tế: giao lưu kinh tế trong nước và quốc tế, phát triển kinh tế cửa khẩu, hành lang kinh tế.",
             "Vai trò cầu nối liên kết vùng và ý nghĩa chiến lược về quốc phòng, an ninh biên giới."
           ],
-          "explanation": "Câu hỏi gồm 2 yêu cầu rõ ràng: liệt kê các tỉnh trong vùng (cần đối chiếu xác nhận với danh sách tỉnh đang giảng dạy tại trường) và phân tích ý nghĩa vị trí địa lí đối với phát triển kinh tế – giao lưu vùng và quốc phòng an ninh."
+          "explanation": "Câu hỏi gồm 2 ý: (1) liệt kê các tỉnh của vùng (cần giáo viên xác nhận dùng ranh giới 2026 sau sắp xếp hành chính hay danh sách 14 tỉnh trước sáp nhập trong SGK) và (2) phân tích ý nghĩa vị trí địa lí đối với phát triển kinh tế – giao lưu vùng và quốc phòng, an ninh."
         }
       ]
     }

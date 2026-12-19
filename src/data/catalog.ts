@@ -1,5 +1,6 @@
 import {
   GradeInfo,
+  QuizUnit,
   SubjectId,
   SubjectInfo,
   TermId,
@@ -106,6 +107,36 @@ export const TERM_PRESETS: Record<TermId, TermInfo> = {
     order: 4,
   },
 };
+
+export type TermAccessStatus = 'ENABLED' | 'LOCKED';
+
+/**
+ * Cấu hình trạng thái mở/khóa theo từng học kỳ cho toàn bộ website.
+ * Để mở lại một học kỳ khác trong tương lai, chỉ cần đổi 'LOCKED' thành 'ENABLED'.
+ */
+export const TERM_STATUS_CONFIG: Record<TermId, TermAccessStatus> = {
+  'giua-hk1': 'LOCKED',
+  'cuoi-hk1': 'ENABLED',
+  'giua-hk2': 'LOCKED',
+  'cuoi-hk2': 'LOCKED',
+};
+
+export const ALLOW_SAMPLE_PACKS = false;
+
+export function isTermEnabled(termId: TermId): boolean {
+  return TERM_STATUS_CONFIG[termId] === 'ENABLED';
+}
+
+export function isUnitAvailableToStudent(
+  unit: Pick<QuizUnit, 'termId' | 'isSamplePack' | 'questions'>
+): boolean {
+  return Boolean(
+    isTermEnabled(unit.termId) &&
+      (ALLOW_SAMPLE_PACKS || !unit.isSamplePack) &&
+      Array.isArray(unit.questions) &&
+      unit.questions.length > 0
+  );
+}
 
 export const HERO_IMAGE_URL = '/src/assets/images/hero_knowledge_garden_1796829845698.jpg';
 

@@ -339,17 +339,15 @@
           "type": "multiple_choice",
           "isSample": false,
           "sectionLabel": "Trắc nghiệm",
-          "prompt": "Câu 16. Máy tính của em đang làm việc với một tệp trên thẻ nhớ. Em hãy sắp xếp lại thứ tự các thao tác sau để tắt máy tính an toàn, không làm mất dữ liệu:\n1. Chọn nút lệnh Shutdown (turn off) để tắt máy tính.\n2. Đóng tệp đang mở trên thẻ nhớ.\n3. Chọn “Safe To Remove Hardware” để ngắt kết nối với thẻ nhớ.\n4. Lưu lại nội dung của tệp.\nCác phương án thứ tự trong bản scan cần đối chiếu lại do ảnh chụp bị khuất một phần.",
+          "prompt": "Câu 16. Máy tính của em đang làm việc với một tệp trên thẻ nhớ. Em hãy sắp xếp lại thứ tự các thao tác sau để tắt máy tính an toàn, không làm mất dữ liệu:\n1. Chọn nút lệnh Shutdown (turn off) để tắt máy tính.\n2. Đóng tệp đang mở trên thẻ nhớ.\n3. Chọn “Safe To Remove Hardware” để ngắt kết nối với thẻ nhớ.\n4. Lưu lại nội dung của tệp.",
           "options": [
-            { "id": "a", "label": "A", "text": "Phương án A (bị khuất ở mép ảnh scan — đối chiếu đề gốc)." },
-            { "id": "b", "label": "B", "text": "Phương án B (bị khuất ở mép ảnh scan — đối chiếu đề gốc)." },
-            { "id": "c", "label": "C", "text": "Phương án C (bị khuất ở mép ảnh scan — đối chiếu đề gốc)." },
-            { "id": "d", "label": "D", "text": "Phương án D (bị khuất ở mép ảnh scan — đối chiếu đề gốc)." }
+            { "id": "a", "label": "A", "text": "1-2-3-4" },
+            { "id": "b", "label": "B", "text": "4-2-3-1" },
+            { "id": "c", "label": "C", "text": "4-3-2-1" },
+            { "id": "d", "label": "D", "text": "2-3-4-1" }
           ],
-          "correctOptionId": null,
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "MC16: Đáp án tham khảo chưa gán chữ cái A–D và không chấm tự động vì phần lựa chọn A–D bị khuất ở mép ảnh scan; cần giáo viên đối chiếu đề gốc.",
-          "explanation": "Thứ tự hợp lí về thao tác là: (4) Lưu lại nội dung của tệp → (2) Đóng tệp đang mở trên thẻ nhớ → (3) Chọn “Safe To Remove Hardware” để ngắt kết nối với thẻ nhớ an toàn → (1) Chọn nút lệnh Shutdown (turn off) để tắt máy tính. Cần kiểm tra lại các phương án A–D trên đề gốc vì ảnh scan bị khuất."
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B (4-2-3-1). Lưu tệp → Đóng tệp → Ngắt kết nối thẻ nhớ an toàn → Tắt máy tính."
         },
         {
           "id": "l7-th-chk1-mc17",
@@ -379,9 +377,8 @@
             { "id": "d", "label": "D", "text": "=(C10+D10):2." }
           ],
           "correctOptionId": "c",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "MC18: Tham chiếu tương đối đổi từ hàng 4 sang hàng 10 thành =C10+D10/2 (C); tuy nhiên trên bản scan phương án B =(C10+D10/2) và C =C10+D10/2 có giá trị tính tương đương/có vẻ trùng nội dung. Hệ thống không chấm tự động cho tới khi giáo viên xác nhận.",
-          "explanation": "Đáp án tham khảo: C (=C10+D10/2). Khi sao chép công thức từ ô E4 xuống ô E10, địa chỉ tương đối tăng từ hàng 4 lên hàng 10 nên =C4+D4/2 thành =C10+D10/2. Lưu ý phương án B và C trong bản scan có vẻ trùng/tương đương nội dung nên cần giáo viên kiểm tra lại đề gốc."
+          "reviewNote": "Lưu ý trình bày đề gốc: Phương án B trong bản scan có lỗi trình bày thiếu/lệch dấu ngoặc (ghi =(C10+D10/2 trong bản ảnh gốc). Không sửa nội dung đề gốc; đáp án C (=C10+D10/2) là đáp án đúng.",
+          "explanation": "Đáp án đúng là C (=C10+D10/2). Khi sao chép công thức từ E4 xuống E10, các tham chiếu tương đối C4, D4 được điều chỉnh thành C10, D10."
         },
         {
           "id": "l7-th-chk1-mc19",
@@ -575,10 +572,10 @@
             { "id": "c", "label": "C", "text": "3" },
             { "id": "d", "label": "D", "text": "4." }
           ],
-          "correctOptionId": "b",
+          "correctOptionId": null,
           "requiresTeacherConfirmation": true,
-          "reviewNote": "MC31: JSON tạm ghi B (2) nhưng giải thích ghi thông thường nhập dữ liệu gồm 3 thao tác (chọn ô, nhập dữ liệu, nhấn Enter — có thể là C). Cần giáo viên xác nhận theo cách đếm trong SGK nên hệ thống không chấm tự động.",
-          "explanation": "Đáp án tham khảo tạm thời trong JSON: B (2), tuy nhiên thông thường nhập dữ liệu gồm chọn ô, nhập dữ liệu, rồi nhấn Enter (3 thao tác — tương ứng C). Cần giáo viên xác nhận lại theo cách trình bày trong SGK đang học."
+          "reviewNote": "MC31: Chờ giáo viên xác nhận đáp án đúng (chưa điền đáp án chính thức; hệ thống không đưa vào bài luyện tập chính thức).",
+          "explanation": "Câu hỏi đang chờ giáo viên xác nhận đáp án đúng theo quy ước số bước nhập dữ liệu trong SGK đang sử dụng."
         },
         {
           "id": "l7-th-chk1-mc32",
@@ -623,7 +620,7 @@
             { "id": "d", "label": "D", "text": "Dấu “*” và “/”." }
           ],
           "correctOptionId": "d",
-          "reviewNote": "MC34: Phương án A và C trên bản scan in giống nhau; đáp án đúng về kiến thức là dấu * và / (phương án D).",
+          "reviewNote": "Lưu ý bản đề cương gốc: Phương án A và C in trùng nhau (Dấu “*” và “:”). Phương án D (Dấu “*” và “/”) là đáp án chính xác trong phần mềm bảng tính.",
           "explanation": "Đáp án đúng là D. Trong Excel/phần mềm bảng tính, phép nhân dùng dấu * và phép chia dùng dấu /."
         },
         {
@@ -666,12 +663,10 @@
             { "id": "a", "label": "A", "text": "=(5^2+10)*5" },
             { "id": "b", "label": "B", "text": "=(25-10):3*7" },
             { "id": "c", "label": "C", "text": "=22+16:3" },
-            { "id": "d", "label": "D", "text": "=(13+23)^3*5." }
+            { "id": "d", "label": "D", "text": "=(13+2^3)/3 × 5" }
           ],
-          "correctOptionId": null,
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "MC37: Cả phương án A =(5^2+10)*5 và phương án D =(13+23)^3*5 đều đúng cú pháp công thức Excel (có khả năng có hai đáp án đúng trên bản scan); hệ thống không chấm tự động cho tới khi giáo viên chỉnh/xác nhận.",
-          "explanation": "Chưa xác định một đáp án duy nhất để tự động chấm: theo nội dung trên bản scan, cả A =(5^2+10)*5 và D =(13+23)^3*5 đều là cú pháp công thức Excel hợp lệ; còn B và C sai vì dùng dấu : thay cho phép chia /. Giáo viên sẽ xác nhận phương án đúng trên đề gốc."
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A (=(5^2+10)*5). Trong Excel, phép nhân dùng dấu *, phép chia dùng dấu /, phép lũy thừa dùng dấu ^. Phương án B và C sai vì dùng dấu : thay cho /; phương án D sai vì dùng dấu × thay cho *."
         },
         {
           "id": "l7-th-chk1-mc38",
@@ -700,10 +695,10 @@
             { "id": "c", "label": "C", "text": "3" },
             { "id": "d", "label": "D", "text": "4." }
           ],
-          "correctOptionId": "b",
+          "correctOptionId": null,
           "requiresTeacherConfirmation": true,
-          "reviewNote": "MC39: Đáp án tham khảo B (2 kiểu: dữ liệu số và dữ liệu văn bản) dựa trên cách phân loại cơ bản thường học ở lớp 7; tuy nhiên một số tài liệu/SGK tách thêm kiểu ngày tháng hoặc công thức nên cần giáo viên xác nhận theo SGK đang dùng.",
-          "explanation": "Đáp án tham khảo: B (2). Theo nội dung cơ bản thường học ở lớp 7, dữ liệu trong bảng tính gồm dữ liệu số và dữ liệu văn bản. Cần đối chiếu lại cách phân loại trong SGK đang dùng để giáo viên xác nhận."
+          "reviewNote": "MC39: Chờ giáo viên xác nhận đáp án đúng (chưa điền đáp án chính thức; hệ thống không đưa vào bài luyện tập chính thức).",
+          "explanation": "Câu hỏi đang chờ giáo viên xác nhận đáp án đúng theo cách phân loại các kiểu dữ liệu trong SGK đang sử dụng."
         },
         {
           "id": "l7-th-chk1-mc40",
@@ -867,10 +862,9 @@
             { "id": "c", "label": "C", "text": "Dấu chấm, dấu chấm phẩy." },
             { "id": "d", "label": "D", "text": "Dấu chấm, dấu ngoặc đơn." }
           ],
-          "correctOptionId": null,
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "MC50: Dấu phân cách tham số hàm phụ thuộc thiết lập vùng của phần mềm (Excel thường dùng dấu phẩy ',' hoặc chấm phẩy ';'); bản scan chưa đủ rõ và cần đối chiếu thiết lập/SGK nên hệ thống không chấm tự động.",
-          "explanation": "Chưa tự động chấm: dấu phân cách tham số hàm phụ thuộc thiết lập vùng của phần mềm; Excel thường dùng dấu phẩy (,) hoặc dấu chấm phẩy (;) tùy cấu hình. Cần đối chiếu phiên bản/thiết lập trên máy và đáp án dự kiến của giáo viên."
+          "correctOptionId": "b",
+          "reviewNote": "Đã chuẩn hóa đáp án B vì đây là phương án duy nhất gồm cả hai dấu ngăn cách tham số hợp lệ trong phần mềm bảng tính (dấu phẩy ',' theo chuẩn Mỹ/Anh hoặc dấu chấm phẩy ';' theo chuẩn Việt Nam/châu Âu).",
+          "explanation": "Đáp án đúng là B. Tùy theo thiết lập vùng (Regional Settings) của hệ điều hành và phần mềm bảng tính Excel, các tham số trong hàm được ngăn cách nhau bằng dấu phẩy (,) hoặc dấu chấm phẩy (;)."
         },
         {
           "id": "l7-th-chk1-es1",

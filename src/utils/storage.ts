@@ -1,3 +1,4 @@
+import { getUnitById } from '../data/quizRegistry';
 import { GradeId, QuizAttemptRecord, SubjectId } from '../types/quiz';
 
 const STORAGE_KEY = 'vuon_tri_thuc_attempts_v1';
@@ -51,7 +52,12 @@ export function getCompletedUnitIdsForGradeAndSubject(
 ): Set<string> {
   return new Set(
     attempts
-      .filter((a) => a.gradeId === gradeId && a.subjectId === subjectId)
+      .filter(
+        (a) =>
+          a.gradeId === gradeId &&
+          a.subjectId === subjectId &&
+          Boolean(getUnitById(a.unitId))
+      )
       .map((a) => a.unitId)
   );
 }
@@ -61,6 +67,8 @@ export function getCompletedUnitCountForGrade(
   gradeId: GradeId
 ): number {
   return new Set(
-    attempts.filter((a) => a.gradeId === gradeId).map((a) => a.unitId)
+    attempts
+      .filter((a) => a.gradeId === gradeId && Boolean(getUnitById(a.unitId)))
+      .map((a) => a.unitId)
   ).size;
 }

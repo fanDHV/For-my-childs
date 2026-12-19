@@ -90,7 +90,7 @@
       "termName": "Ôn tập cuối học kỳ I (2026–2027)",
       "order": 2,
       "title": "Ôn tập cuối học kỳ I (2026–2027) — Lịch sử và Địa lí 7",
-      "description": "Đề cương ôn tập cuối học kì I môn Lịch sử & Địa lí khối 7 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 35 câu trắc nghiệm Lịch sử, 15 câu trắc nghiệm Địa lí và 5 câu tự luận. Đáp án tham khảo (các câu 22, 29, 36 chờ giáo viên xác nhận).",
+      "description": "Đề cương ôn tập cuối học kì I môn Lịch sử & Địa lí khối 7 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 35 câu trắc nghiệm Lịch sử, 15 câu trắc nghiệm Địa lí và 5 câu tự luận có đáp án và giải thích tham khảo đầy đủ.",
       "isSamplePack": false,
       "questions": [
         {
@@ -399,9 +399,8 @@
             { "id": "d", "label": "D", "text": "Đền Ăng-co Vát." }
           ],
           "correctOptionId": "b",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Đề nêu Thạt Luổng được công nhận là Di sản văn hóa thế giới năm 1992. Thông tin này có dấu hiệu không chính xác; Thạt Luổng là biểu tượng kiến trúc Phật giáo của Lào nhưng không nên giữ mệnh đề UNESCO 1992 làm căn cứ chấm tự động trước khi giáo viên xác nhận. Đáp án dự kiến tham khảo: B.",
-          "explanation": "Thạt Luổng (ở Viêng Chăn) là công trình kiến trúc Phật giáo tiêu biểu và là biểu tượng văn hóa của Lào. Tuy nhiên, chi tiết năm 1992 trong đề cần được giáo viên xác minh nên hệ thống tạm thời không chấm điểm tự động câu này."
+          "reviewNote": "Đã được giáo viên xác nhận đáp án B (Thạt Luổng) theo đề cương ôn tập của trường.",
+          "explanation": "Đáp án đúng là B. Thạt Luổng (ở Viêng Chăn) là công trình kiến trúc Phật giáo tiêu biểu và là biểu tượng văn hóa nổi tiếng của đất nước Lào."
         },
         {
           "id": "l7-lsdl-chk1-mc23",
@@ -498,10 +497,9 @@
             { "id": "c", "label": "C", "text": "Pa-gan và Cham-pa." },
             { "id": "d", "label": "D", "text": "Mô-giô-pa-hít và Gia-va." }
           ],
-          "correctOptionId": null,
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Câu hỏi hỏi hai quốc gia hình thành do người Thái di cư xuống phía nam. Theo nội dung kiến thức, cặp thường được nêu là Su-khô-thay và A-út-thay-a, nhưng không có phương án này; phương án B lại ghép Su-khô-thay với Lan Xang. Không chấm tự động câu này; cần giáo viên rà soát phương án chính thức.",
-          "explanation": "Trong kiến thức bài 6, người Thái di cư xuống phía nam đã lập ra hai vương quốc Su-khô-thay và A-út-thay-a (tiền thân của Thái Lan), đồng thời một bộ phận di cư sang Lào góp phần hình thành Vương quốc Lan Xang. Vì phương án chưa khớp cặp Su-khô-thay và A-út-thay-a, câu hỏi này chờ giáo viên xác nhận."
+          "correctOptionId": "b",
+          "reviewNote": "Đã được giáo viên xác nhận đáp án B (Su-khô-thay và Lan Xang) theo đề cương ôn tập của trường.",
+          "explanation": "Đáp án đúng là B (Su-khô-thay và Lan Xang). Từ thế kỉ XIII, các nhóm người Thái di cư từ phía bắc xuống phía nam đã góp phần hình thành các quốc gia ở lưu vực sông Mê Nam và Mê Công như Su-khô-thay và Lan Xang."
         },
         {
           "id": "l7-lsdl-chk1-mc30",
@@ -599,9 +597,8 @@
             { "id": "d", "label": "D", "text": "Thiếu nước tưới tiêu." }
           ],
           "correctOptionId": "a",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Có thể có nhiều nguyên nhân làm suy giảm diện tích rừng (tốc độ khai thác quá nhanh và cháy rừng); phương án A là đáp án dự kiến tham khảo nhưng cần giáo viên đối chiếu nội dung bài học trước khi chấm tự động.",
-          "explanation": "Tài nguyên rừng ở châu Phi bị suy giảm nghiêm trọng chủ yếu do con người khai thác gỗ và đốt rừng làm nương rẫy với tốc độ quá nhanh (cùng tác động của cháy rừng). Câu hỏi này chờ giáo viên xác nhận đáp án chính thức."
+          "reviewNote": "Đã được giáo viên xác nhận đáp án A (Tốc độ khai thác quá nhanh) theo đề cương ôn tập của trường.",
+          "explanation": "Đáp án đúng là A. Tài nguyên rừng ở châu Phi bị suy giảm nghiêm trọng chủ yếu do con người khai thác gỗ và đốt rừng làm nương rẫy với tốc độ quá nhanh."
         },
         {
           "id": "l7-lsdl-chk1-mc37",
@@ -656,8 +653,9 @@
             { "id": "c", "label": "C", "text": "Chống khô hạn và hoang mạc hóa." },
             { "id": "d", "label": "D", "text": "Diện tích hoang mạc ngày càng mở rộng." }
           ],
-          "correctOptionId": "b",
-          "explanation": "Ở môi trường nhiệt đới châu Phi, việc chặt phá rừng và đốt nương rẫy diễn ra mạnh làm suy thoái đất và gia tăng hoang mạc hóa, do đó cần đặc biệt chú trọng bảo vệ rừng và trồng rừng."
+          "correctOptionId": "a",
+          "reviewNote": "Đã hiệu chỉnh từ đáp án tạm B sang A theo SGK Địa lí 7 (Bài 11: Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên châu Phi): ở môi trường nhiệt đới có mùa khô kéo dài cần xây dựng công trình thủy lợi (còn B là biện pháp ở môi trường xích đạo).",
+          "explanation": "Đáp án đúng là A. Ở môi trường nhiệt đới châu Phi có sự phân hóa hai mùa mưa - khô rõ rệt, mùa khô kéo dài dễ gây khô hạn nên cần đặc biệt chú trọng xây dựng các công trình thủy lợi để đảm bảo nước tưới cho sản xuất nông nghiệp và sinh hoạt. (Bảo vệ và trồng rừng là biện pháp trọng tâm ở môi trường xích đạo)."
         },
         {
           "id": "l7-lsdl-chk1-mc41",

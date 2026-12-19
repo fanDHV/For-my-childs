@@ -90,7 +90,7 @@
       "termName": "Ôn tập cuối học kỳ I (2026–2027)",
       "order": 2,
       "title": "Ôn tập cuối học kỳ I (2026–2027) — Công nghệ 7",
-      "description": "Đề cương ôn tập cuối học kì I môn Công nghệ 7 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 30 câu trắc nghiệm, 16 nhận định đúng/sai và 4 câu tự luận. Đáp án tham khảo (câu 17 chờ giáo viên xác nhận).",
+      "description": "Đề cương ôn tập cuối học kì I môn Công nghệ 7 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 30 câu trắc nghiệm, 16 nhận định đúng/sai và 4 câu tự luận có đáp án và giải thích tham khảo đầy đủ.",
       "isSamplePack": false,
       "questions": [
         {
@@ -329,10 +329,9 @@
             { "id": "c", "label": "C", "text": "Chăn thả gia súc." },
             { "id": "d", "label": "D", "text": "Phòng chống cháy rừng." }
           ],
-          "correctOptionId": null,
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "A (Làm hàng rào bảo vệ) và D (Phòng chống cháy rừng) đều có thể được xem là công việc bảo vệ rừng. Cần giáo viên xác nhận đáp án dự kiến; không chấm tự động câu này cho đến khi xác nhận.",
-          "explanation": "Trong sách giáo khoa Công nghệ 7, các công việc chăm sóc rừng sau khi trồng gồm: làm hàng rào bảo vệ, phát quang, làm cỏ, xới đất, vun gốc, bón phân, tỉa và dặm cây. Tuy nhiên, cả A và D đều mang ý nghĩa bảo vệ rừng nên câu hỏi này cần giáo viên xác nhận đáp án chính thức."
+          "correctOptionId": "a",
+          "reviewNote": "Theo SGK Công nghệ 7 (mục Chăm sóc rừng sau khi trồng), \"Làm hàng rào bảo vệ\" nằm trong danh mục công việc chăm sóc rừng, còn \"Phòng chống cháy rừng\" (D) thuộc phần Bảo vệ rừng.",
+          "explanation": "Đáp án đúng là A. Trong SGK Công nghệ 7, các công việc chăm sóc rừng sau khi trồng gồm: làm hàng rào bảo vệ, phát quang, làm cỏ, xới đất, vun gốc, bón phân, tỉa và dặm cây. (Phương án D thuộc nhóm biện pháp bảo vệ rừng)."
         },
         {
           "id": "l7-cn-chk1-mc18",
@@ -387,8 +386,9 @@
             { "id": "c", "label": "C", "text": "5." },
             { "id": "d", "label": "D", "text": "4." }
           ],
-          "correctOptionId": "a",
-          "explanation": "Quy trình trồng rừng bằng cây con có bầu gồm 7 bước: (1) Đào hố, (2) Tạo lỗ trong hố đất, (3) Rạch bỏ vỏ bầu, (4) Đặt bầu vào lỗ trong hố, (5) Lấp đất lần 1, (6) Lấp đất lần 2, (7) Vun gốc."
+          "correctOptionId": "b",
+          "reviewNote": "Đã hiệu chỉnh từ A (7) sang B (6) theo đúng quy trình 6 bước chuẩn trong SGK Công nghệ 7 (KNTT/CTST/Cánh Diều). Một số tài liệu trường tách riêng bước tạo lỗ trong hố đất thành 7 mục nhỏ.",
+          "explanation": "Đáp án đúng là B (6 bước). Theo SGK Công nghệ 7, quy trình trồng rừng bằng cây con có bầu gồm 6 bước chuẩn: (1) Đào hố (và tạo lỗ trong hố đất), (2) Rạch bỏ vỏ bầu, (3) Đặt bầu vào giữa hố, (4) Lấp đất lần 1, (5) Lấp đất lần 2 (nén nhẹ cho chặt gốc), (6) Vun gốc."
         },
         {
           "id": "l7-cn-chk1-mc22",
@@ -683,9 +683,9 @@
           "type": "essay",
           "isSample": false,
           "prompt": "Câu 2. Quy trình trồng rừng bằng cây con có bầu và cây con rễ trần? Ưu và nhược điểm của trồng rừng bằng cây con có bầu và cây con rễ trần?",
-          "sampleAnswer": "1. Quy trình trồng rừng bằng cây con có bầu (7 bước):\n- Bước 1: Đào hố đất trồng cây.\n- Bước 2: Tạo lỗ trong hố đất.\n- Bước 3: Rạch bỏ vỏ bầu.\n- Bước 4: Đặt bầu vào lỗ trong hố.\n- Bước 5: Lấp đất lần 1.\n- Bước 6: Lấp đất lần 2.\n- Bước 7: Vun gốc.\n2. Quy trình trồng rừng bằng cây con rễ trần (5 bước):\n- Bước 1: Đào hố trồng cây.\n- Bước 2: Tạo lỗ trong hố.\n- Bước 3: Đặt cây vào lỗ (sao cho rễ không bị cong, gập).\n- Bước 4: Lấp đất kín gốc cây.\n- Bước 5: Nén đất và vun gốc.\n3. Ưu, nhược điểm của trồng rừng bằng cây con có bầu:\n- Ưu điểm: Bộ rễ không bị tổn thương khi vận chuyển và trồng, cây con tỉ lệ sống cao, nhanh bén rễ, phục hồi tốt.\n- Nhược điểm: Chi phí sản xuất và vận chuyển cao hơn do bầu đất nặng, tốn công làm bầu và rạch vỏ bầu.\n4. Ưu, nhược điểm của trồng rừng bằng cây con rễ trần:\n- Ưu điểm: Cây nhẹ, dễ vận chuyển xa với số lượng lớn, tiết kiệm chi phí ươm bầu và công trồng.\n- Nhược điểm: Rễ dễ bị khô héo hoặc tổn thương khi nhổ và vận chuyển, tỉ lệ sống thấp hơn nếu thời tiết bất lợi.",
+          "sampleAnswer": "1. Quy trình trồng rừng bằng cây con có bầu (6 bước chuẩn theo SGK):\n- Bước 1: Đào hố (và tạo lỗ trong hố đất).\n- Bước 2: Rạch bỏ vỏ bầu.\n- Bước 3: Đặt bầu vào giữa hố.\n- Bước 4: Lấp đất lần 1.\n- Bước 5: Lấp đất lần 2 và nén nhẹ đất quanh gốc.\n- Bước 6: Vun gốc.\n(Lưu ý: Một số đề cương tách riêng 'Tạo lỗ trong hố đất' thành bước 2 nên có 7 bước; cả hai cách trình bày đều đúng bản chất nếu đủ các thao tác).\n2. Quy trình trồng rừng bằng cây con rễ trần (5 bước):\n- Bước 1: Đào hố trồng cây.\n- Bước 2: Tạo lỗ trong hố.\n- Bước 3: Đặt cây vào lỗ (sao cho rễ không bị cong, gập).\n- Bước 4: Lấp đất kín gốc cây.\n- Bước 5: Nén đất và vun gốc.\n3. Ưu, nhược điểm của trồng rừng bằng cây con có bầu:\n- Ưu điểm: Bộ rễ không bị tổn thương khi vận chuyển và trồng, cây con tỉ lệ sống cao, nhanh bén rễ, phục hồi tốt.\n- Nhược điểm: Chi phí sản xuất và vận chuyển cao hơn do bầu đất nặng, tốn công làm bầu và rạch vỏ bầu.\n4. Ưu, nhược điểm của trồng rừng bằng cây con rễ trần:\n- Ưu điểm: Cây nhẹ, dễ vận chuyển xa với số lượng lớn, tiết kiệm chi phí ươm bầu và công trồng.\n- Nhược điểm: Rễ dễ bị khô héo hoặc tổn thương khi nhổ và vận chuyển, tỉ lệ sống thấp hơn nếu thời tiết bất lợi.",
           "keyPoints": [
-            "Liệt kê đúng thứ tự 7 bước trồng cây con có bầu (có bước rạch bỏ vỏ bầu).",
+            "Liệt kê đúng thứ tự 6 bước chuẩn SGK trồng cây con có bầu (hoặc 7 bước nếu tách riêng bước tạo lỗ; có bước rạch bỏ vỏ bầu).",
             "Liệt kê đúng thứ tự các bước trồng cây con rễ trần (không có bước rạch vỏ bầu).",
             "So sánh rõ ưu/nhược điểm của cây con có bầu (tỉ lệ sống cao nhưng nặng, chi phí cao).",
             "So sánh rõ ưu/nhược điểm của cây con rễ trần (nhẹ, tiết kiệm chi phí nhưng tỉ lệ sống phụ thuộc thời tiết, dễ tổn thương rễ)."

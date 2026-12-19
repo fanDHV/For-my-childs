@@ -1,0 +1,403 @@
+{
+  "targetFile": "src/data/questions/lop-9/tieng-anh.json",
+  "sourcePdf": "public/assets/aistudio/___C__NG_CU_I_K__1_-_ANH_9___26-27__35a98877.pdf",
+  "imageDirectory": "public/images/questions/lop-9/tieng-anh",
+  "note": "Tệp đề xuất đối chiếu 25 câu hỏi Tiếng Anh 9 cần giáo viên xác nhận. Không tự động ghi đè tệp JSON gốc trước khi có xác nhận của giáo viên.",
+  "proposedUpdates": [
+    {
+      "stt": 1,
+      "id": "l9-ta-chk1-t1-q1",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-1",
+      "testNumber": 1,
+      "questionNumber": 1,
+      "pdfPage": 1,
+      "currentCorrectOptionId": "d",
+      "proposedCorrectOptionId": "d",
+      "requiresTeacherConfirmation": true,
+      "verifiedUnderlines": {
+        "a": "cu[l]ture",
+        "b": "jung[l]e",
+        "c": "physica[l]",
+        "d": "ce[l]ebrate"
+      },
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t1-q1.png",
+        "imageAlt": "Ảnh cắt nguyên văn Câu 1 Đề 1 có gạch chân phần phát âm",
+        "imageCaption": "Ảnh trích từ Đề 1 – Câu 1 (trang 1 PDF gốc)"
+      },
+      "issueSummary": "Cả 4 từ đều gạch chân chữ 'l' và đều phát âm /l/ (không có 'l' câm). Cần GV xác nhận có chấp nhận D (âm /l/ sáng trước nguyên âm vs /ɫ/ cuối âm tiết) hay câu lỗi ra đề."
+    },
+    {
+      "stt": 2,
+      "id": "l9-ta-chk1-t1-q2",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-1",
+      "testNumber": 1,
+      "questionNumber": 2,
+      "pdfPage": 1,
+      "currentCorrectOptionId": "a",
+      "proposedCorrectOptionId": "a",
+      "requiresTeacherConfirmation": true,
+      "verifiedUnderlines": {
+        "a": "prom[o]te (/əʊ/)",
+        "b": "[o]ptimistic (/ɒ/)",
+        "c": "pri[o]rity (/ɒ/)",
+        "d": "[o]ccupy (/ɒ/)"
+      },
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t1-q2.png",
+        "imageAlt": "Ảnh cắt nguyên văn Câu 2 Đề 1 có gạch chân phần phát âm",
+        "imageCaption": "Ảnh trích từ Đề 1 – Câu 2 (trang 1 PDF gốc)"
+      },
+      "issueSummary": "Đã xác minh gạch chân chữ 'o' trên PDF gốc; A (/əʊ/) khác B, C, D (/ɒ/). Chờ GV xác nhận mở chấm."
+    },
+    {
+      "stt": 3,
+      "id": "l9-ta-chk1-t1-q29",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-1",
+      "testNumber": 1,
+      "questionNumber": 29,
+      "pdfPage": 3,
+      "currentCorrectOptionId": "a",
+      "proposedCorrectOptionId": "a",
+      "requiresTeacherConfirmation": true,
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t1-q29.png",
+        "imageAlt": "Biển báo xanh biểu tượng người ngồi xe lăn và dòng chữ PARKING ONLY",
+        "imageCaption": "Biển báo trích từ Đề 1 – Câu 29 (trang 3 PDF gốc)"
+      },
+      "issueSummary": "Đã trích xuất hình biển báo từ PDF gốc; đáp án A khớp chính xác biển báo. Chờ GV xác nhận gắn ảnh và mở chấm."
+    },
+    {
+      "stt": 4,
+      "id": "l9-ta-chk1-t2-q1",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-2",
+      "testNumber": 2,
+      "questionNumber": 1,
+      "pdfPage": 5,
+      "currentCorrectOptionId": "d",
+      "proposedCorrectOptionId": "d",
+      "requiresTeacherConfirmation": true,
+      "verifiedUnderlines": {
+        "a": "re[l]igious (/l/)",
+        "b": "comp[l]ex (/l/)",
+        "c": "va[l]ue (/l/)",
+        "d": "ca[l]m (l câm)"
+      },
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t2-q1.png",
+        "imageAlt": "Ảnh cắt nguyên văn Câu 1 Đề 2 có gạch chân phần phát âm",
+        "imageCaption": "Ảnh trích từ Đề 2 – Câu 1 (trang 5 PDF gốc)"
+      },
+      "issueSummary": "Đã xác minh gạch chân chữ 'l' trên PDF gốc; D (calm) có âm /l/ câm. Chờ GV xác nhận mở chấm."
+    },
+    {
+      "stt": 5,
+      "id": "l9-ta-chk1-t2-q2",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-2",
+      "testNumber": 2,
+      "questionNumber": 2,
+      "pdfPage": 5,
+      "currentCorrectOptionId": "a",
+      "proposedCorrectOptionId": "a",
+      "requiresTeacherConfirmation": true,
+      "verifiedUnderlines": {
+        "a": "ans[w]er (w câm)",
+        "b": "sand[w]ich (/w/)",
+        "c": "for[w]ard (/w/)",
+        "d": "takea[w]ay (/w/)"
+      },
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t2-q2.png",
+        "imageAlt": "Ảnh cắt nguyên văn Câu 2 Đề 2 có gạch chân phần phát âm",
+        "imageCaption": "Ảnh trích từ Đề 2 – Câu 2 (trang 5 PDF gốc)"
+      },
+      "issueSummary": "Đã xác minh gạch chân chữ 'w' trên PDF gốc; A (answer) có âm /w/ câm. Chờ GV xác nhận mở chấm."
+    },
+    {
+      "stt": 6,
+      "id": "l9-ta-chk1-t2-q29",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-2",
+      "testNumber": 2,
+      "questionNumber": 29,
+      "pdfPage": 7,
+      "currentCorrectOptionId": "c",
+      "proposedCorrectOptionId": "c",
+      "requiresTeacherConfirmation": true,
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t2-q29.png",
+        "imageAlt": "Biển cảnh báo tam giác vàng có dòng chữ WARNING STRONG CURRENTS",
+        "imageCaption": "Biển báo trích từ Đề 2 – Câu 29 (trang 7 PDF gốc)"
+      },
+      "issueSummary": "Đã trích xuất hình biển báo WARNING STRONG CURRENTS từ trang 7 PDF; đáp án C chính xác. Chờ GV xác nhận gắn ảnh và mở chấm."
+    },
+    {
+      "stt": 7,
+      "id": "l9-ta-chk1-t2-q30",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-2",
+      "testNumber": 2,
+      "questionNumber": 30,
+      "pdfPage": 7,
+      "currentCorrectOptionId": "b",
+      "proposedCorrectOptionId": "b",
+      "requiresTeacherConfirmation": true,
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t2-q30.png",
+        "imageAlt": "Giấy nhắn của Natasha gửi Alex về việc hỏng vòi sen nước nóng",
+        "imageCaption": "Thông báo trích từ Đề 2 – Câu 30 (trang 7 PDF gốc)"
+      },
+      "issueSummary": "Đã trích xuất ảnh mẩu tin nhắn gửi Alex từ trang 7 PDF; đáp án B khớp thông báo. Chờ GV xác nhận gắn ảnh và mở chấm."
+    },
+    {
+      "stt": 8,
+      "id": "l9-ta-chk1-t3-q4",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-3",
+      "testNumber": 3,
+      "questionNumber": 4,
+      "pdfPage": 8,
+      "currentCorrectOptionId": "a",
+      "proposedCorrectOptionId": "a",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Nguyên văn PDF khớp hoàn toàn. democratic nhấn âm 3 (/ˌdem.əˈkræt.ɪk/), 3 từ còn lại nhấn âm 2. Đáp án A chắc chắn, chờ GV xác nhận mở chấm."
+    },
+    {
+      "stt": 9,
+      "id": "l9-ta-chk1-t3-q7",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-3",
+      "testNumber": 3,
+      "questionNumber": 7,
+      "pdfPage": 8,
+      "currentCorrectOptionId": "b",
+      "proposedCorrectOptionId": "b",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Nguyên văn PDF khớp. Cấu trúc so sánh kép đúng là B (The more invaluable/ the more), tuy nhiên 'invaluable' là tính từ cực hạn thường không dùng cấp so sánh. Chờ GV xác nhận."
+    },
+    {
+      "stt": 10,
+      "id": "l9-ta-chk1-t3-q27",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-3",
+      "testNumber": 3,
+      "questionNumber": 27,
+      "pdfPage": 10,
+      "currentCorrectOptionId": "b",
+      "proposedCorrectOptionId": "b",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Nguyên văn PDF khớp. Đề kiểm tra động từ khuyết thiếu trong câu ĐK loại 1; B ('can') hợp nghĩa nhất, nhưng A ('could') và C ('should') có thể gây tranh luận tùy ngữ cảnh. Chờ GV xác nhận."
+    },
+    {
+      "stt": 11,
+      "id": "l9-ta-chk1-t3-q29",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-3",
+      "testNumber": 3,
+      "questionNumber": 29,
+      "pdfPage": 10,
+      "currentCorrectOptionId": "b",
+      "proposedCorrectOptionId": "b",
+      "requiresTeacherConfirmation": true,
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t3-q29.png",
+        "imageAlt": "Biển báo màu cam ghi SPEED LIMIT 40",
+        "imageCaption": "Biển báo trích từ Đề 3 – Câu 29 (trang 10 PDF gốc)"
+      },
+      "issueSummary": "Đã trích xuất hình biển báo SPEED LIMIT 40 từ trang 10 PDF; đáp án B chính xác. Chờ GV xác nhận gắn ảnh và mở chấm."
+    },
+    {
+      "stt": 12,
+      "id": "l9-ta-chk1-t4-q1",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-4",
+      "testNumber": 4,
+      "questionNumber": 1,
+      "pdfPage": 11,
+      "currentCorrectOptionId": null,
+      "proposedCorrectOptionId": "b",
+      "requiresTeacherConfirmation": true,
+      "verifiedUnderlines": {
+        "a": "po[l]ice (/l/)",
+        "b": "ca[l]m (l câm)",
+        "c": "ho[l]iday (/l/)",
+        "d": "[l]andscape (/l/)"
+      },
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t4-q1.png",
+        "imageAlt": "Ảnh cắt nguyên văn Câu 1 Đề 4 có gạch chân phần phát âm",
+        "imageCaption": "Ảnh trích từ Đề 4 – Câu 1 (trang 11 PDF gốc)"
+      },
+      "issueSummary": "Phát hiện quan trọng từ PDF nét cao: cả 4 đáp án đều gạch chân chữ 'l' rõ ràng và B (calm) có 'l' câm (khác A, C, D phát âm /l/). JSON đang để null do lỗi nhận diện bản scan cũ; đề xuất cập nhật B sau khi GV xác nhận."
+    },
+    {
+      "stt": 13,
+      "id": "l9-ta-chk1-t4-q13",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-4",
+      "testNumber": 4,
+      "questionNumber": 13,
+      "pdfPage": 12,
+      "currentCorrectOptionId": "b",
+      "proposedCorrectOptionId": "b",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Nguyên văn PDF (khung TIPS FOR SAFE TRAVEL) khớp hoàn toàn. Cụm cố định 'within your sight' -> đáp án B chắc chắn. Chờ GV xác nhận mở chấm."
+    },
+    {
+      "stt": 14,
+      "id": "l9-ta-chk1-t4-q19",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-4",
+      "testNumber": 4,
+      "questionNumber": 19,
+      "pdfPage": 12,
+      "currentCorrectOptionId": "d",
+      "proposedCorrectOptionId": "d",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Lỗi chế bản trên PDF gốc: in '(19) ___________se roles' (cắt mất chữ 'However, the' trong 'However, these roles'). Đáp án dự kiến D (However); cần GV xác nhận có giữ nguyên văn bản lỗi chế bản hay cho phép chú thích sửa."
+    },
+    {
+      "stt": 15,
+      "id": "l9-ta-chk1-t4-q21",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-4",
+      "testNumber": 4,
+      "questionNumber": 21,
+      "pdfPage": 12,
+      "currentCorrectOptionId": "a",
+      "proposedCorrectOptionId": "a",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Lỗi chế bản trên PDF gốc: in '(21) ____________use' (cắt mất 'beca' của 'because' sau cụm 'the role of fathers'). Đáp án A đúng nghĩa ngữ cảnh; chờ GV xác nhận xử lý lỗi in."
+    },
+    {
+      "stt": 16,
+      "id": "l9-ta-chk1-t4-q22",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-4",
+      "testNumber": 4,
+      "questionNumber": 22,
+      "pdfPage": 13,
+      "currentCorrectOptionId": "d",
+      "proposedCorrectOptionId": "d",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Nguyên văn PDF khớp. 'families' là danh từ đếm được số nhiều nên chỉ D (many families) đúng ngữ pháp. Đáp án D chắc chắn; nằm chung đoạn có lỗi in ở (19), (21) và lỗi chính tả 'modem'/'die world'. Chờ GV xác nhận."
+    },
+    {
+      "stt": 17,
+      "id": "l9-ta-chk1-t4-q23",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-4",
+      "testNumber": 4,
+      "questionNumber": 23,
+      "pdfPage": 13,
+      "currentCorrectOptionId": "a",
+      "proposedCorrectOptionId": "a",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Nguyên văn PDF khớp. Cụm danh từ xác định 'the burden of financial support' -> đáp án A phù hợp nhất. Chờ GV xác nhận mở chấm."
+    },
+    {
+      "stt": 18,
+      "id": "l9-ta-chk1-t4-q29",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-4",
+      "testNumber": 4,
+      "questionNumber": 29,
+      "pdfPage": 13,
+      "currentCorrectOptionId": "b",
+      "proposedCorrectOptionId": "b",
+      "requiresTeacherConfirmation": true,
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t4-q29.png",
+        "imageAlt": "Biển cảnh báo tam giác viền đỏ hình hai trẻ em dắt tay nhau băng qua đường",
+        "imageCaption": "Biển báo trích từ Đề 4 – Câu 29 (trang 13 PDF gốc)"
+      },
+      "issueSummary": "Đã trích xuất hình biển báo cảnh báo trẻ em qua đường từ trang 13 PDF; đáp án B chính xác. Chờ GV xác nhận gắn ảnh và mở chấm."
+    },
+    {
+      "stt": 19,
+      "id": "l9-ta-chk1-t4-q30",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-4",
+      "testNumber": 4,
+      "questionNumber": 30,
+      "pdfPage": 14,
+      "currentCorrectOptionId": "a",
+      "proposedCorrectOptionId": "a",
+      "requiresTeacherConfirmation": true,
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t4-q30.png",
+        "imageAlt": "Khung thông báo nền vàng: Subscribe to our mailing list and enjoy a 15% OFF your first full price order.",
+        "imageCaption": "Thông báo trích từ Đề 4 – Câu 30 (trang 14 PDF gốc)"
+      },
+      "issueSummary": "Đã trích xuất ảnh thông báo từ trang 14 PDF. A ('only applicable to your first order') khớp chính xác 'first full price order', còn C sai ở 'must sign up for the latest updates'. Chờ GV xác nhận."
+    },
+    {
+      "stt": 20,
+      "id": "l9-ta-chk1-t5-q17",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-5",
+      "testNumber": 5,
+      "questionNumber": 17,
+      "pdfPage": 16,
+      "currentCorrectOptionId": "d",
+      "proposedCorrectOptionId": "d",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Nguyên văn PDF khớp (lưu ý PDF có lỗi diễn đạt nhẹ ở câu mở đầu 'The installing solar panels on roof...'). Trình tự hướng dẫn hợp lý: a (before starting) -> c (Next, mount...) -> b (after installing, test...) = D. Chờ GV xác nhận."
+    },
+    {
+      "stt": 21,
+      "id": "l9-ta-chk1-t5-q18",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-5",
+      "testNumber": 5,
+      "questionNumber": 18,
+      "pdfPage": 16,
+      "currentCorrectOptionId": "b",
+      "proposedCorrectOptionId": "b",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Nguyên văn PDF khớp. Phương án B (nhắc ưu tiên an toàn và tuân thủ quy định) kết thúc đoạn hướng dẫn tự lắp đặt hợp lý nhất so với D (mâu thuẫn với mở đầu hướng dẫn tự làm). Chờ GV xác nhận."
+    },
+    {
+      "stt": 22,
+      "id": "l9-ta-chk1-t5-q22",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-5",
+      "testNumber": 5,
+      "questionNumber": 22,
+      "pdfPage": 16,
+      "currentCorrectOptionId": "b",
+      "proposedCorrectOptionId": "b",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Nguyên văn PDF khớp hoàn toàn. Sau chỗ trống là danh từ đếm được số nhiều 'different jobs' nên chỉ B ('lots of') đúng ngữ pháp. Chờ GV xác nhận mở chấm."
+    },
+    {
+      "stt": 23,
+      "id": "l9-ta-chk1-t5-q29",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-5",
+      "testNumber": 5,
+      "questionNumber": 29,
+      "pdfPage": 17,
+      "currentCorrectOptionId": "d",
+      "proposedCorrectOptionId": "d",
+      "requiresTeacherConfirmation": true,
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t5-q29.png",
+        "imageAlt": "Biển báo vàng đen ghi SLOW KIDS PLAYING và hình hai trẻ em chơi bóng",
+        "imageCaption": "Biển báo trích từ Đề 5 – Câu 29 (trang 17 PDF gốc)"
+      },
+      "issueSummary": "Đã trích xuất hình biển báo SLOW KIDS PLAYING từ trang 17 PDF; đáp án D chính xác. Chờ GV xác nhận gắn ảnh và mở chấm."
+    },
+    {
+      "stt": 24,
+      "id": "l9-ta-chk1-t5-q30",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-5",
+      "testNumber": 5,
+      "questionNumber": 30,
+      "pdfPage": 17,
+      "currentCorrectOptionId": "a",
+      "proposedCorrectOptionId": "a",
+      "requiresTeacherConfirmation": true,
+      "proposedImageFields": {
+        "imageUrl": "/images/questions/lop-9/tieng-anh/l9-ta-chk1-t5-q30.png",
+        "imageAlt": "Khung tin nhắn của Jo gửi Rachel về việc mang $10 tiền vé bảo tàng đến lớp ngày mai",
+        "imageCaption": "Tin nhắn trích từ Đề 5 – Câu 30 (trang 17 PDF gốc)"
+      },
+      "issueSummary": "Đã trích xuất ảnh tin nhắn gửi Rachel từ trang 17 PDF; đáp án A chính xác. Chờ GV xác nhận gắn ảnh và mở chấm."
+    },
+    {
+      "stt": 25,
+      "id": "l9-ta-chk1-t5-q33",
+      "unitId": "lop-9-tieng-anh-cuoi-hk1-de-5",
+      "testNumber": 5,
+      "questionNumber": 33,
+      "pdfPage": 17,
+      "currentCorrectOptionId": "c",
+      "proposedCorrectOptionId": "c",
+      "requiresTeacherConfirmation": true,
+      "issueSummary": "Nguyên văn PDF khớp (lưu ý thứ tự in trên PDF trang 17 đặt Câu 35 trước Câu 34, Câu 33 giữ đúng vị trí). Đại từ 'them' trong '...making them suffer from breathing problems' chỉ 'city people' (C). Chờ GV xác nhận."
+    }
+  ]
+}

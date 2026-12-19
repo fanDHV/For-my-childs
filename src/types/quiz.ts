@@ -54,6 +54,9 @@ export interface MultipleChoiceQuestion {
   isSample: boolean;
   sectionLabel?: string;
   prompt: string;
+  imageUrl?: string;
+  imageAlt?: string;
+  imageCaption?: string;
   options: MultipleChoiceOption[];
   correctOptionId: string | null;
   correctOptionIds?: string[];
@@ -76,6 +79,10 @@ export interface TrueFalseQuestion {
   isSample: boolean;
   sectionLabel?: string;
   prompt: string;
+  imageUrl?: string;
+  imageAlt?: string;
+  imageCaption?: string;
+  referenceTable?: EssayTableData;
   statements: TrueFalseStatement[];
   requiresTeacherConfirmation?: boolean;
   reviewNote?: string;
@@ -104,6 +111,9 @@ export interface EssayQuestion {
   isSample: boolean;
   sectionLabel?: string;
   prompt: string;
+  imageUrl?: string;
+  imageAlt?: string;
+  imageCaption?: string;
   sampleAnswer: string;
   keyPoints: string[];
   explanation: string;

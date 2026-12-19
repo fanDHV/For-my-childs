@@ -6,6 +6,7 @@ import { SubjectTermsView } from './components/SubjectTermsView';
 import { NavTarget, TopNav } from './components/TopNav';
 import { QuizResultView } from './components/quiz/QuizResultView';
 import { QuizRunnerView } from './components/quiz/QuizRunnerView';
+import { isUnitAvailableToStudent } from './data/catalog';
 import {
   GradeId,
   QuizAnswersState,
@@ -79,6 +80,7 @@ export default function App() {
   };
 
   const handleStartQuiz = (unit: QuizUnit) => {
+    if (!isUnitAvailableToStudent(unit)) return;
     setAnswers(createEmptyAnswersState());
     setQuizSessionKey((k) => k + 1);
     setRoute({ view: 'quiz', unit });
@@ -107,6 +109,7 @@ export default function App() {
   };
 
   const handleRestartCurrentQuiz = (unit: QuizUnit) => {
+    if (!isUnitAvailableToStudent(unit)) return;
     setAnswers(createEmptyAnswersState());
     setQuizSessionKey((k) => k + 1);
     setRoute({ view: 'quiz', unit });

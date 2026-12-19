@@ -2,10 +2,11 @@ import { AlertCircle, CheckCircle2, Eye, RotateCcw } from 'lucide-react';
 import {
   EssayQuestion,
   EssaySelfRating,
-  EssayTableData,
 } from '../../types/quiz';
 import { ElectricalDiagramPreview } from './ElectricalDiagramPreview';
 import { PhysicsDiagramPreview } from './PhysicsDiagramPreview';
+import { QuestionDataTable } from './QuestionDataTable';
+import { QuestionImage } from './QuestionImage';
 
 interface EssayQuestionCardProps {
   question: EssayQuestion;
@@ -17,65 +18,6 @@ interface EssayQuestionCardProps {
   onChangeText?: (text: string) => void;
   onChangeSelfRating?: (rating: EssaySelfRating) => void;
   onRevealAnswer?: () => void;
-}
-
-function EssayDataTable({ table }: { table: EssayTableData }) {
-  return (
-    <div className="space-y-2">
-      {table.title ? (
-        <div className="text-xs font-semibold text-slate-700">
-          {table.title}
-        </div>
-      ) : null}
-      <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
-        <table className="w-full text-left text-xs sm:text-sm border-collapse">
-          <thead className="bg-slate-50 text-slate-700 border-b border-slate-200">
-            <tr>
-              {table.headers.map((header, idx) => (
-                <th
-                  key={idx}
-                  scope="col"
-                  className="px-3.5 py-2.5 font-semibold whitespace-nowrap"
-                >
-                  {header}
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-slate-100 text-slate-800">
-            {table.rows.map((row, rowIdx) => (
-              <tr key={rowIdx} className="hover:bg-slate-50/50">
-                {row.map((cell, cellIdx) => (
-                  <td
-                    key={cellIdx}
-                    className={`px-3.5 py-2.5 ${
-                      cellIdx >= 2 ? 'tabular-nums' : ''
-                    }`}
-                  >
-                    {cell}
-                  </td>
-                ))}
-              </tr>
-            ))}
-          </tbody>
-          {table.totalRow ? (
-            <tfoot className="bg-amber-50/70 border-t border-amber-200 font-bold text-slate-900">
-              <tr>
-                {table.totalRow.map((cell, idx) => (
-                  <td key={idx} className="px-3.5 py-2.5 tabular-nums">
-                    {cell}
-                  </td>
-                ))}
-              </tr>
-            </tfoot>
-          ) : null}
-        </table>
-      </div>
-      {table.note ? (
-        <p className="text-xs text-slate-600 leading-relaxed">{table.note}</p>
-      ) : null}
-    </div>
-  );
 }
 
 export function EssayQuestionCard({
@@ -101,7 +43,7 @@ export function EssayQuestionCard({
           </span>
           {question.requiresTeacherConfirmation ? (
             <span className="font-medium text-amber-700">
-              Cần giáo viên xác nhận quy ước khối lượng
+              Cần giáo viên xác nhận đáp án
             </span>
           ) : question.isSample ? (
             <span>Câu hỏi mẫu thử nghiệm</span>
@@ -112,9 +54,18 @@ export function EssayQuestionCard({
           {question.prompt}
         </h3>
 
+        {question.imageUrl ? (
+          <QuestionImage
+            key={question.id}
+            src={question.imageUrl}
+            alt={question.imageAlt ?? `Sơ đồ minh họa câu ${questionNumber}`}
+            caption={question.imageCaption}
+          />
+        ) : null}
+
         {question.referenceTable ? (
           <div className="pt-2">
-            <EssayDataTable table={question.referenceTable} />
+            <QuestionDataTable table={question.referenceTable} />
           </div>
         ) : null}
       </div>
@@ -167,14 +118,14 @@ export function EssayQuestionCard({
 
       {showReference ? (
         <div className="rounded-xl border border-amber-200 bg-amber-50/50 p-5 space-y-4">
-          {question.requiresTeacherConfirmation && question.reviewNote ? (
+          {question.reviewNote ? (
             <div className="rounded-lg border border-amber-300 bg-amber-100/70 px-4 py-3 flex items-start gap-2.5 text-xs sm:text-sm text-amber-950">
               <AlertCircle
                 className="w-4 h-4 text-amber-700 shrink-0 mt-0.5"
                 aria-hidden="true"
               />
               <div className="space-y-0.5">
-                <div className="font-bold">Lưu ý cần giáo viên xác nhận</div>
+                <div className="font-bold">Lưu ý từ đề gốc</div>
                 <p className="leading-relaxed">{question.reviewNote}</p>
               </div>
             </div>
@@ -198,7 +149,7 @@ export function EssayQuestionCard({
 
           {question.solutionTable ? (
             <div className="pt-1">
-              <EssayDataTable table={question.solutionTable} />
+              <QuestionDataTable table={question.solutionTable} />
             </div>
           ) : null}
 

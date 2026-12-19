@@ -1,5 +1,6 @@
 import {
   GradeId,
+  QuizQuestion,
   QuizUnit,
   SubjectId,
   SubjectInfo,
@@ -11,6 +12,7 @@ import {
   GRADES,
   SUBJECT_PRESETS,
   getTermPreset,
+  isUnitAvailableToStudent,
 } from './catalog';
 
 /**
@@ -53,17 +55,37 @@ function resolveSubjectInfo(file: SubjectQuestionFile): SubjectInfo {
   };
 }
 
+function isQuestionConfirmedForPractice(question: QuizQuestion): boolean {
+  if (question.requiresTeacherConfirmation) {
+    return false;
+  }
+  if (
+    question.type === 'multiple_choice' &&
+    question.correctOptionId === null &&
+    (!Array.isArray(question.correctOptionIds) ||
+      question.correctOptionIds.length === 0)
+  ) {
+    return false;
+  }
+  return true;
+}
+
 /**
- * Chỉ giữ lại các học phần thực sự có câu hỏi (questions.length > 0).
+ * Chỉ giữ lại các học phần thuộc học kỳ đang mở (ENABLED),
+ * không phải gói mẫu minh họa (isSamplePack) và có câu hỏi đã xác nhận thực tế.
+ * Các câu hỏi chưa được giáo viên xác nhận vẫn được giữ nguyên trong JSON
+ * nhưng không đưa vào bài luyện tập chính thức.
  */
 function getNonEmptyUnitsFromFile(file: SubjectQuestionFile): QuizUnit[] {
   return file.units
-    .filter((unit) => Array.isArray(unit.questions) && unit.questions.length > 0)
+    .filter((unit) => isUnitAvailableToStudent(unit))
     .map((unit) => ({
       ...unit,
       gradeId: unit.gradeId ?? file.gradeId,
       subjectId: unit.subjectId ?? file.subjectId,
+      questions: unit.questions.filter(isQuestionConfirmedForPractice),
     }))
+    .filter((unit) => unit.questions.length > 0)
     .sort((a, b) => {
       const termA = getTermPreset(a.termId, a.termName, a.order);
       const termB = getTermPreset(b.termId, b.termName, b.order);

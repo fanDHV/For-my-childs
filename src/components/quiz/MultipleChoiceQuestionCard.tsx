@@ -4,6 +4,7 @@ import {
   isMultiSelectCorrect,
   isMultiSelectQuestion,
 } from '../../utils/grading';
+import { QuestionImage } from './QuestionImage';
 
 interface MultipleChoiceQuestionCardProps {
   question: MultipleChoiceQuestion;
@@ -69,9 +70,18 @@ export function MultipleChoiceQuestionCard({
           ) : null}
         </div>
 
-        <h3 className="text-lg sm:text-xl font-bold text-slate-900 leading-snug">
+        <h3 className="text-lg sm:text-xl font-bold text-slate-900 leading-snug whitespace-pre-line">
           {question.prompt}
         </h3>
+
+        {question.imageUrl ? (
+          <QuestionImage
+            key={question.id}
+            src={question.imageUrl}
+            alt={question.imageAlt ?? `Hình minh họa câu ${questionNumber}`}
+            caption={question.imageCaption}
+          />
+        ) : null}
       </div>
 
       <div

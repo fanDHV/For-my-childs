@@ -230,7 +230,8 @@
             { "id": "d", "label": "D", "text": "Thấy tối, không có màu đỏ hoặc vàng." }
           ],
           "correctOptionId": "c",
-          "explanation": "Theo bài học về màu sắc và tấm lọc màu trong chương trình KHTN 9 (theo đáp án tham khảo: C — Màu đỏ; lưu ý trong thực tế lọc màu phổ rộng màu vàng thường cho truyền qua đỏ và lục, nên tấm lọc vàng cho ánh sáng đỏ truyền qua)."
+          "reviewNote": "Lưu ý vật lí phổ thông: tấm lọc màu vàng phổ rộng thường hấp thụ ánh sáng lam và cho ánh sáng đỏ + lục truyền qua nên ánh sáng đỏ đi qua tấm lọc màu vàng vẫn giữ màu đỏ (C). Nếu dùng tấm lọc đơn sắc lí tưởng cực hẹp thì có thể tối; đáp án chuẩn SGK phổ thông là C.",
+          "explanation": "Đáp án đúng là C (Màu đỏ). Theo quy ước thí nghiệm lọc màu phổ rộng trong chương trình KHTN 9, tấm lọc màu vàng cho thành phần ánh sáng đỏ và lục truyền qua nên chiếu ánh sáng đỏ qua tấm lọc vàng thu được ánh sáng màu đỏ."
         },
         {
           "id": "l9-khtn-chk1-phy-mc10",

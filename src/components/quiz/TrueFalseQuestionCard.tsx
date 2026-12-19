@@ -1,5 +1,7 @@
 import { AlertCircle, CheckCircle2, Info, XCircle } from 'lucide-react';
 import { TrueFalseQuestion } from '../../types/quiz';
+import { QuestionDataTable } from './QuestionDataTable';
+import { QuestionImage } from './QuestionImage';
 
 interface TrueFalseQuestionCardProps {
   question: TrueFalseQuestion;
@@ -44,9 +46,24 @@ export function TrueFalseQuestionCard({
           ) : null}
         </div>
 
-        <h3 className="text-lg sm:text-xl font-bold text-slate-900 leading-snug">
+        <h3 className="text-lg sm:text-xl font-bold text-slate-900 leading-snug whitespace-pre-line">
           {question.prompt}
         </h3>
+
+        {question.imageUrl ? (
+          <QuestionImage
+            key={question.id}
+            src={question.imageUrl}
+            alt={question.imageAlt ?? `Sơ đồ minh họa câu ${questionNumber}`}
+            caption={question.imageCaption}
+          />
+        ) : null}
+
+        {question.referenceTable ? (
+          <div className="pt-2">
+            <QuestionDataTable table={question.referenceTable} />
+          </div>
+        ) : null}
       </div>
 
       <div className="space-y-4">

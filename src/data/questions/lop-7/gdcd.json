@@ -46,7 +46,8 @@
             }
           ],
           "correctOptionId": "a",
-          "explanation": "Đáp án đúng là A. Tự hào về văn hóa quê hương là biểu hiện trân trọng và phát huy truyền thống quê hương."
+          "reviewNote": "Lưu ý bản đề cương gốc: Phương án A in là \"Tự ti về văn hóa của quê hương\" (lỗi đánh máy/OCR từ \"Tự hào về văn hóa của quê hương\"). Nội dung nguyên văn được giữ nguyên và đáp án A vẫn được chấm đúng theo ý nghĩa gốc.",
+          "explanation": "Đáp án đúng là A. Tự hào về văn hóa quê hương là biểu hiện trân trọng và phát huy truyền thống quê hương (bản in đề cương gốc có lỗi chính tả \"Tự ti\" thay cho \"Tự hào\")."
         },
         {
           "id": "l7-gdcd-chk1-mc2",
