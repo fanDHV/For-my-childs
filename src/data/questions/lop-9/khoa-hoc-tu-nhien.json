@@ -592,7 +592,7 @@
           "type": "multiple_choice",
           "isSample": false,
           "sectionLabel": "Phân môn Hóa học",
-          "prompt": "Câu 1. Cho các thí nghiệm sau:\n(a) Cho Fe vào nước ở nhiệt độ thường.       (b) Cho Mg vào dung dịch HCl.\n(c) Cho Cu vào dung dịch H2SO4 loãng.       (d) Cho Fe vào dung dịch MgCl2.\n(e) Đốt Fe trong không khí.\nSố thí nghiệm xảy ra phản ứng hóa học là",
+          "prompt": "Câu 1. Cho các thí nghiệm sau:\n(a) Cho Fe vào nước ở nhiệt độ thường.\n(b) Cho Mg vào dung dịch HCl.\n(c) Cho Cu vào dung dịch H2SO4 loãng.\n(d) Cho Fe vào dung dịch MgCl2.\n(e) Đốt Fe trong không khí.\nSố thí nghiệm xảy ra phản ứng hóa học là",
           "options": [
             { "id": "a", "label": "A", "text": "1." },
             { "id": "b", "label": "B", "text": "2." },
