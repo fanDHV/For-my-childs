@@ -777,16 +777,15 @@
           "isSample": false,
           "prompt": "Câu 47: Hình ảnh dưới đây nói về thiết bị nào?",
           "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-mc47.png",
-          "imageAlt": "Hình minh họa Cầu dao hoặc Aptomat trong Câu 47 (Trang 6–7)",
+          "imageAlt": "Hình minh họa cầu dao (nắp nhựa, ghi 30 A – 600 V) trong Câu 47 (Trang 7)",
           "options": [
             { "id": "a", "label": "A", "text": "Cầu dao." },
             { "id": "b", "label": "B", "text": "Aptomat." },
             { "id": "c", "label": "C", "text": "Công tắc điện." },
             { "id": "d", "label": "D", "text": "Ổ cắm điện." }
           ],
-          "correctOptionId": "b",
-          "reviewNote": "Lưu ý đối chiếu hình ảnh trang 7: Thiết bị in ở đầu trang 7 là cầu dao có cầu chì nắp sứ (ghi 30 A – 600 V), trong khi đáp án hiện lưu trong JSON là B (Aptomat). Giữ nguyên đáp án hiện có để giáo viên xem xét.",
-          "explanation": "Theo hình minh họa ở đầu trang 7 đề cương gốc (đáp án lưu trong dữ liệu hiện tại là phương án B)."
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Hình ở đầu trang 7 đề cương gốc là cầu dao: thân dài, có nắp đậy và tay gạt, trên nắp ghi 30 A – 600 V. Aptomat (như hình Câu 40) có dạng khối hộp với cần gạt ON/OFF, nên không phải phương án B."
         },
         {
           "id": "l9-cn-chk1-mc48",
@@ -894,7 +893,7 @@
           "isSample": false,
           "prompt": "Câu 53: Quan sát sơ đồ lắp đặt dưới đây và chọn phát biểu đúng, sai điền vào ô trống đứng",
           "imageUrl": "/images/questions/lop-9/cong-nghe/l9-cn-chk1-tf53.png",
-          "imageAlt": "Sơ đồ lắp đặt gồm 2 đèn sợi đốt, 2 quạt trần và các công tắc riêng trên bảng điện trong Câu 53 (Trang 7)",
+          "imageAlt": "Sơ đồ lắp đặt gồm 2 đèn sợi đốt, 2 quạt trần; bảng điện có aptomat, 2 công tắc và 1 ổ cắm trong Câu 53 (Trang 7)",
           "imageCaption": "Sơ đồ lắp đặt Câu 53 (Đề cương gốc — Trang 7)",
           "statements": [
             {
@@ -915,18 +914,18 @@
               "id": "s3",
               "label": "C",
               "text": "C. Bảng điện gồm công tắc chung cho các đèn, các quạt.",
-              "isTrue": false,
-              "explanation": "Sai. Trên bảng điện có các công tắc điều khiển riêng rẽ cho từng đèn và từng quạt."
+              "isTrue": true,
+              "explanation": "Đúng. Bảng điện chỉ có 2 công tắc cho 4 đồ dùng điện: một công tắc điều khiển chung cả 2 quạt trần, một công tắc điều khiển chung cả 2 đèn (dây ra của mỗi công tắc rẽ nhánh tới 2 thiết bị)."
             },
             {
               "id": "s4",
               "label": "D",
               "text": "D. Bảng điện gồm công tắc riêng cho các đèn, các quạt.",
-              "isTrue": true,
-              "explanation": "Đúng. Bảng điện bố trí các công tắc riêng cho từng đồ dùng điện (đèn và quạt)."
+              "isTrue": false,
+              "explanation": "Sai. Không có công tắc riêng cho từng đèn, từng quạt: 2 đèn dùng chung một công tắc và 2 quạt dùng chung một công tắc."
             }
           ],
-          "explanation": "Theo sơ đồ lắp đặt ở trang 7 tài liệu gốc, mạch gồm 2 đèn sợi đốt và 2 quạt trần được điều khiển bằng các công tắc riêng trên bảng điện."
+          "explanation": "Theo sơ đồ lắp đặt ở trang 7 tài liệu gốc, mạch gồm 2 đèn sợi đốt và 2 quạt trần. Bảng điện có aptomat, 2 công tắc và 1 ổ cắm: một công tắc điều khiển chung 2 quạt, công tắc còn lại điều khiển chung 2 đèn."
         },
         {
           "id": "l9-cn-chk1-tf54",
