@@ -121,8 +121,6 @@
             { "id": "d", "label": "D", "text": "n > 0" }
           ],
           "correctOptionId": "b",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Chiết suất tuyệt đối n = c / v của mọi môi trường vật chất trong suốt (không khí, nước, thủy tinh...) đều lớn hơn 1; riêng chân không có n = 1 (nên tổng quát là n ≥ 1). Đáp án dự kiến tham khảo: B (n > 1), chờ giáo viên xác nhận ngữ cảnh trong SGK.",
           "explanation": "Chiết suất tuyệt đối của một môi trường là n = c / v. Vì tốc độ ánh sáng trong các môi trường vật chất trong suốt luôn nhỏ hơn tốc độ ánh sáng trong chân không (v < c) nên n > 1 (chân không có n = 1). Câu hỏi chờ giáo viên xác nhận trước khi chấm tự động."
         },
         {
@@ -198,8 +196,6 @@
             { "id": "d", "label": "D", "text": "I;II; III" }
           ],
           "correctOptionId": "b",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Ánh sáng đỏ (II), vàng (III) và tím (IV) là các ánh sáng đơn sắc nên không bị tán sắc thành dải màu khi qua lăng kính (chỉ bị lệch tia); ánh sáng trắng (I) là tập hợp nhiều ánh sáng đơn sắc nên bị tán sắc. Đáp án dự kiến tham khảo: B, chờ giáo viên xác nhận cách diễn đạt.",
           "explanation": "Ánh sáng đơn sắc (đỏ, vàng, tím) khi đi qua lăng kính chỉ bị khúc xạ lệch về phía đáy chứ không bị phân tách thành nhiều màu khác nhau (không bị tán sắc). Câu hỏi chờ giáo viên xác nhận trước khi chấm tự động."
         },
         {
@@ -403,9 +399,7 @@
           "type": "true_false",
           "isSample": false,
           "sectionLabel": "Phân môn Vật lí",
-          "prompt": "Câu 1. Một chùm sáng trắng hẹp truyền qua lăng kính thủy tinh có chiết suất n  1, 41 được đặt trong không khí",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Mệnh đề c trong đề liệt kê 6 màu (đỏ, da cam, vàng, lục, chàm, tím) — thiếu màu lam nếu xét dải 7 màu chuẩn nên đáp án tạm đánh Sai. Hệ thống ghi nhận lựa chọn và không chấm tự động cho đến khi giáo viên xác nhận.",
+          "prompt": "Câu 1. Một chùm sáng trắng hẹp truyền qua lăng kính thủy tinh có chiết suất n = 1,41 được đặt trong không khí",
           "statements": [
             {
               "id": "s1",
@@ -443,7 +437,7 @@
           "type": "true_false",
           "isSample": false,
           "sectionLabel": "Phân môn Vật lí",
-          "prompt": "Câu 2. Cho thấu kính hội tụ có tiêu cự OF OF'  f 12cm và vật AB dạng mũi tên được đặt vuông góc với trục chính của thấu kính A",
+          "prompt": "Câu 2. Cho thấu kính hội tụ có tiêu cự OF = OF' = f = 12 cm và vật AB dạng mũi tên được đặt vuông góc với trục chính của thấu kính A",
           "statements": [
             {
               "id": "s1",
@@ -520,16 +514,16 @@
           "isSample": false,
           "sectionLabel": "Phân môn Vật lí",
           "prompt": "Câu 1: Cho tia sáng truyền tới lăng kính như hình vẽ. Tia ló truyền đi đi sát mặt BC. Tính góc lệch tạo bởi tia tới và tia ló?",
-          "diagramType": "prism_refraction",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Đề bài thiếu số đo góc chiết quang A (hoặc B), góc tới i₁ và chiết suất n của lăng kính do nằm trong hình vẽ trang 3 tài liệu gốc. Học sinh tham khảo công thức và các bước dựng hình tổng quát bên dưới; cần đối chiếu hình in gốc trên lớp để thay số.",
-          "sampleAnswer": "Phương pháp dựng hình và hệ thức tính góc lệch D khi tia ló đi sát mặt bên thứ hai (mặt BC):\n\n1. Công thức áp dụng:\n- Định luật khúc xạ tại mặt thứ nhất: sin(i₁) = n · sin(r₁)\n- Hệ thức góc trong lăng kính (với góc chiết quang A ở đỉnh): r₁ + i₂ = A\n- Điều kiện tia ló đi sát mặt bên thứ hai (giới hạn phản xạ toàn phần): góc khúc xạ ra không khí bằng 90° ⇒ sin(i₂) = 1 / n (hay i₂ = i_gh)\n- Công thức tính góc lệch D tạo bởi tia tới và tia ló:\n  D = i₁ + r₂ - A = i₁ + 90° - A\n\n2. Các bước thực hiện khi có số liệu từ hình vẽ trang 3:\n- Bước 1: Đọc góc tới i₁ (góc giữa tia tới SI và pháp tuyến N₁), góc chiết quang của lăng kính (và chiết suất n nếu cho).\n- Bước 2: Dùng tia ló đi sát mặt BC ⇒ r₂ = 90° (tại điểm ló trên mặt BC), từ đó tính i₂ = arcsin(1/n) nếu biết n, rồi suy ra r₁ = A - i₂ và i₁ từ định luật khúc xạ (hoặc đo/đọc trực tiếp i₁ và góc ở đỉnh từ hình).\n- Bước 3: Thay i₁, r₂ = 90° và góc chiết quang vào công thức D = i₁ + 90° - A để tìm góc lệch D (đơn vị độ).",
+          "imageUrl": "/images/questions/lop-9/khoa-hoc-tu-nhien/l9-khtn-chk1-phy-es1.png",
+          "imageAlt": "Lăng kính ABC vuông góc tại A, chiết suất n; tia sáng tới vuông góc với mặt AB",
+          "imageCaption": "Hình vẽ Câu 1 (đề cương gốc)",
+          "sampleAnswer": "Lăng kính ABC vuông tại A (B + C = 90°), chiết suất n.\n\n1. Tại mặt AB: tia tới vuông góc với mặt AB (góc tới bằng 0) nên truyền thẳng vào lăng kính, song song với AC.\n\n2. Tại mặt BC: tia sáng song song với AC nên hợp với mặt BC một góc bằng C. Góc tới tại mặt BC là i = 90° − C = B.\nTia ló đi sát mặt BC nghĩa là góc khúc xạ bằng 90°, tức góc tới bằng góc giới hạn: sin B = sin i_gh = 1/n.\n\n3. Góc lệch D giữa tia tới (song song với AC) và tia ló (đi dọc theo mặt BC) chính là góc giữa AC và BC:\nD = C = 90° − B   (hay D = 90° − i_gh, với sin i_gh = 1/n).\n\nVí dụ: nếu n = √2 thì i_gh = 45°, suy ra B = 45° và D = 45°.",
           "keyPoints": [
-            "Nêu điều kiện tia ló đi sát mặt BC tương ứng góc ló r₂ = 90° (góc tới tại mặt BC bằng góc giới hạn i_gh).",
-            "Viết đúng các công thức lăng kính: sin(i₁) = n·sin(r₁), r₁ + i₂ = A và D = i₁ + r₂ - A.",
-            "Trình bày cách dựng tia tới, hai pháp tuyến, tia khúc xạ trong lăng kính, tia ló sát mặt BC và cách xác định góc lệch D."
+            "Tia tới vuông góc mặt AB nên truyền thẳng, không bị lệch tại mặt AB.",
+            "Góc tới tại mặt BC bằng góc B; tia ló đi sát mặt BC ⇔ góc tới bằng góc giới hạn: sin B = 1/n.",
+            "Góc lệch giữa tia tới và tia ló: D = C = 90° − B."
           ],
-          "explanation": "Hướng dẫn giải: Vì hình vẽ gốc ở trang 3 không hiển thị số đo cụ thể trong văn bản đề cương, học sinh cần nắm chắc quy trình dùng định luật khúc xạ và công thức góc lệch D = i₁ + 90° - A để thay đúng số đo góc trên hình in của trường."
+          "explanation": "Hướng dẫn giải: Vẽ pháp tuyến tại điểm tia sáng gặp mặt BC để thấy góc tới bằng góc B. Điều kiện \"tia ló đi sát mặt BC\" là điều kiện góc tới bằng góc giới hạn phản xạ toàn phần."
         },
         {
           "id": "l9-khtn-chk1-phy-es2",
@@ -537,8 +531,11 @@
           "isSample": false,
           "sectionLabel": "Phân môn Vật lí",
           "prompt": "Câu 2: Bằng cách vẽ hình, hãy xác định vị trí ảnh của vật sáng AB trong những trường hợp dưới đây.",
+          "imageUrl": "/images/questions/lop-9/khoa-hoc-tu-nhien/l9-khtn-chk1-phy-es2.png",
+          "imageAlt": "Sáu trường hợp vật sáng AB đặt trước thấu kính: Hình 1–3 thấu kính hội tụ, Hình 4–6 thấu kính phân kì",
+          "imageCaption": "Hình 1 – Hình 6 (đề cương gốc)",
           "diagramType": "lens_cases",
-          "sampleAnswer": "Quy tắc chung để vẽ ảnh A'B' của vật sáng AB đặt vuông góc với trục chính (A nằm trên trục chính) qua thấu kính:\n\n1. Cách dựng ảnh từ điểm B bằng 2 tia sáng đặc biệt:\n- Tia 1 (tia đi qua quang tâm O): Truyền thẳng theo phương của tia tới.\n- Tia 2 (tia tới song song với trục chính):\n  + Với thấu kính hội tụ: Tia ló đi qua tiêu điểm F' ở phía bên kia thấu kính.\n  + Với thấu kính phân kì: Đường kéo dài của tia ló đi qua tiêu điểm F nằm cùng phía với tia tới.\n- Giao điểm của hai tia ló (hoặc đường kéo dài của chúng) là ảnh B' của B. Từ B' hạ đường vuông góc xuống trục chính ta được điểm A', cho ảnh A'B'.\n\n2. Nhận diện tính chất ảnh theo từng trường hợp (tương ứng 6 hình ở trang 3):\n- Trường hợp thấu kính hội tụ:\n  + Nếu d > 2f: Ảnh thật, ngược chiều, nhỏ hơn vật (f < d' < 2f).\n  + Nếu d = 2f: Ảnh thật, ngược chiều, bằng vật (d' = 2f).\n  + Nếu f < d < 2f: Ảnh thật, ngược chiều, lớn hơn vật (d' > 2f).\n  + Nếu d = f: Hai tia ló song song, ảnh ở vô cực.\n  + Nếu d < f: Hai tia ló loe rộng, đường kéo dài cắt nhau tạo ảnh ảo (nét đứt), cùng chiều và lớn hơn vật.\n- Trường hợp thấu kính phân kì:\n  + Với mọi vị trí đặt vật trước thấu kính: Luôn cho ảnh ảo (nét đứt), cùng chiều, nhỏ hơn vật và nằm trong khoảng tiêu cự (d' < f).",
+          "sampleAnswer": "Quy tắc chung để vẽ ảnh A'B' của vật sáng AB đặt vuông góc với trục chính (A nằm trên trục chính) qua thấu kính:\n\n1. Cách dựng ảnh từ điểm B bằng 2 tia sáng đặc biệt:\n- Tia 1 (tia đi qua quang tâm O): Truyền thẳng theo phương của tia tới.\n- Tia 2 (tia tới song song với trục chính):\n  + Với thấu kính hội tụ: Tia ló đi qua tiêu điểm F' ở phía bên kia thấu kính.\n  + Với thấu kính phân kì: Đường kéo dài của tia ló đi qua tiêu điểm F nằm cùng phía với tia tới.\n- Giao điểm của hai tia ló (hoặc đường kéo dài của chúng) là ảnh B' của B. Từ B' hạ đường vuông góc xuống trục chính ta được điểm A', cho ảnh A'B'.\n\n2. Nhận diện tính chất ảnh theo từng trường hợp (tương ứng 6 hình ở trang 3):\n- Trường hợp thấu kính hội tụ:\n  + Nếu d > 2f: Ảnh thật, ngược chiều, nhỏ hơn vật (f < d' < 2f).\n  + Nếu d = 2f: Ảnh thật, ngược chiều, bằng vật (d' = 2f).\n  + Nếu f < d < 2f: Ảnh thật, ngược chiều, lớn hơn vật (d' > 2f).\n  + Nếu d = f: Hai tia ló song song, ảnh ở vô cực.\n  + Nếu d < f: Hai tia ló loe rộng, đường kéo dài cắt nhau tạo ảnh ảo (nét đứt), cùng chiều và lớn hơn vật.\n- Trường hợp thấu kính phân kì:\n  + Với mọi vị trí đặt vật trước thấu kính: Luôn cho ảnh ảo (nét đứt), cùng chiều, nhỏ hơn vật và nằm trong khoảng tiêu cự (d' < f).\n\n3. Kết quả cho từng hình trong đề:\n- Hình 1 (hội tụ, f < d < 2f): ảnh thật, ngược chiều, lớn hơn vật, nằm ngoài khoảng 2f ở phía bên kia thấu kính.\n- Hình 2 (hội tụ, vật nằm trong khoảng OF, d < f): ảnh ảo, cùng chiều, lớn hơn vật, cùng phía với vật.\n- Hình 3 (hội tụ, A ≡ F, d = f): hai tia ló song song nên không cho ảnh (ảnh ở rất xa).\n- Hình 4 (phân kì, d > f): ảnh ảo, cùng chiều, nhỏ hơn vật, nằm trong khoảng OF.\n- Hình 5 (phân kì, d < f): ảnh ảo, cùng chiều, nhỏ hơn vật, nằm trong khoảng OA.\n- Hình 6 (phân kì, A ≡ F, d = f): ảnh ảo, cùng chiều, cao bằng nửa vật, nằm chính giữa đoạn OF.",
           "keyPoints": [
             "Trình bày đúng 2 tia sáng đặc biệt qua thấu kính hội tụ và thấu kính phân kì.",
             "Xác định giao điểm B' (thật dùng nét liền; ảo dùng nét đứt cho đường kéo dài và ảnh) rồi hạ vuông góc xuống trục chính tìm A'.",
@@ -551,7 +548,7 @@
           "type": "essay",
           "isSample": false,
           "sectionLabel": "Phân môn Vật lí",
-          "prompt": "Câu 3: Một vật sáng AB cao 2 cm đặt vuông góc với trục chính của một thấu kính hội tụ có tiêu cự bằng 12 cm, A nằm trên trục chính và cách quang tâm của thấu kính 15 cm.\na. Vẽ ảnh  của AB qua thấu kính. Ảnh  là ảnh thật hay ảnh ảo?\nb. Xác định khoảng cách từ ảnh  đến thấu kính?\nc. Xác định chiều cao ảnh?",
+          "prompt": "Câu 3: Một vật sáng AB cao 2 cm đặt vuông góc với trục chính của một thấu kính hội tụ có tiêu cự bằng 12 cm, A nằm trên trục chính và cách quang tâm của thấu kính 15 cm.\na. Vẽ ảnh A'B' của AB qua thấu kính. Ảnh A'B' là ảnh thật hay ảnh ảo?\nb. Xác định khoảng cách từ ảnh A'B' đến thấu kính?\nc. Xác định chiều cao ảnh?",
           "diagramType": "converging_lens_real",
           "sampleAnswer": "Tóm tắt:\n- Thấu kính hội tụ: f = 12 cm\n- Vật AB cao h = 2 cm, đặt cách thấu kính d = OA = 15 cm\n\na. Cách dựng ảnh và nhận xét:\n- Chọn tỉ lệ thích hợp (ví dụ 1 ô tương ứng 3 cm → f = 4 ô, d = 5 ô).\n- Vẽ tia BI song song trục chính cho tia ló đi qua tiêu điểm F'; vẽ tia BO qua quang tâm O truyền thẳng.\n- Hai tia ló cắt nhau tại B', hạ B'A' vuông góc trục chính thu được ảnh A'B'.\n- Vì d = 15 cm > f = 12 cm nên A'B' là ẢNH THẬT, ngược chiều và lớn hơn vật.\n\nb. Xác định khoảng cách từ ảnh đến thấu kính (d' = OA'):\nÁp dụng công thức thấu kính hội tụ (hoặc tam giác đồng dạng ΔOAB ~ ΔOA'B' và ΔOIF' ~ ΔA'B'F'):\n1/f = 1/d + 1/d'\n⇒ 1/12 = 1/15 + 1/d'\n⇒ 1/d' = 1/12 - 1/15 = (5 - 4)/60 = 1/60\n⇒ d' = 60 cm.\nVậy ảnh A'B' cách thấu kính 60 cm.\n\nc. Xác định chiều cao ảnh (h' = A'B'):\nTừ cặp tam giác đồng dạng ΔOAB ~ ΔOA'B':\nA'B' / AB = OA' / OA = d' / d\n⇒ A'B' / 2 = 60 / 15 = 4\n⇒ A'B' = 2 × 4 = 8 cm.\nVậy chiều cao ảnh A'B' là 8 cm.",
           "keyPoints": [
@@ -566,7 +563,7 @@
           "type": "essay",
           "isSample": false,
           "sectionLabel": "Phân môn Vật lí",
-          "prompt": "Câu 4: Một vật sáng AB đặt vuông góc với trục chính của một thấu kính hội tụ có tiêu cự 30 cm cho ảnh thật  cách thấu kính 120 cm.\na. Vẽ hình minh họa sự tạo ảnh qua thấu kính?\nb. Xác định khoảng cách từ vật đến thấu kính?",
+          "prompt": "Câu 4: Một vật sáng AB đặt vuông góc với trục chính của một thấu kính hội tụ có tiêu cự 30 cm cho ảnh thật A'B' cách thấu kính 120 cm.\na. Vẽ hình minh họa sự tạo ảnh qua thấu kính?\nb. Xác định khoảng cách từ vật đến thấu kính?",
           "diagramType": "converging_lens_real",
           "sampleAnswer": "Tóm tắt:\n- Thấu kính hội tụ: f = 30 cm\n- Ảnh thật A'B' cách thấu kính: d' = OA' = 120 cm\n\na. Vẽ hình minh họa:\n- Vẽ trục chính, thấu kính hội tụ tại quang tâm O, lấy hai tiêu điểm F và F' với OF = OF' = 30 cm (theo tỉ lệ xích).\n- Đặt vật AB vuông góc trục chính ngoài khoảng tiêu cự (d > f).\n- Dựng tia tới BI song song trục chính cho tia ló qua F', và tia BO qua quang tâm O truyền thẳng. Hai tia cắt nhau tại B', hạ vuông góc xuống trục chính được ảnh thật A'B' ngược chiều (tại OA' = 120 cm = 4f).\n\nb. Xác định khoảng cách từ vật đến thấu kính (d = OA):\nÁp dụng công thức thấu kính hội tụ cho ảnh thật:\n1/f = 1/d + 1/d'\n⇒ 1/30 = 1/d + 1/120\n⇒ 1/d = 1/30 - 1/120 = (4 - 1)/120 = 3/120 = 1/40\n⇒ d = 40 cm.\nVậy khoảng cách từ vật AB đến thấu kính là 40 cm.",
           "keyPoints": [
@@ -847,20 +844,18 @@
         },
         {
           "id": "l9-khtn-chk1-chem-mc18",
-          "type": "multiple_choice",
+          "type": "essay",
           "isSample": false,
           "sectionLabel": "Phân môn Hóa học",
           "prompt": "Câu 18. Ghép tên hợp kim ở cột A phù hợp với đặc tính của nó ở cột B.\nCột A (Hợp kim): (1) duralumin; (2) Inox; (3) Gang; (4) Thép.\nCột B (Đặc tính):\n(a) Cứng, đàn hồi, khả năng chịu lực tốt hơn sắt.\n(b) mềm hơn sắt nhưng khó bị gỉ hơn.\n(c) nhẹ tương đương nhôm nhưng bền và cứng hơn nhôm.\n(d) cứng và khó bị gỉ hơn sắt.\n(e) cứng và giòn hơn sắt.\n(g) nặng hơn nhôm nhưng mềm hơn.",
-          "options": [
-            { "id": "a", "label": "A", "text": "(1)-c, (2)-d, (3)-e, (4)-a." },
-            { "id": "b", "label": "B", "text": "(1)-b, (2)-d, (3)-a, (4)-e." },
-            { "id": "c", "label": "C", "text": "(1)-c, (2)-a, (3)-e, (4)-d." },
-            { "id": "d", "label": "D", "text": "(1)-g, (2)-b, (3)-d, (4)-c." }
+          "sampleAnswer": "Ghép đúng: (1) – c; (2) – d; (3) – e; (4) – a.\n- (1) Duralumin: nhẹ tương đương nhôm nhưng bền và cứng hơn nhôm.\n- (2) Inox: cứng và khó bị gỉ hơn sắt.\n- (3) Gang: cứng và giòn hơn sắt.\n- (4) Thép: cứng, đàn hồi, khả năng chịu lực tốt hơn sắt.\nCác đặc tính (b) và (g) không ứng với hợp kim nào trong cột A.",
+          "keyPoints": [
+            "(1) duralumin – c",
+            "(2) Inox – d",
+            "(3) Gang – e",
+            "(4) Thép – a"
           ],
-          "correctOptionId": null,
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Câu 18 trong đề gốc là bài tập ghép cột A – cột B (đáp án ghép tham khảo: (1)-c, (2)-d, (3)-e, (4)-a). Vì đề gốc không kèm sẵn 4 phương án A/B/C/D nên hệ thống hiển thị dạng chọn tổ hợp tham khảo và không chấm tự động.",
-          "explanation": "Ghép đúng tham khảo: (1) duralumin → c (nhẹ tương đương nhôm nhưng bền và cứng hơn nhôm); (2) Inox → d (cứng và khó bị gỉ hơn sắt); (3) Gang → e (cứng và giòn hơn sắt); (4) Thép → a (cứng, đàn hồi, khả năng chịu lực tốt hơn sắt). Câu hỏi chờ giáo viên xác nhận."
+          "explanation": "Đây là dạng bài ghép cột trong đề cương gốc nên em tự ghép rồi so với đáp án."
         },
         {
           "id": "l9-khtn-chk1-chem-mc19",
@@ -1373,8 +1368,6 @@
             { "id": "d", "label": "D", "text": "5’UCGAAUCGU3’." }
           ],
           "correctOptionId": "c",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Cụm \"mạch bổ sung 5’ AGCTTAGCA 3’\" được hiểu là mạch mã hóa (mạch bổ sung với mạch khuôn 3'→5'), nên phân tử mRNA phiên mã có cùng chiều 5'→3' và trình tự giống mạch mã hóa (chỉ thay T bằng U): 5’AGCUUAGCA3’ (đáp án dự kiến tham khảo: C). Cần giáo viên xác nhận trước khi chấm tự động.",
           "explanation": "Nếu mạch 5'–AGCTTAGCA–3' là mạch mã hóa (mạch không làm khuôn), thì mạch khuôn là 3'–TCGAATCGT–5', từ đó phiên mã ra mRNA theo chiều 5'→3' là 5'–AGCUUAGCA–3' (phương án C). Do cần xác nhận quy ước thuật ngữ \"mạch bổ sung\", câu hỏi không chấm tự động."
         },
         {
@@ -1618,8 +1611,6 @@
           "isSample": false,
           "sectionLabel": "Phân môn Sinh học",
           "prompt": "Câu 4. Một gene có 2346 liên kết hydrogen. Hiệu số giữa Adenine của gene với một loại nucleotide khác bằng 20% tổng số nucleotide của gene đó. Tính chiều dài của gene.",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Đề nêu \"Hiệu số giữa Adenine của gene với một loại nucleotide khác bằng 20% tổng số nucleotide\" nhưng không chỉ rõ loại nucleotide nào (tất nhiên phải là G hoặc C vì A = T nên |A - T| = 0; tuy nhiên có 2 khả năng A - G = 20% N hoặc G - A = 20% N, trong đó chỉ A - G = 20% N cho số nucleotide nguyên). Cần giáo viên xác nhận cách hiểu trước khi chốt kết quả duy nhất.",
           "sampleAnswer": "Theo nguyên tắc bổ sung trong DNA: A = T và G = C, nên hiệu số giữa A với T bằng 0. Do đó \"một loại nucleotide khác\" có hiệu số với A bằng 20% N chính là G (hoặc C).\nTa có hệ phương trình phần trăm: %A + %G = 50%.\n\n- Trường hợp 1: %A - %G = 20%\n  Giải hệ: %A = (50% + 20%) / 2 = 35% ⇒ A = T = 0,35N\n            %G = 50% - 35% = 15% ⇒ G = C = 0,15N\n  Thay vào công thức số liên kết hydrogen (H = 2A + 3G):\n  2(0,35N) + 3(0,15N) = 2346\n  ⇒ 0,70N + 0,45N = 2346\n  ⇒ 1,15N = 2346\n  ⇒ N = 2346 / 1,15 = 2040 (nucleotide — giá trị nguyên chẵn, nhận!)\n\n  Khi đó chiều dài của gene là:\n  L = (N / 2) × 0,34 = (2040 / 2) × 0,34 = 1020 × 0,34 = 346,8 (nm) (hay 3468 Å).\n\n- Trường hợp 2 (kiểm tra loại trừ): Nếu %G - %A = 20% ⇒ %G = 35%, %A = 15% ⇒ 2(0,15N) + 3(0,35N) = 1,35N = 2346 ⇒ N ≈ 1737,78 (không phải số nguyên chẵn, loại).\n\nĐáp số tham khảo: L = 346,8 nm (hay 3468 Å).",
           "keyPoints": [
             "Lập luận theo nguyên tắc bổ sung (A = T nên loại nucleotide khác là G hoặc C) và %A + %G = 50%.",

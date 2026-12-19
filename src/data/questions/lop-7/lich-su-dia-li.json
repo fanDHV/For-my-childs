@@ -90,7 +90,7 @@
       "termName": "Ôn tập cuối học kỳ I (2026–2027)",
       "order": 2,
       "title": "Ôn tập cuối học kỳ I (2026–2027) — Lịch sử và Địa lí 7",
-      "description": "Đề cương ôn tập cuối học kì I môn Lịch sử & Địa lí khối 7 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 35 câu trắc nghiệm Lịch sử, 15 câu trắc nghiệm Địa lí và 5 câu tự luận có đáp án và giải thích tham khảo đầy đủ.",
+      "description": "Đề cương ôn tập cuối học kì I môn Lịch sử & Địa lí khối 7 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 35 câu trắc nghiệm Lịch sử, 30 câu trắc nghiệm Địa lí và 5 câu tự luận (theo bản đề cương cập nhật mới) có đáp án và giải thích tham khảo đầy đủ.",
       "isSamplePack": false,
       "questions": [
         {
@@ -434,7 +434,7 @@
           "id": "l7-lsdl-chk1-mc25",
           "type": "multiple_choice",
           "isSample": false,
-          "prompt": "Câu 25. Quần thể kiến trúc nào ở Việt Nam chịu ảnh hưởng đậm nét từ văn hóa Hin-đu của Ấn Độ?",
+          "prompt": "Câu 25. Quần thể kiến trúc ở Việt Nam chịu ảnh hưởng đậm nét từ văn hóa Hin-đu của Ấn Độ là",
           "options": [
             { "id": "a", "label": "A", "text": "Chùa Một Cột." },
             { "id": "b", "label": "B", "text": "Ngọ Môn (Huế)." },
@@ -796,6 +796,216 @@
           ],
           "correctOptionId": "b",
           "explanation": "Châu Phi trải dài cân đối từ khoảng 37°B đến 35°N nên đường Xích đạo đi qua gần chính giữa lãnh thổ, làm cho các đới khí hậu và môi trường tự nhiên phân bố đối xứng qua Xích đạo."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc51",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 51. Hòn đảo thuộc châu Phi là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Đảo Ca-li-man-tan." },
+            { "id": "b", "label": "B", "text": "Đảo Ma-đa-ga-xca." },
+            { "id": "c", "label": "C", "text": "Đảo Gia-va." },
+            { "id": "d", "label": "D", "text": "Đảo Xu-ma-tra." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Ma-đa-ga-xca là đảo lớn nhất châu Phi, nằm ở phía đông nam châu lục, trên Ấn Độ Dương. Ca-li-man-tan, Gia-va, Xu-ma-tra đều là các đảo thuộc Đông Nam Á (châu Á)."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc52",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 52. Giấy Pa-pi-rut, phép tính là phát minh của?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Người châu Phi." },
+            { "id": "b", "label": "B", "text": "Người châu Á." },
+            { "id": "c", "label": "C", "text": "Người Ấn Độ." },
+            { "id": "d", "label": "D", "text": "Người châu Mỹ." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Giấy Pa-pi-rut và phép tính là thành tựu của người Ai Cập cổ đại – một quốc gia ở châu Phi."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc53",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 53. Dãy núi nào thuộc châu Phi?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Dãy Anpơ." },
+            { "id": "b", "label": "B", "text": "Dãy Hoàng Liên Sơn." },
+            { "id": "c", "label": "C", "text": "Dãy Capca." },
+            { "id": "d", "label": "D", "text": "Dãy Atlat." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Dãy Át-lát nằm ở phía tây bắc châu Phi. Anpơ thuộc châu Âu, Hoàng Liên Sơn thuộc Việt Nam (châu Á), Capca nằm giữa châu Âu và châu Á."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc54",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 54. Thảm thực vật chủ yếu của môi trường nhiệt đới châu Phi là",
+          "options": [
+            { "id": "a", "label": "A", "text": "Rừng mưa nhiệt đới." },
+            { "id": "b", "label": "B", "text": "Thảo nguyên, cây bụi lá cứng." },
+            { "id": "c", "label": "C", "text": "Rừng thưa và xa van." },
+            { "id": "d", "label": "D", "text": "Rừng xích đạo ẩm, thảo nguyên cây bụi." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Môi trường nhiệt đới châu Phi có mùa mưa và mùa khô rõ rệt nên thảm thực vật chủ yếu là rừng thưa và xa van (đồng cỏ cao xen cây bụi)."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc55",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 55. Hoang mạc Calahari nằm ở khu vực nào của châu Phi?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Bắc Phi." },
+            { "id": "b", "label": "B", "text": "Trung Phi." },
+            { "id": "c", "label": "C", "text": "Nam Phi." },
+            { "id": "d", "label": "D", "text": "Đông Phi." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Hoang mạc Ca-la-ha-ri nằm ở khu vực Nam Phi; hoang mạc Xa-ha-ra mới nằm ở Bắc Phi."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc56",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 56. Đặc điểm nào sau đây không phải là đặc điểm vị trí của châu Phi?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Nằm từ vùng 37 độ Bắc đến 35 độ Nam." },
+            { "id": "b", "label": "B", "text": "Có đường xích đạo đi qua chính giữa châu lục." },
+            { "id": "c", "label": "C", "text": "Đại bộ phận diện tích nằm giữa chí tuyến Bắc và chí tuyến Nam." },
+            { "id": "d", "label": "D", "text": "Tiếp giáp với 2 châu lục và 3 đại dương rộng lớn." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Châu Phi tiếp giáp châu Âu (qua Địa Trung Hải), châu Á (qua kênh đào Xuy-ê, Biển Đỏ) và chỉ giáp 2 đại dương là Đại Tây Dương và Ấn Độ Dương, không phải 3 đại dương. Các ý A, B, C đều đúng với vị trí châu Phi."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc57",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 57. Bề mặt địa hình châu Phi được ví như một khối cao nguyên khổng lồ với độ cao trung bình khoảng bao nhiêu mét?",
+          "options": [
+            { "id": "a", "label": "A", "text": "350 m." },
+            { "id": "b", "label": "B", "text": "500 m." },
+            { "id": "c", "label": "C", "text": "750 m." },
+            { "id": "d", "label": "D", "text": "1 200 m." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Châu Phi có thể coi như một khối cao nguyên khổng lồ, độ cao trung bình khoảng 750 m."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc58",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 58. Sông Nin ở phía đông bắc châu Phi đổ ra biển nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Biển Đỏ." },
+            { "id": "b", "label": "B", "text": "Vịnh Ghi-nê." },
+            { "id": "c", "label": "C", "text": "Biển Địa Trung Hải." },
+            { "id": "d", "label": "D", "text": "Vịnh A-đen." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Sông Nin chảy theo hướng nam – bắc và đổ ra biển Địa Trung Hải."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc59",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 59. Mạng lưới sông ngòi châu Phi có nhiều thác ghềnh nên mang lại đặc điểm gì cho kinh tế?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Rất thuận lợi cho tàu biển trọng tải lớn đi sâu vào nội địa." },
+            { "id": "b", "label": "B", "text": "Không thuận lợi cho giao thông nhưng có trữ năng thủy điện lớn." },
+            { "id": "c", "label": "C", "text": "Ít có giá trị về thủy điện nhưng giàu nguồn lợi thủy sản nước lạnh." },
+            { "id": "d", "label": "D", "text": "Đóng băng vào mùa đông nên không thể khai thác quanh năm." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Sông nhiều thác ghềnh gây khó khăn cho giao thông đường thủy, nhưng độ dốc lớn tạo nên nguồn thủy năng (trữ năng thủy điện) rất lớn."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc60",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 60. Môi trường nào sau đây ở châu Phi có khí hậu khắc nghiệt, ít mưa, biên độ nhiệt ngày và đêm lớn?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Môi trường xích đạo." },
+            { "id": "b", "label": "B", "text": "Môi trường cận nhiệt." },
+            { "id": "c", "label": "C", "text": "Môi trường hoang mạc." },
+            { "id": "d", "label": "D", "text": "Môi trường ôn đới." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Môi trường hoang mạc (như Xa-ha-ra, Ca-la-ha-ri) có khí hậu rất khô hạn, mưa rất ít, chênh lệch nhiệt độ giữa ngày và đêm rất lớn."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc61",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 61. Các nước ngoài can thiệp vào các nước châu Phi do đâu?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Dân số đông, tỉ lệ gia tăng tự nhiên cao." },
+            { "id": "b", "label": "B", "text": "Nạn đói." },
+            { "id": "c", "label": "C", "text": "Nhiều di tích lịch sử." },
+            { "id": "d", "label": "D", "text": "Xung đột quân sự." }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Xung đột quân sự giữa các bộ tộc, sắc tộc kéo dài ở nhiều nước châu Phi đã tạo cớ cho các thế lực nước ngoài can thiệp."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc62",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 62. Gia tăng dân số quá nhanh ở châu Phi gây ra tác động nào sau đây?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Thúc đẩy phát triển kinh tế nhanh và bền vững." },
+            { "id": "b", "label": "B", "text": "Kìm hãm phát triển, dẫn đến đói nghèo và khai thác tài nguyên kiệt quệ." },
+            { "id": "c", "label": "C", "text": "Giải quyết triệt để tình trạng thiếu lương thực." },
+            { "id": "d", "label": "D", "text": "Làm giảm áp lực lên môi trường tự nhiên." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Dân số tăng quá nhanh trong khi kinh tế chậm phát triển gây ra đói nghèo, thiếu lương thực và khai thác tài nguyên quá mức."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc63",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 63. Nền văn minh cổ đại rực rỡ hình thành ven sông Nin vào khoảng 3 000 năm trước Công nguyên là của quốc gia nào?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Hy Lạp." },
+            { "id": "b", "label": "B", "text": "Ai Cập." },
+            { "id": "c", "label": "C", "text": "Ấn Độ." },
+            { "id": "d", "label": "D", "text": "Lưỡng Hà." }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đáp án đúng là B. Văn minh Ai Cập cổ đại hình thành trên lưu vực sông Nin vào khoảng 3 000 năm TCN."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc64",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 64. Công trình kiến trúc nào dưới đây là di sản lịch sử nổi tiếng của Ai Cập cổ đại?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Vạn Lý Trường Thành." },
+            { "id": "b", "label": "B", "text": "Đấu trường Cô-li-dê." },
+            { "id": "c", "label": "C", "text": "Kim tự tháp và tượng Nhân sư." },
+            { "id": "d", "label": "D", "text": "Tháp nghiêng Pi-da." }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Kim tự tháp và tượng Nhân sư là công trình tiêu biểu của Ai Cập cổ đại. Vạn Lý Trường Thành ở Trung Quốc, Đấu trường Cô-li-dê và tháp nghiêng Pi-da ở I-ta-li-a."
+        },
+        {
+          "id": "l7-lsdl-chk1-mc65",
+          "type": "multiple_choice",
+          "isSample": false,
+          "prompt": "Câu 65. Một trong những nguyên nhân chủ yếu dẫn đến xung đột quân sự ở châu Phi là gì?",
+          "options": [
+            { "id": "a", "label": "A", "text": "Mâu thuẫn giữa các bộ tộc, cạnh tranh tài nguyên thiên nhiên." },
+            { "id": "b", "label": "B", "text": "Dư thừa ngân sách quốc phòng." },
+            { "id": "c", "label": "C", "text": "Thiếu hụt các loại vũ khí hiện đại." },
+            { "id": "d", "label": "D", "text": "Quá trình đô thị hóa diễn ra quá chậm." }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp án đúng là A. Xung đột quân sự ở châu Phi chủ yếu bắt nguồn từ mâu thuẫn giữa các bộ tộc, sắc tộc và sự tranh giành tài nguyên thiên nhiên."
         },
         {
           "id": "l7-lsdl-chk1-es1",

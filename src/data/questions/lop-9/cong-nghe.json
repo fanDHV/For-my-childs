@@ -307,7 +307,7 @@
           "id": "l9-cn-chk1-mc15",
           "type": "multiple_choice",
           "isSample": false,
-          "prompt": "Câu 15: Khi sử dụng đồng hồ vạn năng để đo điện áp xoay chiều, cần phải để đồng hồ ở thang đo   và cần chú ý điều gì khi chọn mức thang đo?",
+          "prompt": "Câu 15: Khi sử dụng đồng hồ vạn năng để đo điện áp xoay chiều, cần phải để đồng hồ ở thang đo V~ và cần chú ý điều gì khi chọn mức thang đo?",
           "options": [
             { "id": "a", "label": "A", "text": "Chọn thang đo ở mức thấp nhất để tiết kiệm thời gian." },
             { "id": "b", "label": "B", "text": "Chọn mức thang đo cao nhất để đảm bảo an toàn cho người sử dụng." },

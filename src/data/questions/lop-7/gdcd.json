@@ -45,9 +45,9 @@
               "text": "Xúc phạm truyền thống văn hóa quê hương."
             }
           ],
-          "correctOptionId": "a",
+          "correctOptionId": "b",
           "reviewNote": "Lưu ý bản đề cương gốc: Phương án A in là \"Tự ti về văn hóa của quê hương\" (lỗi đánh máy/OCR từ \"Tự hào về văn hóa của quê hương\"). Nội dung nguyên văn được giữ nguyên và đáp án A vẫn được chấm đúng theo ý nghĩa gốc.",
-          "explanation": "Đáp án đúng là A. Tự hào về văn hóa quê hương là biểu hiện trân trọng và phát huy truyền thống quê hương (bản in đề cương gốc có lỗi chính tả \"Tự ti\" thay cho \"Tự hào\")."
+          "explanation": "Đáp án đúng là B. Tìm hiểu về quê hương giúp em hiểu và trân trọng truyền thống, từ đó giữ gìn, phát huy. Các phương án A (tự ti), C (bài trừ), D (xúc phạm) đều là thái độ, việc làm đi ngược lại truyền thống quê hương."
         },
         {
           "id": "l7-gdcd-chk1-mc2",
@@ -307,7 +307,7 @@
           "type": "multiple_choice",
           "isSample": false,
           "sectionLabel": "Trắc nghiệm",
-          "prompt": "Câu 10. Đối lập với học tập tự giác tích cực là biểu hiện nào?",
+          "prompt": "Câu 10. Đối lập với học tập tự giác tích cực là thái độ học tập:",
           "options": [
             {
               "id": "a",
@@ -415,7 +415,7 @@
             {
               "id": "c",
               "label": "C",
-              "text": "Sản phẩm tinh thần có giá trị lịch sử, được lưu truyền từ thế hệ này qua thế hệ khác."
+              "text": "Sản phẩm tinh thần có giá trị lịch sử, được lưu truyền từ thế hệ này qua thế hệ khác ở nước Cộng hòa xã hội chủ nghĩa Việt Nam."
             },
             {
               "id": "d",
@@ -958,7 +958,7 @@
           "type": "true_false",
           "isSample": false,
           "sectionLabel": "Đúng – Sai theo tình huống",
-          "prompt": "Câu 31. Bạn T sinh ra trên mảnh đất có truyền thống hát đờn ca tài tử Nam Bộ. T rất yêu thích bộ môn nghệ thuật này. Hằng ngày sau khi hoàn thành bài tập trên lớp, T giúp bố mẹ việc nhà, tham gia các buổi biểu diễn và giới thiệu cho du khách về nét văn hóa đặc sắc của quê hương. Xác định đúng/sai:",
+          "prompt": "Câu 31. Đọc tình huống: Bạn T sinh ra trên mảnh đất có truyền thống hát đờn ca tài tử Nam Bộ. T rất yêu thích bộ môn nghệ thuật này. Hằng ngày sau khi đã hoàn thành các bài tập trên lớp và phụ giúp bố mẹ việc nhà, T thường tham gia các buổi biểu diễn và giới thiệu cho du khách về nét văn hóa đặc sắc này của quê hương. Xác định đúng/sai:",
           "statements": [
             {
               "id": "s1",
@@ -970,9 +970,9 @@
             {
               "id": "s2",
               "label": "b",
-              "text": "T tham gia biểu diễn nghệ thuật tại câu lạc bộ sau khi hoàn thành bài tập trên lớp là thể hiện tính tự giác trong học tập.",
-              "isTrue": false,
-              "explanation": "Sai. Việc tham gia biểu diễn đờn ca tài tử thể hiện yêu thích và phát huy truyền thống văn hóa quê hương; bản thân tình huống không đủ căn cứ để kết luận đó là biểu hiện tính tự giác trong học tập."
+              "text": "Bạn T chỉ tham gia biểu diễn nghệ thuật tại câu lạc bộ sau khi đã hoàn thành bài tập trên lớp là thể hiện tính tự giác.",
+              "isTrue": true,
+              "explanation": "Đúng. T tự sắp xếp, hoàn thành bài tập trên lớp trước rồi mới tham gia sở thích của mình mà không cần ai nhắc nhở – đó là biểu hiện của tính tự giác."
             },
             {
               "id": "s3",
@@ -989,14 +989,14 @@
               "explanation": "Sai. Giới thiệu đờn ca tài tử cho du khách góp phần quảng bá bản sắc văn hóa."
             }
           ],
-          "explanation": "Tổng hợp Câu 31: a–Đúng, b–Sai, c–Sai, d–Sai."
+          "explanation": "Tổng hợp Câu 31: a–Đúng, b–Đúng, c–Sai, d–Sai."
         },
         {
           "id": "l7-gdcd-chk1-tf2",
           "type": "true_false",
           "isSample": false,
           "sectionLabel": "Đúng – Sai theo tình huống",
-          "prompt": "Câu 32. Đọc tình huống: Hôm nay H bị ốm không đi học được. D hứa buổi chiều sẽ mang vở đến cho H mượn để ghi lại bài và ôn tập. Nhưng đến chiều D mải mê xem phim, sau đó đi đá bóng. H lo lắng vì không kịp ghi chép bài. Bạn M ở lớp đã mang sách cho H mượn và cùng H ôn lại những phần kiến thức H không được học do nghỉ ốm. Xác định đúng/sai:",
+          "prompt": "Câu 32. Đọc tình huống: Mấy hôm nay H bị ốm không đi học được, D hứa với H buổi chiều sẽ mang vở đến cho bạn mượn để ghi lại bài và giúp bạn học. Nhưng gần hết buổi chiều mà mẹ D vẫn thấy D ngồi xem phim nên nhắc, nhưng D vẫn cố xem hết bộ phim rồi đi đá bóng. Đợi mãi không thấy D mang sách cho mượn, sợ sẽ không theo kịp các bạn trong lớp, H đã nhờ và được bạn M ở làng bên mang đến cho mượn và cùng H ôn lại những phần kiến thức mà H không được học do nghỉ ốm. Xác định đúng/sai:",
           "statements": [
             {
               "id": "s1",
@@ -1072,7 +1072,7 @@
           "type": "true_false",
           "isSample": false,
           "sectionLabel": "Đúng – Sai theo tình huống",
-          "prompt": "Câu 34. Đọc tình huống: Chào mừng ngày Quốc tế Phụ nữ 8-3, trường T tổ chức cuộc thi nấu ăn giữa các chi đội. Với sự phối hợp của lớp trưởng, lớp T đã phân công mỗi tổ chuẩn bị và thuyết trình về một món ăn truyền thống như bún bò, bánh bèo, nem lụi, bánh tráng để thuyết trình ý tưởng; sau đó lớp sẽ thống nhất chọn một món tham gia thi. Sau khi phân công, các bạn đã rất nhiệt tình hưởng ứng và tham gia chuẩn bị, tuy nhiên khi buổi thuyết trình tại lớp diễn ra thì bạn M lấy lý do đang bận ôn thi nên chưa tìm hiểu được khiến các bạn rất không hài lòng. Với sự chuẩn bị công phu và kỹ lưỡng, phần thi của lớp T đã đạt giải nhất toàn trường. Xác định đúng/sai:",
+          "prompt": "Câu 34. Đọc tình huống: Chào mừng ngày Quốc tế Phụ nữ 8-3, trường T tổ chức cuộc thi nấu ăn giữa các chi đội. Với cương vị lớp trưởng, T đã phân công mỗi tổ sẽ chuẩn bị và thuyết trình về một món truyền thống như bún bò, bánh bèo, nem lụi, bánh tráng để thuyết trình ý tưởng, sau đó lớp sẽ thống nhất chọn một món tham gia thi. Sau khi phân công, các bạn đã rất nhiệt tình hưởng ứng và tham gia chuẩn bị, tuy nhiên khi buổi thuyết trình tại lớp diễn ra thì bạn M lấy lý do đang bận ôn thi nên chưa tìm hiểu được khiến các bạn rất không hài lòng. Với sự chuẩn bị công phu và kỹ lưỡng, phần thi của lớp T đã đạt giải nhất toàn trường. Xác định đúng/sai:",
           "statements": [
             {
               "id": "s1",
@@ -1098,7 +1098,7 @@
             {
               "id": "s4",
               "label": "d",
-              "text": "Nhờ sự tích cực của các bạn trong lớp nên lớp T đã đạt giải nhất toàn trường.",
+              "text": "Nhờ tự giác tích cực của các bạn trong lớp nên lớp T đã đạt giải nhất toàn trường.",
               "isTrue": true,
               "explanation": "Đúng. Tình huống nêu rõ nhờ sự chuẩn bị công phu và kỹ lưỡng của các bạn nên phần thi của lớp T đã đạt giải nhất toàn trường."
             }
@@ -1110,12 +1110,11 @@
           "type": "essay",
           "isSample": false,
           "sectionLabel": "Tự luận",
-          "prompt": "Câu 1. Cuối tuần, lớp 7A được tham quan và học tập ở khu di tích lịch sử. Cả lớp rất hào hứng vì được cô hướng dẫn viên giới thiệu rất tỉ mỉ về từng khu di tích, giúp các em hiểu thêm về lịch sử đáng ghi nhớ của ông cha ta. Tuy nhiên, một số bạn không tập trung nghe cô nói mà tự ý sờ lên các hiện vật, làm các vết tên mình lên khu di tích.\na) Em có nhận xét gì về việc làm của một số bạn trong tình huống trên?\nb) Nếu là học sinh lớp 7A, em sẽ làm gì?\nc) Giữ chữ tín là gì? Tại sao trong cuộc sống mỗi người cần biết giữ chữ tín? (Phần c xuất hiện tiếp nối trong bản scan.)",
-          "sampleAnswer": "a) Nhận xét: Việc một số bạn không tập trung nghe hướng dẫn, tự ý chạm vào hiện vật và viết/vẽ tên lên khu di tích là hành vi thiếu ý thức, thiếu tôn trọng di sản văn hóa, có thể làm hư hại hiện vật và cảnh quan.\nb) Nếu là học sinh lớp 7A, em sẽ:\n- Dừng ngay hành vi (nếu mình có tham gia) và nhắc nhở, khuyên bạn không chạm, khắc hay vẽ lên hiện vật, di tích.\n- Báo cho giáo viên phụ trách hoặc người quản lí di tích nếu hành vi đã gây hư hại để kịp thời xử lí.\n- Tập trung nghe hướng dẫn, tuân thủ nội quy khu di tích và tuyên truyền bạn bè cùng bảo vệ di sản.\nc) Về giữ chữ tín:\n- Giữ chữ tín là coi trọng lòng tin của mọi người đối với mình, biết trọng lời hứa và thực hiện đúng những gì đã cam kết.\n- Trong cuộc sống mỗi người cần giữ chữ tín vì giúp tạo dựng niềm tin, sự tôn trọng và gắn kết các mối quan hệ.",
+          "prompt": "Câu 1. Cuối tuần, lớp 7A được tham quan và học tập ở khu di tích lịch sử. Cả lớp rất hào hứng vì được cô hướng dẫn viên giới thiệu rất tỉ mỉ về từng di tích, giúp các em hiểu thêm về lịch sử đánh giặc giữ nước của ông cha ta. Tuy nhiên, một số bạn không tập trung nghe cô nói mà tự ý tách đoàn để đi chụp ảnh, tìm cách viết tên mình lên khu di tích.\na) Em có nhận xét gì về việc làm của một số bạn trong tình huống trên?\nb) Nếu là học sinh lớp 7A, em sẽ làm gì?",
+          "sampleAnswer": "a) Nhận xét: Việc một số bạn không tập trung nghe hướng dẫn, tự ý tách đoàn đi chụp ảnh và tìm cách viết tên mình lên khu di tích là hành vi thiếu ý thức, thiếu tôn trọng di sản văn hóa và nội quy tham quan; việc viết tên lên di tích có thể làm hư hại, mất mĩ quan di tích.\nb) Nếu là học sinh lớp 7A, em sẽ:\n- Nhắc nhở, khuyên các bạn quay lại đoàn, không viết, khắc tên lên di tích.\n- Báo cho thầy cô phụ trách hoặc người quản lí di tích nếu các bạn không nghe hoặc đã gây hư hại.\n- Bản thân tập trung nghe hướng dẫn, tuân thủ nội quy khu di tích và tuyên truyền bạn bè cùng bảo vệ di sản.",
           "keyPoints": [
-            "Ý a: Chỉ ra hành vi tự ý sờ hiện vật, viết/vẽ lên di tích là thiếu ý thức, thiếu tôn trọng di sản và có nguy cơ làm hư hại hiện vật, cảnh quan.",
-            "Ý b: Dừng hành vi, nhắc bạn, báo giáo viên/người quản lí nếu đã gây hư hại, tuân thủ nội quy và tuyên truyền bảo vệ di sản.",
-            "Ý c: Nêu khái niệm giữ chữ tín (trọng lời hứa, giữ niềm tin) và vai trò của giữ chữ tín trong cuộc sống."
+            "Ý a: Hành vi tách đoàn, viết tên lên di tích là thiếu ý thức, thiếu tôn trọng di sản, vi phạm nội quy và có thể làm hư hại di tích.",
+            "Ý b: Nhắc nhở bạn, báo thầy cô/người quản lí khi cần, bản thân tuân thủ nội quy và tuyên truyền bảo vệ di sản."
           ],
           "explanation": "Đáp án tham khảo mang tính định hướng; học sinh không bắt buộc phải viết giống nguyên văn đáp án mẫu, chỉ cần trình bày đúng và đủ các ý chính."
         },
@@ -1124,12 +1123,13 @@
           "type": "essay",
           "isSample": false,
           "sectionLabel": "Tự luận",
-          "prompt": "Câu 2. Nhận xét các nhân vật trong tình huống sau và nêu bài học về giữ chữ tín:\n- Bố mẹ hứa sẽ mua đàn cho M nếu bạn đạt danh hiệu Học sinh Giỏi. M cố gắng học và đã đạt danh hiệu đó. Nhưng do ảnh hưởng của dịch bệnh, công việc khó khăn, thu nhập giảm nên bố mẹ chưa mua đàn cho M.\n- Ngày thứ Bảy, G giúp mẹ bán rau. Có khách đến mua rau, họ đã trả tiền và nhờ Y nhặt rau giúp. Nhưng đến cuối ngày mẹ không thấy khách quay lại.",
-          "sampleAnswer": "1. Tình huống thứ nhất (gia đình bạn M):\n- Bạn M đã cố gắng học tập và đạt danh hiệu Học sinh Giỏi như mục tiêu đã đặt ra.\n- Bố mẹ đã ghi nhận nỗ lực của M; hoàn cảnh dịch bệnh, công việc khó khăn và thu nhập giảm khiến bố mẹ chưa thể thực hiện ngay lời hứa. Nên giải thích chân thành, xin lỗi và thống nhất thời điểm hoặc giải pháp phù hợp; không nên xem đây là cố ý thất tín vì có lý do khách quan và thiện chí thực hiện.\n2. Tình huống thứ hai (mua bán rau):\n- Người khách nhờ nhặt rau rồi không quay lại, không thực hiện điều đã nói/không giữ thỏa thuận, làm người bán mất thời gian và niềm tin.\n- Cần có trách nhiệm với lời nói và giao dịch của mình.\n3. Bài học về giữ chữ tín:\n- Coi trọng lời hứa và thỏa thuận; chỉ hứa những điều trong khả năng thực hiện; khi gặp trở ngại khách quan cần chủ động thông báo để giữ niềm tin với người khác.",
+          "prompt": "Câu 2. Giữ chữ tín là gì? Tại sao trong cuộc sống mỗi người cần biết giữ chữ tín? Em có nhận xét gì về các nhân vật trong tình huống sau:\n- Bố mẹ hứa sẽ mua đàn cho M nếu bạn đạt danh hiệu Học sinh Giỏi. M cố gắng học và đã đạt được danh hiệu đó. Nhưng do ảnh hưởng của dịch bệnh, công việc khó khăn, thu nhập giảm nên bố mẹ vẫn chưa mua đàn cho M.\n- Ngày thứ Bảy, Y giúp mẹ bán rau. Có khách đến mua rau, họ đã trả tiền và nhờ Y nhặt rau giúp. Nhưng đã cuối ngày mà không thấy người khách quay lại.",
+          "sampleAnswer": "1. Giữ chữ tín là coi trọng lòng tin của mọi người đối với mình, biết trọng lời hứa và thực hiện đúng những gì đã cam kết.\n2. Cần giữ chữ tín vì: giúp mọi người tin tưởng, tôn trọng mình; tạo dựng và gắn kết các mối quan hệ; giúp công việc thuận lợi, thành công hơn.\n3. Nhận xét các nhân vật:\n- Tình huống 1: M đã cố gắng và đạt danh hiệu Học sinh Giỏi. Bố mẹ chưa mua đàn vì lí do khách quan (dịch bệnh, thu nhập giảm), không phải cố ý thất hứa; bố mẹ nên giải thích với M và thực hiện lời hứa khi có điều kiện, như vậy vẫn là người giữ chữ tín. M nên thông cảm với bố mẹ.\n- Tình huống 2: Y đã nhận lời nhặt rau giúp khách. Người khách đã trả tiền nhưng chưa quay lại lấy rau: Y và mẹ nên cất giữ phần rau (hoặc số tiền) để trả lại khi khách quay lại – đó là cách giữ chữ tín trong buôn bán.",
           "keyPoints": [
-            "Tình huống 1: Bố mẹ ghi nhận nỗ lực của M; do hoàn cảnh khách quan nên chưa mua ngay, cần giải thích chân thành và thống nhất thời điểm/giải pháp phù hợp (không phải cố ý thất tín).",
-            "Tình huống 2: Người khách nhờ nhặt rau nhưng không quay lại là chưa giữ thỏa thuận, làm mất thời gian và niềm tin của người bán; cần có trách nhiệm với lời nói và giao dịch.",
-            "Bài học: Coi trọng lời hứa và thỏa thuận; chủ động trao đổi rõ ràng khi có trở ngại khách quan để giữ niềm tin."
+            "Khái niệm: giữ chữ tín là coi trọng lòng tin, trọng lời hứa, làm đúng cam kết.",
+            "Ý nghĩa: được mọi người tin tưởng, tôn trọng; công việc và các mối quan hệ tốt đẹp hơn.",
+            "Tình huống 1: bố mẹ chưa mua đàn vì lí do khách quan, không phải cố ý thất tín; cần giải thích và thực hiện khi có điều kiện.",
+            "Tình huống 2: Y và mẹ cần giữ lại phần rau/tiền cho khách – giữ chữ tín trong buôn bán."
           ],
           "explanation": "Đáp án tham khảo mang tính định hướng; học sinh không bắt buộc phải viết giống nguyên văn đáp án mẫu, chỉ cần nêu đúng nhận xét từng tình huống và bài học giữ chữ tín."
         },

@@ -312,11 +312,10 @@
           "options": [
             { "id": "a", "label": "A", "text": "123456" },
             { "id": "b", "label": "B", "text": "Abc123." },
-            { "id": "c", "label": "C", "text": "matkha u (theo bản scan: matkhau)." },
+            { "id": "c", "label": "C", "text": "matkhau" },
             { "id": "d", "label": "D", "text": "MTDT2022a@" }
           ],
           "correctOptionId": "d",
-          "reviewNote": "Lưu ý bản scan: phương án C chữ in hơi nhòe nhưng không ảnh hưởng đáp án mạnh nhất là D.",
           "explanation": "Đáp án đúng là D. Mật khẩu MTDT2022a@ có độ dài tốt, kết hợp chữ hoa, chữ thường, chữ số và kí tự đặc biệt nên mạnh hơn các chuỗi đơn giản còn lại."
         },
         {
@@ -369,15 +368,14 @@
           "type": "multiple_choice",
           "isSample": false,
           "sectionLabel": "Trắc nghiệm",
-          "prompt": "Câu 18. Giả sử tại ô E4 có công thức =C4+D4/2. Nếu sao chép công thức này đến ô E10 thì công thức thu được là:\n(Lưu ý: biểu thức gốc được in là =C4 + D4/2; cần giữ đúng cách viết khi làm bài.)",
+          "prompt": "Câu 18. Giả sử tại ô E4 có công thức =C4+D4/2. Nếu sao chép công thức này đến ô E10 thì công thức tại ô E10 là:",
           "options": [
             { "id": "a", "label": "A", "text": "=(C10+D10)/2" },
             { "id": "b", "label": "B", "text": "=(C10+D10/2)" },
             { "id": "c", "label": "C", "text": "=C10+D10/2" },
-            { "id": "d", "label": "D", "text": "=(C10+D10):2." }
+            { "id": "d", "label": "D", "text": "=(C10+D10):2" }
           ],
           "correctOptionId": "c",
-          "reviewNote": "Lưu ý trình bày đề gốc: Phương án B trong bản scan có lỗi trình bày thiếu/lệch dấu ngoặc (ghi =(C10+D10/2 trong bản ảnh gốc). Không sửa nội dung đề gốc; đáp án C (=C10+D10/2) là đáp án đúng.",
           "explanation": "Đáp án đúng là C (=C10+D10/2). Khi sao chép công thức từ E4 xuống E10, các tham chiếu tương đối C4, D4 được điều chỉnh thành C10, D10."
         },
         {
@@ -465,7 +463,7 @@
             { "id": "a", "label": "A", "text": "Sức khỏe thể chất và sức khỏe tâm thần giảm sút. Khó tập trung vào công việc, học tập." },
             { "id": "b", "label": "B", "text": "Thiếu kết nối với thế giới thực, mất dần các mối quan hệ bạn bè, người thân." },
             { "id": "c", "label": "C", "text": "Dễ bị lôi kéo vào các việc xấu trên mạng. Lãng phí thời gian của bản thân." },
-            { "id": "d", "label": "D", "text": "Tiếp thu nhiều kiến thức thuộc tập tin bổ, có nhiều bạn mới." }
+            { "id": "d", "label": "D", "text": "Tiếp thu nhiều kiến thức học tập tiến bộ, có nhiều bạn mới." }
           ],
           "correctOptionId": "d",
           "explanation": "Đáp án đúng là D. Internet hỗ trợ tiếp thu kiến thức và kết nối với nhiều bạn mới; các lựa chọn A, B, C đều mô tả tác hại/rủi ro."
@@ -612,16 +610,15 @@
           "type": "multiple_choice",
           "isSample": false,
           "sectionLabel": "Trắc nghiệm",
-          "prompt": "Câu 34. Kí hiệu phép nhân và phép chia trong phần mềm bảng tính kí hiệu là:\n(Bản scan có phương án A/C in khá giống nhau; cần giáo viên kiểm tra lại nguyên bản.)",
+          "prompt": "Câu 34. Kí hiệu phép nhân và phép chia trong phần mềm bảng tính kí hiệu là:",
           "options": [
-            { "id": "a", "label": "A", "text": "Dấu “*” và “:”." },
-            { "id": "b", "label": "B", "text": "Dấu “:” và “/”." },
+            { "id": "a", "label": "A", "text": "Dấu “.” và “:”." },
+            { "id": "b", "label": "B", "text": "Dấu “.” và “/”." },
             { "id": "c", "label": "C", "text": "Dấu “*” và “:”." },
             { "id": "d", "label": "D", "text": "Dấu “*” và “/”." }
           ],
           "correctOptionId": "d",
-          "reviewNote": "Lưu ý bản đề cương gốc: Phương án A và C in trùng nhau (Dấu “*” và “:”). Phương án D (Dấu “*” và “/”) là đáp án chính xác trong phần mềm bảng tính.",
-          "explanation": "Đáp án đúng là D. Trong Excel/phần mềm bảng tính, phép nhân dùng dấu * và phép chia dùng dấu /."
+          "explanation": "Đáp án đúng là D. Trong phần mềm bảng tính, phép nhân dùng dấu * và phép chia dùng dấu /. Dấu chấm (.) và dấu hai chấm (:) không phải kí hiệu phép tính."
         },
         {
           "id": "l7-th-chk1-mc35",
@@ -720,15 +717,15 @@
           "type": "multiple_choice",
           "isSample": false,
           "sectionLabel": "Trắc nghiệm",
-          "prompt": "Câu 41. Ô A1, B1, C1 lần lượt được gán giá trị 7, 9, 2. Muốn kết quả của ô D1 tự động cập nhật khi thay đổi dữ liệu của các ô A1, B1, C1 thì công thức ô D1 phải là:",
+          "prompt": "Câu 41. Ô A1, B1, C1 lần lượt có giá trị như sau: 7, 9, 2. Ô D1 có công thức =(7-9)/2. Muốn kết quả của ô D1 tự động cập nhật khi thay đổi dữ liệu của các ô A1, B1, C1 thì công thức ô D1 phải là:",
           "options": [
             { "id": "a", "label": "A", "text": "=(A1+B1)/C1" },
             { "id": "b", "label": "B", "text": "=A1-B1/C1" },
             { "id": "c", "label": "C", "text": "=(A1-B1)/C1" },
-            { "id": "d", "label": "D", "text": "=(7-9)/C1." }
+            { "id": "d", "label": "D", "text": "=(7-9)/C1" }
           ],
-          "correctOptionId": "a",
-          "explanation": "Đáp án đúng là A. Dùng tham chiếu ô =(A1+B1)/C1 để kết quả ô D1 tự động cập nhật khi dữ liệu ở cả ba ô A1, B1, C1 thay đổi (phương án D dùng hằng số 7, 9 nên không cập nhật khi sửa A1, B1)."
+          "correctOptionId": "c",
+          "explanation": "Đáp án đúng là C. Công thức =(7-9)/2 lấy giá trị ô A1 (7) trừ giá trị ô B1 (9) rồi chia cho giá trị ô C1 (2). Thay các số bằng địa chỉ ô tương ứng ta được =(A1-B1)/C1, khi đó D1 tự cập nhật khi dữ liệu ở A1, B1, C1 thay đổi. Phương án A sai phép tính (cộng thay vì trừ), B sai thứ tự ưu tiên (chỉ chia B1 cho C1), D vẫn dùng số cố định 7 và 9."
         },
         {
           "id": "l7-th-chk1-mc42",
@@ -855,7 +852,7 @@
           "type": "multiple_choice",
           "isSample": false,
           "sectionLabel": "Trắc nghiệm",
-          "prompt": "Câu 50. Các tham số của hàm ngăn cách nhau bằng dấu gì?\n(Cần kiểm tra theo thiết lập vùng của phần mềm và cách trình bày trong SGK; bản scan không đủ rõ để khẳng định lựa chọn.)",
+          "prompt": "Câu 50. Các tham số của hàm ngăn cách nhau bằng dấu gì?",
           "options": [
             { "id": "a", "label": "A", "text": "Dấu chấm, dấu phẩy." },
             { "id": "b", "label": "B", "text": "Dấu chấm phẩy, dấu phẩy." },
@@ -863,7 +860,6 @@
             { "id": "d", "label": "D", "text": "Dấu chấm, dấu ngoặc đơn." }
           ],
           "correctOptionId": "b",
-          "reviewNote": "Đã chuẩn hóa đáp án B vì đây là phương án duy nhất gồm cả hai dấu ngăn cách tham số hợp lệ trong phần mềm bảng tính (dấu phẩy ',' theo chuẩn Mỹ/Anh hoặc dấu chấm phẩy ';' theo chuẩn Việt Nam/châu Âu).",
           "explanation": "Đáp án đúng là B. Tùy theo thiết lập vùng (Regional Settings) của hệ điều hành và phần mềm bảng tính Excel, các tham số trong hàm được ngăn cách nhau bằng dấu phẩy (,) hoặc dấu chấm phẩy (;)."
         },
         {

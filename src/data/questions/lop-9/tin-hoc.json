@@ -189,8 +189,6 @@
             { "id": "d", "label": "D", "text": "Nghị định số 67/2006/NĐ-CP." }
           ],
           "correctOptionId": "c",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Đáp án tham khảo theo đề là C (Nghị định 147/2024/NĐ-CP). Đây là câu hỏi về văn bản pháp luật hiện hành; nhà trường cần đối chiếu theo thời điểm áp dụng đề nếu có sửa đổi hoặc thay thế. Hệ thống không chấm tự động câu này.",
           "explanation": "Đáp án tham khảo chọn C (Nghị định số 147/2024/NĐ-CP — văn bản thay thế Nghị định 72/2013/NĐ-CP về quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng)."
         },
         {
@@ -205,8 +203,6 @@
             { "id": "d", "label": "D", "text": "Shift + +." }
           ],
           "correctOptionId": "c",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Phím tắt Alt + = (lệnh Number/Calculate) cần được giáo viên xác nhận theo phiên bản Geometer’s Sketchpad cài đặt tại phòng máy của trường. Hệ thống không chấm tự động câu này.",
           "explanation": "Đáp án tham khảo chọn C (Alt + =), là phím tắt tương ứng với lệnh Calculate trong bảng chọn Number/Measure của một số phiên bản Geometer’s Sketchpad (cần đối chiếu phiên bản thực tế ở trường)."
         },
         {
@@ -388,10 +384,8 @@
             { "id": "c", "label": "C", "text": "Vi phạm an toàn thông tin mạng." },
             { "id": "d", "label": "D", "text": "Vi phạm quyền nhân thân, uy tín." }
           ],
-          "correctOptionId": "c",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Tự ý công khai địa chỉ nhà và biển số xe có thể được phân loại vào vi phạm an toàn thông tin mạng (đáp án tham khảo chọn C) hoặc quyền riêng tư/quyền nhân thân tùy ngữ cảnh bài học trong SGK. Hệ thống không chấm tự động câu này.",
-          "explanation": "Địa chỉ nhà và biển số xe là thông tin cá nhân cần được bảo vệ. Tự ý đăng tải công khai khi chưa có sự đồng ý xâm phạm dữ liệu cá nhân và an toàn thông tin trên mạng."
+          "correctOptionId": "d",
+          "explanation": "Đáp án đúng là D. Địa chỉ nhà, biển số xe là thông tin đời tư, bí mật cá nhân của người khác; tự ý đăng lên mạng khi chưa được đồng ý là xâm phạm quyền nhân thân (quyền về đời sống riêng tư), có thể ảnh hưởng đến uy tín, an toàn của họ. Cách hiểu này thống nhất với ý b Câu 1 phần Đúng – Sai của cùng đề cương."
         },
         {
           "id": "l9-th-chk1-mc22",
@@ -752,8 +746,6 @@
           "type": "true_false",
           "isSample": false,
           "prompt": "Câu 3. Trong giờ học thực hành, nhóm của Bình sử dụng phần mềm PhET để mô phỏng thí nghiệm lắp ráp mạch điện một chiều gồm nguồn pin, công tắc, bóng đèn và ampe kế.",
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Ý 3a về quan sát chiều chuyển động của hạt điện tích phụ thuộc vào mô phỏng PhET cụ thể và tùy chọn hiển thị của người dùng; cần giáo viên xác nhận. Hệ thống ghi nhận lựa chọn và không chấm tự động câu này.",
           "statements": [
             {
               "id": "s1",

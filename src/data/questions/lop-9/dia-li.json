@@ -336,15 +336,13 @@
             ],
             "note": "(Nguồn: Niên giám Thống kê các tỉnh năm 2011, 2016,2024; Cục Thống kê năm 2025)."
           },
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Đối chiếu đề cương gốc (trang 3): (1) Ý a phát biểu 'tăng tỉ trọng công nghiệp và xây dựng, dịch vụ' mâu thuẫn với bảng số liệu vì tỉ trọng ngành Dịch vụ thực tế giảm từ 37,3% (2010) xuống 36,3% (2024), tức giảm 1,0 điểm phần trăm (dù tăng lại so với 35,1% năm 2020); JSON hiện giữ nguyên isTrue: true theo tệp tham khảo cũ, đề xuất giáo viên kiểm tra để xác nhận là Sai. (2) Ý c: mức tăng tuyệt đối 40,0 - 27,8 = 12,2 điểm phần trăm (tăng tương đối ≈ 43,88%), không phải 15% (đáp án Sai). Giữ nguyên đáp án hiện tại cho đến khi giáo viên xác nhận.",
           "statements": [
             {
               "id": "s1",
               "label": "a",
               "text": "Sự chuyển dịch cơ cấu GRDP của vùng diễn ra theo hướng giảm tỉ trọng nông, lâm, thuỷ sản; tăng tỉ trọng công nghiệp và xây dựng, dịch vụ.",
-              "isTrue": true,
-              "explanation": "Theo đáp án JSON hiện tại: Đúng — nhưng lưu ý đối chiếu bảng số liệu cho thấy Nông, lâm, thủy sản giảm từ 22,0% xuống 15,6% và Công nghiệp – xây dựng tăng từ 27,8% lên 40,0%, còn Dịch vụ giảm từ 37,3% (2010) xuống 36,3% (2024) (-1,0 điểm %). Đề xuất giáo viên xác nhận lại ý này là Sai."
+              "isTrue": false,
+              "explanation": "Sai. Tỉ trọng nông, lâm, thủy sản giảm (22,0% → 15,6%) và công nghiệp – xây dựng tăng (27,8% → 40,0%), nhưng tỉ trọng dịch vụ giảm từ 37,3% (2010) xuống 36,3% (2024), không phải tăng."
             },
             {
               "id": "s2",
@@ -368,7 +366,7 @@
               "explanation": "Đúng. Khi đề bài yêu cầu thể hiện sự chuyển dịch cơ cấu (%) của một tổng thể (100%) qua chuỗi thời gian nhiều năm (2010, 2015, 2020, 2024), biểu đồ miền là thích hợp nhất."
             }
           ],
-          "explanation": "Học sinh cần đối chiếu từng số liệu theo các mốc năm 2010, 2015, 2020, 2024 và phân biệt giữa điểm phần trăm với phần trăm tăng trưởng; đặc biệt ý a cần giáo viên xác nhận lại do mâu thuẫn số liệu ngành Dịch vụ."
+          "explanation": "Tổng hợp Câu 1: a–Sai, b–Đúng, c–Sai, d–Đúng. Khi đọc bảng cần đối chiếu từng mốc năm 2010, 2015, 2020, 2024 và phân biệt điểm phần trăm (40,0 − 27,8 = 12,2 điểm %) với phần trăm tăng trưởng."
         },
         {
           "id": "l9-dl-chk1-tf2",
@@ -386,8 +384,6 @@
               ["Tỉ lệ người lớn biết chữ (%)", "88,3", "90,6", "90,8"]
             ]
           },
-          "requiresTeacherConfirmation": true,
-          "reviewNote": "Đối chiếu đề cương gốc (trang 3–4): (1) Tiêu đề bảng trong đề gốc viết 'TRUNG DU MIỀN NÚI VÀ MIỀN NÚI BẮC BỘ NĂM 2010 VÀ NĂM 2024.' (lặp 'MIỀN NÚI' và thiếu năm 2021 dù có cột 2021). (2) Ý a ghi '8,72%/2021 giảm 21,7%' — thực tế 8,72% là số liệu năm 2024 (năm 2021 là 13,4%) và mức giảm 29,4 − 8,72 = 20,68 điểm phần trăm (hoặc tính đến năm 2021 giảm 16,0 điểm phần trăm). (3) Ý c ghi '72,0 năm (2021)' — thực tế 72,0 năm là số liệu năm 2024 (năm 2021 là 71,2 năm). Giữ nguyên nguyên văn đề và đáp án hiện tại (a: Sai, b: Đúng, c: Sai, d: Đúng) cho đến khi giáo viên xác nhận.",
           "statements": [
             {
               "id": "s1",
@@ -418,7 +414,7 @@
               "explanation": "Đúng. Cả bốn chỉ tiêu trong bảng đều chuyển biến tích cực: hộ nghèo giảm mạnh, thu nhập, tuổi thọ trung bình và tỉ lệ người lớn biết chữ đều tăng."
             }
           ],
-          "explanation": "Khi đọc bảng số liệu, cần kiểm tra đúng cột năm tương ứng (2010, 2021, 2024) và phép trừ chính xác. Ý a và c có sai lệch mốc năm/số liệu so với bảng nên đang chờ giáo viên xác nhận."
+          "explanation": "Tổng hợp Câu 2: a–Sai, b–Đúng, c–Sai, d–Đúng. Ý a và c ghi sai mốc năm so với bảng (8,72% và 72,0 năm là số liệu năm 2024, không phải 2021); khi đọc bảng cần kiểm tra đúng cột năm và phép trừ."
         },
         {
           "id": "l9-dl-chk1-es1",

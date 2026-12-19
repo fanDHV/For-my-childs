@@ -184,7 +184,7 @@
           "prompt": "Câu 7. Thời vụ trồng rừng ở Miền Bắc vào khoảng thời gian nào ?",
           "options": [
             { "id": "a", "label": "A", "text": "Mùa xuân và mùa thu." },
-            { "id": "b", "label": "B", "text": "C. B. Mùa xuân." },
+            { "id": "b", "label": "B", "text": "Mùa xuân." },
             { "id": "c", "label": "C", "text": "Mùa mưa." },
             { "id": "d", "label": "D", "text": "Mùa đông." }
           ],
