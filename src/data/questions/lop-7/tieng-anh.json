@@ -14,9 +14,630 @@
       "termName": "Học kì I — Pronunciation",
       "order": 1,
       "title": "Pronunciation — Ôn tập học kì I (Tiếng Anh 7)",
-      "description": "Bài tập phát âm nguyên âm/phụ âm, đuôi -ed, âm ch và trọng âm (Exercise 1–2). Chờ đối chiếu ảnh PDF gốc TA7.pdf để nạp câu hỏi và phần gạch chân chính xác.",
+      "description": "Exercise 1: chọn từ có phần gạch chân phát âm khác (10 câu, phần gạch chân ghi trong [ ]); Exercise 2: chọn từ có trọng âm khác (10 câu).",
       "isSamplePack": false,
-      "questions": []
+      "questions": [
+        {
+          "id": "l7-ta-chk1-pron-e1-q1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Sounds",
+          "prompt": "Exercise 1 – Question 1. Choose the word whose underlined part is pronounced differently from the others.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "f[ir]st"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "b[ur]n"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "l[ear]n"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "teach[er]"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "f[ir]st, b[ur]n, l[ear]n đọc /ɜː/; teach[er] đọc /ə/."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e1-q2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Sounds",
+          "prompt": "Exercise 1 – Question 2. Choose the word whose underlined part is pronounced differently from the others.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "[a]go"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "teach[er]"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "b[ir]d"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "doct[or]"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "[a]go, teach[er], doct[or] đọc /ə/; b[ir]d đọc /ɜː/."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e1-q3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Sounds",
+          "prompt": "Exercise 1 – Question 3. Choose the word whose underlined part is pronounced differently from the others.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "[f]ruit"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "lau[gh]"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "[ph]oto"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "o[f]"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "[f]ruit, lau[gh], [ph]oto đọc /f/; o[f] đọc /v/."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e1-q4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Sounds",
+          "prompt": "Exercise 1 – Question 4. Choose the word whose underlined part is pronounced differently from the others.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "help[ed]"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "watch[ed]"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "clean[ed]"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "cook[ed]"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "helped, watched, cooked: đuôi -ed đọc /t/ (âm cuối vô thanh /p/, /tʃ/, /k/); cleaned đọc /d/."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e1-q5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Sounds",
+          "prompt": "Exercise 1 – Question 5. Choose the word whose underlined part is pronounced differently from the others.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "want[ed]"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "donat[ed]"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "need[ed]"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "play[ed]"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "wanted, donated, needed: -ed đọc /ɪd/ (tận cùng /t/, /d/); played đọc /d/."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e1-q6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Sounds",
+          "prompt": "Exercise 1 – Question 6. Choose the word whose underlined part is pronounced differently from the others.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "[sh]op"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "musi[ci]an"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "televi[si]on"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "[s]ugar"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "[sh]op, musi[ci]an, [s]ugar đọc /ʃ/; televi[si]on đọc /ʒ/."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e1-q7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Sounds",
+          "prompt": "Exercise 1 – Question 7. Choose the word whose underlined part is pronounced differently from the others.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "plea[s]ure"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "u[s]ually"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "deci[s]ion"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "deli[ci]ous"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "plea[s]ure, u[s]ually, deci[s]ion đọc /ʒ/; deli[ci]ous đọc /ʃ/."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e1-q8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Sounds",
+          "prompt": "Exercise 1 – Question 8. Choose the word whose underlined part is pronounced differently from the others.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "h[o]t"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "[o]ften"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "sp[o]rt"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "sh[o]p"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "h[o]t, [o]ften, sh[o]p đọc /ɒ/; sp[o]rt đọc /ɔː/."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e1-q9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Sounds",
+          "prompt": "Exercise 1 – Question 9. Choose the word whose underlined part is pronounced differently from the others.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "w[a]ter"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "t[a]lk"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "c[a]ll"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "wh[a]t"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "w[a]ter, t[a]lk, c[a]ll đọc /ɔː/; wh[a]t đọc /ɒ/."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e1-q10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Sounds",
+          "prompt": "Exercise 1 – Question 10. Choose the word whose underlined part is pronounced differently from the others.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "[ch]eese"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "wat[ch]"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "[ch]emistry"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "kit[ch]en"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "[ch]eese, wat[ch], kit[ch]en đọc /tʃ/; [ch]emistry đọc /k/."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e2-q1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Stress",
+          "prompt": "Exercise 2 – Question 1. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "hobby"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "garden"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "collect"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "healthy"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "collect nhấn âm 2; hobby, garden, healthy nhấn âm 1."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e2-q2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Stress",
+          "prompt": "Exercise 2 – Question 2. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "prefer"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "enjoy"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "donate"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "happen"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "happen nhấn âm 1; prefer, enjoy, donate nhấn âm 2."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e2-q3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Stress",
+          "prompt": "Exercise 2 – Question 3. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "music"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "guitar"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "artist"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "painting"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "guitar nhấn âm 2; music, artist, painting nhấn âm 1."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e2-q4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Stress",
+          "prompt": "Exercise 2 – Question 4. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "perform"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "compose"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "concert"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "relax"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "concert nhấn âm 1; perform, compose, relax nhấn âm 2."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e2-q5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Stress",
+          "prompt": "Exercise 2 – Question 5. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "sugar"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "butter"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "pancake"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "dessert"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "dessert nhấn âm 2; sugar, butter, pancake nhấn âm 1."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e2-q6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Stress",
+          "prompt": "Exercise 2 – Question 6. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "lesson"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "student"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "subject"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "become"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "become nhấn âm 2; lesson, student, subject nhấn âm 1."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e2-q7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Stress",
+          "prompt": "Exercise 2 – Question 7. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "visit"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "listen"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "repeat"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "enter"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "repeat nhấn âm 2; visit, listen, enter nhấn âm 1."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e2-q8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Stress",
+          "prompt": "Exercise 2 – Question 8. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "homeless"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "village"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "support"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "garbage"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "support nhấn âm 2; homeless, village, garbage nhấn âm 1."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e2-q9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Stress",
+          "prompt": "Exercise 2 – Question 9. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "sunburn"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "acne"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "avoid"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "healthy"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "avoid nhấn âm 2; sunburn, acne, healthy nhấn âm 1."
+        },
+        {
+          "id": "l7-ta-chk1-pron-e2-q10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Stress",
+          "prompt": "Exercise 2 – Question 10. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "teaspoon"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "noodles"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "pancake"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "canteen"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "canteen nhấn âm 2; teaspoon, noodles, pancake nhấn âm 1."
+        }
+      ]
     },
     {
       "id": "lop-7-tieng-anh-hk1-vocab-grammar",
@@ -26,9 +647,1277 @@
       "termName": "Học kì I — Vocabulary & Grammar",
       "order": 2,
       "title": "Vocabulary & Grammar — Ôn tập học kì I (Tiếng Anh 7)",
-      "description": "Bài tập từ vựng và ngữ pháp (Exercise 1–5): trắc nghiệm, hội thoại, tìm lỗi sai, điền từ trong khung và sắp xếp câu. Chờ bản câu hỏi đầy đủ từ TA7.pdf.",
+      "description": "Exercise 1–5: trắc nghiệm ngữ pháp – từ vựng (15), hội thoại (10), tìm lỗi sai (10), điền từ trong khung (10, tự luận ngắn) và sắp xếp câu (2).",
       "isSamplePack": false,
-      "questions": []
+      "questions": [
+        {
+          "id": "l7-ta-chk1-vg-e1-q1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 1. My sister enjoys ______ dolls. She has over 50 dolls now.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "making"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "collecting"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "playing"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "building"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"She has over 50 dolls now\" ⇒ sưu tầm búp bê: collecting."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 2. My brother ______ building dollhouses in his free time.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "loves"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "love"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "loving"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "is love"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Chủ ngữ số ít (My brother), thì hiện tại đơn ⇒ loves."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 3. You should wear a hat to avoid ______.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "sunburn"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "acne"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "spots"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "flu"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đội mũ để tránh cháy nắng (sunburn)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 4. You may ______ weight if you eat too much fast food.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "lose"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "put on"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "take"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "make"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "put on weight: tăng cân."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 5. Last summer, our club ______ old clothes to homeless people.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "donates"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "donated"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "donating"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "donate"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"Last summer\" ⇒ quá khứ đơn: donated."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 6. ______ you recycle bottles last week?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Do"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Did"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Are"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Were"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"last week\" ⇒ câu hỏi quá khứ đơn với động từ thường: Did."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 7. Mozart was a famous ______. He wrote many pieces of music.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "composer"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "painter"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "actor"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "artist"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Mozart viết nhạc ⇒ nhà soạn nhạc (composer)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 8. My new phone is different ______ yours.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "with"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "from"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "as"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "than"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "be different from: khác với."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 9. This song is not as popular ______ that one.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "so"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "than"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "as"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "like"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "not as + adj + as: không … bằng."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 10. How ______ eggs do you need for the omelette?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "much"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "many"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "long"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "often"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "eggs là danh từ đếm được số nhiều ⇒ How many."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 11. Is there ______ milk in the fridge?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "some"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "any"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "many"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "a"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Câu hỏi ⇒ any."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 12. Put two ______ of sugar into the cup.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "teaspoons"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "bottles"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "kilos"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "slices"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đơn vị cho đường: teaspoons (thìa cà phê)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 13. My school was founded ______ 1990.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "on"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "at"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "in"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "for"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "in + năm: in 1990."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 14. Our class starts ______ 7 a.m. ______ Monday.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "at / on"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "in / on"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "on / at"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "at / in"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "at + giờ; on + thứ."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e1-q15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Grammar & Vocabulary",
+          "prompt": "Exercise 1 – Question 15. Students do experiments in the school ______.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "library"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "laboratory"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "gym"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "canteen"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Làm thí nghiệm trong phòng thí nghiệm (laboratory)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e2-q1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Conversations",
+          "prompt": "Exercise 2 – Question 1. Choose the best answer to complete the conversation.\nA: \"Would you like some more cake?\" – B: \"______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Yes, I do."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "No, thanks. I'm full."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "I don't know."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "You're welcome."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Từ chối lời mời ăn thêm một cách lịch sự: \"No, thanks. I'm full.\""
+        },
+        {
+          "id": "l7-ta-chk1-vg-e2-q2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Conversations",
+          "prompt": "Exercise 2 – Question 2. Choose the best answer to complete the conversation.\nA: \"What do you do in your free time?\" – B: \"______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "I like collecting stamps."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "I'm free."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "At 5 p.m."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "With my friends."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Hỏi làm gì lúc rảnh ⇒ nêu sở thích."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e2-q3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Conversations",
+          "prompt": "Exercise 2 – Question 3. Choose the best answer to complete the conversation.\nA: \"How often do you go swimming?\" – B: \"______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "For two hours."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Twice a week."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "At the pool."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Yes, I do."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "How often ⇒ trả lời tần suất: Twice a week."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e2-q4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Conversations",
+          "prompt": "Exercise 2 – Question 4. Choose the best answer to complete the conversation.\nA: \"I've got a sore throat.\" – B: \"______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "You should drink warm water."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "You should eat ice cream."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Congratulations!"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Good idea."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Bị đau họng ⇒ khuyên uống nước ấm."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e2-q5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Conversations",
+          "prompt": "Exercise 2 – Question 5. Choose the best answer to complete the conversation.\nA: \"We collected 500 books for children in the mountains.\" – B: \"______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Sounds great!"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Not at all."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "No, thanks."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "It doesn't matter."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Khen ngợi việc làm tốt: \"Sounds great!\""
+        },
+        {
+          "id": "l7-ta-chk1-vg-e2-q6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Conversations",
+          "prompt": "Exercise 2 – Question 6. Choose the best answer to complete the conversation.\nA: \"Thank you for helping me.\" – B: \"______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "You're welcome."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Yes, please."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "I'm sorry."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Good luck."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đáp lại lời cảm ơn: \"You're welcome.\""
+        },
+        {
+          "id": "l7-ta-chk1-vg-e2-q7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Conversations",
+          "prompt": "Exercise 2 – Question 7. Choose the best answer to complete the conversation.\nA: \"Do you prefer pop music or classical music?\" – B: \"______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Yes, I do."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "I prefer pop music."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "No, I don't."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "I don't play music."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Câu hỏi lựa chọn (or) ⇒ trả lời lựa chọn, không dùng Yes/No."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e2-q8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Conversations",
+          "prompt": "Exercise 2 – Question 8. Choose the best answer to complete the conversation.\nA: \"How much butter do we need?\" – B: \"______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Three."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "200 grams."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Many."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Two pieces of."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "How much butter ⇒ trả lời lượng: 200 grams."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e2-q9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Conversations",
+          "prompt": "Exercise 2 – Question 9. Choose the best answer to complete the conversation.\nA: \"Shall we go to the art gallery this weekend?\" – B: \"______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "That's a good idea."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "I went there."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "You're right."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "It's mine."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Đồng ý với lời rủ: \"That's a good idea.\""
+        },
+        {
+          "id": "l7-ta-chk1-vg-e2-q10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Conversations",
+          "prompt": "Exercise 2 – Question 10. Choose the best answer to complete the conversation.\nA: \"What is your school like?\" – B: \"______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "It's big and has a large playground."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "I like it."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "It's on Le Loi Street."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "I go by bike."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "\"What is … like?\" hỏi đặc điểm ⇒ mô tả trường."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e3-q1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Error identification",
+          "prompt": "Exercise 3 – Question 1. Choose the underlined part (A, B, C or D) that needs correction.\nMy brother enjoy (A) playing (B) football with (C) his (D) friends.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "enjoy"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "playing"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "with"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "his"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "enjoy → enjoys (chủ ngữ số ít My brother)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e3-q2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Error identification",
+          "prompt": "Exercise 3 – Question 2. Choose the underlined part (A, B, C or D) that needs correction.\nLast weekend, we clean (A) the beach and (B) picked (C) up (D) rubbish.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "clean"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "and"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "picked"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "up"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "clean → cleaned (\"Last weekend\", song song với picked)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e3-q3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Error identification",
+          "prompt": "Exercise 3 – Question 3. Choose the underlined part (A, B, C or D) that needs correction.\nYou should (A) to (B) eat more vegetables to (C) stay healthy (D).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "should"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "to"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "to"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "healthy"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Bỏ \"to\": should + V nguyên mẫu."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e3-q4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Error identification",
+          "prompt": "Exercise 3 – Question 4. Choose the underlined part (A, B, C or D) that needs correction.\nDid (A) you went (B) to the art gallery with (C) your class (D) last Sunday?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Did"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "went"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "with"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "class"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "went → go: Did + S + V nguyên mẫu."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e3-q5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Error identification",
+          "prompt": "Exercise 3 – Question 5. Choose the underlined part (A, B, C or D) that needs correction.\nHer painting is as (A) beautiful than (B) mine (C), but (D) she isn't happy with it.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "as"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "than"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "mine"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "but"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "than → as: as + adj + as."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e3-q6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Error identification",
+          "prompt": "Exercise 3 – Question 6. Choose the underlined part (A, B, C or D) that needs correction.\nPop music is (A) very (B) different with (C) folk (D) music",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "is"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "very"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "with"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "folk"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "with → from: different from."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e3-q7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Error identification",
+          "prompt": "Exercise 3 – Question 7. Choose the underlined part (A, B, C or D) that needs correction.\nHow much (A) apples do (B) you need (C) for (D) the cake",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "much"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "do"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "need"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "for"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "How much → How many (apples đếm được)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e3-q8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Error identification",
+          "prompt": "Exercise 3 – Question 8. Choose the underlined part (A, B, C or D) that needs correction.\nThere isn't (A) some (B) rice in (C) the kitchen (D)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "isn't"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "some"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "in"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "kitchen"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "some → any (câu phủ định)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e3-q9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Error identification",
+          "prompt": "Exercise 3 – Question 9. Choose the underlined part (A, B, C or D) that needs correction.\nOur school was (A) founded on (B) 1995 and (C) it has (D) 30 classes.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "was"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "on"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "and"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "has"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "on → in (in + năm)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e3-q10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Error identification",
+          "prompt": "Exercise 3 – Question 10. Choose the underlined part (A, B, C or D) that needs correction.\nI usually get (A) up in (B) 6 o'clock on (C) weekdays and (D) go to school by bike.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "get"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "in"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "on"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "and"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "in → at (at + giờ)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e4-q1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 4 · Word box",
+          "prompt": "Exercise 4 – Question 1. Fill in the blank with a word from the box (there are TWO extra words).\nBox: hobby · sunburn · donate · gallery · portrait · ingredients · campus · outdoor · tutor · spicy · orchestra · calories\nWe often visit the art ____________ to see paintings.",
+          "sampleAnswer": "gallery",
+          "keyPoints": [
+            "Đáp án: gallery"
+          ],
+          "explanation": "Hai từ thừa trong khung: orchestra, calories."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e4-q2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 4 · Word box",
+          "prompt": "Exercise 4 – Question 2. Fill in the blank with a word from the box (there are TWO extra words).\nBox: hobby · sunburn · donate · gallery · portrait · ingredients · campus · outdoor · tutor · spicy · orchestra · calories\nPho's main ____________ are rice noodles, beef and herbs.",
+          "sampleAnswer": "ingredients",
+          "keyPoints": [
+            "Đáp án: ingredients"
+          ],
+          "explanation": "Hai từ thừa trong khung: orchestra, calories."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e4-q3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 4 · Word box",
+          "prompt": "Exercise 4 – Question 3. Fill in the blank with a word from the box (there are TWO extra words).\nBox: hobby · sunburn · donate · gallery · portrait · ingredients · campus · outdoor · tutor · spicy · orchestra · calories\nMy ____________ is gardening. I spend two hours on it every weekend.",
+          "sampleAnswer": "hobby",
+          "keyPoints": [
+            "Đáp án: hobby"
+          ],
+          "explanation": "Hai từ thừa trong khung: orchestra, calories."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e4-q4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 4 · Word box",
+          "prompt": "Exercise 4 – Question 4. Fill in the blank with a word from the box (there are TWO extra words).\nBox: hobby · sunburn · donate · gallery · portrait · ingredients · campus · outdoor · tutor · spicy · orchestra · calories\nPut on suncream to avoid ____________.",
+          "sampleAnswer": "sunburn",
+          "keyPoints": [
+            "Đáp án: sunburn"
+          ],
+          "explanation": "Hai từ thừa trong khung: orchestra, calories."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e4-q5",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 4 · Word box",
+          "prompt": "Exercise 4 – Question 5. Fill in the blank with a word from the box (there are TWO extra words).\nBox: hobby · sunburn · donate · gallery · portrait · ingredients · campus · outdoor · tutor · spicy · orchestra · calories\nLet's ____________ our old books to the children in the village.",
+          "sampleAnswer": "donate",
+          "keyPoints": [
+            "Đáp án: donate"
+          ],
+          "explanation": "Hai từ thừa trong khung: orchestra, calories."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e4-q6",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 4 · Word box",
+          "prompt": "Exercise 4 – Question 6. Fill in the blank with a word from the box (there are TWO extra words).\nBox: hobby · sunburn · donate · gallery · portrait · ingredients · campus · outdoor · tutor · spicy · orchestra · calories\nThe artist painted a beautiful ____________ of my grandmother.",
+          "sampleAnswer": "portrait",
+          "keyPoints": [
+            "Đáp án: portrait"
+          ],
+          "explanation": "Hai từ thừa trong khung: orchestra, calories."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e4-q7",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 4 · Word box",
+          "prompt": "Exercise 4 – Question 7. Fill in the blank with a word from the box (there are TWO extra words).\nBox: hobby · sunburn · donate · gallery · portrait · ingredients · campus · outdoor · tutor · spicy · orchestra · calories\nOur school has a large ____________ with lots of trees.",
+          "sampleAnswer": "campus",
+          "keyPoints": [
+            "Đáp án: campus"
+          ],
+          "explanation": "Hai từ thừa trong khung: orchestra, calories."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e4-q8",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 4 · Word box",
+          "prompt": "Exercise 4 – Question 8. Fill in the blank with a word from the box (there are TWO extra words).\nBox: hobby · sunburn · donate · gallery · portrait · ingredients · campus · outdoor · tutor · spicy · orchestra · calories\nPlaying football is my favourite ____________ activity.",
+          "sampleAnswer": "outdoor",
+          "keyPoints": [
+            "Đáp án: outdoor"
+          ],
+          "explanation": "Hai từ thừa trong khung: orchestra, calories."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e4-q9",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 4 · Word box",
+          "prompt": "Exercise 4 – Question 9. Fill in the blank with a word from the box (there are TWO extra words).\nBox: hobby · sunburn · donate · gallery · portrait · ingredients · campus · outdoor · tutor · spicy · orchestra · calories\nOlder students ____________ younger children in maths every Saturday.",
+          "sampleAnswer": "tutor",
+          "keyPoints": [
+            "Đáp án: tutor"
+          ],
+          "explanation": "Hai từ thừa trong khung: orchestra, calories."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e4-q10",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 4 · Word box",
+          "prompt": "Exercise 4 – Question 10. Fill in the blank with a word from the box (there are TWO extra words).\nBox: hobby · sunburn · donate · gallery · portrait · ingredients · campus · outdoor · tutor · spicy · orchestra · calories\nThis curry is too ____________ for me. I can't eat chilli.",
+          "sampleAnswer": "spicy",
+          "keyPoints": [
+            "Đáp án: spicy"
+          ],
+          "explanation": "Hai từ thừa trong khung: orchestra, calories."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e5-q1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 5 · Ordering",
+          "prompt": "Exercise 5 – Question 1. Choose the correct order of sentences a–c to make a meaningful text.\nMaking pancakes is easy. Here is how you can make them at home ______.\na. Then, pour the mixture into a hot pan and cook it for two minutes.\nb. Finally, put the pancakes on a plate and add some honey.\nc. First, mix flour, eggs and milk in a big bowl.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "a-b-c"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "b-c-a"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "c-a-b"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "a-c-b"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Dựa vào từ nối: First (c) → Then (a) → Finally (b)."
+        },
+        {
+          "id": "l7-ta-chk1-vg-e5-q2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 5 · Ordering",
+          "prompt": "Exercise 5 – Question 2. Choose the sentence that best ends the text in question 1.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Pancakes are not popular in Viet Nam."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Now you can enjoy your delicious pancakes with your family!"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "You shouldn't eat too much sugar."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "My mother doesn't like cooking."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Câu kết tự nhiên cho bài hướng dẫn làm bánh: thưởng thức thành quả."
+        }
+      ]
     },
     {
       "id": "lop-7-tieng-anh-hk1-reading",
@@ -38,9 +1927,630 @@
       "termName": "Học kì I — Reading",
       "order": 3,
       "title": "Reading — Ôn tập học kì I (Tiếng Anh 7)",
-      "description": "Bài đọc hiểu điền từ và trả lời câu hỏi về hoạt động cộng đồng, thói quen lành mạnh, chuyến tham quan trường học. Chờ văn bản câu hỏi đầy đủ từ TA7.pdf.",
+      "description": "Exercise 1: đọc điền từ (2 đoạn, 10 câu); Exercise 2: đọc hiểu (2 bài, 10 câu).",
       "isSamplePack": false,
-      "questions": []
+      "questions": [
+        {
+          "id": "l7-ta-chk1-rd-e1-q1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Passage 1",
+          "prompt": "Exercise 1 – Passage 1. Choose the correct word or phrase for blank (1).\nMy name is Lan and my hobby is gardening. I started this hobby (1) ______ I was eight years old. My grandmother taught me (2) ______ to plant flowers and vegetables. Every afternoon, I spend about thirty minutes (3) ______ the plants. Gardening is very (4) ______ because I can grow my own vegetables and my family has fresh food. It also helps me (5) ______ after school. In the future, I will grow more fruit trees in our garden.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "when"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "so"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "but"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "because"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "\"started … when I was eight\": khi tôi 8 tuổi."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e1-q2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Passage 1",
+          "prompt": "Exercise 1 – Passage 1. Choose the correct word or phrase for blank (2).\nMy name is Lan and my hobby is gardening. I started this hobby (1) ______ I was eight years old. My grandmother taught me (2) ______ to plant flowers and vegetables. Every afternoon, I spend about thirty minutes (3) ______ the plants. Gardening is very (4) ______ because I can grow my own vegetables and my family has fresh food. It also helps me (5) ______ after school. In the future, I will grow more fruit trees in our garden.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "what"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "how"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "where"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "who"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "teach sb how to do sth: dạy ai cách làm gì."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e1-q3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Passage 1",
+          "prompt": "Exercise 1 – Passage 1. Choose the correct word or phrase for blank (3).\nMy name is Lan and my hobby is gardening. I started this hobby (1) ______ I was eight years old. My grandmother taught me (2) ______ to plant flowers and vegetables. Every afternoon, I spend about thirty minutes (3) ______ the plants. Gardening is very (4) ______ because I can grow my own vegetables and my family has fresh food. It also helps me (5) ______ after school. In the future, I will grow more fruit trees in our garden.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "water"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "to water"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "watering"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "watered"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "spend time + V-ing ⇒ watering."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e1-q4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Passage 1",
+          "prompt": "Exercise 1 – Passage 1. Choose the correct word or phrase for blank (4).\nMy name is Lan and my hobby is gardening. I started this hobby (1) ______ I was eight years old. My grandmother taught me (2) ______ to plant flowers and vegetables. Every afternoon, I spend about thirty minutes (3) ______ the plants. Gardening is very (4) ______ because I can grow my own vegetables and my family has fresh food. It also helps me (5) ______ after school. In the future, I will grow more fruit trees in our garden.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "useful"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "boring"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "difficult"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "expensive"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Trồng được rau sạch ⇒ hữu ích (useful)."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e1-q5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Passage 1",
+          "prompt": "Exercise 1 – Passage 1. Choose the correct word or phrase for blank (5).\nMy name is Lan and my hobby is gardening. I started this hobby (1) ______ I was eight years old. My grandmother taught me (2) ______ to plant flowers and vegetables. Every afternoon, I spend about thirty minutes (3) ______ the plants. Gardening is very (4) ______ because I can grow my own vegetables and my family has fresh food. It also helps me (5) ______ after school. In the future, I will grow more fruit trees in our garden.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "relax"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "relaxing"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "to relaxing"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "relaxed"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "help sb + V nguyên mẫu ⇒ relax."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e1-q6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Passage 2",
+          "prompt": "Exercise 1 – Passage 2. Choose the correct word or phrase for blank (6).\nLast summer, my classmates and I joined a volunteer club in our neighbourhood. We did many (6) ______ activities. First, we (7) ______ up rubbish along the river. Then we collected old books and clothes and (8) ______ them to children in a mountainous village. We also taught (9) ______ young kids English and maths. It was hard work, (10) ______ we all felt happy because we helped other people.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "community"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "communities"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "communal"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "communicate"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "community activities: hoạt động cộng đồng (danh từ làm tính từ)."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e1-q7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Passage 2",
+          "prompt": "Exercise 1 – Passage 2. Choose the correct word or phrase for blank (7).\nLast summer, my classmates and I joined a volunteer club in our neighbourhood. We did many (6) ______ activities. First, we (7) ______ up rubbish along the river. Then we collected old books and clothes and (8) ______ them to children in a mountainous village. We also taught (9) ______ young kids English and maths. It was hard work, (10) ______ we all felt happy because we helped other people.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "took"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "picked"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "made"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "gave"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "pick up rubbish: nhặt rác."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e1-q8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Passage 2",
+          "prompt": "Exercise 1 – Passage 2. Choose the correct word or phrase for blank (8).\nLast summer, my classmates and I joined a volunteer club in our neighbourhood. We did many (6) ______ activities. First, we (7) ______ up rubbish along the river. Then we collected old books and clothes and (8) ______ them to children in a mountainous village. We also taught (9) ______ young kids English and maths. It was hard work, (10) ______ we all felt happy because we helped other people.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "donated"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "sold"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "bought"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "borrowed"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "donate sth to sb: quyên góp."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e1-q9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Passage 2",
+          "prompt": "Exercise 1 – Passage 2. Choose the correct word or phrase for blank (9).\nLast summer, my classmates and I joined a volunteer club in our neighbourhood. We did many (6) ______ activities. First, we (7) ______ up rubbish along the river. Then we collected old books and clothes and (8) ______ them to children in a mountainous village. We also taught (9) ______ young kids English and maths. It was hard work, (10) ______ we all felt happy because we helped other people.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "a"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "some"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "much"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "any"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Câu khẳng định, danh từ số nhiều ⇒ some."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e1-q10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Passage 2",
+          "prompt": "Exercise 1 – Passage 2. Choose the correct word or phrase for blank (10).\nLast summer, my classmates and I joined a volunteer club in our neighbourhood. We did many (6) ______ activities. First, we (7) ______ up rubbish along the river. Then we collected old books and clothes and (8) ______ them to children in a mountainous village. We also taught (9) ______ young kids English and maths. It was hard work, (10) ______ we all felt happy because we helped other people.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "so"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "because"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "but"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "and"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Hai vế đối lập (hard work – felt happy) ⇒ but."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e2-q1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Reading comprehension",
+          "prompt": "Exercise 2 – Healthy habits for teenagers\nMany teenagers today do not have healthy habits. They often stay up late to play computer games or watch videos, so they feel tired at school the next morning. Doctors say that teenagers need eight to ten hours of sleep every night. Eating well is also important. Teenagers should eat a lot of fresh fruit and vegetables and drink enough water every day. They should not eat too much fast food or drink soft drinks because these contain a lot of sugar and fat. Eating too much of them can make people put on weight. Finally, doing exercise is a great way to keep fit. You do not need to go to the gym. You can walk or cycle to school, play badminton with your friends or help your parents with the housework. Just thirty minutes a day can make a big difference.\n\nQuestion 1. What is the passage mainly about?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Computer games"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Healthy habits for teenagers"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Doctors' work"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Fast food restaurants"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Cả bài nói về thói quen lành mạnh cho thanh thiếu niên."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e2-q2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Reading comprehension",
+          "prompt": "Exercise 2 – Healthy habits for teenagers\nMany teenagers today do not have healthy habits. They often stay up late to play computer games or watch videos, so they feel tired at school the next morning. Doctors say that teenagers need eight to ten hours of sleep every night. Eating well is also important. Teenagers should eat a lot of fresh fruit and vegetables and drink enough water every day. They should not eat too much fast food or drink soft drinks because these contain a lot of sugar and fat. Eating too much of them can make people put on weight. Finally, doing exercise is a great way to keep fit. You do not need to go to the gym. You can walk or cycle to school, play badminton with your friends or help your parents with the housework. Just thirty minutes a day can make a big difference.\n\nQuestion 2. How many hours of sleep do teenagers need every night?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "6 – 8 hours"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "8 – 10 hours"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "10 – 12 hours"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "30 minutes"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"teenagers need eight to ten hours of sleep every night\"."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e2-q3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Reading comprehension",
+          "prompt": "Exercise 2 – Healthy habits for teenagers\nMany teenagers today do not have healthy habits. They often stay up late to play computer games or watch videos, so they feel tired at school the next morning. Doctors say that teenagers need eight to ten hours of sleep every night. Eating well is also important. Teenagers should eat a lot of fresh fruit and vegetables and drink enough water every day. They should not eat too much fast food or drink soft drinks because these contain a lot of sugar and fat. Eating too much of them can make people put on weight. Finally, doing exercise is a great way to keep fit. You do not need to go to the gym. You can walk or cycle to school, play badminton with your friends or help your parents with the housework. Just thirty minutes a day can make a big difference.\n\nQuestion 3. Why shouldn't teenagers drink soft drinks?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "They are expensive."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "They contain a lot of sugar."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "They are cold."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "They make you sleepy."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"these contain a lot of sugar and fat\"."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e2-q4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Reading comprehension",
+          "prompt": "Exercise 2 – Healthy habits for teenagers\nMany teenagers today do not have healthy habits. They often stay up late to play computer games or watch videos, so they feel tired at school the next morning. Doctors say that teenagers need eight to ten hours of sleep every night. Eating well is also important. Teenagers should eat a lot of fresh fruit and vegetables and drink enough water every day. They should not eat too much fast food or drink soft drinks because these contain a lot of sugar and fat. Eating too much of them can make people put on weight. Finally, doing exercise is a great way to keep fit. You do not need to go to the gym. You can walk or cycle to school, play badminton with your friends or help your parents with the housework. Just thirty minutes a day can make a big difference.\n\nQuestion 4. The word \"fit\" in the passage is CLOSEST in meaning to ______.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "healthy"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "tired"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "busy"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "hungry"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "keep fit = giữ dáng, khỏe mạnh (healthy)."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e2-q5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Reading comprehension",
+          "prompt": "Exercise 2 – Healthy habits for teenagers\nMany teenagers today do not have healthy habits. They often stay up late to play computer games or watch videos, so they feel tired at school the next morning. Doctors say that teenagers need eight to ten hours of sleep every night. Eating well is also important. Teenagers should eat a lot of fresh fruit and vegetables and drink enough water every day. They should not eat too much fast food or drink soft drinks because these contain a lot of sugar and fat. Eating too much of them can make people put on weight. Finally, doing exercise is a great way to keep fit. You do not need to go to the gym. You can walk or cycle to school, play badminton with your friends or help your parents with the housework. Just thirty minutes a day can make a big difference.\n\nQuestion 5. Which is NOT mentioned as a way to do exercise?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "walking to school"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "playing badminton"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "doing housework"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "swimming"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Bài nêu đi bộ, đạp xe, chơi cầu lông, làm việc nhà; không nhắc đến bơi."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e2-q6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Reading comprehension",
+          "prompt": "Exercise 2 – A visit to Green Hill School\nLast month, our class visited Green Hill Secondary School in the countryside. The school was founded in 1998 and now has about 600 students. It is not very big, but it has a beautiful campus with a lot of trees and a small vegetable garden. The students there were very friendly. They showed us around their library, their computer room and their science lab. In the garden, each class grows its own vegetables and sells them at the school fair to raise money for poor students. In the afternoon, we joined their outdoor activities. We played football and folk games with them. Before we left, we gave them 200 books as a present. It was a short visit, but we learnt a lot and made many new friends.\n\nQuestion 6. When was Green Hill Secondary School founded?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "In 1989"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "In 1998"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "In 2008"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "In 1600"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"The school was founded in 1998\"."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e2-q7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Reading comprehension",
+          "prompt": "Exercise 2 – A visit to Green Hill School\nLast month, our class visited Green Hill Secondary School in the countryside. The school was founded in 1998 and now has about 600 students. It is not very big, but it has a beautiful campus with a lot of trees and a small vegetable garden. The students there were very friendly. They showed us around their library, their computer room and their science lab. In the garden, each class grows its own vegetables and sells them at the school fair to raise money for poor students. In the afternoon, we joined their outdoor activities. We played football and folk games with them. Before we left, we gave them 200 books as a present. It was a short visit, but we learnt a lot and made many new friends.\n\nQuestion 7. What does each class grow in the garden?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "flowers"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "trees"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "vegetables"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "fruit"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "\"each class grows its own vegetables\"."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e2-q8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Reading comprehension",
+          "prompt": "Exercise 2 – A visit to Green Hill School\nLast month, our class visited Green Hill Secondary School in the countryside. The school was founded in 1998 and now has about 600 students. It is not very big, but it has a beautiful campus with a lot of trees and a small vegetable garden. The students there were very friendly. They showed us around their library, their computer room and their science lab. In the garden, each class grows its own vegetables and sells them at the school fair to raise money for poor students. In the afternoon, we joined their outdoor activities. We played football and folk games with them. Before we left, we gave them 200 books as a present. It was a short visit, but we learnt a lot and made many new friends.\n\nQuestion 8. Why do the students sell their vegetables?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "to buy books"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "to raise money for poor students"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "to buy computers"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "to pay their teachers"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"sells them at the school fair to raise money for poor students\"."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e2-q9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Reading comprehension",
+          "prompt": "Exercise 2 – A visit to Green Hill School\nLast month, our class visited Green Hill Secondary School in the countryside. The school was founded in 1998 and now has about 600 students. It is not very big, but it has a beautiful campus with a lot of trees and a small vegetable garden. The students there were very friendly. They showed us around their library, their computer room and their science lab. In the garden, each class grows its own vegetables and sells them at the school fair to raise money for poor students. In the afternoon, we joined their outdoor activities. We played football and folk games with them. Before we left, we gave them 200 books as a present. It was a short visit, but we learnt a lot and made many new friends.\n\nQuestion 9. The word \"them\" in paragraph 3 refers to ______.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "the books"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "the students of Green Hill School"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "the folk games"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "the vegetables"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"We played football and folk games with them\" – them chỉ học sinh trường Green Hill."
+        },
+        {
+          "id": "l7-ta-chk1-rd-e2-q10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Reading comprehension",
+          "prompt": "Exercise 2 – A visit to Green Hill School\nLast month, our class visited Green Hill Secondary School in the countryside. The school was founded in 1998 and now has about 600 students. It is not very big, but it has a beautiful campus with a lot of trees and a small vegetable garden. The students there were very friendly. They showed us around their library, their computer room and their science lab. In the garden, each class grows its own vegetables and sells them at the school fair to raise money for poor students. In the afternoon, we joined their outdoor activities. We played football and folk games with them. Before we left, we gave them 200 books as a present. It was a short visit, but we learnt a lot and made many new friends.\n\nQuestion 10. Which of the following is TRUE?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "The school is very big."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "The visitors gave the school 200 books."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "They played basketball."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "The visit lasted a week."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"we gave them 200 books as a present\". Trường không lớn, chơi bóng đá, chuyến đi ngắn."
+        }
+      ]
     },
     {
       "id": "lop-7-tieng-anh-hk1-writing",
@@ -50,9 +2560,370 @@
       "termName": "Học kì I — Writing",
       "order": 4,
       "title": "Writing — Ôn tập học kì I (Tiếng Anh 7)",
-      "description": "Bài tập viết (Exercise 1–3): chia động từ, sắp xếp từ thành câu và viết lại câu giữ nguyên nghĩa. Chờ đề bài đầy đủ từ TA7.pdf.",
+      "description": "Exercise 1: chia động từ (10); Exercise 2: sắp xếp từ thành câu (10); Exercise 3: viết lại câu giữ nguyên nghĩa (10). Học sinh tự viết rồi đối chiếu đáp án.",
       "isSamplePack": false,
-      "questions": []
+      "questions": [
+        {
+          "id": "l7-ta-chk1-wr-e1-q1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Verb forms",
+          "prompt": "Exercise 1 – Question 1. Give the correct form of the verb in brackets.\nMy sister (love) ______________ making dollhouses.",
+          "sampleAnswer": "loves",
+          "keyPoints": [
+            "loves"
+          ],
+          "explanation": "Hiện tại đơn, chủ ngữ số ít."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e1-q2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Verb forms",
+          "prompt": "Exercise 1 – Question 2. Give the correct form of the verb in brackets.\nWe (not go) ______________ to the cinema last night.",
+          "sampleAnswer": "didn't go",
+          "keyPoints": [
+            "didn't go"
+          ],
+          "explanation": "Quá khứ đơn phủ định (last night)."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e1-q3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Verb forms",
+          "prompt": "Exercise 1 – Question 3. Give the correct form of the verb in brackets.\nThere (be) ______________ a lot of students in the library yesterday.",
+          "sampleAnswer": "were",
+          "keyPoints": [
+            "were"
+          ],
+          "explanation": "a lot of students (số nhiều) + yesterday ⇒ were."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e1-q4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Verb forms",
+          "prompt": "Exercise 1 – Question 4. Give the correct form of the verb in brackets.\nLan doesn't like (eat) ______________ fast food.",
+          "sampleAnswer": "eating",
+          "keyPoints": [
+            "eating"
+          ],
+          "explanation": "like + V-ing."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e1-q5",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Verb forms",
+          "prompt": "Exercise 1 – Question 5. Give the correct form of the verb in brackets.\nMozart (write) ______________ his first piece of music when he was five.",
+          "sampleAnswer": "wrote",
+          "keyPoints": [
+            "wrote"
+          ],
+          "explanation": "Quá khứ đơn, write → wrote (bất quy tắc)."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e1-q6",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Verb forms",
+          "prompt": "Exercise 1 – Question 6. Give the correct form of the verb in brackets.\nThey (not like) ______________ rock music. They prefer pop.",
+          "sampleAnswer": "don't like",
+          "keyPoints": [
+            "don't like"
+          ],
+          "explanation": "Hiện tại đơn phủ định, chủ ngữ They."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e1-q7",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Verb forms",
+          "prompt": "Exercise 1 – Question 7. Give the correct form of the verb in brackets.\nHow often ______ your brother (play) ______________ the guitar?",
+          "sampleAnswer": "does … play (How often does your brother play the guitar?)",
+          "keyPoints": [
+            "does … play (How often does your brother play the guitar?)"
+          ],
+          "explanation": "How often + does + S (số ít) + V?"
+        },
+        {
+          "id": "l7-ta-chk1-wr-e1-q8",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Verb forms",
+          "prompt": "Exercise 1 – Question 8. Give the correct form of the verb in brackets.\nThere (be) ______________ some milk in the fridge.",
+          "sampleAnswer": "is",
+          "keyPoints": [
+            "is"
+          ],
+          "explanation": "milk không đếm được ⇒ is."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e1-q9",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Verb forms",
+          "prompt": "Exercise 1 – Question 9. Give the correct form of the verb in brackets.\n_______________________(you, visit) the art museum last weekend?",
+          "sampleAnswer": "Did you visit",
+          "keyPoints": [
+            "Did you visit"
+          ],
+          "explanation": "last weekend ⇒ Did + S + V?"
+        },
+        {
+          "id": "l7-ta-chk1-wr-e1-q10",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 1 · Verb forms",
+          "prompt": "Exercise 1 – Question 10. Give the correct form of the verb in brackets.\nNam (be) ______________ in the school orchestra two years ago.",
+          "sampleAnswer": "was",
+          "keyPoints": [
+            "was"
+          ],
+          "explanation": "two years ago ⇒ was."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e2-q1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Sentence ordering",
+          "prompt": "Exercise 2 – Question 1. Rearrange the words or phrases to make a complete sentence.\nhobby / My / is / making / models / .",
+          "sampleAnswer": "My hobby is making models.",
+          "keyPoints": [
+            "My hobby is making models."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e2-q2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Sentence ordering",
+          "prompt": "Exercise 2 – Question 2. Rearrange the words or phrases to make a complete sentence.\nyou / do / How often / go / swimming / ?",
+          "sampleAnswer": "How often do you go swimming?",
+          "keyPoints": [
+            "How often do you go swimming?"
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e2-q3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Sentence ordering",
+          "prompt": "Exercise 2 – Question 3. Rearrange the words or phrases to make a complete sentence.\nshould / You / eat / more / vegetables and fruit / .",
+          "sampleAnswer": "You should eat more vegetables and fruit.",
+          "keyPoints": [
+            "You should eat more vegetables and fruit."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e2-q4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Sentence ordering",
+          "prompt": "Exercise 2 – Question 4. Rearrange the words or phrases to make a complete sentence.\npicked up / We / along the beach / rubbish / last Sunday / .",
+          "sampleAnswer": "We picked up rubbish along the beach last Sunday.",
+          "keyPoints": [
+            "We picked up rubbish along the beach last Sunday."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e2-q5",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Sentence ordering",
+          "prompt": "Exercise 2 – Question 5. Rearrange the words or phrases to make a complete sentence.\ndifferent / is / My taste in music / from / my sister's / .",
+          "sampleAnswer": "My taste in music is different from my sister's.",
+          "keyPoints": [
+            "My taste in music is different from my sister's."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e2-q6",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Sentence ordering",
+          "prompt": "Exercise 2 – Question 6. Rearrange the words or phrases to make a complete sentence.\nas / This painting / not / beautiful / is / as / that one / .",
+          "sampleAnswer": "This painting is not as beautiful as that one.",
+          "keyPoints": [
+            "This painting is not as beautiful as that one."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e2-q7",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Sentence ordering",
+          "prompt": "Exercise 2 – Question 7. Rearrange the words or phrases to make a complete sentence.\nmilk / is / There / some / in / the fridge / .",
+          "sampleAnswer": "There is some milk in the fridge.",
+          "keyPoints": [
+            "There is some milk in the fridge."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e2-q8",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Sentence ordering",
+          "prompt": "Exercise 2 – Question 8. Rearrange the words or phrases to make a complete sentence.\nHow much / do / need / flour / we / ?",
+          "sampleAnswer": "How much flour do we need?",
+          "keyPoints": [
+            "How much flour do we need?"
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e2-q9",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Sentence ordering",
+          "prompt": "Exercise 2 – Question 9. Rearrange the words or phrases to make a complete sentence.\nfounded / was / My school / 1995 / in / .",
+          "sampleAnswer": "My school was founded in 1995.",
+          "keyPoints": [
+            "My school was founded in 1995."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e2-q10",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 2 · Sentence ordering",
+          "prompt": "Exercise 2 – Question 10. Rearrange the words or phrases to make a complete sentence.\nyou / Did / the art gallery / visit / last Saturday / ?",
+          "sampleAnswer": "Did you visit the art gallery last Saturday?",
+          "keyPoints": [
+            "Did you visit the art gallery last Saturday?"
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e3-q1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Sentence transformation",
+          "prompt": "Exercise 3 – Question 1. Rewrite the sentence so that it means the same as the first one.\nI like reading comic books.\n→ I am interested …",
+          "sampleAnswer": "I am interested in reading comic books.",
+          "keyPoints": [
+            "I am interested in reading comic books."
+          ],
+          "explanation": "be interested in + V-ing."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e3-q2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Sentence transformation",
+          "prompt": "Exercise 3 – Question 2. Rewrite the sentence so that it means the same as the first one.\nMy hobby is playing chess.\n→ I enjoy …",
+          "sampleAnswer": "I enjoy playing chess.",
+          "keyPoints": [
+            "I enjoy playing chess."
+          ],
+          "explanation": "enjoy + V-ing."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e3-q3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Sentence transformation",
+          "prompt": "Exercise 3 – Question 3. Rewrite the sentence so that it means the same as the first one.\nIt's a good idea to drink a lot of water every day.\n→ You should …",
+          "sampleAnswer": "You should drink a lot of water every day.",
+          "keyPoints": [
+            "You should drink a lot of water every day."
+          ],
+          "explanation": "It's a good idea to … ⇒ should."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e3-q4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Sentence transformation",
+          "prompt": "Exercise 3 – Question 4. Rewrite the sentence so that it means the same as the first one.\nIt isn't a good idea to stay up late.\n→ You shouldn't …",
+          "sampleAnswer": "You shouldn't stay up late.",
+          "keyPoints": [
+            "You shouldn't stay up late."
+          ],
+          "explanation": "It isn't a good idea to … ⇒ shouldn't."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e3-q5",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Sentence transformation",
+          "prompt": "Exercise 3 – Question 5. Rewrite the sentence so that it means the same as the first one.\nRock music is louder than pop music.\n→ Pop music isn't …",
+          "sampleAnswer": "Pop music isn't as loud as rock music.",
+          "keyPoints": [
+            "Pop music isn't as loud as rock music."
+          ],
+          "explanation": "So sánh hơn ⇒ not as + adj + as."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e3-q6",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Sentence transformation",
+          "prompt": "Exercise 3 – Question 6. Rewrite the sentence so that it means the same as the first one.\nMy pen isn't the same as your pen.\n→ My pen is different …",
+          "sampleAnswer": "My pen is different from your pen (yours).",
+          "keyPoints": [
+            "My pen is different from your pen (yours)."
+          ],
+          "explanation": "not the same as ⇒ different from."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e3-q7",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Sentence transformation",
+          "prompt": "Exercise 3 – Question 7. Rewrite the sentence so that it means the same as the first one.\nHer house and my house are the same.\n→ Her house is …",
+          "sampleAnswer": "Her house is the same as my house (mine).",
+          "keyPoints": [
+            "Her house is the same as my house (mine)."
+          ],
+          "explanation": "… are the same ⇒ the same as."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e3-q8",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Sentence transformation",
+          "prompt": "Exercise 3 – Question 8. Rewrite the sentence so that it means the same as the first one.\nMy brother likes pop music. My sister likes pop music, too.\n→ Both …",
+          "sampleAnswer": "Both my brother and my sister like pop music.",
+          "keyPoints": [
+            "Both my brother and my sister like pop music."
+          ],
+          "explanation": "Both … and … + động từ số nhiều."
+        },
+        {
+          "id": "l7-ta-chk1-wr-e3-q9",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Sentence transformation",
+          "prompt": "Exercise 3 – Question 9. Rewrite the sentence so that it means the same as the first one.\nOur school has a big library.\n→ There …",
+          "sampleAnswer": "There is a big library in our school.",
+          "keyPoints": [
+            "There is a big library in our school."
+          ],
+          "explanation": "have ⇒ There is … in …"
+        },
+        {
+          "id": "l7-ta-chk1-wr-e3-q10",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Exercise 3 · Sentence transformation",
+          "prompt": "Exercise 3 – Question 10. Rewrite the sentence so that it means the same as the first one.\nWhat is the price of this painting?\n→ How much …",
+          "sampleAnswer": "How much is this painting?",
+          "keyPoints": [
+            "How much is this painting?"
+          ],
+          "explanation": "What is the price … ⇒ How much is …?"
+        }
+      ]
     },
     {
       "id": "lop-7-tieng-anh-hk1-mock-test-1",
@@ -62,9 +2933,949 @@
       "termName": "Học kì I — Mock Test 1",
       "order": 5,
       "title": "Mock Test 1 — Ôn tập học kì I (Tiếng Anh 7)",
-      "description": "Đề kiểm tra tham khảo số 1 (Listening, Pronunciation, Vocabulary/Grammar, Reading, Writing). Chờ câu hỏi từ TA7.pdf, tệp audio cho phần Listening và đáp án xác nhận từ giáo viên.",
+      "description": "Đề kiểm tra tham khảo số 1, câu 6–40 (Pronunciation, Grammar, Sign & Notice, Reading, Writing). Phần Listening (câu 1–5) cần tệp nghe nên chưa đưa vào.",
       "isSamplePack": false,
-      "questions": []
+      "questions": [
+        {
+          "id": "l7-ta-chk1-m1-q6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Pronunciation",
+          "prompt": "Question 6. Choose the word whose underlined part differs from the other three in pronunciation.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "bl[a]nket"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "don[a]te"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "c[a]lorie"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "[a]llergy"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "bl[a]nket, c[a]lorie, [a]llergy đọc /æ/; don[a]te đọc /eɪ/."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Pronunciation",
+          "prompt": "Question 7. Choose the word whose underlined part differs from the other three in pronunciation.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "lov[ed]"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "need[ed]"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "visit[ed]"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "excit[ed]"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "loved: -ed đọc /d/; needed, visited, excited đọc /ɪd/."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Stress",
+          "prompt": "Question 8. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "mention"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "purpose"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "expect"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "active"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "expect nhấn âm 2; mention, purpose, active nhấn âm 1."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Stress",
+          "prompt": "Question 9. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "homeless"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "children"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "garden"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "prepare IV. Choose the correct answer A, B, C or D to complete each sentence."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "prepare nhấn âm 2; homeless, children, garden nhấn âm 1."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Grammar & Vocabulary",
+          "prompt": "Question 10. Last year, I _______ to visit a children's village in Yen Bai with my teachers and friends.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "goed"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "went"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "goes"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "to go"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"Last year\" ⇒ quá khứ đơn: go → went."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Grammar & Vocabulary",
+          "prompt": "Question 11. Did you join a _______ activity last March?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "cleaning"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "clean-up"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "clean up"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "cleaning up"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "clean-up activity: hoạt động dọn dẹp (danh từ ghép có gạch nối)."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Grammar & Vocabulary",
+          "prompt": "Question 12. How _______ does Jack go to the judo club? – Three times a week.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "often"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "far"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "long"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "many"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "\"Three times a week\" ⇒ hỏi tần suất: How often."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Grammar & Vocabulary",
+          "prompt": "Question 13. The film that I _______ last night _______ very interesting.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "saw / was"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "saw / were"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "see / wore"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "see / was"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "\"last night\" ⇒ saw; chủ ngữ The film (số ít) ⇒ was."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Grammar & Vocabulary",
+          "prompt": "Question 14. Their house is really big. It looks _______ a palace.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "like"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "dislike"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "alike"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "unlike"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "look like + N: trông giống."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Grammar & Vocabulary",
+          "prompt": "Question 15. The _______ performed its final concert of the season yesterday.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "scientists"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "orchestra"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "group"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "team"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "orchestra: dàn nhạc, biểu diễn hòa nhạc."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Grammar & Vocabulary",
+          "prompt": "Question 16. Nam: \"Can I have the menu, please?\" – Lan: \"_______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "No, I don't like it."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Yes, here you are."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "I'm not hungry."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "I went there yesterday. Questions 17–18: Choose the correct order of sentences a–c to make a meaningful text (17) and the sentence that best ends the text (18)."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đưa thực đơn: \"Yes, here you are.\""
+        },
+        {
+          "id": "l7-ta-chk1-m1-q17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Ordering",
+          "prompt": "Question 17. Choose the correct order of sentences a–c to make a meaningful text.\nLast Sunday, our class joined a clean-up activity in the park. Here is what we did ______.\na. After that, we planted some young trees near the lake.\nb. First, we picked up rubbish along the paths.\nc. Finally, we put all the rubbish bags into the big bins.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "a-b-c"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "b-a-c"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "c-a-b"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "b-c-a"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "First (b) → After that (a) → Finally (c)."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Ordering",
+          "prompt": "Question 18. Choose the sentence that best ends the text (in question 17).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "We were tired, but we were very happy because the park was clean and beautiful."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Our class has forty students."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "I don't like going to the park."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "You should eat more fruit and vegetables."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Câu kết phù hợp: cả lớp mệt nhưng vui vì công viên sạch đẹp."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Sign & Notice",
+          "prompt": "Question 19. What is the meaning of the sign?",
+          "imageUrl": "/images/questions/lop-7/tieng-anh/l7-ta-chk1-m1-q19.jpg",
+          "imageAlt": "Biển báo đỏ: NO ENTRY, mũi tên chỉ sang trái, PLEASE USE OTHER DOOR",
+          "imageCaption": "Biển báo trích từ đề cương gốc",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "You can go through this door."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "The door is closed for now."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "There are 2 other doors you can enter."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "You can't open this door."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Biển \"NO ENTRY – PLEASE USE OTHER DOOR\": không được đi vào qua cửa này, hãy dùng cửa khác ⇒ không được mở/đi qua cửa này (D). Biển không nói cửa chỉ tạm đóng (B) hay có 2 cửa khác (C)."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Sign & Notice",
+          "prompt": "Question 20. What does the notice say?\nNotice: \"School Trip – Just a few tickets left. See secretary to book your place by Friday.\"",
+          "imageUrl": "/images/questions/lop-7/tieng-anh/l7-ta-chk1-m1-q20.jpg",
+          "imageAlt": "Thông báo: School Trip. Just a few tickets left. See secretary to book your place by Friday.",
+          "imageCaption": "Thông báo trích từ đề cương gốc",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "You must see the secretary soon to buy a ticket."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "You should wait until Friday to buy your ticket."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "There are no tickets to buy."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "The school trip is on Friday."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Chỉ còn ít vé, phải gặp thư kí để đặt chỗ trước thứ Sáu ⇒ cần gặp thư kí sớm để mua vé."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q21",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Cloze Reading",
+          "prompt": "THREE WAYS TO BECOME HEALTHIER\nFirst of all, you need to eat the right kind of food. Frying food is very unhealthy, so try to grill meat. You mustn't eat too (21) _______ fatty food. Things like chips and burgers have a lot of fat. You should also try to (22) _______ more fresh food and vegetables. Secondly, you (23) _______ eat three meals a day so that you don't get hungry. You definitely shouldn't miss breakfast. When people don't eat breakfast, they often eat unhealthy snacks like chips during the day. Lastly, you don't need to be good at sports, but you should (24) _______ some exercise. Exercise can be walking instead of taking the bus or using the stairs instead of the lift. You should do exercise regularly – twenty minutes, three times a week is fine.\n\nQuestion 21. Choose the correct word or phrase for blank (21).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "much"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "many"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "lot of"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "a few"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "fatty food không đếm được ⇒ too much."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q22",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Cloze Reading",
+          "prompt": "THREE WAYS TO BECOME HEALTHIER\nFirst of all, you need to eat the right kind of food. Frying food is very unhealthy, so try to grill meat. You mustn't eat too (21) _______ fatty food. Things like chips and burgers have a lot of fat. You should also try to (22) _______ more fresh food and vegetables. Secondly, you (23) _______ eat three meals a day so that you don't get hungry. You definitely shouldn't miss breakfast. When people don't eat breakfast, they often eat unhealthy snacks like chips during the day. Lastly, you don't need to be good at sports, but you should (24) _______ some exercise. Exercise can be walking instead of taking the bus or using the stairs instead of the lift. You should do exercise regularly – twenty minutes, three times a week is fine.\n\nQuestion 22. Choose the correct word or phrase for blank (22).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "drink"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "eat"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "play"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "cut"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "eat more fresh food and vegetables."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q23",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Cloze Reading",
+          "prompt": "THREE WAYS TO BECOME HEALTHIER\nFirst of all, you need to eat the right kind of food. Frying food is very unhealthy, so try to grill meat. You mustn't eat too (21) _______ fatty food. Things like chips and burgers have a lot of fat. You should also try to (22) _______ more fresh food and vegetables. Secondly, you (23) _______ eat three meals a day so that you don't get hungry. You definitely shouldn't miss breakfast. When people don't eat breakfast, they often eat unhealthy snacks like chips during the day. Lastly, you don't need to be good at sports, but you should (24) _______ some exercise. Exercise can be walking instead of taking the bus or using the stairs instead of the lift. You should do exercise regularly – twenty minutes, three times a week is fine.\n\nQuestion 23. Choose the correct word or phrase for blank (23).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "shouldn't"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "can't"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "should"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "will"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Lời khuyên: you should eat three meals a day."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q24",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Cloze Reading",
+          "prompt": "THREE WAYS TO BECOME HEALTHIER\nFirst of all, you need to eat the right kind of food. Frying food is very unhealthy, so try to grill meat. You mustn't eat too (21) _______ fatty food. Things like chips and burgers have a lot of fat. You should also try to (22) _______ more fresh food and vegetables. Secondly, you (23) _______ eat three meals a day so that you don't get hungry. You definitely shouldn't miss breakfast. When people don't eat breakfast, they often eat unhealthy snacks like chips during the day. Lastly, you don't need to be good at sports, but you should (24) _______ some exercise. Exercise can be walking instead of taking the bus or using the stairs instead of the lift. You should do exercise regularly – twenty minutes, three times a week is fine.\n\nQuestion 24. Choose the correct word or phrase for blank (24).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "play"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "go"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "make"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "do"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "do exercise: tập thể dục."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q25",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Reading Comprehension",
+          "prompt": "Artists use colour to create patterns. Colour can also show different moods. Bright colours make us feel happy and energetic. Dark colours make us feel calm or sad. The primary colours are red, yellow, and blue. They are the colours that can be mixed together to make different colours. Mixing two primary colours makes a secondary colour. The secondary colours are orange, green, and violet. Orange is made by mixing yellow and red. Green is made by mixing yellow and blue. Violet is made by mixing red and blue. Intermediate colours can be made by mixing two primary colours and a secondary colour together. Some intermediate colours are blue violet and red orange. Black, white, and grey are special colours. They are called neutral colours. Colours have been organised into a colour wheel. It shows the three primary colours, the three secondary colours, and the six intermediate colours. Artists use the colour wheel to help them know which colours they want to use together.\n\nQuestion 25. What is the main idea of the passage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Artists only use dark colours."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Artists like to paint sad pictures."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "The colour wheel is not useful to artists."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Colours are used in art to create moods and patterns."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Bài nói về việc dùng màu sắc trong nghệ thuật để tạo tâm trạng và hoa văn."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q26",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Reading Comprehension",
+          "prompt": "Artists use colour to create patterns. Colour can also show different moods. Bright colours make us feel happy and energetic. Dark colours make us feel calm or sad. The primary colours are red, yellow, and blue. They are the colours that can be mixed together to make different colours. Mixing two primary colours makes a secondary colour. The secondary colours are orange, green, and violet. Orange is made by mixing yellow and red. Green is made by mixing yellow and blue. Violet is made by mixing red and blue. Intermediate colours can be made by mixing two primary colours and a secondary colour together. Some intermediate colours are blue violet and red orange. Black, white, and grey are special colours. They are called neutral colours. Colours have been organised into a colour wheel. It shows the three primary colours, the three secondary colours, and the six intermediate colours. Artists use the colour wheel to help them know which colours they want to use together.\n\nQuestion 26. Which of the following is NOT true according to the passage?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Orange is made by mixing yellow and red."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Neutral colours include black and white."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Primary colours are made from secondary colours."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Artists use the colour wheel to choose colours."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Màu cơ bản không được tạo ra từ màu thứ cấp; ngược lại, màu thứ cấp được pha từ hai màu cơ bản."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q27",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Reading Comprehension",
+          "prompt": "Artists use colour to create patterns. Colour can also show different moods. Bright colours make us feel happy and energetic. Dark colours make us feel calm or sad. The primary colours are red, yellow, and blue. They are the colours that can be mixed together to make different colours. Mixing two primary colours makes a secondary colour. The secondary colours are orange, green, and violet. Orange is made by mixing yellow and red. Green is made by mixing yellow and blue. Violet is made by mixing red and blue. Intermediate colours can be made by mixing two primary colours and a secondary colour together. Some intermediate colours are blue violet and red orange. Black, white, and grey are special colours. They are called neutral colours. Colours have been organised into a colour wheel. It shows the three primary colours, the three secondary colours, and the six intermediate colours. Artists use the colour wheel to help them know which colours they want to use together.\n\nQuestion 27. The word \"moods\" in the passage is CLOSEST in meaning to ______.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "feelings"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "colours"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "paintings"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "pictures"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "moods ≈ feelings (cảm xúc, tâm trạng)."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q28",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Reading Comprehension",
+          "prompt": "Artists use colour to create patterns. Colour can also show different moods. Bright colours make us feel happy and energetic. Dark colours make us feel calm or sad. The primary colours are red, yellow, and blue. They are the colours that can be mixed together to make different colours. Mixing two primary colours makes a secondary colour. The secondary colours are orange, green, and violet. Orange is made by mixing yellow and red. Green is made by mixing yellow and blue. Violet is made by mixing red and blue. Intermediate colours can be made by mixing two primary colours and a secondary colour together. Some intermediate colours are blue violet and red orange. Black, white, and grey are special colours. They are called neutral colours. Colours have been organised into a colour wheel. It shows the three primary colours, the three secondary colours, and the six intermediate colours. Artists use the colour wheel to help them know which colours they want to use together.\n\nQuestion 28. The word \"calm\" in the passage is OPPOSITE in meaning to ______.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "sad"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "energetic"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "quiet"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "gentle"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "calm (điềm tĩnh) trái nghĩa với energetic (đầy năng lượng)."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q29",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Sentence Insertion",
+          "prompt": "I'm going to have a party! I hope you can come! It's going to start at 5 o'clock in the afternoon (29) ______. We're going to have it in Tom's house on Wilton Avenue. (30) ______. Did you know that my birthday is on the eighth? (31) ______, the party is going to be on the tenth. (32) ______ Parties are better on the weekend!\n\nQuestion 29. Choose the correct option for blank (29).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "There's a big garden and we're going to have the party in the garden."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Why?"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "on the second Saturday in August"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "But as you can see"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "\"start at 5 o'clock in the afternoon on the second Saturday in August\" – cụm chỉ thời gian."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q30",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Sentence Insertion",
+          "prompt": "I'm going to have a party! I hope you can come! It's going to start at 5 o'clock in the afternoon (29) ______. We're going to have it in Tom's house on Wilton Avenue. (30) ______. Did you know that my birthday is on the eighth? (31) ______, the party is going to be on the tenth. (32) ______ Parties are better on the weekend!\n\nQuestion 30. Choose the correct option for blank (30).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "There's a big garden and we're going to have the party in the garden."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Why?"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "on the second Saturday in August"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "But as you can see"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Sau khi nói địa điểm (nhà Tom) ⇒ mô tả khu vườn nơi tổ chức tiệc."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q31",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Sentence Insertion",
+          "prompt": "I'm going to have a party! I hope you can come! It's going to start at 5 o'clock in the afternoon (29) ______. We're going to have it in Tom's house on Wilton Avenue. (30) ______. Did you know that my birthday is on the eighth? (31) ______, the party is going to be on the tenth. (32) ______ Parties are better on the weekend!\n\nQuestion 31. Choose the correct option for blank (31).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "There's a big garden and we're going to have the party in the garden."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Why?"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "on the second Saturday in August"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "But as you can see"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "\"But as you can see, the party is going to be on the tenth\" – đối lập với ngày sinh nhật."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q32",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Sentence Insertion",
+          "prompt": "I'm going to have a party! I hope you can come! It's going to start at 5 o'clock in the afternoon (29) ______. We're going to have it in Tom's house on Wilton Avenue. (30) ______. Did you know that my birthday is on the eighth? (31) ______, the party is going to be on the tenth. (32) ______ Parties are better on the weekend!\n\nQuestion 32. Choose the correct option for blank (32).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "There's a big garden and we're going to have the party in the garden."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Why?"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "on the second Saturday in August"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "But as you can see"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"Why? Parties are better on the weekend!\" – tự hỏi và trả lời."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q33",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Written: Verb forms",
+          "prompt": "Question 33. Write the correct form of the verb in brackets.\nI (visit) … my grandparents in Ha Noi yesterday morning.",
+          "sampleAnswer": "visited",
+          "keyPoints": [
+            "visited"
+          ],
+          "explanation": "yesterday ⇒ quá khứ đơn."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q34",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Written: Verb forms",
+          "prompt": "Question 34. Write the correct form of the verb in brackets.\nMy brother loves (ride) … a horse.",
+          "sampleAnswer": "riding",
+          "keyPoints": [
+            "riding"
+          ],
+          "explanation": "love + V-ing."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q35",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Written: Verb forms",
+          "prompt": "Question 35. Write the correct form of the verb in brackets.\nLan often (go) … to the market with her mother every weekend.",
+          "sampleAnswer": "goes",
+          "keyPoints": [
+            "goes"
+          ],
+          "explanation": "Hiện tại đơn, chủ ngữ số ít."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q36",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Written: Verb forms",
+          "prompt": "Question 36. Write the correct form of the verb in brackets.\nThere (be) … a lot of pepper in my omelette.",
+          "sampleAnswer": "is",
+          "keyPoints": [
+            "is"
+          ],
+          "explanation": "pepper không đếm được ⇒ is."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q37",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Written: Reordering",
+          "prompt": "Question 37. Reorder the words to make a correct sentence.\ntaste / Pho / very special / has / a / .",
+          "sampleAnswer": "Pho has a very special taste.",
+          "keyPoints": [
+            "Pho has a very special taste."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q38",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Written: Reordering",
+          "prompt": "Question 38. Reorder the words to make a correct sentence.\nstay up / You / so late / shouldn't / to / music / to listen / .",
+          "sampleAnswer": "You shouldn't stay up so late to listen to music.",
+          "keyPoints": [
+            "You shouldn't stay up so late to listen to music."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q39",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Written: Rewriting",
+          "prompt": "Question 39. Rewrite the sentence so that it has the same meaning as the first one.\nLinh likes collecting stamps of different countries in the world.\n→ Linh is interested in …",
+          "sampleAnswer": "Linh is interested in collecting stamps of different countries in the world.",
+          "keyPoints": [
+            "Linh is interested in collecting stamps of different countries in the world."
+          ],
+          "explanation": "be interested in + V-ing."
+        },
+        {
+          "id": "l7-ta-chk1-m1-q40",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 1 · Written: Rewriting",
+          "prompt": "Question 40. Rewrite the sentence so that it has the same meaning as the first one.\nCity life is more exciting than country life.\n→ Country life isn't as …",
+          "sampleAnswer": "Country life isn't as exciting as city life.",
+          "keyPoints": [
+            "Country life isn't as exciting as city life."
+          ],
+          "explanation": "So sánh hơn ⇒ not as + adj + as."
+        }
+      ]
     },
     {
       "id": "lop-7-tieng-anh-hk1-mock-test-2",
@@ -74,9 +3885,946 @@
       "termName": "Học kì I — Mock Test 2",
       "order": 6,
       "title": "Mock Test 2 — Ôn tập học kì I (Tiếng Anh 7)",
-      "description": "Đề kiểm tra tham khảo số 2 (Listening, Pronunciation, Vocabulary/Grammar, Reading, Writing). Chờ câu hỏi từ TA7.pdf, tệp audio cho phần Listening và đáp án xác nhận từ giáo viên.",
+      "description": "Đề kiểm tra tham khảo số 2, câu 6–40 (Pronunciation, Grammar, Sign & Notice, Reading, Writing). Phần Listening (câu 1–5) cần tệp nghe nên chưa đưa vào.",
       "isSamplePack": false,
-      "questions": []
+      "questions": [
+        {
+          "id": "l7-ta-chk1-m2-q6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Pronunciation",
+          "prompt": "Question 6. Choose the word whose underlined part differs from the other three in pronunciation.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "watch[ed]"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "visit[ed]"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "miss[ed]"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "danc[ed]"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "watched, missed, danced: -ed đọc /t/; visited đọc /ɪd/."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Pronunciation",
+          "prompt": "Question 7. Choose the word whose underlined part differs from the other three in pronunciation.\n(Phần gạch chân được đặt trong ngoặc vuông [ ].)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "ar[ch]itect"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "s[ch]ool"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "tea[ch]er"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "[ch]emistry"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "ar[ch]itect, s[ch]ool, [ch]emistry đọc /k/; tea[ch]er đọc /tʃ/."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Stress",
+          "prompt": "Question 8. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "decide"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "combine"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "apply"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "happen"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "happen nhấn âm 1; decide, combine, apply nhấn âm 2."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Stress",
+          "prompt": "Question 9. Choose the word that differs from the other three in the position of primary stress.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "healthy"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "affect"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "harmful"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "tidy IV. Choose the correct answer A, B, C or D to complete each sentence."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "affect nhấn âm 2; healthy, harmful, tidy nhấn âm 1."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Grammar & Vocabulary",
+          "prompt": "Question 10. Steve puts only a _______ of sugar in his coffee. He says too much sugar is not good for his\nhealth.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "teaspoon"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "kilo"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "tablespoon"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "litre"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Chỉ một thìa cà phê (teaspoon) đường vì quá nhiều đường không tốt."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Grammar & Vocabulary",
+          "prompt": "Question 11. The famous singer's newest album is not as _______ her old one.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "expensive"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "more expensive"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "expensive as"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "most expensive"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "not as + adj + as ⇒ \"not as expensive as\"."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Grammar & Vocabulary",
+          "prompt": "Question 12. Last summer, my friends and I _______ a volunteer group to do some community activities in\nour neighbourhood.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "join"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "joined"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "are joining"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "will join"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "\"Last summer\" ⇒ joined."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Grammar & Vocabulary",
+          "prompt": "Question 13. He can teach me to cook _______ popular dishes. He has _______ free time today.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "any / much"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "some / many"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "some / a lot of"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "a little / a lot of"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "some + danh từ số nhiều (câu khẳng định); time không đếm được ⇒ a lot of (much thường dùng trong câu phủ định/nghi vấn)."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Grammar & Vocabulary",
+          "prompt": "Question 14. Soft drinks can be _______ to children's teeth, so it is a good idea to keep them away from\nchildren.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "harmful"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "suitable"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "useful"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "interesting"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "harmful to: có hại cho."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Grammar & Vocabulary",
+          "prompt": "Question 15. She enjoys _______ books because it improves her imagination.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "reads"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "reading"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "is reading"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "to read"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "enjoy + V-ing."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Grammar & Vocabulary",
+          "prompt": "Question 16. Student A: \"What did you do to help our community?\" – Student B: \"_______\"",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "I don't like being a volunteer."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "I made cards to sell at the school fair."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "I like playing football with my friends in the park."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "I think I will donate books and clothes. Questions 17–18: Choose the correct order of sentences a–c to make a meaningful text (17) and the sentence that best ends the text (18)."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Hỏi đã làm gì giúp cộng đồng (quá khứ) ⇒ \"I made cards to sell at the school fair.\""
+        },
+        {
+          "id": "l7-ta-chk1-m2-q17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Ordering",
+          "prompt": "Question 17. Choose the correct order of sentences a–c to make a meaningful text.\nOur school has many useful facilities. Here are some of them ______.\na. Next to the library, there are two modern computer rooms.\nb. Behind the computer rooms, there is a large playground for outdoor activities.\nc. First, there is a big library with a lot of interesting books.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "a-b-c"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "c-a-b"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "b-c-a"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "a-c-b"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "First (c) thư viện → Next to the library (a) → Behind the computer rooms (b)."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Ordering",
+          "prompt": "Question 18. Choose the sentence that best ends the text (in question 17).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "My house is far from my school."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Some students don't like doing homework."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "The canteen sells pancakes and noodles."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "I love my school because I can study and play there every day."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Câu kết bày tỏ tình cảm với trường, phù hợp với đoạn giới thiệu cơ sở vật chất."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Sign & Notice",
+          "prompt": "Question 19. What does the sign say?",
+          "imageUrl": "/images/questions/lop-7/tieng-anh/l7-ta-chk1-m2-q19.jpg",
+          "imageAlt": "Biển báo vàng: hình người chạy trong vòng tròn đỏ gạch chéo, chữ NO RUNNING",
+          "imageCaption": "Biển báo trích từ đề cương gốc",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "You can run as much as you can."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Running is allowed in some places, but not here."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Only children can run here; adults should walk."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "You must not run in this area."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Biển \"NO RUNNING\" (hình người chạy bị gạch chéo): không được chạy ở khu vực này."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Sign & Notice",
+          "prompt": "Question 20. What does the notice say?\nAnnouncement: Library Hours\nMonday – Friday: 9 AM – 6 PM\nSaturday: 10 AM – 4 PM\nClosed on Sundays",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "The library is open every day of the week."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "The library closes at 6 PM on weekdays."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "The library opens at 9 AM on Saturdays."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "The library is open on Sundays."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Thứ Hai – thứ Sáu mở 9 AM – 6 PM ⇒ đóng cửa lúc 6 giờ chiều các ngày trong tuần. Thứ Bảy mở lúc 10 AM, Chủ nhật đóng cửa."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q21",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Announcement",
+          "prompt": "SUPPORT PEOPLE IN FLOODED AREAS\nViet Nam has been suffering one of the most serious floods in history. Many people become (21) _________ and they must face up to a lot of difficulties.\nWould you like to help them? Join our event!\n• Event: A musical performance of class 7A to (22) _________ money for people in flooded areas\n• Place: school meeting hall\n• Time: 7:30 p.m., (23) _________ Thursday 4th November\n• Ticket price: 20,000 VND\n(24) _________ you want to have more information about us, please visit our Facebook page or\ncontact our hotline below.\n• Facebook page: www.facebook.volunteervietnam.com\n• Hotline: +84120456789\n\nQuestion 21. Choose the correct option for blank (21).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "homeless"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "careless"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "helpless"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "fearless"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "homeless: mất nhà cửa (do lũ lụt)."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q22",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Announcement",
+          "prompt": "SUPPORT PEOPLE IN FLOODED AREAS\nViet Nam has been suffering one of the most serious floods in history. Many people become (21) _________ and they must face up to a lot of difficulties.\nWould you like to help them? Join our event!\n• Event: A musical performance of class 7A to (22) _________ money for people in flooded areas\n• Place: school meeting hall\n• Time: 7:30 p.m., (23) _________ Thursday 4th November\n• Ticket price: 20,000 VND\n(24) _________ you want to have more information about us, please visit our Facebook page or\ncontact our hotline below.\n• Facebook page: www.facebook.volunteervietnam.com\n• Hotline: +84120456789\n\nQuestion 22. Choose the correct option for blank (22).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "rise"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "create"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "raise"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "develop"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "raise money: quyên góp tiền."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q23",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Announcement",
+          "prompt": "SUPPORT PEOPLE IN FLOODED AREAS\nViet Nam has been suffering one of the most serious floods in history. Many people become (21) _________ and they must face up to a lot of difficulties.\nWould you like to help them? Join our event!\n• Event: A musical performance of class 7A to (22) _________ money for people in flooded areas\n• Place: school meeting hall\n• Time: 7:30 p.m., (23) _________ Thursday 4th November\n• Ticket price: 20,000 VND\n(24) _________ you want to have more information about us, please visit our Facebook page or\ncontact our hotline below.\n• Facebook page: www.facebook.volunteervietnam.com\n• Hotline: +84120456789\n\nQuestion 23. Choose the correct option for blank (23).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "during"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "in"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "at"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "on"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "on + thứ, ngày cụ thể."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q24",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Announcement",
+          "prompt": "SUPPORT PEOPLE IN FLOODED AREAS\nViet Nam has been suffering one of the most serious floods in history. Many people become (21) _________ and they must face up to a lot of difficulties.\nWould you like to help them? Join our event!\n• Event: A musical performance of class 7A to (22) _________ money for people in flooded areas\n• Place: school meeting hall\n• Time: 7:30 p.m., (23) _________ Thursday 4th November\n• Ticket price: 20,000 VND\n(24) _________ you want to have more information about us, please visit our Facebook page or\ncontact our hotline below.\n• Facebook page: www.facebook.volunteervietnam.com\n• Hotline: +84120456789\n\nQuestion 24. Choose the correct option for blank (24).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Unless"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Because"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "If"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "But"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "If you want …: nếu bạn muốn."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q25",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Reading Comprehension",
+          "prompt": "JULIAN BEEVER – the Pavement Picasso\nYou can't buy a drawing by Julian Beever and you can't see his work in a gallery or museum. Julian makes his amazing pictures on the pavements of city streets. People have called him \"the Pavement Picasso\" and perhaps you have seen his pictures on the Internet. Julian has made hundreds of pieces of \"pavement art\" in different countries – in many parts of Europe and also in the USA, Australia, Japan, Argentina, and Brazil. His drawings can take three or four days to finish. However, he draws with chalk, so the drawings only stay for a short time. When people walk on them or when it rains, they quickly disappear. For Julian, this isn't a problem. The drawings survive in the photos he has taken, and this is the most important thing for him. Julian's fame hasn't come from experts in the art world, but from the Internet. The reason why his work has become well-known is because people like it and they've sent it to each other on the Internet. Julian Beever is known all over the world for his pavement drawings, especially his 3D illusions, drawn in a special way to create an impression of 3D when seen from one particular viewpoint.\n\nQuestion 25. Where does Julian make his pictures?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "indoors"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "on his computer"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "for exhibitions in art galleries"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "on the pavements of city streets"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "\"Julian makes his amazing pictures on the pavements of city streets\"."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q26",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Reading Comprehension",
+          "prompt": "JULIAN BEEVER – the Pavement Picasso\nYou can't buy a drawing by Julian Beever and you can't see his work in a gallery or museum. Julian makes his amazing pictures on the pavements of city streets. People have called him \"the Pavement Picasso\" and perhaps you have seen his pictures on the Internet. Julian has made hundreds of pieces of \"pavement art\" in different countries – in many parts of Europe and also in the USA, Australia, Japan, Argentina, and Brazil. His drawings can take three or four days to finish. However, he draws with chalk, so the drawings only stay for a short time. When people walk on them or when it rains, they quickly disappear. For Julian, this isn't a problem. The drawings survive in the photos he has taken, and this is the most important thing for him. Julian's fame hasn't come from experts in the art world, but from the Internet. The reason why his work has become well-known is because people like it and they've sent it to each other on the Internet. Julian Beever is known all over the world for his pavement drawings, especially his 3D illusions, drawn in a special way to create an impression of 3D when seen from one particular viewpoint.\n\nQuestion 26. Why do Julian's drawings only stay for a short time?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Because he uses chalk to draw them."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Because he can't pay for expensive drawing ink."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Because people don't like them."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Because he isn't allowed to draw on the pavements."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "\"he draws with chalk, so the drawings only stay for a short time\"."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q27",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Reading Comprehension",
+          "prompt": "JULIAN BEEVER – the Pavement Picasso\nYou can't buy a drawing by Julian Beever and you can't see his work in a gallery or museum. Julian makes his amazing pictures on the pavements of city streets. People have called him \"the Pavement Picasso\" and perhaps you have seen his pictures on the Internet. Julian has made hundreds of pieces of \"pavement art\" in different countries – in many parts of Europe and also in the USA, Australia, Japan, Argentina, and Brazil. His drawings can take three or four days to finish. However, he draws with chalk, so the drawings only stay for a short time. When people walk on them or when it rains, they quickly disappear. For Julian, this isn't a problem. The drawings survive in the photos he has taken, and this is the most important thing for him. Julian's fame hasn't come from experts in the art world, but from the Internet. The reason why his work has become well-known is because people like it and they've sent it to each other on the Internet. Julian Beever is known all over the world for his pavement drawings, especially his 3D illusions, drawn in a special way to create an impression of 3D when seen from one particular viewpoint.\n\nQuestion 27. The word \"well-known\" in the passage is CLOSEST in meaning to ______.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "famous"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "creative"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "interesting"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "wonderful"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "well-known = famous."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q28",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Reading Comprehension",
+          "prompt": "JULIAN BEEVER – the Pavement Picasso\nYou can't buy a drawing by Julian Beever and you can't see his work in a gallery or museum. Julian makes his amazing pictures on the pavements of city streets. People have called him \"the Pavement Picasso\" and perhaps you have seen his pictures on the Internet. Julian has made hundreds of pieces of \"pavement art\" in different countries – in many parts of Europe and also in the USA, Australia, Japan, Argentina, and Brazil. His drawings can take three or four days to finish. However, he draws with chalk, so the drawings only stay for a short time. When people walk on them or when it rains, they quickly disappear. For Julian, this isn't a problem. The drawings survive in the photos he has taken, and this is the most important thing for him. Julian's fame hasn't come from experts in the art world, but from the Internet. The reason why his work has become well-known is because people like it and they've sent it to each other on the Internet. Julian Beever is known all over the world for his pavement drawings, especially his 3D illusions, drawn in a special way to create an impression of 3D when seen from one particular viewpoint.\n\nQuestion 28. Which of the following statements is NOT TRUE?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "We can see Julian's pictures on the Internet."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Julian is called the Pavement Picasso."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "We can only see his drawings in the USA."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "He is also famous for his 3D illusions."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Ông vẽ ở nhiều nước (châu Âu, Mỹ, Úc, Nhật, Argentina, Brazil), không chỉ ở Mỹ."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q29",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Sentence Insertion",
+          "prompt": "Eating habits in Viet Nam\nMeals in Viet Nam – lunch or dinner – (29) ______. Traditionally, Vietnamese meals are prepared by wives or mothers and (30) ______. However, families now may have only one meal a day at home, and it may not include all the family members. Tastes, cooking methods and dishes are different between the three regions: the North, the Central, and the South. (31) ______. When families do not have time to prepare meals, they eat out. Employees have lunch somewhere near their workplaces. Since Viet Nam opened its doors to foreign investors, more foreigners have stayed and worked in Viet Nam. (32) ______.\n\nQuestion 29. Choose the correct option for blank (29).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "the whole family is expected to eat"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Nowadays, these differences have become small"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "must include rice"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "As a result, more foreign restaurants have been opened in Viet Nam, especially in big cities"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "\"Meals in Viet Nam … must include rice.\""
+        },
+        {
+          "id": "l7-ta-chk1-m2-q30",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Sentence Insertion",
+          "prompt": "Eating habits in Viet Nam\nMeals in Viet Nam – lunch or dinner – (29) ______. Traditionally, Vietnamese meals are prepared by wives or mothers and (30) ______. However, families now may have only one meal a day at home, and it may not include all the family members. Tastes, cooking methods and dishes are different between the three regions: the North, the Central, and the South. (31) ______. When families do not have time to prepare meals, they eat out. Employees have lunch somewhere near their workplaces. Since Viet Nam opened its doors to foreign investors, more foreigners have stayed and worked in Viet Nam. (32) ______.\n\nQuestion 30. Choose the correct option for blank (30).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "the whole family is expected to eat"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Nowadays, these differences have become small"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "must include rice"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "As a result, more foreign restaurants have been opened in Viet Nam, especially in big cities"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "\"prepared by wives or mothers and the whole family is expected to eat\"."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q31",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Sentence Insertion",
+          "prompt": "Eating habits in Viet Nam\nMeals in Viet Nam – lunch or dinner – (29) ______. Traditionally, Vietnamese meals are prepared by wives or mothers and (30) ______. However, families now may have only one meal a day at home, and it may not include all the family members. Tastes, cooking methods and dishes are different between the three regions: the North, the Central, and the South. (31) ______. When families do not have time to prepare meals, they eat out. Employees have lunch somewhere near their workplaces. Since Viet Nam opened its doors to foreign investors, more foreigners have stayed and worked in Viet Nam. (32) ______.\n\nQuestion 31. Choose the correct option for blank (31).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "the whole family is expected to eat"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Nowadays, these differences have become small"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "must include rice"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "As a result, more foreign restaurants have been opened in Viet Nam, especially in big cities"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Sau khi nêu sự khác biệt giữa ba miền ⇒ \"Nowadays, these differences have become small\"."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q32",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Sentence Insertion",
+          "prompt": "Eating habits in Viet Nam\nMeals in Viet Nam – lunch or dinner – (29) ______. Traditionally, Vietnamese meals are prepared by wives or mothers and (30) ______. However, families now may have only one meal a day at home, and it may not include all the family members. Tastes, cooking methods and dishes are different between the three regions: the North, the Central, and the South. (31) ______. When families do not have time to prepare meals, they eat out. Employees have lunch somewhere near their workplaces. Since Viet Nam opened its doors to foreign investors, more foreigners have stayed and worked in Viet Nam. (32) ______.\n\nQuestion 32. Choose the correct option for blank (32).",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "the whole family is expected to eat"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Nowadays, these differences have become small"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "must include rice"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "As a result, more foreign restaurants have been opened in Viet Nam, especially in big cities"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Nhiều người nước ngoài sống ở Việt Nam ⇒ kết quả: nhiều nhà hàng nước ngoài mở ra."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q33",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Written: Verb forms",
+          "prompt": "Question 33. Put the verb in the correct form.\nMy dad enjoys (collect) … stamps, and he has a big stamp collection.",
+          "sampleAnswer": "collecting",
+          "keyPoints": [
+            "collecting"
+          ],
+          "explanation": "enjoy + V-ing."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q34",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Written: Verb forms",
+          "prompt": "Question 34. Put the verb in the correct form.\nMy grandmother (not water) … flowers and plants every morning.",
+          "sampleAnswer": "doesn't water",
+          "keyPoints": [
+            "doesn't water"
+          ],
+          "explanation": "Hiện tại đơn phủ định, chủ ngữ số ít."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q35",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Written: Verb forms",
+          "prompt": "Question 35. Put the verb in the correct form.\n(they / start) … their project for street children in 2012?",
+          "sampleAnswer": "Did they start",
+          "keyPoints": [
+            "Did they start"
+          ],
+          "explanation": "in 2012 ⇒ quá khứ đơn: Did + S + V?"
+        },
+        {
+          "id": "l7-ta-chk1-m2-q36",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Written: Verb forms",
+          "prompt": "Question 36. Put the verb in the correct form.\nThere (be) … a lot of chilli sauce in my sandwich. It's too much for me!",
+          "sampleAnswer": "is",
+          "keyPoints": [
+            "is"
+          ],
+          "explanation": "chilli sauce không đếm được ⇒ is."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q37",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Written: Reordering",
+          "prompt": "Question 37. Reorder the words and phrases to make a meaningful sentence.\ncommunity / join / a / twice / year / We / activities / .",
+          "sampleAnswer": "We join community activities twice a year.",
+          "keyPoints": [
+            "We join community activities twice a year."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q38",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Written: Reordering",
+          "prompt": "Question 38. Reorder the words and phrases to make a meaningful sentence.\na sandwich / for / I / a glass / had / breakfast / this morning / of milk / and / .",
+          "sampleAnswer": "I had a sandwich and a glass of milk for breakfast this morning.",
+          "keyPoints": [
+            "I had a sandwich and a glass of milk for breakfast this morning."
+          ],
+          "explanation": "Đáp án tham khảo."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q39",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Written: Rewriting",
+          "prompt": "Question 39. Rewrite the sentence so that it means almost the same as the sentence before it.\nHer new house isn't different from her old one.\n→ Her new house is …",
+          "sampleAnswer": "Her new house is the same as her old one.",
+          "keyPoints": [
+            "Her new house is the same as her old one."
+          ],
+          "explanation": "not different from = the same as."
+        },
+        {
+          "id": "l7-ta-chk1-m2-q40",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Mock Test 2 · Written: Rewriting",
+          "prompt": "Question 40. Rewrite the sentence so that it means almost the same as the sentence before it.\nIt isn't a good idea to eat too much sugary food.\n→ You shouldn't …",
+          "sampleAnswer": "You shouldn't eat too much sugary food.",
+          "keyPoints": [
+            "You shouldn't eat too much sugary food."
+          ],
+          "explanation": "It isn't a good idea to … ⇒ shouldn't."
+        }
+      ]
     }
   ]
 }

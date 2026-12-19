@@ -23,10 +23,26 @@
           "isSample": true,
           "prompt": "[Câu hỏi mẫu thử nghiệm 1] Chọn phương án C để kiểm thử trắc nghiệm môn Khoa học tự nhiên 7 (Giữa HK I).",
           "options": [
-            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
-            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
-            { "id": "c", "label": "C", "text": "Phương án mẫu C (đáp án đúng mẫu)." },
-            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Phương án mẫu A."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Phương án mẫu B."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Phương án mẫu C (đáp án đúng mẫu)."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Phương án mẫu D."
+            }
           ],
           "correctOptionId": "c",
           "explanation": "Giải thích mẫu: Phương án C được đánh dấu là đáp án mẫu đúng trong ngân hàng câu hỏi thử nghiệm."
@@ -37,10 +53,26 @@
           "isSample": true,
           "prompt": "[Câu hỏi mẫu thử nghiệm 2] Chọn phương án A để kiểm thử câu hỏi trắc nghiệm thứ hai.",
           "options": [
-            { "id": "a", "label": "A", "text": "Phương án mẫu A (đáp án đúng mẫu)." },
-            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
-            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
-            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Phương án mẫu A (đáp án đúng mẫu)."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Phương án mẫu B."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Phương án mẫu C."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Phương án mẫu D."
+            }
           ],
           "correctOptionId": "a",
           "explanation": "Giải thích mẫu: Phương án A là đáp án đúng mẫu."
@@ -101,58 +133,2189 @@
       "gradeId": "lop-7",
       "subjectId": "khoa-hoc-tu-nhien",
       "termId": "cuoi-hk1",
-      "title": "Đề mẫu thử nghiệm — Khoa học tự nhiên 7 (Cuối học kỳ I)",
-      "description": "Bộ câu hỏi mẫu dùng để kiểm thử học phần Cuối học kỳ I môn Khoa học tự nhiên Lớp 7.",
-      "isSamplePack": true,
+      "termName": "Ôn tập cuối học kỳ I (2026–2027)",
+      "order": 2,
+      "title": "Ôn tập cuối học kỳ I (2026–2027) — Khoa học tự nhiên 7",
+      "description": "Đề cương ôn tập cuối học kì I môn KHTN 7 (Trường THCS Lê Quý Đôn, năm học 2026–2027) gồm 3 mạch: Chất và sự biến đổi của chất (25 trắc nghiệm, 2 đúng/sai, 3 tự luận), Vật sống (14 trắc nghiệm, 1 đúng/sai – 9 ý, 5 tự luận), Năng lượng và sự biến đổi (16 trắc nghiệm, 3 đúng/sai, 4 tự luận).",
+      "isSamplePack": false,
       "questions": [
         {
-          "id": "l7-khtn-chk1-mc1",
+          "id": "l7-khtn-chk1-chem-mc1",
           "type": "multiple_choice",
-          "isSample": true,
-          "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án B để kiểm thử câu hỏi Cuối học kỳ I môn Khoa học tự nhiên 7.",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 1. Lớp electron thứ hai chứa tối đa bao nhiêu electron?",
           "options": [
-            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
-            { "id": "b", "label": "B", "text": "Phương án mẫu B (đáp án đúng mẫu)." },
-            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
-            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+            {
+              "id": "a",
+              "label": "A",
+              "text": "2 electron"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "6 electron"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "8 electron"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "10 electron"
+            }
           ],
-          "correctOptionId": "b",
-          "explanation": "Giải thích mẫu: Phương án B là đáp án đúng mẫu."
+          "correctOptionId": "c",
+          "explanation": "Lớp electron thứ hai chứa tối đa 8 electron (lớp thứ nhất tối đa 2 electron)."
         },
         {
-          "id": "l7-khtn-chk1-tf1",
+          "id": "l7-khtn-chk1-chem-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 2. Bảng tuần hoàn các nguyên tố hoá học được sắp xếp theo nguyên tắc:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "nguyên tử khối tăng dần."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "tính kim loại tăng dần."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "điện tích hạt nhân tăng dần"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "tính phi kim tăng dần."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Các nguyên tố trong bảng tuần hoàn được sắp xếp theo chiều tăng dần của điện tích hạt nhân nguyên tử."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 3. Quy tắc viết kí hiệu hóa học đúng theo quy ước là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Viết bằng hai chữ cái, cả hai đều viết in hoa"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Viết bằng một hoặc hai chữ cái, chữ cái đầu viết hoa, chữ sau viết thường"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Viết bằng chữ cái đầu tiên của tên tiếng Việt và viết in hoa"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Viết bằng một hoặc hai chữ cái, tất cả đều viết chữ thường"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Kí hiệu hóa học gồm một hoặc hai chữ cái; chữ cái đầu viết in hoa, chữ cái thứ hai (nếu có) viết thường, ví dụ: H, Na, Mg."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 4. Trong mô hình nguyên tử theo Rutherford – Bohr, các electron chuyển động xung quanh hạt nhân theo đặc điểm nào?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Hỗn loạn không theo quỹ đạo xác định"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Theo từng lớp từ trong ra ngoài với mức năng lượng tăng dần"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Nằm đứng yên tại các vị trí cố định xung quanh hạt nhân"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Theo từng lớp từ ngoài vào trong với mức năng lượng giảm dần"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Theo mô hình Rutherford – Bohr, electron chuyển động quanh hạt nhân theo từng lớp; lớp càng xa hạt nhân thì mức năng lượng càng cao."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 5. Nguyên tử X có 3 lớp electron và lớp ngoài cùng có 2 electron. Tổng số electron của nguyên tử X là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "5 electron"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "10 electron"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "12 electron"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "20 electron"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "3 lớp electron, lớp ngoài cùng có 2 electron: 2 + 8 + 2 = 12 electron."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 6. Nguyên tố hóa học là tập hợp những nguyên tử có cùng đặc điểm nào sau đây?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Cùng số neutron trong hạt nhân"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Cùng số proton trong hạt nhân"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Cùng khối lượng nguyên tử"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Cùng số lớp electron"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Nguyên tố hóa học là tập hợp những nguyên tử cùng loại, có cùng số proton trong hạt nhân."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 7. Hiện nay, khoa học đã biết bao nhiêu nguyên tố hóa học?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "98 nguyên tố"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "108 nguyên tố"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "118 nguyên tố"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "128 nguyên tố"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Hiện nay khoa học đã biết 118 nguyên tố hóa học."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 8. Kí hiệu hóa học của nguyên tố carbon và nguyên tố sodium lần lượt là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Ca và So"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "C và Na"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "C và So"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Ca và Na"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Carbon có kí hiệu C, sodium có kí hiệu Na."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 9. Quy tắc viết kí hiệu hóa học đúng theo quy ước quốc tế là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Viết bằng hai chữ cái, cả hai đều viết in hoa"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Viết bằng một hoặc hai chữ cái, chữ cái đầu viết hoa, chữ sau viết thường"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Viết bằng chữ cái đầu tiên của tên tiếng Việt và viết in hoa"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Viết bằng một hoặc hai chữ cái, tất cả đều viết chữ thường"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Kí hiệu hóa học gồm một hoặc hai chữ cái; chữ cái đầu viết in hoa, chữ cái thứ hai (nếu có) viết thường."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 10. Cách viết nào sau đây biểu diễn đúng một nguyên tử Magnesium?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "MG"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "mg"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Mg"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "MG"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Kí hiệu của magnesium là Mg: chữ cái đầu viết hoa, chữ sau viết thường."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 11. Thêm 5 amu cho khối lượng nguyên tử của nguyên tố X để khối lượng nguyên tử của nó bằng hai lần khối lượng nguyên tử của oxygen. X là",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Mg."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Ca."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Fe."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Al."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Khối lượng nguyên tử X + 5 = 2 × 16 = 32 amu ⇒ X = 27 amu ⇒ X là aluminium (Al)."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 12. Các nguyên tử của các nguyên tố thuộc cùng một hàng ngang có điểm chung nào về cấu tạo vỏ nguyên tử?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Có cùng số electron lớp ngoài cùng"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Có cùng số lớp electron"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Có cùng tổng số electron"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Có cùng điện tích hạt nhân"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Các nguyên tố cùng một hàng ngang (cùng chu kì) có cùng số lớp electron."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 13. Một nguyên tử Y nặng gấp 2 lần nguyên tử oxygen (biết khối lượng nguyên tử oxygen bằng 16 amu). Nguyên tố Y là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Magnesium"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Sulfur"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Calcium"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Iron"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Khối lượng nguyên tử Y = 2 × 16 = 32 amu ⇒ Y là sulfur (S)."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 14. Nguyên tử X có 3 lớp electron, trong đó số electron ở lớp thứ ba bằng một nửa số electron ở lớp thứ nhất. Nguyên tố X là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Lithium (Li)"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Sodium (Na)"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Potassium (K)"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Magnesium (Mg)"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Lớp thứ nhất có 2 electron ⇒ lớp thứ ba có 1 electron. Cấu hình 2, 8, 1 ⇒ có 11 electron ⇒ X là sodium (Na)."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 15. Nguyên tử của nguyên tố X có 13 proton và 14 neutron trong hạt nhân. Khối lượng nguyên tử của X (tính theo amu) và số electron lớp ngoài cùng của X lần lượt là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "27 amu và 3 electron"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "27 amu và 5 electron"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "14 amu và 3 electron"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "13 amu và 8 electron"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Khối lượng nguyên tử ≈ 13 + 14 = 27 amu. X có 13 electron, phân bố 2, 8, 3 ⇒ lớp ngoài cùng có 3 electron."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 16. Tổng số hạt proton, neutron và electron trong nguyên tử X là 46, trong đó số hạt mang điện nhiều hơn số hạt không mang điện là 14. Khối lượng của nguyên tử X là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "15 amu"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "16 amu"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "30 amu"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "31 amu"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "p + n + e = 46, mà p = e nên 2p + n = 46; số hạt mang điện hơn số hạt không mang điện là 14 nên 2p − n = 14. Giải ra p = 15, n = 16 ⇒ khối lượng nguyên tử ≈ 15 + 16 = 31 amu."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc17",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 17. Cho thành phần các nguyên tử như sau: X (17p,17e, 16 n), Y (20p, 19n, 20e), Z (17p,17e, 16 n), T (19p,19e, 20n). Có bao nhiêu nguyên tố hóa học?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "1."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "2."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "3."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "4."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Nguyên tố được xác định bởi số proton. X và Z cùng có 17 proton (cùng một nguyên tố), Y có 20 proton, T có 19 proton ⇒ có 3 nguyên tố hóa học."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc18",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 18. Nguyên tử X có tổng số hạt cơ bản là 36. Trong đó tổng số hạt mang điện nhiều hơn số hạt không mang điện là 12 hạt. X có kí hiệu hóa học là",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Na."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Mg."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Al."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Si."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "2p + n = 36 và 2p − n = 12 ⇒ p = 12 ⇒ X là magnesium (Mg)."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc19",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 19. Số thứ tự chu kì trong bảng hệ thống tuần hoàn cho biết:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Số thứ tự của nguyên tố."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Số hiệu nguyên tử."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Số electron lớp ngoài cùng."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Số lớp electron."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Số thứ tự của chu kì bằng số lớp electron của nguyên tử."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc20",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 20. Số thứ tự nhóm A trong bảng hệ thống tuần hoàn cho biết:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Số electron lớp ngoài cùng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Số lớp electron."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Số hiệu nguyên tử."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Số thứ tự của nguyên tố."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Số thứ tự của nhóm A bằng số electron lớp ngoài cùng của nguyên tử."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc21",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 21. Bảng tuần hoàn gồm bao nhiêu chu kì?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "4."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "5."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "6."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "7."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Bảng tuần hoàn gồm 7 chu kì."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc22",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 22. Bảng tuần hoàn gồm bao nhiêu nhóm A và bao nhiêu nhóm B?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "8 nhóm A và 8 nhóm B."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "7 nhóm A và 7 nhóm B."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "7 nhóm A và 8 nhóm B."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "8 nhóm A và 7 nhóm B."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Bảng tuần hoàn (dạng bảng dài dùng trong SGK) gồm 8 nhóm A và 8 nhóm B."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc23",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 23. Dựa vào bảng tuần hoàn, ta xác định được vị trí của chlorine là",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "chu kỳ 3, nhóm VIA."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "chu kỳ 7, nhóm IIIA."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "chu kỳ 3, nhóm VIIA."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "chu kỳ 7, nhóm VIA."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Chlorine (Z = 17) có 3 lớp electron và 7 electron lớp ngoài cùng ⇒ chu kì 3, nhóm VIIA."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc24",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 24. Biết vị trí nguyên tử X như sau: chu kì 3, nhóm VIA. Dựa vào bảng tuần hoàn thì nguyên tố X là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Chlorine."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Phosphorus."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Nitrogen."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Sulfur."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Chu kì 3 ⇒ 3 lớp electron; nhóm VIA ⇒ 6 electron lớp ngoài cùng: 2, 8, 6 ⇒ Z = 16 ⇒ sulfur."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-mc25",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 25. Biết cấu tạo nguyên tử X như sau: có 3 lớp electron, lớp ngoài cùng có 5 electron. Dựa vào bảng tuần hoàn thì nguyên tố X là",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Chlorine."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Phosphorus."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Nitrogen."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Sulfur."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "3 lớp electron, lớp ngoài cùng có 5 electron: 2, 8, 5 ⇒ Z = 15 ⇒ phosphorus."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-tf1",
           "type": "true_false",
-          "isSample": true,
-          "prompt": "[Câu hỏi mẫu Đúng / Sai] Đánh giá tính đúng/sai của các phát biểu kiểm thử sau:",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 1. Các phát biểu sau đây, phát biểu nào đúng, phát biểu nào sai?",
           "statements": [
             {
               "id": "s1",
               "label": "a",
-              "text": "Phát biểu mẫu a: Đây là phát biểu đúng mẫu.",
+              "text": "Nguyên tố hóa học là tập hợp những nguyên tử cùng loại, có cùng số hạt proton trong hạt nhân.",
               "isTrue": true,
-              "explanation": "Đúng."
+              "explanation": "Đúng. Đây là định nghĩa nguyên tố hóa học."
             },
             {
               "id": "s2",
               "label": "b",
-              "text": "Phát biểu mẫu b: Đây là phát biểu sai mẫu.",
+              "text": "Trong bảng tuần hoàn, các nguyên tố hóa học được sắp xếp theo chiều tăng dần của khối lượng hạt nhân nguyên tử.",
               "isTrue": false,
-              "explanation": "Sai."
+              "explanation": "Sai. Các nguyên tố được sắp xếp theo chiều tăng dần của điện tích hạt nhân, không phải khối lượng."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Kí hiệu hóa học của mỗi nguyên tố gồm một hoặc hai chữ cái trong tên nguyên tố, trong đó chữ cái đầu viết hoa và chữ cái thứ hai (nếu có) viết thường.",
+              "isTrue": true,
+              "explanation": "Đúng. Ví dụ: O, Ca, Mg."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Hai nguyên tử A (có 6 proton, 6 neutron) và B (có 6 proton, 7 neutron) thuộc hai nguyên tố hóa học khác nhau.",
+              "isTrue": false,
+              "explanation": "Sai. A và B đều có 6 proton nên cùng thuộc một nguyên tố (carbon); chỉ khác số neutron."
             }
           ],
-          "explanation": "Giải thích mẫu: Kiểm thử chấm điểm Đúng/Sai."
+          "explanation": "Tổng hợp: a–Đúng, b–Sai, c–Đúng, d–Sai."
         },
         {
-          "id": "l7-khtn-chk1-es1",
-          "type": "essay",
-          "isSample": true,
-          "prompt": "[Câu hỏi mẫu Tự luận] Nhập câu trả lời thử nghiệm cho Cuối học kỳ I môn Khoa học tự nhiên 7.",
-          "sampleAnswer": "Đây là đáp án tham khảo mẫu môn Khoa học tự nhiên 7 — Cuối học kỳ I.",
-          "keyPoints": [
-            "Ý chính mẫu 1: Trình bày đúng công thức hoặc định nghĩa mẫu.",
-            "Ý chính mẫu 2: Tự kiểm tra các ý chính."
+          "id": "l7-khtn-chk1-chem-tf2",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 2. Các phát biểu sau đây, phát biểu nào đúng, phát biểu nào sai?",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Số thứ tự của ô nguyên tố trong bảng tuần hoàn bằng số hiệu nguyên tử và bằng số electron ở lớp ngoài cùng của nguyên tử nguyên tố đó.",
+              "isTrue": false,
+              "explanation": "Sai. Số thứ tự ô = số hiệu nguyên tử = số proton = tổng số electron, không phải số electron lớp ngoài cùng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Do khối lượng của electron rất nhỏ (không đáng kể) so với khối lượng của proton và neutron nên khối lượng nguyên tử tập trung chủ yếu ở hạt nhân.",
+              "isTrue": true,
+              "explanation": "Đúng. Khối lượng electron rất nhỏ nên khối lượng nguyên tử tập trung ở hạt nhân."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Các nguyên tử thuộc cùng một nguyên tố hóa học luôn có số hạt neutron trong hạt nhân giống hệt nhau.",
+              "isTrue": false,
+              "explanation": "Sai. Các nguyên tử cùng nguyên tố có cùng số proton nhưng số neutron có thể khác nhau."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Khối lượng của hạt proton và hạt neutron xấp xỉ bằng nhau (khoảng 1 amu, còn khối lượng của hạt electron lớn hơn nhiều lần khối lượng của proton.",
+              "isTrue": false,
+              "explanation": "Sai. Proton và neutron có khối lượng xấp xỉ 1 amu; electron có khối lượng rất nhỏ (khoảng 0,00055 amu), nhỏ hơn rất nhiều."
+            }
           ],
-          "explanation": "Giải thích mẫu: Sẵn sàng cập nhật nội dung từ tài liệu thật."
+          "explanation": "Tổng hợp: a–Sai, b–Đúng, c–Sai, d–Sai."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-es1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 1. Câu 1. Trình bày nguyên tắc sắp xếp bảng tuần hoàn các nguyên tố hóa học.",
+          "sampleAnswer": "Bảng tuần hoàn được xây dựng theo các nguyên tắc:\n1. Các nguyên tố được sắp xếp theo chiều tăng dần của điện tích hạt nhân nguyên tử.\n2. Các nguyên tố có cùng số lớp electron trong nguyên tử được xếp thành một hàng (chu kì).\n3. Các nguyên tố có tính chất hóa học tương tự nhau (thường có cùng số electron lớp ngoài cùng) được xếp thành một cột (nhóm).",
+          "keyPoints": [
+            "Sắp xếp theo chiều tăng dần điện tích hạt nhân",
+            "Cùng số lớp electron → cùng hàng (chu kì)",
+            "Tính chất tương tự (cùng số e lớp ngoài cùng) → cùng cột (nhóm)"
+          ],
+          "explanation": "Ba nguyên tắc sắp xếp bảng tuần hoàn."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-es2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 2. Câu 2. Tổng số hạt proton, neutron, electron của một nguyên tố X là 40, trong đó số hạt mang điện nhiều hơn số hạt không mang điện là 12. Xác định số p, số n, số e của X và vẽ sơ đồ cấu tạo nguyên tử của nguyên tố X. Cho biết tên và kí hiệu hóa học của X; vị trí của X trong bảng tuần hoàn.",
+          "sampleAnswer": "Gọi số proton = số electron = p, số neutron = n.\nTa có: 2p + n = 40 và 2p − n = 12.\n⇒ 4p = 52 ⇒ p = e = 13; n = 40 − 26 = 14.\nSơ đồ cấu tạo: hạt nhân (+13), các lớp electron 2, 8, 3.\nX là nhôm (aluminium), kí hiệu Al.\nVị trí: ô số 13, chu kì 3 (3 lớp electron), nhóm IIIA (3 electron lớp ngoài cùng).",
+          "keyPoints": [
+            "p = e = 13, n = 14",
+            "Sơ đồ: hạt nhân +13; lớp electron 2, 8, 3",
+            "Aluminium (Al)",
+            "Ô 13, chu kì 3, nhóm IIIA"
+          ],
+          "explanation": "Lập hệ từ tổng số hạt và hiệu số hạt mang điện – không mang điện."
+        },
+        {
+          "id": "l7-khtn-chk1-chem-es3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Hóa học",
+          "prompt": "Câu 3. Tổng số hạt cơ bản (proton, neutron, electron) trong nguyên tử của nguyên tố X là 52. Trong đó, số hạt không mang điện bằng 1,0588 lần số hạt mang điện âm (làm tròn kết quả số hạt đến số nguyên).\na) Xác định số lượng từng loại hạt và tính khối lượng nguyên tử của X theo amu.\nb) Vẽ sơ đồ cấu tạo nguyên tử X, từ đó xác định vị trí (ô nguyên tố, chu kì, nhóm) của X trong bảng tuần hoàn.\nc) Nguyên tử của nguyên tố Y có cùng số lớp electron với X nhưng có số electron lớp ngoài cùng ít hơn X là 6 electron. Hãy xác định tên, kí hiệu hóa học của X và Y, đồng thời cho biết mỗi nguyên tố là kim loại, phi kim hay khí hiếm.",
+          "sampleAnswer": "a) Gọi p = e, n là số neutron: 2p + n = 52 và n = 1,0588e = 1,0588p.\n⇒ p(2 + 1,0588) = 52 ⇒ p ≈ 17 ⇒ p = e = 17, n = 52 − 34 = 18.\nKhối lượng nguyên tử X ≈ 17 + 18 = 35 amu.\nb) Sơ đồ: hạt nhân +17; các lớp electron 2, 8, 7.\nVị trí: ô số 17, chu kì 3, nhóm VIIA.\nc) X là chlorine (Cl) – phi kim.\nY có 3 lớp electron, lớp ngoài cùng có 7 − 6 = 1 electron ⇒ 2, 8, 1 ⇒ Z = 11 ⇒ Y là sodium (Na) – kim loại.",
+          "keyPoints": [
+            "p = e = 17, n = 18; khối lượng ≈ 35 amu",
+            "Lớp electron 2, 8, 7; ô 17, chu kì 3, nhóm VIIA",
+            "X: chlorine (Cl), phi kim",
+            "Y: sodium (Na), kim loại"
+          ],
+          "explanation": "Kí hiệu X, Y trong đề gốc là công thức (equation) nên được ghi lại bằng chữ."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 1. Các sản phẩm được tạo thành từ quá trình hô hấp là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "oxygen, carbon dioxide, nước."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "chất hữu cơ, ánh sáng, nước."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "adenosine triphosphate, carbon dioxide, nước."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "chất hữu cơ, oxygen, nước."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Hô hấp tế bào phân giải chất hữu cơ tạo ra carbon dioxide, nước và năng lượng (tích lũy trong ATP – adenosine triphosphate)."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 2. Cơ quan nào của cây thực hiện chức năng hô hấp là chủ yếu?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Hoa."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Quả."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Rễ."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Lá."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Lá có nhiều khí khổng, là cơ quan trao đổi khí và hô hấp chủ yếu của cây."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 3. Vai trò của quá trình hít vào và thở ra ở động vật giúp gì trong quá trình hô hấp ở tế bào?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "tạo ra khí oxygen và carbon dioxide giúp thực hiện quá trình hô hấp ở tế bào."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "lấy khí oxygen ở môi trường ngoài và thải ra khí carbon dioxide giúp thực hiện quá trình hô hấp ở tế bào."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "tạo ra khí oxygen và thải ra khí carbon dioxide giúp thực hiện quá trình hô hấp ở tế bào."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "thải ra khí oxygen và carbon dioxide giúp thực hiện quá trình hô hấp ở tế bào."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Hít vào lấy O₂ từ môi trường; thở ra thải CO₂ – cung cấp O₂ và thải CO₂ cho hô hấp tế bào."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 4. Nói về hô hấp tế bào, điều nào sau đây không đúng?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Quá trình hô hấp tế bào chủ yếu diễn ra trong nhân tế bào."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Đó là quá trình biến đổi các chất hữu cơ thành carbon dioxide, nước và giải phóng năng lượng."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Nguyên liệu cho quá trình hô hấp là chất hữu cơ và oxygen."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Đó là quá trình chuyển hoá năng lượng rất quan trọng của tế bào."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Hô hấp tế bào diễn ra chủ yếu ở ti thể, không phải trong nhân tế bào."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 5. Trong tế bào của hầu hết các sinh vật nhân thực, quá trình hô hấp xảy ra trong loại bào quan nào?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Không bào."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Lục lạp."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Ti thể."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Nhân tế bào."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Ở sinh vật nhân thực, hô hấp tế bào diễn ra chủ yếu trong ti thể."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 6. Các yếu tố nào sau đây ảnh hưởng đến sự hô hấp ở tế bào:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "ánh sáng, động vật ăn thực vật, nhiệt độ, nước."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "nhiệt độ, nước, ánh sáng, đất, đá."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "nhiệt độ, nước, nồng độ oxygen, nồng độ carbon dioxide."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "ánh sáng, đất, đá, loài thực vật."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Các yếu tố ảnh hưởng đến hô hấp tế bào: nhiệt độ, hàm lượng nước, nồng độ O₂, nồng độ CO₂."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 7. Cơ sở khoa học của các biện pháp bảo quản nông sản là",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "tăng nhẹ cường độ hô hấp tế bào."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "giảm nhẹ cường độ hô hấp tế bào."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "giảm cường độ hô hấp tế bào tới mức tối thiểu."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "tăng cường độ hô hấp tế bào tới mức tối đa."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Bảo quản nông sản cần giảm cường độ hô hấp tới mức tối thiểu (không làm chết nông sản) để hạn chế tiêu hao chất hữu cơ."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 8. Nhận xét nào sau đây là đúng khi nói về quá trình quang hợp và hô hấp?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Đây là các quá trình trái ngược nhau, không liên quan với nhau."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Đây là các quá trình liên tiếp và thống nhất với nhau."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Đây là các quá trình có nguyên liệu giống nhau nhưng kết quả khác nhau."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Đây là các quá trình ngược nhau nhưng phụ thuộc lẫn nhau."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Quang hợp và hô hấp ngược nhau về nguyên liệu – sản phẩm nhưng phụ thuộc lẫn nhau: sản phẩm của quá trình này là nguyên liệu của quá trình kia."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 9. Vì sao không nên để cây xanh hoặc hoa trong phòng ngủ kín?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Vì lá cây thải ra khí nitrogen độc hại khi không có ánh sáng mặt trời chiếu vào."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Vì ban đêm cây quang hợp mạnh, hút hết khí carbon dioxide làm không khí trong phòng bị loãng."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Vì vào ban đêm rễ cây hút hết hơi nước, làm không khí trong phòng trở nên quá khô hanh."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Vì ban đêm cây ngừng quang hợp và chỉ hô hấp, lấy khí oxygen và thải ra nhiều khí carbon dioxide gây ngạt thở."
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Ban đêm cây không quang hợp mà chỉ hô hấp, lấy O₂ và thải CO₂, làm phòng kín thiếu O₂."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 10. Trong các nhận định dưới đây, có bao nhiêu nhận định đúng?\n(1) Tuỳ theo từng nhóm nông sản mà có cách bảo quản khác nhau.\n(2) Để bảo quản nông sản, cần làm ngưng quá trình hô hấp tế bào.\n(3) Cần lưu ý điều chỉnh các yếu tố: hàm lượng nước, khí carbon dioxide, khí oxygen và nhiệt độ khi bảo quản nông sản.\n(4) Cường độ hô hấp tỉ lệ thuận với hàm lượng nước trong các loại hạt.\n(5) Phơi khô nông sản sau thu hoạch là cách bảo quản nông sản tốt nhất.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "2."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "3."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "4."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "5."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Các nhận định đúng: (1), (3), (4). (2) sai vì chỉ giảm hô hấp tới mức tối thiểu chứ không làm ngưng; (5) sai vì không phải nông sản nào cũng bảo quản tốt nhất bằng phơi khô (rau, quả tươi cần bảo quản lạnh…). ⇒ 3 nhận định đúng."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 11. Cơ chế chung của quá trình trao đổi khí ở động vật là",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "cơ thể thường xuyên trao đổi khí với môi trường bên ngoài để cung cấp khí oxygen cho quá trình hô hấp tế bào, đồng thời thải khí carbon dioxide ra khỏi cơ thể."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "cơ thể thường xuyên trao đổi khí với môi trường bên trong để cung cấp khí oxygen cho quá trình hô hấp tế bào, đồng thời thải khí carbon dioxide ra khỏi cơ thể."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "cơ thể thường xuyên trao đổi khí với môi trường bên ngoài để cung cấp khí carbon dioxide cho quá trình hô hấp tế bào, đồng thời thải khí oxygen ra khỏi cơ thể."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "cơ thể thường xuyên trao đổi khí với môi trường bên trong để cung cấp khí carbon dioxide cho quá trình hô hấp tế bào, đồng thời thải khí oxygen ra khỏi cơ thể."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Động vật trao đổi khí với môi trường bên ngoài: lấy O₂ cung cấp cho hô hấp tế bào và thải CO₂ ra khỏi cơ thể."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 12. Trao đổi khí ở sinh vật là quá trình",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "lấy khí O2 từ môi trường vào cơ thể và thải khí CO2 từ cơ thể ra môi trường."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "lấy khí CO2 từ môi trường vào cơ thể và thải khí O2 từ cơ thể ra môi trường."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "lấy khí O2 hoặc CO2 từ môi trường vào cơ thể, đồng thời thải khí CO2 hoặc O2 từ cơ thể ra môi trường."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "lấy khí CO2 từ môi trường vào cơ thể, đồng thời thải khí O2 và CO2 ra ngoài môi trường."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Trao đổi khí: lấy O₂ hoặc CO₂ từ môi trường vào cơ thể, đồng thời thải CO₂ hoặc O₂ ra môi trường (tùy quá trình hô hấp hay quang hợp)."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 13. Quá trình trao đổi khí ở cá và người với môi trường ngoài giống nhau là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "đều thực hiện trao đổi khí lấy khí oxygen bên ngoài môi trường và thải ra khí carbon dioxide."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "đều thực hiện trao đổi khí lấy khí carbon dioxide bên ngoài môi trường và thải ra khí oxygen."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "đều thực hiện trao đổi khí bên ngoài môi trường bằng phổi."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "đều thực hiện trao đổi khí với bên ngoài môi trường bằng mang."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Cá (thở bằng mang) và người (thở bằng phổi) đều lấy O₂ từ môi trường và thải CO₂."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 14. Sắp xếp các bộ phận sau theo đúng thứ tự của cơ quan hô hấp ở người: phổi, khí quản, khoang mũi, thanh quản, phế quản.",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Khoang mũi, khí quản, thanh quản, phế quản, phổi."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Khoang mũi, thanh quản, khí quản, phế quản, phổi."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Khoang mũi, phế quản, khí quản, thanh quản, phổi."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Khoang mũi, phổi, khí quản, thanh quản, phế quản."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Đường dẫn khí ở người: khoang mũi → thanh quản → khí quản → phế quản → phổi."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-tf1",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 1. Các phát biểu sau đây, phát biểu nào đúng, phát biểu nào sai?",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "1",
+              "text": "Phương pháp bảo quản trong điều kiện nồng độ CO₂ cao là phương pháp phổ biến nhất.",
+              "isTrue": false,
+              "explanation": "Sai. Phương pháp phổ biến nhất là bảo quản lạnh; bảo quản trong điều kiện nồng độ CO₂ cao đòi hỏi kho kín, thiết bị phức tạp."
+            },
+            {
+              "id": "s2",
+              "label": "2",
+              "text": "Nồng độ O₂ ảnh hưởng gián tiếp đến cường độ hô hấp tế bào.",
+              "isTrue": false,
+              "explanation": "Sai. O₂ là nguyên liệu của hô hấp nên ảnh hưởng trực tiếp đến cường độ hô hấp tế bào."
+            },
+            {
+              "id": "s3",
+              "label": "3",
+              "text": "Trao đổi khí của thực vật được thực hiện qua lục lạp.",
+              "isTrue": false,
+              "explanation": "Sai. Trao đổi khí ở thực vật thực hiện chủ yếu qua khí khổng (ở lá); lục lạp là nơi quang hợp."
+            },
+            {
+              "id": "s4",
+              "label": "4",
+              "text": "Trong bảo quản nấm, biện pháp bảo quản tốt nhất là bảo quản khô.",
+              "isTrue": false,
+              "explanation": "Sai. Nấm tươi thường được bảo quản lạnh; bảo quản khô phù hợp với các loại hạt (thóc, ngô, đậu…)."
+            },
+            {
+              "id": "s5",
+              "label": "5",
+              "text": "Hô hấp tế bào là quá trình phân giải chất hữu cơ.",
+              "isTrue": true,
+              "explanation": "Đúng. Hô hấp tế bào phân giải chất hữu cơ thành CO₂, nước và giải phóng năng lượng."
+            },
+            {
+              "id": "s6",
+              "label": "6",
+              "text": "Quá trình tổng hợp và phân giải có mối quan hệ trái ngược nhau và không phụ thuộc với nhau.",
+              "isTrue": false,
+              "explanation": "Sai. Tổng hợp và phân giải là hai quá trình trái ngược nhưng phụ thuộc lẫn nhau."
+            },
+            {
+              "id": "s7",
+              "label": "7",
+              "text": "Trao đổi khí là quá trình sinh vật lấy khí CO₂ từ môi trường vào cơ thể đồng thời thải khí O₂ ra ngoài môi trường.",
+              "isTrue": false,
+              "explanation": "Sai. Khi hô hấp, sinh vật lấy O₂ và thải CO₂. Định nghĩa đầy đủ: lấy O₂ hoặc CO₂ vào và thải CO₂ hoặc O₂ ra."
+            },
+            {
+              "id": "s8",
+              "label": "8",
+              "text": "Châu chấu thực hiện trao đổi khí qua phổi.",
+              "isTrue": false,
+              "explanation": "Sai. Châu chấu (côn trùng) trao đổi khí qua hệ thống ống khí."
+            },
+            {
+              "id": "s9",
+              "label": "9",
+              "text": "Trong cơ thể động vật, khi nồng độ O₂ cao sẽ cạnh tranh hồng cầu với CO₂ gây ức chế hô hấp.",
+              "isTrue": false,
+              "explanation": "Sai. Ngược lại: khi nồng độ CO₂ trong máu cao thì CO₂ cạnh tranh với O₂ để kết hợp với hồng cầu, gây ức chế hô hấp; nồng độ O₂ cao không gây ức chế."
+            }
+          ],
+          "explanation": "Tổng hợp: 1–S, 2–S, 3–S, 4–S, 5–Đ, 6–S, 7–S, 8–S, 9–S."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-es1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 1. Tại sao khi ở trong phòng kín đông người một thời gian thì nhịp hô hấp của cơ thể thường tăng? Em hãy đề xuất biện pháp để quá trình trao đổi khí ở người diễn ra thuận lợi khi ở trong phòng đông người, phòng ngủ, lớp học,...",
+          "sampleAnswer": "Trong phòng kín đông người, mọi người cùng hô hấp nên lượng O₂ trong không khí giảm dần, lượng CO₂ tăng lên. Để lấy đủ O₂ cho tế bào và thải bớt CO₂, cơ thể phải tăng nhịp hô hấp.\nBiện pháp: mở cửa sổ, cửa ra vào để không khí lưu thông; lắp quạt thông gió, máy lọc không khí; không để quá đông người trong phòng; trồng cây xanh quanh nhà, lớp học (không để nhiều cây trong phòng ngủ kín vào ban đêm); không hút thuốc lá, không đốt than, bếp trong phòng kín; thường xuyên vệ sinh phòng.",
+          "keyPoints": [
+            "O₂ giảm, CO₂ tăng khi nhiều người cùng hô hấp",
+            "Cơ thể tăng nhịp hô hấp để lấy đủ O₂, thải CO₂",
+            "Biện pháp: thông gió, mở cửa, quạt thông gió, không quá đông người",
+            "Không đốt than, hút thuốc trong phòng kín; trồng cây xanh hợp lí"
+          ],
+          "explanation": "Đáp án tham khảo theo SGK KHTN 7 (Bài 25, 26, 28)."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-es2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 2. Tại sao trong nhiều siêu thị, rau tươi được đóng gói trong túi nylon có đục lỗ và để trong ngăn mát, trong khi khoai tây, cà rốt lại không cần bảo quản như vậy?",
+          "sampleAnswer": "Rau tươi có hàm lượng nước cao, hô hấp mạnh nên nhanh héo, hỏng. Để trong ngăn mát (nhiệt độ thấp) làm giảm cường độ hô hấp; túi nylon giữ ẩm, hạn chế mất nước; các lỗ nhỏ giúp rau vẫn trao đổi khí, không bị thiếu O₂ dẫn tới hô hấp kị khí làm úng, thối.\nKhoai tây, cà rốt là củ có lớp vỏ bảo vệ, hàm lượng nước thấp hơn, cường độ hô hấp thấp nên có thể bảo quản ở nơi khô ráo, thoáng mát mà không cần ngăn mát và túi đục lỗ.",
+          "keyPoints": [
+            "Rau tươi nhiều nước, hô hấp mạnh, dễ hỏng",
+            "Ngăn mát: nhiệt độ thấp làm giảm hô hấp",
+            "Túi đục lỗ: giữ ẩm nhưng vẫn trao đổi khí, tránh úng thối",
+            "Khoai tây, cà rốt có vỏ bảo vệ, hô hấp yếu hơn ⇒ bảo quản nơi khô thoáng"
+          ],
+          "explanation": "Đáp án tham khảo theo SGK KHTN 7 (Bài 25, 26, 28)."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-es3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 3. Xác định nguyên liệu và sản phẩm của quá trình hô hấp tế bào. Trình bày các yếu tố ảnh hưởng đến hô hấp tế bào.",
+          "sampleAnswer": "Nguyên liệu: chất hữu cơ (glucose) và khí oxygen.\nSản phẩm: carbon dioxide, nước và năng lượng (ATP và nhiệt).\nCác yếu tố ảnh hưởng:\n- Nhiệt độ: hô hấp diễn ra mạnh nhất ở nhiệt độ thích hợp (khoảng 30–35 °C); quá thấp hoặc quá cao đều làm giảm hô hấp.\n- Hàm lượng nước: nước nhiều thì hô hấp tăng (cường độ hô hấp tỉ lệ thuận với hàm lượng nước).\n- Nồng độ O₂: là nguyên liệu, thiếu O₂ thì hô hấp giảm.\n- Nồng độ CO₂: là sản phẩm, nồng độ CO₂ cao sẽ ức chế hô hấp.",
+          "keyPoints": [
+            "Nguyên liệu: chất hữu cơ + O₂",
+            "Sản phẩm: CO₂ + nước + năng lượng",
+            "Nhiệt độ, nước, O₂, CO₂ và ảnh hưởng của từng yếu tố"
+          ],
+          "explanation": "Đáp án tham khảo theo SGK KHTN 7 (Bài 25, 26, 28)."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-es4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 4. Vì sao trong bảo quản nông sản sau thu hoạch, cần giữ cường độ hô hấp của nông sản ở mức tối thiểu? Trình bày các biện pháp bảo quản nông sản sau thu hoạch?",
+          "sampleAnswer": "Nông sản sau thu hoạch vẫn tiếp tục hô hấp, làm tiêu hao chất hữu cơ, sinh nhiệt và tăng độ ẩm, khiến nông sản giảm chất lượng, dễ hư hỏng. Vì vậy cần giảm hô hấp tới mức tối thiểu (nhưng không làm chết nông sản) để giữ chất lượng và kéo dài thời gian bảo quản.\nCác biện pháp:\n- Bảo quản khô: phơi, sấy khô (hạt thóc, ngô, đậu…).\n- Bảo quản lạnh: giữ ở nhiệt độ thấp (rau, quả, thịt, cá…).\n- Bảo quản trong điều kiện nồng độ CO₂ cao, O₂ thấp (kho kín, túi hút chân không…).",
+          "keyPoints": [
+            "Hô hấp làm tiêu hao chất hữu cơ, tăng nhiệt, độ ẩm ⇒ nông sản giảm chất lượng",
+            "Giảm hô hấp tới mức tối thiểu, không làm chết nông sản",
+            "Bảo quản khô",
+            "Bảo quản lạnh",
+            "Bảo quản nồng độ CO₂ cao"
+          ],
+          "explanation": "Đáp án tham khảo theo SGK KHTN 7 (Bài 25, 26, 28)."
+        },
+        {
+          "id": "l7-khtn-chk1-bio-es5",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Sinh học",
+          "prompt": "Câu 5. Em hãy nêu các cơ quan hô hấp ở động vật? Vẽ sơ đồ khái quát quá trình trao đổi khí ở động vật?",
+          "sampleAnswer": "Cơ quan hô hấp ở động vật:\n- Bề mặt cơ thể (giun đất, …)\n- Hệ thống ống khí (côn trùng: châu chấu, …)\n- Mang (cá, tôm, …)\n- Phổi (bò sát, chim, thú, người; lưỡng cư hô hấp bằng phổi và da).\nSơ đồ khái quát trao đổi khí ở động vật:\nMôi trường —(O₂)→ cơ quan hô hấp → máu → tế bào (hô hấp tế bào)\nTế bào —(CO₂)→ máu → cơ quan hô hấp → môi trường.",
+          "keyPoints": [
+            "Bề mặt cơ thể, ống khí, mang, phổi",
+            "Sơ đồ: O₂ từ môi trường → cơ quan hô hấp → tế bào",
+            "CO₂ từ tế bào → cơ quan hô hấp → môi trường"
+          ],
+          "explanation": "Đáp án tham khảo theo SGK KHTN 7 (Bài 25, 26, 28)."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc1",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 1. Khi gõ mạnh vào mặt trống và gõ nhẹ vào mặt trống đó, âm phát ra khi gõ mạnh to hơn vì:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "tần số dao động của mặt trống lớn hơn."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "biên độ dao động của mặt trống lớn hơn."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "tốc độ truyền âm trong không khí lớn hơn."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "bước sóng âm phát ra ngắn hơn."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Gõ mạnh làm mặt trống dao động với biên độ lớn hơn nên âm phát ra to hơn."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc2",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 2. Một con ong mật khi bay đập cánh 440 lần trong 2 giây, một con muỗi đập cánh 600 lần trong 1 giây. So sánh âm phát ra từ đôi cánh của hai loài vật này:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Tiếng muỗi kêu trầm hơn vì tần số lớn hơn."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Tiếng ong kêu bổng hơn vì tần số lớn hơn."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Tiếng muỗi kêu bổng hơn vì tần số 600 Hz lớn hơn 220 Hz."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Hai âm có độ cao bằng nhau."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Tần số cánh ong: 440 : 2 = 220 Hz; cánh muỗi: 600 Hz. Tần số càng lớn âm càng cao (bổng) ⇒ tiếng muỗi bổng hơn."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc3",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 3. Khi áp tai xuống đường ray tàu hỏa (khi chưa có tàu chạy qua và đảm bảo an toàn), ta có thể nghe thấy tiếng đoàn tàu từ rất xa trước khi nghe thấy tiếng tàu qua không khí. Giải thích nào sau đây là đúng?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Đường ray khuếch đại tần số của tiếng còi tàu."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Tốc độ truyền âm trong thép (chất rắn) lớn hơn nhiều lần so với trong không khí."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Không khí hấp thụ toàn bộ âm thanh của đoàn tàu."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Âm thanh chỉ truyền đi theo đường thẳng dọc theo thanh ray."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Âm truyền trong chất rắn (thép) nhanh hơn nhiều lần so với trong không khí."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc4",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 4. Giả sử trong không gian vũ trụ thuộc hệ Mặt Trời có hai thiên thạch va chạm với nhau nhưng ở trên Trái Đất không thể nghe thấy âm thanh của vụ nổ này vì:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "không gian vũ trụ quá rộng làm âm bị loãng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "mũ bảo hộ ngăn cản hoàn toàn sóng âm."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "chân không không có các hạt vật chất để truyền dao động âm."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "nhiệt độ ngoài vũ trụ quá thấp làm đóng băng sóng âm."
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "Âm không truyền được trong chân không vì không có các hạt vật chất để dao động truyền âm."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc5",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 5. Độ to của âm phụ thuộc vào",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Biên độ dao động."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Khoảng cách truyền âm."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Tần số dao động."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Môi trường truyền âm."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Biên độ dao động càng lớn thì âm càng to."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc6",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 6. Điều kiện để tai người nghe được tiếng vang trong không khí là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "âm phản xạ truyền đến tai cùng lúc với âm trực tiếp."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "âm phản xạ truyền đến tai sau âm trực tiếp ít nhất 1/15 giây."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "mặt chắn âm phải làm bằng vật liệu mềm, xốp."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "nguồn âm phải phát ra âm có tần số trên 20 000 Hz."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Tiếng vang nghe được khi âm phản xạ đến tai chậm hơn âm trực tiếp ít nhất 1/15 giây."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc7",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 7. Tại sao trong các rạp chiếu phim, phòng hòa nhạc hay phòng thu âm, người ta thường ốp tường bằng các tấm xốp có bề mặt sần sùi và treo rèm nhung dày?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Để tăng cường phản xạ âm, giúp âm thanh vang dội hơn."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Để hấp thụ âm tốt, giảm phản xạ âm, tránh tiếng vang làm nhòe âm thanh."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Để làm tăng tần số của giọng hát và nhạc cụ."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Để trang trí và giữ nhiệt độ phòng luôn ổn định."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Vật mềm, xốp, bề mặt gồ ghề hấp thụ âm tốt, giảm phản xạ âm, tránh tiếng vang làm nhòe âm thanh."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc8",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 8. Biết tốc độ truyền âm trong không khí là 340 m/s. Một người đứng hét to trước một vách núi đá phẳng và nghe thấy tiếng vang sau 1,2 giây. Khoảng cách từ người đó đến vách núi là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "408 m."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "204 m."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "170 m."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "816 m."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Âm đi đến vách núi rồi dội lại: 2d = v·t ⇒ d = 340 × 1,2 : 2 = 204 m."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc9",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 9. Loài dơi và cá heo sử dụng sóng siêu âm phát ra rồi thu nhận sóng phản xạ để định vị con mồi và chướng ngại vật trong bóng tối hoặc dưới nước sâu. Ứng dụng kĩ thuật nào của con người hoạt động dựa trên nguyên lí tương tự?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Kính thiên văn phản xạ."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Máy đo độ sâu đáy biển bằng sóng siêu âm (Sonar)."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Pin năng lượng mặt trời."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Đèn sợi đốt chiếu sáng."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Sonar phát siêu âm và thu sóng phản xạ để đo độ sâu, giống nguyên lí định vị của dơi và cá heo."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc10",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 10. Hiện tượng nào dưới đây chứng tỏ ánh sáng mang năng lượng?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Nhìn thấy ảnh của mình khi soi gương buổi sáng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Tấm pin mặt trời trên mái nhà tạo ra dòng điện thắp sáng đèn."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Bóng của cột cờ đổ dài trên sân trường lúc xế chiều."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Tia sáng đi thẳng qua khe cửa hẹp vào phòng tối."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Pin mặt trời chuyển hóa năng lượng ánh sáng thành điện năng ⇒ ánh sáng mang năng lượng."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc11",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 11. Vào những ngày nắng gắt, khi đứng dưới bóng râm của một tán cây rậm rạp, ta vẫn nhìn rõ mọi vật xung quanh dù không có ánh nắng trực tiếp chiếu vào. Giải thích đúng là:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Mắt người tự phát ra ánh sáng trong bóng râm."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Khu vực dưới tán cây là vùng nửa tối và nhận được ánh sáng phản xạ khuếch tán từ các vật xung quanh."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Ánh sáng đi vòng qua tán lá theo đường cong để chiếu vào mắt."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Tán lá cây biến đổi ánh sáng thành tia hồng ngoại."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Dưới tán cây là vùng nửa tối, vẫn nhận ánh sáng phản xạ khuếch tán từ các vật xung quanh nên ta vẫn nhìn rõ."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc12",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 12. Hiện tượng nhật thực toàn phần xảy ra ở một số nơi trên Trái Đất khi:",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Trái Đất nằm ở vị trí giữa Mặt Trời và Mặt Trăng, che khuất ánh sáng chiếu tới Mặt Trăng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Mặt Trăng đi vào khoảng giữa Mặt Trời và Trái Đất, vùng tối của Mặt Trăng phủ lên một vùng trên Trái Đất."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Mặt Trời ngừng phát ra ánh sáng trong vài phút."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Trái Đất quay quá nhanh quanh trục của nó."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Nhật thực toàn phần: Mặt Trăng nằm giữa Mặt Trời và Trái Đất; nơi nằm trong vùng tối của Mặt Trăng thấy nhật thực toàn phần."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc13",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 13. Khi ngắm bắn mục tiêu bằng súng trường hoặc cung tên, người xạ thủ thường nheo một mắt để đưa đầu ruồi (điểm ngắm) thẳng hàng với khe ngắm và tâm bia. Việc làm này dựa trên định luật/tính chất nào?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Định luật phản xạ ánh sáng."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Tính chất truyền thẳng của ánh sáng trong môi trường không khí đồng tính."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Hiện tượng phản xạ khuếch tán."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Sự tạo ảnh ảo qua gương cầu lồi."
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "Dựa vào sự truyền thẳng của ánh sáng: mắt, đầu ruồi, khe ngắm và tâm bia nằm trên một đường thẳng."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc14",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 14. Em hãy chỉ ra chùm hội tụ trong các chùm sáng phát ra từ đèn pin trên Hình 1.2.",
+          "imageUrl": "/images/questions/lop-7/khoa-hoc-tu-nhien/l7-khtn-chk1-phy-mc14.jpg",
+          "imageAlt": "Hình 1.2: ba chùm sáng (1), (2), (3) phát ra từ đèn pin",
+          "imageCaption": "Hình 1.2 (hình gốc trong đề cương)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Chùm (1)"
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Chùm (2)"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Chùm(3)"
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Chùm (1) và (3)"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Chùm (1) có các tia sáng giao nhau tại một điểm (thu hẹp dần theo chiều truyền) ⇒ chùm hội tụ. Chùm (2) song song, chùm (3) phân kì."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc15",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 15. Những vật phản xạ âm tốt là",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "gạch, gỗ, vải."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "thép, vải, xốp"
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "vải nhung, gốm."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "sắt, thép, đá"
+            }
+          ],
+          "correctOptionId": "d",
+          "explanation": "Vật cứng, bề mặt nhẵn phản xạ âm tốt: sắt, thép, đá. Vải, xốp, nhung phản xạ âm kém."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-mc16",
+          "type": "multiple_choice",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 16. Hình 2 mô tả hai sóng âm khác nhau được lan truyền trong cùng một khoảng thời gian. Giải thích nào sau đây đúng?",
+          "imageUrl": "/images/questions/lop-7/khoa-hoc-tu-nhien/l7-khtn-chk1-phy-mc16.png",
+          "imageAlt": "Hình 2: đồ thị hai sóng âm; sóng (1) có 6 dao động, sóng (2) có 3 dao động, cùng biên độ",
+          "imageCaption": "Hình 2 (hình gốc trong đề cương)",
+          "options": [
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Âm (1) cao hơn vì có tần số lớn hơn âm (2)."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Âm (2) cao hơn vì có tần số lớn hơn âm (1)."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Âm (1) cao hơn vì có biên độ lớn hơn âm (2)."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Âm (2) cao hơn vì có biên độ lớn hơn âm (2)."
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "Trong cùng thời gian, sóng (1) thực hiện nhiều dao động hơn (6 so với 3) ⇒ tần số lớn hơn ⇒ âm (1) cao hơn. Hai sóng có biên độ như nhau."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-tf1",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 1. Một đoàn khảo sát địa chất dùng thiết bị phát sóng âm để đo độ sâu một hố sụt tự nhiên trong hang động đá vôi và khảo sát môi trường hang. Biết tốc độ truyền âm trong không khí ở hang động là 340 m/s.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Sóng âm truyền được từ miệng hố xuống đáy hố nhờ sự dao động lan truyền của các phân tử không khí trong hang.",
+              "isTrue": true,
+              "explanation": "Đúng. Sóng âm truyền nhờ dao động lan truyền của các phân tử không khí."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Nếu người khảo sát đứng cách vách đá phẳng trong hang một khoảng 8 m và vỗ tay, người đó chắc chắn nghe được tiếng vang tách biệt rõ rệt với âm trực tiếp.",
+              "isTrue": false,
+              "explanation": "Sai. Để nghe tiếng vang trong không khí cần cách mặt chắn tối thiểu khoảng 11,3 m; 8 m < 11,3 m nên không nghe được tiếng vang tách biệt."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Thiết bị phát ra một xung âm thẳng đứng xuống đáy hố và thu được tín hiệu phản xạ sau 0,4 giây. Độ sâu của hố sụt đo được là 136 m.",
+              "isTrue": false,
+              "explanation": "Sai. Độ sâu h = v·t : 2 = 340 × 0,4 : 2 = 68 m, không phải 136 m (136 m là quãng đường đi và về)."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Trong cùng một khoảng thời gian, nếu vách đá phát ra âm có tần số 500 Hz thì âm đó trầm hơn âm có tần số 1200 Hz.",
+              "isTrue": true,
+              "explanation": "Đúng. Tần số càng nhỏ âm càng trầm: 500 Hz < 1200 Hz."
+            }
+          ],
+          "explanation": "Tổng hợp: a–Đúng, b–Sai, c–Sai, d–Đúng."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-tf2",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 2. Trong một buổi thực hành khoa học tự nhiên, nhóm học sinh dùng một đèn pin nhỏ (coi như nguồn sáng điểm) chiếu thẳng vuông góc vào một quả bóng bàn hình cầu đường kính 4 cm đặt trước một màn chắn trắng phẳng.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Năng lượng ánh sáng từ đèn pin chiếu tới màn chắn là một dạng năng lượng; nếu thay màn chắn bằng tấm pin mặt trời nhỏ thì quang năng có thể chuyển hóa thành điện năng.",
+              "isTrue": true,
+              "explanation": "Đúng. Ánh sáng là một dạng năng lượng; pin mặt trời chuyển quang năng thành điện năng."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Phía sau quả bóng bàn trên màn chắn xuất hiện một vùng tối hình tròn hoàn toàn không nhận được ánh sáng từ đèn pin truyền tới.",
+              "isTrue": true,
+              "explanation": "Đúng. Nguồn sáng điểm (nhỏ) chỉ tạo ra vùng tối, không có vùng nửa tối."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Nếu dịch chuyển quả bóng bàn lại gần đèn pin hơn (giữ nguyên vị trí đèn và màn chắn) thì đường kính vùng tối trên màn chắn sẽ thu nhỏ lại.",
+              "isTrue": false,
+              "explanation": "Sai. Đưa vật lại gần nguồn sáng thì vùng tối trên màn to ra."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Nếu thay đèn pin nhỏ bằng một bóng đèn tuýp dài (nguồn sáng rộng) đặt gần quả bóng, trên màn chắn sẽ xuất hiện cả vùng tối ở giữa và vùng nửa tối bao quanh.",
+              "isTrue": true,
+              "explanation": "Đúng. Nguồn sáng rộng tạo ra cả vùng tối và vùng nửa tối bao quanh."
+            }
+          ],
+          "explanation": "Tổng hợp: a–Đúng, b–Đúng, c–Sai, d–Đúng."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-tf3",
+          "type": "true_false",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 3. Trong các phát biểu sau phát biểu nào đúng, phát biểu nào sai khi nói về âm thanh.",
+          "statements": [
+            {
+              "id": "s1",
+              "label": "a",
+              "text": "Âm thanh được tạo ra từ nguồn âm, các nguồn âm đều dao động.",
+              "isTrue": true,
+              "explanation": "Đúng. Các nguồn âm đều dao động."
+            },
+            {
+              "id": "s2",
+              "label": "b",
+              "text": "Âm thanh được truyền tới tai ta qua môi trường không khí.",
+              "isTrue": true,
+              "explanation": "Đúng. Thông thường âm truyền đến tai ta qua không khí."
+            },
+            {
+              "id": "s3",
+              "label": "c",
+              "text": "Âm thanh có thể truyền trong chất rắn, lỏng và khí.",
+              "isTrue": true,
+              "explanation": "Đúng. Âm truyền được trong chất rắn, lỏng, khí (không truyền được trong chân không)."
+            },
+            {
+              "id": "s4",
+              "label": "d",
+              "text": "Khi tần sao dao động lớn thì âm phát ra là âm trầm.",
+              "isTrue": false,
+              "explanation": "Sai. Tần số dao động lớn thì âm phát ra cao (bổng); tần số nhỏ thì âm trầm."
+            }
+          ],
+          "explanation": "Tổng hợp: a–Đúng, b–Đúng, c–Đúng, d–Sai."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-es1",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 1. Một người dùng búa gõ vào đường ray xe lửa, một người khác đứng cách đó 432 m và áp một tai vào đường ray xe lửa thì nghe thấy hai tiếng gõ cách nhau 1,2 s. Xác định tốc độ truyền âm trong không khí. Biết tốc độ truyền âm trong thép là 6 100 m/s.",
+          "sampleAnswer": "Âm truyền trong thép đến trước, trong không khí đến sau.\nThời gian âm truyền trong thép: t₁ = 432 : 6100 ≈ 0,071 s.\nThời gian âm truyền trong không khí: t₂ = t₁ + 1,2 ≈ 1,271 s.\nTốc độ truyền âm trong không khí: v = 432 : 1,271 ≈ 340 m/s.",
+          "keyPoints": [
+            "Tiếng qua thép đến trước, qua không khí đến sau 1,2 s",
+            "t₁ = 432 : 6100 ≈ 0,071 s",
+            "t₂ ≈ 1,271 s",
+            "v ≈ 340 m/s"
+          ],
+          "explanation": "Dùng t = s : v cho từng môi trường."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-es2",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 2. Tàu khảo sát hải dương học sử dụng thiết bị Sonar phát một chùm sóng siêu âm thẳng đứng xuống đáy biển để lập bản đồ địa hình đáy đại dương. Sau 2,4 giây kể từ lúc phát, máy thu trên tàu nhận được tín hiệu siêu âm phản xạ từ đáy biển dội lại. Biết tốc độ truyền siêu âm trong nước biển là 1500 m/s.\na) Tính độ sâu của vùng biển tại vị trí tàu đang khảo sát.\nb) Tại sao các nhà khoa học lại sử dụng sóng siêu âm (tần số trên 20 000 Hz) mà không dùng âm thanh nghe thấy thông thường để đo độ sâu đáy biển và phát hiện đàn cá?",
+          "sampleAnswer": "a) Siêu âm đi xuống đáy biển rồi dội lại: 2h = v·t ⇒ h = 1500 × 2,4 : 2 = 1800 m.\nb) Sóng siêu âm có tần số rất lớn nên truyền đi theo hướng xác định, ít bị phân tán, phản xạ tốt khi gặp vật cản nhỏ (đàn cá) nên đo chính xác hơn; đồng thời không gây tiếng ồn ảnh hưởng đến con người và không bị lẫn với các âm thanh nghe được khác dưới biển.",
+          "keyPoints": [
+            "h = v·t : 2 = 1800 m",
+            "Siêu âm truyền định hướng, ít phân tán, phản xạ tốt trên vật nhỏ",
+            "Không gây ồn, không lẫn với âm nghe được"
+          ],
+          "explanation": "Quãng đường âm đi bằng 2 lần độ sâu."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-es3",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 3. Có 3 vật dao động với kết quả như sau. Hãy tính tần số của 3 vật, từ đó cho biết:\na) Vật nào dao động chậm hơn? Vì sao?\nb) Vật nào phát ra âm cao hơn? Vì sao?\nc) Tai ta nghe được âm do vật nào phát ra?",
+          "referenceTable": {
+            "headers": [
+              "Vật",
+              "Số dao động",
+              "Thời gian (s)"
+            ],
+            "rows": [
+              [
+                "A",
+                "630",
+                "42"
+              ],
+              [
+                "B",
+                "1350",
+                "30"
+              ],
+              [
+                "C",
+                "4500",
+                "90"
+              ]
+            ]
+          },
+          "sampleAnswer": "Tần số: f_A = 630 : 42 = 15 Hz; f_B = 1350 : 30 = 45 Hz; f_C = 4500 : 90 = 50 Hz.\na) Vật A dao động chậm nhất vì có tần số nhỏ nhất (15 Hz).\nb) Vật C phát ra âm cao nhất vì có tần số lớn nhất (50 Hz).\nc) Tai người nghe được âm có tần số từ 20 Hz đến 20 000 Hz ⇒ nghe được âm do vật B và vật C phát ra; không nghe được âm của vật A (15 Hz < 20 Hz – hạ âm).",
+          "keyPoints": [
+            "f_A = 15 Hz, f_B = 45 Hz, f_C = 50 Hz",
+            "A dao động chậm nhất",
+            "C phát âm cao nhất",
+            "Nghe được âm của B và C (20 Hz – 20 000 Hz)"
+          ],
+          "explanation": "Tần số = số dao động : thời gian."
+        },
+        {
+          "id": "l7-khtn-chk1-phy-es4",
+          "type": "essay",
+          "isSample": false,
+          "sectionLabel": "Phân môn Vật lí",
+          "prompt": "Câu 4. Vẽ các tia sáng phát ra từ nguồn sáng (1) đến màn chắn (3). Biểu diễn vùng có bóng tối của vật cản (2) trên màn chắn (3).",
+          "imageUrl": "/images/questions/lop-7/khoa-hoc-tu-nhien/l7-khtn-chk1-phy-es4.png",
+          "imageAlt": "Hình 4: nguồn sáng điểm (1), vật cản (2) là đoạn thẳng nhỏ, màn chắn (3) là đoạn thẳng dài",
+          "imageCaption": "Hình 4 (hình gốc trong đề cương)",
+          "sampleAnswer": "Nguồn sáng (1) là nguồn sáng nhỏ (nguồn điểm).\n- Từ (1) vẽ hai tia sáng đi qua hai mép (đầu trên và đầu dưới) của vật cản (2), kéo dài đến màn chắn (3); hai tia này cắt màn tại hai điểm.\n- Có thể vẽ thêm các tia đi ra ngoài vật cản để thấy chúng chiếu sáng màn.\n- Phần màn chắn nằm giữa hai điểm cắt nói trên không nhận được ánh sáng từ (1) ⇒ đó là vùng tối (bóng tối) của vật (2). Vì nguồn sáng nhỏ nên chỉ có vùng tối, không có vùng nửa tối.\n- Vì màn ở xa hơn vật nên bóng tối trên màn lớn hơn vật cản (2).",
+          "keyPoints": [
+            "Vẽ 2 tia từ (1) qua hai mép của vật (2) tới màn (3)",
+            "Vùng giữa hai điểm cắt trên màn là vùng tối",
+            "Nguồn điểm nên không có vùng nửa tối",
+            "Bóng tối lớn hơn vật cản"
+          ],
+          "explanation": "Ánh sáng truyền thẳng; nguồn sáng nhỏ chỉ tạo vùng tối."
         }
       ]
     },
@@ -171,10 +2334,26 @@
           "isSample": true,
           "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án D để kiểm thử câu hỏi Giữa học kỳ II môn Khoa học tự nhiên 7.",
           "options": [
-            { "id": "a", "label": "A", "text": "Phương án mẫu A." },
-            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
-            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
-            { "id": "d", "label": "D", "text": "Phương án mẫu D (đáp án đúng mẫu)." }
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Phương án mẫu A."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Phương án mẫu B."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Phương án mẫu C."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Phương án mẫu D (đáp án đúng mẫu)."
+            }
           ],
           "correctOptionId": "d",
           "explanation": "Giải thích mẫu: Đáp án đúng mẫu là D."
@@ -231,10 +2410,26 @@
           "isSample": true,
           "prompt": "[Câu hỏi mẫu thử nghiệm] Chọn phương án A để kiểm thử câu hỏi Cuối học kỳ II môn Khoa học tự nhiên 7.",
           "options": [
-            { "id": "a", "label": "A", "text": "Phương án mẫu A (đáp án đúng mẫu)." },
-            { "id": "b", "label": "B", "text": "Phương án mẫu B." },
-            { "id": "c", "label": "C", "text": "Phương án mẫu C." },
-            { "id": "d", "label": "D", "text": "Phương án mẫu D." }
+            {
+              "id": "a",
+              "label": "A",
+              "text": "Phương án mẫu A (đáp án đúng mẫu)."
+            },
+            {
+              "id": "b",
+              "label": "B",
+              "text": "Phương án mẫu B."
+            },
+            {
+              "id": "c",
+              "label": "C",
+              "text": "Phương án mẫu C."
+            },
+            {
+              "id": "d",
+              "label": "D",
+              "text": "Phương án mẫu D."
+            }
           ],
           "correctOptionId": "a",
           "explanation": "Giải thích mẫu: Đáp án đúng mẫu là A."
