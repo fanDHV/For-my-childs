@@ -44,15 +44,6 @@ export function HomeView({ attempts, onSelectGrade }: HomeViewProps) {
             <span aria-hidden="true">·</span>
             <span>Chế độ Luyện tập</span>
           </div>
-
-          <div className="text-xs sm:text-sm text-slate-500 border-t border-slate-200 pt-4 max-w-xl">
-            Lưu ý: Hiện tại các bộ đề đang sử dụng{' '}
-            <strong className="font-semibold text-slate-700">
-              câu hỏi mẫu thử nghiệm
-            </strong>{' '}
-            để kiểm tra đầy đủ tính năng trước khi cập nhật nội dung từ tài liệu
-            ôn tập Word và PDF.
-          </div>
         </div>
 
         <div className="lg:col-span-5">
